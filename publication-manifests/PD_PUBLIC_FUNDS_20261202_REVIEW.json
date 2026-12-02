@@ -1,0 +1,65 @@
+{
+  "id": "PD-PUBLIC-FUNDS-INSTITUTIONAL-TRACEABILITY-20261202-001",
+  "status": "DRAFT_REVIEW_ONLY",
+  "protected_merge": "HOLD",
+  "live_deployment": "HOLD",
+  "baselines": {
+    "github": "7fdde40dc85072695deff6e4c851ecf7da16a916",
+    "gitlab": "c2352eb1b5f389cfc3e0b65aaa43621aad64fd1f"
+  },
+  "public_source_review": "PENDING",
+  "browser_render": "PENDING",
+  "ci": "PENDING",
+  "pages": [
+    "en/institutional-records/index.html",
+    "es/registros-institucionales/index.html",
+    "en/regional-incentives-gc836-p06/index.html",
+    "es/incentivos-regionales-gc836-p06/index.html"
+  ],
+  "planned_routes": {
+    "hub": [
+      "institutional-records",
+      "registros-institucionales"
+    ],
+    "grant": [
+      "regional-incentives-gc836-p06",
+      "incentivos-regionales-gc836-p06"
+    ],
+    "trace": [
+      "ricpe-hnt-gc836-traceability",
+      "ricpe-hnt-gc836-trazabilidad"
+    ],
+    "chain": [
+      "institutionalisation-chain-ric-eu-incentives",
+      "cadena-instrumentalizacion-ric-fondos-incentivos"
+    ],
+    "registry": [
+      "insolvency-36-2012-registry-ob-rem-notice",
+      "concurso-36-2012-aviso-registro-ob-rem"
+    ],
+    "snca": [
+      "snca-eu-funds-traceability",
+      "snca-fondos-europeos-trazabilidad"
+    ],
+    "cnmv": [
+      "cnmv-ricpe-verification",
+      "cnmv-ricpe-verificacion"
+    ],
+    "audit": [
+      "canary-islands-external-audit",
+      "audiencia-cuentas-canarias"
+    ],
+    "comptroller": [
+      "intervencion-general-699645-2026",
+      "intervencion-general-699645-2026"
+    ]
+  },
+  "visuals": [
+    "chain",
+    "timeline",
+    "matrix",
+    "money",
+    "property",
+    "access"
+  ]
+}
