@@ -2,7 +2,7 @@
 import json, pathlib, re, sys, unittest
 from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-MANIFEST = json.loads((ROOT/"publication-manifests/PD_PUBLIC_FUNDS_20261202_REVIEW.json").read_text(encoding="utf-8"))
+MANIFEST = json.loads((ROOT/"ops/continuity/PD_PUBLIC_FUNDS_20261202_REVIEW.json").read_text(encoding="utf-8"))
 DATA = json.loads((ROOT/"assets/data/public-funds-institutional-events-v1.json").read_text(encoding="utf-8"))
 MARK = 'id="pd-public-funds-20261202"'
 KEYS = ("chain","timeline","matrix","money","property","access")

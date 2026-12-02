@@ -9,7 +9,7 @@
   },
   "public_source_review": "PENDING",
   "browser_render": "PENDING",
-  "ci": "PENDING",
+  "ci": "RECHECK_REQUIRED_AFTER_NAMESPACE_CORRECTION",
   "pages": [
     "en/institutional-records/index.html",
     "es/registros-institucionales/index.html",
@@ -89,7 +89,8 @@
     "assets/data/public-funds-institutional-events-v1.json",
     "assets/public-funds-traceability-v1.css",
     "assets/public-funds-traceability-v1.js",
-    "scripts/validate_public_funds_traceability_20261202.py"
+    "scripts/validate_public_funds_traceability_20261202.py",
+    "scripts/render_public_funds_review_20261202.py"
   ],
   "legacy_reconciliation": {
     "pages": [
@@ -100,5 +101,8 @@
     "github_public_dependencies_restored": 6,
     "exact_blob_identity": "Verified at blob creation; independent branch readback required."
   },
-  "search": "Focused institutional register free-text and state filtering plus both search-page gateways; sitewide generated index rebuild and verification remain release gates."
+  "search": "Focused institutional register free-text and state filtering plus both search-page gateways; sitewide generated index rebuild and verification remain release gates.",
+  "review_record_namespace": "ops/continuity",
+  "publication_integrity_classification": "REVIEW_ONLY_NOT_RELEASE_MANIFEST",
+  "review_scope": "27 page files; six visuals; 17 events; 6 exact legacy public dependencies; source/redaction/legal and merge/deploy HOLD"
 }

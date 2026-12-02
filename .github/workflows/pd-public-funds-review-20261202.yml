@@ -7,7 +7,7 @@ on:
       - 'ctbg-ac2000001007594-gc836.html'
       - 'assets/public-funds-traceability-v1.*'
       - 'assets/data/public-funds-institutional-events-v1.json'
-      - 'publication-manifests/PD_PUBLIC_FUNDS_20261202_REVIEW.json'
+      - 'ops/continuity/PD_PUBLIC_FUNDS_20261202_REVIEW.json'
       - 'scripts/validate_public_funds_traceability_20261202.py'
       - 'scripts/render_public_funds_review_20261202.py'
       - '.github/workflows/pd-public-funds-review-20261202.yml'
