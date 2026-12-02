@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "artifact": "CTBG_AC2000001007594_FILING_RECEIPT_MANIFEST_20260910",
+  "matter": "AC2000001007594 / Portal 1007594 / GC/836/P06",
+  "status": "FILED",
+  "registry_number": "REGAGE26e00079711254",
+  "presented_at_registry": "2026-09-10 23:56:45",
+  "registered_at_registry": "2026-09-10 23:56:48",
+  "registry_office": "Registro de la Administración General del Estado",
+  "recipient_dir3": "EA0040111",
+  "recipient": "Autoridad Administrativa Independiente Consejo de Transparencia y Buen Gobierno",
+  "subject": "Reclamación art. 24 LTAIBG – AC2000001007594 / GC/836/P06",
+  "attachment": {
+    "filename": "CTBG_AC2000001007594_PAQUETE_REDSARA_FINAL_10SEP2026.pdf",
+    "pages": 31,
+    "sha256": "3164f41b8738e3cee7bca1679838ca8e9e91705699f2cb7c12e106772c16c654",
+    "registry_hash_algorithm": "SHA-512",
+    "registry_sha512": "4ab1e6246ea7e22ab843289d0c516bd6dd5058cfc664c13e82b48d7cb1afb8d8192c6879337db8784aeb4d61119125b44472a095b296550f8105ecb4b223d7ac",
+    "registry_hash_matches_controlled_copy": true,
+    "public_binary": "WITHHELD_PII"
+  },
+  "receipt": {
+    "pages": 2,
+    "sha256": "b1659687b7765490d4c2d34f0945bf5c4aca3274378a825deb7098980bd62f63",
+    "sha512": "982449bb6ed2c654c151ea8e93c1393097c3708f2285aefec36866493deb96527dcc1e6ff669b8f502cc40884a170e0a14476e34ec46bb62cb962347f26be677",
+    "public_binary": "WITHHELD_PII",
+    "public_derivative": "assets/ctbg-ac1007594/filing-receipt-public.txt"
+  },
+  "identity_reference": "^TRA-1007594-CTBG-FILED-20260910",
+  "identity_boundary": "^ identifies the controlled filing object and does not prove admission, examination, merits, liability or outcome.",
+  "legal_effect_note": "El justificante acredita presentación y registro electrónico AGE y la identidad del único PDF transmitido mediante SHA-512. No acredita por sí solo admisión a trámite, examen de fondo ni resolución del CTBG.",
+  "privacy_note": "El justificante oficial y el PDF transmitido contienen datos personales; sus binarios originales no se proyectan públicamente."
+}
