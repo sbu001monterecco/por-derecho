@@ -1,0 +1,108 @@
+{
+  "id": "PD-PUBLIC-FUNDS-INSTITUTIONAL-TRACEABILITY-20261202-001",
+  "status": "DRAFT_REVIEW_ONLY",
+  "protected_merge": "HOLD",
+  "live_deployment": "HOLD",
+  "baselines": {
+    "github": "7fdde40dc85072695deff6e4c851ecf7da16a916",
+    "gitlab": "c2352eb1b5f389cfc3e0b65aaa43621aad64fd1f"
+  },
+  "public_source_review": "PENDING",
+  "browser_render": "PENDING",
+  "ci": "RECHECK_REQUIRED_AFTER_NAMESPACE_CORRECTION",
+  "pages": [
+    "en/institutional-records/index.html",
+    "es/registros-institucionales/index.html",
+    "en/regional-incentives-gc836-p06/index.html",
+    "es/incentivos-regionales-gc836-p06/index.html",
+    "en/ricpe-hnt-gc836-traceability/index.html",
+    "es/ricpe-hnt-gc836-trazabilidad/index.html",
+    "en/institutionalisation-chain-ric-eu-incentives/index.html",
+    "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html",
+    "en/snca-eu-funds-traceability/index.html",
+    "es/snca-fondos-europeos-trazabilidad/index.html",
+    "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+    "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+    "en/cnmv-ricpe-verification/index.html",
+    "es/cnmv-ricpe-verificacion/index.html",
+    "en/canary-islands-external-audit/index.html",
+    "es/audiencia-cuentas-canarias/index.html",
+    "en/intervencion-general-699645-2026/index.html",
+    "es/intervencion-general-699645-2026/index.html",
+    "en/updates/index.html",
+    "es/actualizaciones/index.html",
+    "en/index.html",
+    "es/index.html",
+    "en/mynd-yaiza-european-funds-public-record/index.html",
+    "es/registro-publico-mynd-yaiza-fondos-europeos/index.html",
+    "ctbg-ac2000001007594-gc836.html",
+    "en/search/index.html",
+    "es/buscar/index.html"
+  ],
+  "planned_routes": {
+    "hub": [
+      "institutional-records",
+      "registros-institucionales"
+    ],
+    "grant": [
+      "regional-incentives-gc836-p06",
+      "incentivos-regionales-gc836-p06"
+    ],
+    "trace": [
+      "ricpe-hnt-gc836-traceability",
+      "ricpe-hnt-gc836-trazabilidad"
+    ],
+    "chain": [
+      "institutionalisation-chain-ric-eu-incentives",
+      "cadena-instrumentalizacion-ric-fondos-incentivos"
+    ],
+    "registry": [
+      "insolvency-36-2012-registry-ob-rem-notice",
+      "concurso-36-2012-aviso-registro-ob-rem"
+    ],
+    "snca": [
+      "snca-eu-funds-traceability",
+      "snca-fondos-europeos-trazabilidad"
+    ],
+    "cnmv": [
+      "cnmv-ricpe-verification",
+      "cnmv-ricpe-verificacion"
+    ],
+    "audit": [
+      "canary-islands-external-audit",
+      "audiencia-cuentas-canarias"
+    ],
+    "comptroller": [
+      "intervencion-general-699645-2026",
+      "intervencion-general-699645-2026"
+    ]
+  },
+  "visuals": [
+    "chain",
+    "timeline",
+    "matrix",
+    "money",
+    "property",
+    "access"
+  ],
+  "shared": [
+    "assets/data/public-funds-institutional-events-v1.json",
+    "assets/public-funds-traceability-v1.css",
+    "assets/public-funds-traceability-v1.js",
+    "scripts/validate_public_funds_traceability_20261202.py",
+    "scripts/render_public_funds_review_20261202.py"
+  ],
+  "legacy_reconciliation": {
+    "pages": [
+      "en/mynd-yaiza-european-funds-public-record/index.html",
+      "es/registro-publico-mynd-yaiza-fondos-europeos/index.html",
+      "ctbg-ac2000001007594-gc836.html"
+    ],
+    "github_public_dependencies_restored": 6,
+    "exact_blob_identity": "Verified at blob creation; independent branch readback required."
+  },
+  "search": "Focused institutional register free-text and state filtering plus both search-page gateways; sitewide generated index rebuild and verification remain release gates.",
+  "review_record_namespace": "ops/continuity",
+  "publication_integrity_classification": "REVIEW_ONLY_NOT_RELEASE_MANIFEST",
+  "review_scope": "27 page files; six visuals; 17 events; 6 exact legacy public dependencies; source/redaction/legal and merge/deploy HOLD"
+}

@@ -1,0 +1,46 @@
+name: PD public funds draft review
+on:
+  pull_request:
+    paths:
+      - 'en/**'
+      - 'es/**'
+      - 'ctbg-ac2000001007594-gc836.html'
+      - 'assets/public-funds-traceability-v1.*'
+      - 'assets/data/public-funds-institutional-events-v1.json'
+      - 'ops/continuity/PD_PUBLIC_FUNDS_20261202_REVIEW.json'
+      - 'scripts/validate_public_funds_traceability_20261202.py'
+      - 'scripts/render_public_funds_review_20261202.py'
+      - '.github/workflows/pd-public-funds-review-20261202.yml'
+permissions:
+  contents: read
+jobs:
+  source-and-browser:
+    if: github.event.pull_request.head.ref == 'review/pd-public-funds-20261202-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Source, privacy and internal-link validation
+        run: |
+          python3 scripts/validate_public_funds_traceability_20261202.py
+          node --check assets/public-funds-traceability-v1.js
+      - name: Install isolated browser
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.61.0
+          python -m playwright install --with-deps chromium
+      - name: Desktop and mobile review
+        run: python3 scripts/render_public_funds_review_20261202.py
+      - name: Retain review screenshots
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: pd-public-funds-review
+          path: recovery-audit/pd-public-funds-review/
+          if-no-files-found: ignore
+          retention-days: 14

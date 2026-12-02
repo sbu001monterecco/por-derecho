@@ -1,0 +1,24 @@
+DERIVADO PÚBLICO DE METADATOS — JUSTIFICANTE AGE / CTBG
+Materia: AC2000001007594 / Portal 1007594 / GC/836/P06
+Estado: PRESENTADA
+Número de registro: REGAGE26e00079711254
+Presentación: 10/09/2026 23:56:45
+Registro: 10/09/2026 23:56:48
+Oficina: Registro de la Administración General del Estado
+Destino DIR3: EA0040111 — Autoridad Administrativa Independiente Consejo de Transparencia y Buen Gobierno
+Asunto: Reclamación art. 24 LTAIBG – AC2000001007594 / GC/836/P06
+
+Documento anexado: CTBG_AC2000001007594_PAQUETE_REDSARA_FINAL_10SEP2026.pdf
+Páginas de la copia controlada transmitida: 31
+SHA-512 consignado por AGE: 4ab1e6246ea7e22ab843289d0c516bd6dd5058cfc664c13e82b48d7cb1afb8d8192c6879337db8784aeb4d61119125b44472a095b296550f8105ecb4b223d7ac
+SHA-256 de la copia controlada transmitida: 3164f41b8738e3cee7bca1679838ca8e9e91705699f2cb7c12e106772c16c654
+Comprobación: el SHA-512 de la copia controlada coincide exactamente con el consignado en el justificante AGE.
+
+SHA-256 del justificante oficial original: b1659687b7765490d4c2d34f0945bf5c4aca3274378a825deb7098980bd62f63
+^TRA-1007594-CTBG-FILED-20260910: referencia de identidad/custodia del acto de presentación; no es prueba de admisión, examen de fondo, responsabilidad ni resultado.
+
+PRIVACIDAD
+El justificante oficial y el escrito transmitido contienen datos personales. Los binarios originales se conservan bajo custodia y no se proyectan públicamente. Este derivado reproduce únicamente los metadatos necesarios para verificar el acto de presentación y la identidad del adjunto.
+
+LÍMITE PROBATORIO
+Registro/presentación + coincidencia de hash del adjunto ≠ admisión a trámite ≠ examen de fondo ≠ resolución del CTBG.

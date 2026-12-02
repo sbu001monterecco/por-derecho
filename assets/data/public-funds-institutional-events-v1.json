@@ -1,0 +1,379 @@
+{
+  "id": "PD-PUBLIC-FUNDS-INSTITUTIONAL-TRACEABILITY-20261202-001",
+  "as_of": "2026-12-02",
+  "status": "REVIEW_ONLY",
+  "source_clearance": "Authority-record summaries marked review require redacted-source approval; no confidential originals or source locators",
+  "routes": {
+    "hub": [
+      "institutional-records",
+      "registros-institucionales"
+    ],
+    "grant": [
+      "regional-incentives-gc836-p06",
+      "incentivos-regionales-gc836-p06"
+    ],
+    "trace": [
+      "ricpe-hnt-gc836-traceability",
+      "ricpe-hnt-gc836-trazabilidad"
+    ],
+    "chain": [
+      "institutionalisation-chain-ric-eu-incentives",
+      "cadena-instrumentalizacion-ric-fondos-incentivos"
+    ],
+    "registry": [
+      "insolvency-36-2012-registry-ob-rem-notice",
+      "concurso-36-2012-aviso-registro-ob-rem"
+    ],
+    "snca": [
+      "snca-eu-funds-traceability",
+      "snca-fondos-europeos-trazabilidad"
+    ],
+    "cnmv": [
+      "cnmv-ricpe-verification",
+      "cnmv-ricpe-verificacion"
+    ],
+    "audit": [
+      "canary-islands-external-audit",
+      "audiencia-cuentas-canarias"
+    ],
+    "comptroller": [
+      "intervencion-general-699645-2026",
+      "intervencion-general-699645-2026"
+    ],
+    "mynd": [
+      "mynd-yaiza-european-funds-public-record",
+      "registro-publico-mynd-yaiza-fondos-europeos"
+    ],
+    "search": [
+      "search",
+      "buscar"
+    ]
+  },
+  "sources": {
+    "boe": [
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-12305",
+      "BOE · HFP/521/2023",
+      "BOE · HFP/521/2023"
+    ],
+    "plaque": [
+      "https://www.myndhotels.com/uploads/files/cms_apps/pdf/fondo/Modelo_Placa_Permanente_MYND.pdf",
+      "MYND co-financing plaque",
+      "Placa de cofinanciación MYND"
+    ],
+    "rd": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13908",
+      "RD 899/2007 · art. 43",
+      "RD 899/2007 · art. 43"
+    ],
+    "eu": [
+      "https://eur-lex.europa.eu/eli/reg/2021/1060/oj",
+      "Regulation (EU) 2021/1060",
+      "Reglamento (UE) 2021/1060"
+    ],
+    "access": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "Law 19/2013",
+      "Ley 19/2013"
+    ],
+    "proc": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "Law 39/2015 · art. 62",
+      "Ley 39/2015 · art. 62"
+    ],
+    "review": [
+      null,
+      "Authority communication reviewed; redacted public source pending clearance",
+      "Comunicación de autoridad revisada; fuente pública disociada pendiente de autorización"
+    ]
+  },
+  "event_columns": [
+    "date",
+    "authority",
+    "reference",
+    "state",
+    "en",
+    "es",
+    "source"
+  ],
+  "events": [
+    [
+      "2018-12-28",
+      "Registro de Tías",
+      "Concurso 36/2012",
+      "notice",
+      "Historical registry warning; distinguish actual receipt and decision.",
+      "Advertencia registral histórica; distinguir recepción efectiva y decisión.",
+      "registry"
+    ],
+    [
+      "2019-01-09",
+      "Registro de Tías",
+      "ob rem",
+      "decision",
+      "Qualification identified an obstacle concerning linked properties; later titles require separate reconstruction.",
+      "La calificación identificó un obstáculo relativo a fincas vinculadas; los títulos posteriores requieren reconstrucción separada.",
+      "registry"
+    ],
+    [
+      "2019-10-24",
+      "Juzgado Mercantil",
+      "Concurso 36/2012",
+      "decision",
+      "Convalidation of the 2018 deed refused; not a finding that all later acquisitions were void.",
+      "Rechazo de la convalidación de la escritura de 2018; no declara nulas todas las adquisiciones posteriores.",
+      "registry"
+    ],
+    [
+      "2021-01-13",
+      "CNMV",
+      "2021002141",
+      "receipt",
+      "Investor-related report recorded; receipt does not establish supervisory findings.",
+      "Comunicación relativa a inversores registrada; la recepción no acredita conclusiones supervisoras.",
+      "cnmv"
+    ],
+    [
+      "2022-11-14",
+      "EPPO",
+      "2022 report / comunicación",
+      "adverse",
+      "Closed on competence grounds; no substantive finding on allegations.",
+      "Archivo por falta de competencia; no pronunciamiento de fondo sobre los hechos.",
+      "review"
+    ],
+    [
+      "2023-05-26",
+      "EPPO",
+      "2023 report / comunicación",
+      "referral",
+      "Separate competence closure and referral to OLAF; receipt, opening and outcome remain distinct.",
+      "Archivo distinto por competencia y traslado a OLAF; recepción, apertura y resultado son hitos distintos.",
+      "review"
+    ],
+    [
+      "2023-05-26",
+      "Hacienda",
+      "GC/836/P06",
+      "award",
+      "Published award €3,440,914.20; investment €11,469,714; 60 jobs to create. Award does not establish payment or compliance.",
+      "Concesión publicada de 3.440.914,20 €; inversión de 11.469.714 €; 60 empleos a crear. La concesión no acredita pago ni cumplimiento.",
+      "boe"
+    ],
+    [
+      "2024-06-24",
+      "OLAF",
+      "OC/2024/0532",
+      "assessment",
+      "Specific information requested at selection stage; later decision unverified.",
+      "Solicitud de información concreta en fase de selección; decisión posterior no acreditada.",
+      "review"
+    ],
+    [
+      "2025-05-20",
+      "SNCA",
+      "060-2025-IRR02",
+      "referral",
+      "Referral to OLAF confirmed; association with the earlier OLAF file unverified.",
+      "Traslado a OLAF confirmado; acumulación con el expediente anterior no acreditada.",
+      "review"
+    ],
+    [
+      "2026-01-16",
+      "AIPI",
+      "WB-81",
+      "adverse",
+      "Initial report inadmitted; procedural decision, not a merits finding.",
+      "Comunicación inicial inadmitida; decisión de tramitación, no de fondo.",
+      "review"
+    ],
+    [
+      "2026-01-26",
+      "AIPI",
+      "WB-81",
+      "adverse",
+      "Administrative reconsideration dismissed; filing of judicial challenge not established.",
+      "Recurso potestativo de reposición desestimado; no consta interposición de recurso judicial.",
+      "review"
+    ],
+    [
+      "2026-06-15",
+      "SNCA",
+      "141-2026-IRR02",
+      "adverse",
+      "Refusal to proceed under Fourth 2(d) of Communication 1/2017; not a determination of fraud.",
+      "Negativa a tramitar según apartado cuarto 2.d de la Comunicación 1/2017; no determina fraude.",
+      "review"
+    ],
+    [
+      "2026-07-30",
+      "SNCA",
+      "141-2026-IRR02",
+      "adverse",
+      "Further processing refused under Fourth 2(c); earlier merits closure and treatment of later material require verification.",
+      "Negativa a continuar según apartado cuarto 2.c; deben verificarse archivo previo de fondo y tratamiento del material posterior.",
+      "review"
+    ],
+    [
+      "2026-08-19",
+      "Audiencia de Cuentas",
+      "60/2026 / 145/2026",
+      "adverse",
+      "Existing record describes no-fiscalisation decision; not a merits determination.",
+      "El registro previo recoge la decisión de no fiscalizar; no equivale a resolución de fondo.",
+      "audit"
+    ],
+    [
+      "2026-08-19",
+      "Intervención General",
+      "699645/2026",
+      "decision",
+      "Regional response was not a certificate that other aid did not exist.",
+      "La respuesta autonómica no certificaba la inexistencia de otras ayudas.",
+      "comptroller"
+    ],
+    [
+      "2026-10-27",
+      "Hacienda",
+      "GC/836/P06",
+      "receipt",
+      "Administrative report received; receipt is not opening an inspection.",
+      "Denuncia administrativa recibida; la recepción no acredita apertura de inspección.",
+      "review"
+    ],
+    [
+      "2026-10-29",
+      "Hacienda / DGFE",
+      "GC/836/P06",
+      "referral",
+      "Transfer to the Subdirectorate-General for Inspection and Control confirmed. Opening, scope and outcome of any inspection remain unverified.",
+      "Traslado a la Subdirección General de Inspección y Control confirmado. Apertura, alcance y resultado de eventual inspección siguen sin acreditarse.",
+      "review"
+    ]
+  ],
+  "states": {
+    "notice": [
+      "Notice",
+      "Advertencia"
+    ],
+    "receipt": [
+      "Receipt",
+      "Recepción"
+    ],
+    "decision": [
+      "Decision / qualification",
+      "Decisión / calificación"
+    ],
+    "adverse": [
+      "Adverse procedural response",
+      "Respuesta procedimental adversa"
+    ],
+    "referral": [
+      "Referral",
+      "Traslado"
+    ],
+    "assessment": [
+      "Information request",
+      "Petición de información"
+    ],
+    "award": [
+      "Published award",
+      "Concesión publicada"
+    ]
+  },
+  "financial": [
+    [
+      "Published incentivised investment",
+      "Inversión incentivable publicada",
+      11469714,
+      "boe"
+    ],
+    [
+      "RICPE accounts reconstruction — not a grant",
+      "Reconstrucción de cuentas RICPE — no es subvención",
+      6573703.1,
+      "chain"
+    ],
+    [
+      "Regional incentive awarded",
+      "Incentivo regional concedido",
+      3440914.2,
+      "boe"
+    ]
+  ],
+  "actual_payment": null,
+  "certified_erdf": null,
+  "overlap": null,
+  "employment_commitment": 60,
+  "ricpe_difference": 2989.54,
+  "chain": [
+    [
+      "Original rights",
+      "Derechos originales",
+      "Verify LPB, Matkator and third-party rights by date and capacity.",
+      "Verificar derechos de LPB, Matkator y terceros por fecha y capacidad.",
+      "registry"
+    ],
+    [
+      "Transactions and titles",
+      "Operaciones y títulos",
+      "2018–2022 deeds, judicial acts, registry and later titles.",
+      "Escrituras 2018–2022, resoluciones, Registro y títulos posteriores.",
+      "registry"
+    ],
+    [
+      "Corporate / investment structure",
+      "Estructura societaria e inversora",
+      "CAMSA / HNT / RICPE: separate title, operation and capital.",
+      "CAMSA / HNT / RICPE: separar título, explotación y capital.",
+      "trace"
+    ],
+    [
+      "Distinct financing layers",
+      "Capas de financiación distintas",
+      "RIC tax regime, RICPE capital, regional incentive and ERDF co-financing; not additive.",
+      "Régimen fiscal RIC, capital RICPE, incentivo regional y cofinanciación FEDER; no sumables.",
+      "chain"
+    ],
+    [
+      "Public financial control",
+      "Control financiero público",
+      "Availability, eligibility, costs, expenditure approval, payments and employment.",
+      "Disponibilidad, elegibilidad, costes, aprobación del gasto, pago y empleo.",
+      "grant"
+    ],
+    [
+      "Operation and outcome",
+      "Explotación y resultado",
+      "MYND Yaiza: use, jobs, controls, correction or recovery if applicable.",
+      "MYND Yaiza: uso, empleo, controles, corrección o reintegro si procede.",
+      "snca"
+    ]
+  ],
+  "properties": [
+    [
+      "8,535",
+      "8.535",
+      "Historical title sequence",
+      "Secuencia histórica del título"
+    ],
+    [
+      "8,536",
+      "8.536",
+      "2019 ob rem obstacle",
+      "Obstáculo ob rem de 2019"
+    ],
+    [
+      "8,653",
+      "8.653",
+      "2019 ob rem obstacle",
+      "Obstáculo ob rem de 2019"
+    ],
+    [
+      "8,654",
+      "8.654",
+      "2019 ob rem obstacle",
+      "Obstáculo ob rem de 2019"
+    ]
+  ],
+  "legacy_spanish_ctbg": "ctbg-ac2000001007594-gc836.html"
+}
