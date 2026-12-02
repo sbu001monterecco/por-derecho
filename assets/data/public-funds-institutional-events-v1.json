@@ -39,6 +39,14 @@
     "comptroller": [
       "intervencion-general-699645-2026",
       "intervencion-general-699645-2026"
+    ],
+    "mynd": [
+      "mynd-yaiza-european-funds-public-record",
+      "registro-publico-mynd-yaiza-fondos-europeos"
+    ],
+    "search": [
+      "search",
+      "buscar"
     ]
   },
   "sources": {
@@ -71,6 +79,11 @@
       "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
       "Law 39/2015 · art. 62",
       "Ley 39/2015 · art. 62"
+    ],
+    "review": [
+      null,
+      "Authority communication reviewed; redacted public source pending clearance",
+      "Comunicación de autoridad revisada; fuente pública disociada pendiente de autorización"
     ]
   },
   "event_columns": [
@@ -361,5 +374,6 @@
       "2019 ob rem obstacle",
       "Obstáculo ob rem de 2019"
     ]
-  ]
+  ],
+  "legacy_spanish_ctbg": "ctbg-ac2000001007594-gc836.html"
 }

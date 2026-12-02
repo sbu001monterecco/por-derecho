@@ -14,7 +14,30 @@
     "en/institutional-records/index.html",
     "es/registros-institucionales/index.html",
     "en/regional-incentives-gc836-p06/index.html",
-    "es/incentivos-regionales-gc836-p06/index.html"
+    "es/incentivos-regionales-gc836-p06/index.html",
+    "en/ricpe-hnt-gc836-traceability/index.html",
+    "es/ricpe-hnt-gc836-trazabilidad/index.html",
+    "en/institutionalisation-chain-ric-eu-incentives/index.html",
+    "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html",
+    "en/snca-eu-funds-traceability/index.html",
+    "es/snca-fondos-europeos-trazabilidad/index.html",
+    "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+    "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+    "en/cnmv-ricpe-verification/index.html",
+    "es/cnmv-ricpe-verificacion/index.html",
+    "en/canary-islands-external-audit/index.html",
+    "es/audiencia-cuentas-canarias/index.html",
+    "en/intervencion-general-699645-2026/index.html",
+    "es/intervencion-general-699645-2026/index.html",
+    "en/updates/index.html",
+    "es/actualizaciones/index.html",
+    "en/index.html",
+    "es/index.html",
+    "en/mynd-yaiza-european-funds-public-record/index.html",
+    "es/registro-publico-mynd-yaiza-fondos-europeos/index.html",
+    "ctbg-ac2000001007594-gc836.html",
+    "en/search/index.html",
+    "es/buscar/index.html"
   ],
   "planned_routes": {
     "hub": [
@@ -61,5 +84,21 @@
     "money",
     "property",
     "access"
-  ]
+  ],
+  "shared": [
+    "assets/data/public-funds-institutional-events-v1.json",
+    "assets/public-funds-traceability-v1.css",
+    "assets/public-funds-traceability-v1.js",
+    "scripts/validate_public_funds_traceability_20261202.py"
+  ],
+  "legacy_reconciliation": {
+    "pages": [
+      "en/mynd-yaiza-european-funds-public-record/index.html",
+      "es/registro-publico-mynd-yaiza-fondos-europeos/index.html",
+      "ctbg-ac2000001007594-gc836.html"
+    ],
+    "github_public_dependencies_restored": 6,
+    "exact_blob_identity": "Verified at blob creation; independent branch readback required."
+  },
+  "search": "Focused institutional register free-text and state filtering plus both search-page gateways; sitewide generated index rebuild and verification remain release gates."
 }
