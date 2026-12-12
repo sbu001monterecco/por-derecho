@@ -33,3 +33,14 @@ Before pleading, validate:
 - registry and third-party protection;
 - concursal competence and estate standing;
 - remedy actually available in the chosen forum.
+
+
+## Security, income and procedural capacity — 12 December 2026
+
+- [Civil Code art. 7](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a7): good faith and abuse-of-rights controls. [STS 1335/2025](https://vlex.es/vid/1093229816) (published reproduction, ECLI:ES:TS:2025:4203) dismissed the borrowers’ appeal; separate a valid acceleration clause from lawful exercise and provable breach-related damage.
+- [STS 1621/2024](https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-3-12-24-48630307) (published reproduction, ECLI:ES:TS:2024:5907): in that particular assignment dispute, passive standing of Bankia/CaixaBank and remand for necessary joinder of SAREB as to nullity of novation. No merits award; official court copy remains open.
+- [LEC art. 690](https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a690): conditional on judicially conferred interim administration or possession. Relevant receipts fund conservation and exploitation before the creditor; end-of-management accounting required. No order presumed.
+- [TRLC art. 153](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a153): specific conditions of insolvency set-off; assess historical law, claimant and creditor identity, procedural stage, finality and limitation.
+- Corporate succession, credit assignment, formal procedural substitution, lawful possession and permitted documentary use are separate. A later refusal as made does not establish retrospective unlawfulness. No finding of misconduct or liability.
+
+Official judgment copies remain to be retrieved and checked before case-specific pleading or reliance. No automatic duty to refinance, no automatic credit extinction or cross-entity compensation.

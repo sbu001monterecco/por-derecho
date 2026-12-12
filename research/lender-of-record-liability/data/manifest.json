@@ -34,5 +34,23 @@
     "en/caixabank-valencia-claim/",
     "es/reclamacion-caixabank-valencia/"
   ],
-  "principle": "Who knew what, when, in what legal capacity, what did they then do, what did it cause, where can it be used, and what proves each step? A repeated amount or credit position must be reconciled by source, date, legal function, proceeding and satisfaction status before it is treated as a second recovery, an inflated debt or an offence."
+  "principle": "Who knew what, when, in what legal capacity, what did they then do, what did it cause, where can it be used, and what proves each step? A repeated amount or credit position must be reconciled by source, date, legal function, proceeding and satisfaction status before it is treated as a second recovery, an inflated debt or an offence.",
+  "security_income_review": {
+    "control_id": "PD-SP-TRACK-SECURITY-IMPAIRMENT-01",
+    "revision": "2026-12-12",
+    "projection_path": "assets/data/security-impairment-track-v1.json",
+    "sources_added": [
+      "SRC-STS-1335-2025-PUBLISHED-REPRODUCTION",
+      "SRC-STS-1621-2024-PUBLISHED-REPRODUCTION",
+      "SRC-LEC-ART-690",
+      "SRC-CC-ART-7",
+      "SRC-TRLC-ART-153"
+    ],
+    "gaps_added": [
+      "GAP-P0-SECURITY-INCOME-THREE-PERIODS",
+      "GAP-P0-SECURITY-INCOME-INTERIM-AUTHORITY",
+      "GAP-P0-SECURITY-INCOME-PROVENANCE"
+    ],
+    "scope": "three-window public analytical review, no new merits findings"
+  }
 }
