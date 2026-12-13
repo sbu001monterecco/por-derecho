@@ -1,7 +1,23 @@
 {
-  "schema": "sun-rock.public-strategy-release.v1",
-  "id": "AW-SR-PUB-20261213-001",
-  "date": "2026-12-13",
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "AW-SR-PUB-20261213-001",
+  "control_date": "2026-12-13",
+  "current_state": "PR_OPEN",
+  "owner": "Sun Rock / AWESWELL LIMITED",
+  "expected_routes": {
+    "en": [
+      "en/institutional-capital/index.html",
+      "en/capital-relationships/index.html"
+    ],
+    "es": [
+      "es/capital-institucional/index.html",
+      "es/relaciones-de-capital/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "en/capital/index.html"
+  ],
   "scope": "Bilingual general institutional strategy and capital separation only. No named counterparties or transaction-specific disclosures.",
   "source_base": "9c1aa7c7d948f2efd2b97bac94eadc1abfab533a",
   "paths": [
@@ -22,5 +38,10 @@
   "deployment": "subject to actual pipeline and live readback",
   "mirror_base": "7fdde40dc85072695deff6e4c851ecf7da16a916",
   "canonical_candidate": "19f889ac4a58eaa1f2bec72fd077bd4eb5bec505",
-  "mirror_mode": "additive delta only; retain host-specific existing content; merge after canonical source verification"
+  "mirror_mode": "additive delta only; retain host-specific existing content; merge after canonical source verification",
+  "route_parity_note": "Two existing bilingual route pairs plus the existing English capital landing page with a current-strategy link. No new route or removal.",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
 }
