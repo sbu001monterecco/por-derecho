@@ -1,0 +1,26 @@
+{
+  "schema": "sun-rock.public-strategy-release.v1",
+  "id": "AW-SR-PUB-20261213-001",
+  "date": "2026-12-13",
+  "scope": "Bilingual general institutional strategy and capital separation only. No named counterparties or transaction-specific disclosures.",
+  "source_base": "9c1aa7c7d948f2efd2b97bac94eadc1abfab533a",
+  "paths": [
+    "en/institutional-capital/index.html",
+    "es/capital-institucional/index.html",
+    "en/capital/index.html",
+    "en/capital-relationships/index.html",
+    "es/relaciones-de-capital/index.html"
+  ],
+  "marker": "group-strategy-20261213",
+  "review": {
+    "additive": true,
+    "prior_content_preserved": true,
+    "restricted_terms_absent_from_insertions": true,
+    "bilingual": true,
+    "no_new_claim_of_funding_or_partner_commitment": true
+  },
+  "deployment": "subject to actual pipeline and live readback",
+  "mirror_base": "7fdde40dc85072695deff6e4c851ecf7da16a916",
+  "canonical_candidate": "19f889ac4a58eaa1f2bec72fd077bd4eb5bec505",
+  "mirror_mode": "additive delta only; retain host-specific existing content; merge after canonical source verification"
+}
