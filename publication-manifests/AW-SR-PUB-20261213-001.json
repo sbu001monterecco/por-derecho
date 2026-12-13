@@ -18,28 +18,77 @@
   "expected_source_files": [
     "en/capital/index.html"
   ],
-  "scope": "Bilingual general institutional strategy and capital separation only. No named counterparties or transaction-specific disclosures.",
-  "source_base": "9c1aa7c7d948f2efd2b97bac94eadc1abfab533a",
-  "paths": [
-    "en/institutional-capital/index.html",
-    "es/capital-institucional/index.html",
-    "en/capital/index.html",
-    "en/capital-relationships/index.html",
-    "es/relaciones-de-capital/index.html"
-  ],
-  "marker": "group-strategy-20261213",
-  "review": {
-    "additive": true,
-    "prior_content_preserved": true,
-    "restricted_terms_absent_from_insertions": true,
-    "bilingual": true,
-    "no_new_claim_of_funding_or_partner_commitment": true
-  },
-  "deployment": "subject to actual pipeline and live readback",
+  "authority": "AW-SR-PUB-20261213-001; PD-GOV-PUBLICATION-ENGINE-20261213-001. Public-safe mirror only; canonical GitLab first.",
+  "scope": "Exact strategic sections, explicit supersession of historical first-series funding descriptions, and update dates. No restricted details or new financial commitment.",
   "mirror_base": "7fdde40dc85072695deff6e4c851ecf7da16a916",
-  "canonical_candidate": "19f889ac4a58eaa1f2bec72fd077bd4eb5bec505",
-  "mirror_mode": "additive delta only; retain host-specific existing content; merge after canonical source verification",
-  "route_parity_note": "Two existing bilingual route pairs plus the existing English capital landing page with a current-strategy link. No new route or removal.",
+  "canonical_candidate": "5a8d7896b2bf46ed8b0e09dcf6ca493a203b4139",
+  "files": {
+    "en/institutional-capital/index.html": {
+      "before": {
+        "git_blob_sha": "271e9934aded0909951cde363be2f3065e04a240",
+        "bytes": 26389
+      },
+      "after": {
+        "git_blob_sha": "be98e9bcb1437905638ddfffac5809892b45dbd7",
+        "bytes": 29420
+      },
+      "verified_reversible_scope": true
+    },
+    "es/capital-institucional/index.html": {
+      "before": {
+        "git_blob_sha": "f1fe4ed00ceef7b47308205a88bf33ede1d01d60",
+        "bytes": 26854
+      },
+      "after": {
+        "git_blob_sha": "9890524a7e6231ca1daa0358ab4b2c68795a4cfc",
+        "bytes": 30253
+      },
+      "verified_reversible_scope": true
+    },
+    "en/capital/index.html": {
+      "before": {
+        "git_blob_sha": "7e27b7960b6e93e8b87237f6c572add425badce4",
+        "bytes": 22808
+      },
+      "after": {
+        "git_blob_sha": "731a56a473f87a754fe689165b393eee460c2439",
+        "bytes": 24422
+      },
+      "verified_reversible_scope": true
+    },
+    "en/capital-relationships/index.html": {
+      "before": {
+        "git_blob_sha": "ff29cc716f054dede34f73c69e22429d6c2860de",
+        "bytes": 18092
+      },
+      "after": {
+        "git_blob_sha": "b811df9ba8334616a3f8c064dd4d3c2047eef466",
+        "bytes": 19613
+      },
+      "verified_reversible_scope": true
+    },
+    "es/relaciones-de-capital/index.html": {
+      "before": {
+        "git_blob_sha": "c98c420d4adf4b440ff741b741c292b1756dd318",
+        "bytes": 19154
+      },
+      "after": {
+        "git_blob_sha": "c90cea90dc171f1ab90d0e0b7d458b529dda7867",
+        "bytes": 20888
+      },
+      "verified_reversible_scope": true
+    }
+  },
+  "review": {
+    "status": "PENDING_CURRENT_NATIVE_CI_AND_CANONICAL_ACCEPTANCE",
+    "legal_review": "No human legal sign-off or securities offer asserted.",
+    "verification_method": "Exact host-specific git blob pins and reversible source edit replay."
+  },
+  "unproven": [
+    "Canonical GitLab acceptance",
+    "Native mirror CI on this candidate",
+    "Merge, deployment and anonymous live verification"
+  ],
   "production": {
     "merged_to_main": false,
     "live_browser_verified": false
