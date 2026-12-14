@@ -232,6 +232,22 @@ def validate() -> None:
         current_cell, historical_cell = UNITARY_TABLE_CORRECTION[sid]
         check(page.count(current_cell) == 1, f"{sid} lacks one exact current 21/24/3 unitary table cell")
         historical_snapshot = page.replace(current_cell, historical_cell, 1)
+        # Also undo only the reviewed 14 December evidence link at its original
+        # position. Do not mask changes to any other page bytes or the German page.
+        link_pins = {
+            "S08": "a9451c5f9ef5adc440b69d7100eb09fa15774312ddaf5e5b9ff8b17d97f5f65f",
+            "S09": "589a6d6c180cacdbd8ee9a35498d4472f3401a3378d8786c6926bfd276fb129a",
+        }
+        if sid in link_pins:
+            marker = "<main>\n"
+            head, sep, body = historical_snapshot.partition(marker)
+            insertion, hero, rest = body.partition('  <section class="hero">')
+            exact = (sep and hero and page.count(marker) == 1
+                     and page.count('id="sun-park-36-evidence"') == 1
+                     and hashlib.sha256(insertion.encode("utf-8")).hexdigest() == link_pins[sid])
+            check(bool(exact), f"{sid} unexpected Sun Park evidence link or position")
+            if exact:
+                historical_snapshot = head + sep + hero + rest
         current_digest = hashlib.sha256(historical_snapshot.encode("utf-8")).hexdigest()
         check(
             surface.get("sha256") == current_digest,
