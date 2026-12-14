@@ -1,0 +1,159 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-CONC36-REC-PUB-20261214-001",
+  "control_date": "2026-12-14",
+  "current_state": "PR_OPEN",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "expected_routes": {
+    "es": [
+      "es/concurso-36-2012-magistrado-juez/index.html",
+      "es/concurso-36-2012-separacion-ac-honorarios/index.html",
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/control-24-denuncia-juez-concurso-36-2012/index.html"
+    ],
+    "en": [
+      "en/insolvency-36-2012-mercantile-court-1/index.html",
+      "en/insolvency-36-2012-administrator-removal-fees/index.html",
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/control-24-insolvency-judge-complaint-36-2012/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "en/cuatrecasas-sun-park/index.html",
+    "es/cuatrecasas-sun-park/index.html"
+  ],
+  "scope": "Eight existing pages with reversible bilingual sections. Match GitHub complaint terminology and repair two incoming captions on the Cuatrecasas pages with source links for registry notice, opportunity and the reported 2024 applications. Identical destinations and no changes to underlying evidence.",
+  "authority": "Owner update mandate of 14 December 2026. Public text and inline graphics only. GitLab is the upstream source.",
+  "review": {
+    "status": "PENDING_CURRENT_NATIVE_CI_AND_TECHNICAL_REVIEW",
+    "legal_review": "Public position and evidence limitations. No human legal sign-off asserted.",
+    "verification_method": "Compare GitLab section bytes after the single documented locator-label substitution per language. Reverse the eight insertions and two caption and source-link updates to recover every original GitHub file. Check workflow and public readback independently."
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "mirror_base": "a0dbab5842df5c8feea54f1d13074f6626487c45",
+  "canonical_candidate": "3f9cc6042aa33e5d61a2d47c0e3c34c6bc87b102",
+  "files": {
+    "en/control-24-insolvency-judge-complaint-36-2012/index.html": {
+      "before": {
+        "git_blob_sha": "fe44b9cb245b5737f4d436b010c2c2464435fbef",
+        "bytes": 31649
+      },
+      "after": {
+        "git_blob_sha": "2fc1f5427e04cea792e23e423d4f18c596ec562e",
+        "bytes": 41163
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-administrator-removal-fees/index.html": {
+      "before": {
+        "git_blob_sha": "de29afec3bf54b3e27e0a94a20ec3d414cc43abe",
+        "bytes": 24762
+      },
+      "after": {
+        "git_blob_sha": "59adb37609a1b0e80b40dbca6f4f15f79850c2e1",
+        "bytes": 35445
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-ap-section-4/index.html": {
+      "before": {
+        "git_blob_sha": "7a466fafa015d2ef0bf9e333eb9f82532ba88a65",
+        "bytes": 15326
+      },
+      "after": {
+        "git_blob_sha": "9878c636007739b70d216a69445144519319ffc2",
+        "bytes": 24493
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-mercantile-court-1/index.html": {
+      "before": {
+        "git_blob_sha": "1fd67c99c6edb6cf7cdc1eda4129fe8eec3ab2c4",
+        "bytes": 15946
+      },
+      "after": {
+        "git_blob_sha": "467388907ea861be40e5a64ae46d925c698d8c91",
+        "bytes": 25685
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-ap-seccion-4/index.html": {
+      "before": {
+        "git_blob_sha": "9778ef65edbfc61d1e444085bbaa8cfeebee1e71",
+        "bytes": 16044
+      },
+      "after": {
+        "git_blob_sha": "5675776950165203c8dce8eb09c2fca768af0039",
+        "bytes": 24950
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-magistrado-juez/index.html": {
+      "before": {
+        "git_blob_sha": "88cad5b33c1351b2cbed23efe9a4cc1766b8f1db",
+        "bytes": 16548
+      },
+      "after": {
+        "git_blob_sha": "29ed87c93fc90293401b0b3d2a2d55efd4a0667b",
+        "bytes": 26100
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-separacion-ac-honorarios/index.html": {
+      "before": {
+        "git_blob_sha": "ae45d66e61b904bbb21d65c6f8e845e95f5e4397",
+        "bytes": 26592
+      },
+      "after": {
+        "git_blob_sha": "659b0c6446af875560c40f4c5ce4f070122169b3",
+        "bytes": 37111
+      },
+      "verified_reversible_scope": true
+    },
+    "es/control-24-denuncia-juez-concurso-36-2012/index.html": {
+      "before": {
+        "git_blob_sha": "b798997f7702aad19f8e36ad1c6ce5a36a8391fd",
+        "bytes": 32836
+      },
+      "after": {
+        "git_blob_sha": "5272b10ca4561e379c36c138e4dfdddac87d3020",
+        "bytes": 42124
+      },
+      "verified_reversible_scope": true
+    },
+    "en/cuatrecasas-sun-park/index.html": {
+      "before": {
+        "git_blob_sha": "d5f8160db27d82b719e037b22479f29b14f609f3",
+        "bytes": 54307
+      },
+      "after": {
+        "git_blob_sha": "796170416a9cbc28af076e2360c12964dc8f5413",
+        "bytes": 55226
+      },
+      "verified_reversible_scope": true
+    },
+    "es/cuatrecasas-sun-park/index.html": {
+      "before": {
+        "git_blob_sha": "646eadd8d4fc5359007ff61aac5e0b7df8cd1c76",
+        "bytes": 109667
+      },
+      "after": {
+        "git_blob_sha": "469bb99dd23927a3880ea0678d3295b44d3e0f2d",
+        "bytes": 110563
+      },
+      "verified_reversible_scope": true
+    }
+  },
+  "unproven": [
+    "Current candidate workflow outcome",
+    "Merge, deployment and anonymous public readback"
+  ],
+  "host_label_map": {
+    "en": "Complaint of 18 June 2026 · Ref. 24",
+    "es": "Denuncia de 18 de junio de 2026 · Ref. 24"
+  }
+}
