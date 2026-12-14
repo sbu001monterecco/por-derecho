@@ -19,13 +19,16 @@
       "en/control-24-insolvency-judge-complaint-36-2012/index.html"
     ]
   },
-  "expected_source_files": [],
-  "scope": "Eight existing English and Spanish routes. Host-specific original material retained. One reversible section per route. No controller, private record or non-public evidence copied.",
+  "expected_source_files": [
+    "en/cuatrecasas-sun-park/index.html",
+    "es/cuatrecasas-sun-park/index.html"
+  ],
+  "scope": "Eight existing pages with reversible bilingual sections. Match GitHub complaint terminology and repair the two existing incoming link captions from the Cuatrecasas pages. Identical destinations and no changes to underlying evidence.",
   "authority": "Owner update mandate of 14 December 2026. Public text and inline graphics only. GitLab is the upstream source.",
   "review": {
     "status": "PENDING_CURRENT_NATIVE_CI_AND_TECHNICAL_REVIEW",
     "legal_review": "Public position and evidence limitations. No human legal sign-off asserted.",
-    "verification_method": "Each section matches the corresponding GitLab section. Reverse each insertion for exact GitHub preimage. Verify changed paths and deployment separately."
+    "verification_method": "Compare GitLab section bytes after the single documented locator-label substitution per language. Reverse the eight insertions and two caption changes to recover every original GitHub file. Check workflow and public readback independently."
   },
   "production": {
     "merged_to_main": false,
@@ -40,8 +43,8 @@
         "bytes": 31649
       },
       "after": {
-        "git_blob_sha": "7ff8b75df3dc2360825da03fe4d11c6f73941efd",
-        "bytes": 41108
+        "git_blob_sha": "2fc1f5427e04cea792e23e423d4f18c596ec562e",
+        "bytes": 41163
       },
       "verified_reversible_scope": true
     },
@@ -51,8 +54,8 @@
         "bytes": 24762
       },
       "after": {
-        "git_blob_sha": "bb3cb89b23f3f52cff3eeae229c39da6ea7b8b8d",
-        "bytes": 35419
+        "git_blob_sha": "59adb37609a1b0e80b40dbca6f4f15f79850c2e1",
+        "bytes": 35445
       },
       "verified_reversible_scope": true
     },
@@ -62,8 +65,8 @@
         "bytes": 15326
       },
       "after": {
-        "git_blob_sha": "5b14d0b8fbf133aef9dcd89ff3780b4d983c4e34",
-        "bytes": 24467
+        "git_blob_sha": "9878c636007739b70d216a69445144519319ffc2",
+        "bytes": 24493
       },
       "verified_reversible_scope": true
     },
@@ -73,8 +76,8 @@
         "bytes": 15946
       },
       "after": {
-        "git_blob_sha": "fbc0765abde8f50307f019df5b3f9f5fa542ca18",
-        "bytes": 25659
+        "git_blob_sha": "467388907ea861be40e5a64ae46d925c698d8c91",
+        "bytes": 25685
       },
       "verified_reversible_scope": true
     },
@@ -84,8 +87,8 @@
         "bytes": 16044
       },
       "after": {
-        "git_blob_sha": "4e9d6851ccfc835a0f93081cc776a54848088820",
-        "bytes": 24918
+        "git_blob_sha": "5675776950165203c8dce8eb09c2fca768af0039",
+        "bytes": 24950
       },
       "verified_reversible_scope": true
     },
@@ -95,8 +98,8 @@
         "bytes": 16548
       },
       "after": {
-        "git_blob_sha": "cf128160ffc3e51a8eb8fff1f6f94bb74ebb4e3a",
-        "bytes": 26068
+        "git_blob_sha": "29ed87c93fc90293401b0b3d2a2d55efd4a0667b",
+        "bytes": 26100
       },
       "verified_reversible_scope": true
     },
@@ -106,8 +109,8 @@
         "bytes": 26592
       },
       "after": {
-        "git_blob_sha": "d13f2d397647fefc4f63d1251101f515049eaee0",
-        "bytes": 37079
+        "git_blob_sha": "659b0c6446af875560c40f4c5ce4f070122169b3",
+        "bytes": 37111
       },
       "verified_reversible_scope": true
     },
@@ -117,8 +120,30 @@
         "bytes": 32836
       },
       "after": {
-        "git_blob_sha": "d721fc9b4922b217b308c4e863cfd66e13c39e16",
-        "bytes": 42058
+        "git_blob_sha": "5272b10ca4561e379c36c138e4dfdddac87d3020",
+        "bytes": 42124
+      },
+      "verified_reversible_scope": true
+    },
+    "en/cuatrecasas-sun-park/index.html": {
+      "before": {
+        "git_blob_sha": "d5f8160db27d82b719e037b22479f29b14f609f3",
+        "bytes": 54307
+      },
+      "after": {
+        "git_blob_sha": "c226b28a67f10b0a708652d982f1647fcdda210d",
+        "bytes": 54333
+      },
+      "verified_reversible_scope": true
+    },
+    "es/cuatrecasas-sun-park/index.html": {
+      "before": {
+        "git_blob_sha": "646eadd8d4fc5359007ff61aac5e0b7df8cd1c76",
+        "bytes": 109667
+      },
+      "after": {
+        "git_blob_sha": "33b593367fbef19e3d690aea9f733dae0636114c",
+        "bytes": 109699
       },
       "verified_reversible_scope": true
     }
@@ -126,5 +151,9 @@
   "unproven": [
     "Current candidate workflow outcome",
     "Merge, deployment and anonymous public readback"
-  ]
+  ],
+  "host_label_map": {
+    "en": "Complaint of 18 June 2026 · Ref. 24",
+    "es": "Denuncia de 18 de junio de 2026 · Ref. 24"
+  }
 }
