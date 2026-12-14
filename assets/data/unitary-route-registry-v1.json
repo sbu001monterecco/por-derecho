@@ -2460,5 +2460,57 @@
       "prevaricación judicial",
       "dos desestimaciones"
     ]
+  },
+  {
+    "lang": "en",
+    "path": "en/counsel-desk/",
+    "title": "Prepare a submission · Legal notebook and AI",
+    "type": "proceeding",
+    "summary": "Prompts for counsel with public records, sources, objections and a directory of matters.",
+    "tags": [
+      "Sun Park",
+      "IA jurídica",
+      "legal AI",
+      "36/2012",
+      "letrados",
+      "lawyers",
+      "fuentes",
+      "evidence"
+    ],
+    "aliases": [
+      "counsel desk",
+      "prepare a submission",
+      "legal notebook",
+      "legal drafting"
+    ],
+    "exactTerms": [
+      "counsel desk"
+    ]
+  },
+  {
+    "lang": "es",
+    "path": "es/mesa-juridica/",
+    "title": "Preparar un escrito · Cuaderno jurídico e IA",
+    "type": "proceeding",
+    "summary": "Consultas para letrados con fichas públicas, fuentes, objeciones e índice de expedientes.",
+    "tags": [
+      "Sun Park",
+      "IA jurídica",
+      "legal AI",
+      "36/2012",
+      "letrados",
+      "lawyers",
+      "fuentes",
+      "evidence"
+    ],
+    "aliases": [
+      "mesa jurídica",
+      "preparar un escrito",
+      "cuaderno jurídico",
+      "asistente jurídico"
+    ],
+    "exactTerms": [
+      "mesa jurídica"
+    ]
   }
 ]

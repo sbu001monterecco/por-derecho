@@ -1,0 +1,2786 @@
+{
+  "edition": "PD-SP-COUNSEL-20261214-001",
+  "as_of": "2026-12-14",
+  "type": "public navigation and research aids",
+  "limits": {
+    "es": "Resumen de parte. El catálogo incluye entradas técnicas e históricas. Un vínculo no acredita una acumulación, causalidad ni estado procesal. Coteje los originales.",
+    "en": "Party summary. Catalogue includes technical and historical entries. Links do not prove joinder, causation or current status. Verify originals."
+  },
+  "source": {
+    "release": "PD-SP-36-RAGPLUS-LIVE-20261214-001",
+    "sha256": "65c960bc165c6e543f67dd4b7556521bdebf340d10d918d74aeef06e4842f2f3",
+    "urls": [
+      "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/assets/sun-park-36/rag.json",
+      "https://sbu001monterecco.github.io/por-derecho/assets/sun-park-36/rag.json"
+    ]
+  },
+  "editions": {
+    "es": {
+      "notebooks": [
+        "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/cuaderno-juridico/#counsel-ai",
+        "https://sbu001monterecco.github.io/por-derecho/es/cuaderno-juridico/#counsel-ai"
+      ],
+      "desk": "https://sbu001monterecco.github.io/por-derecho/es/mesa-juridica/",
+      "text": "https://sbu001monterecco.github.io/por-derecho/assets/counsel/es.txt",
+      "sha256": "be5399e35960b60f6c4c26ee680a6d2e53dbf49abf90ae051d9731e775f6236f"
+    },
+    "en": {
+      "notebooks": [
+        "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/legal-notebook/#counsel-ai",
+        "https://sbu001monterecco.github.io/por-derecho/en/legal-notebook/#counsel-ai"
+      ],
+      "desk": "https://sbu001monterecco.github.io/por-derecho/en/counsel-desk/",
+      "text": "https://sbu001monterecco.github.io/por-derecho/assets/counsel/en.txt",
+      "sha256": "2bb55242b52a4e3c5866acd5b50c79dc2c8acc4cdfb360af2b6843bc41c141bd"
+    }
+  },
+  "subjects": [
+    {
+      "es": {
+        "name": "Sun Park · comparación y fuentes",
+        "scope": "Contrastar las listas de fincas, las actuaciones judiciales y la financiación. Cada ficha identifica una fuente y los límites de la prueba.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/"
+        ]
+      },
+      "en": {
+        "name": "Sun Park comparison and sources",
+        "scope": "Compare property lists, court acts and financing. Each card identifies its source and evidential limits.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Índice por expediente",
+        "scope": "Localizar el identificador de cada expediente antes de citar un trámite. Comprobar el último acto en su original.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/"
+        ]
+      },
+      "en": {
+        "name": "Proceeding directory",
+        "scope": "Find the ID for each matter before citing a procedural step. Check the latest act against its original.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/proceedings/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Registro maestro",
+        "scope": "Ordenar expedientes judiciales, fiscales y administrativos según su objeto y órgano. Revisar la fecha de cada actualización.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/registro-maestro-procedimientos/"
+        ]
+      },
+      "en": {
+        "name": "Master register",
+        "scope": "Sort court, prosecution and administrative records by subject and authority. Check when each entry was last updated.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/master-proceedings-register/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Relaciones entre expedientes",
+        "scope": "Distinguir la remisión documentada de la similitud temática o la coincidencia de órgano. Verificar por separado cualquier acumulación.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/mapa-procedimientos/"
+        ]
+      },
+      "en": {
+        "name": "Links between proceedings",
+        "scope": "Distinguish a documented referral from a shared subject or authority. Verify any joinder separately.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/proceedings-map/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Identidad y capacidad",
+        "scope": "Comprobar la identidad de cada persona, empresa u organismo y la capacidad en que actuó en cada fecha.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/registro-identidad-materia/"
+        ]
+      },
+      "en": {
+        "name": "Identity and capacity",
+        "scope": "Check each person, company or authority and the capacity in which it acted on each date.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/matter-identity-registry/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Coordinación entre vías",
+        "scope": "Usar una cronología común y una ficha separada por procedimiento, mandato, objeto y pretensión.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/especializacion-sin-fragmentacion/"
+        ]
+      },
+      "en": {
+        "name": "Coordination across proceedings",
+        "scope": "Use one chronology and a separate entry for each proceeding, mandate, issue and remedy.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/specialisation-without-fragmentation/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Rectificaciones y versiones",
+        "scope": "Registrar el texto citado, la fecha de consulta, la corrección posterior y el efecto sobre el argumento.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/correcciones-control-versiones/"
+        ]
+      },
+      "en": {
+        "name": "Corrections and versions",
+        "scope": "Record the cited wording, access date, later correction and effect on the argument.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/corrections-version-control/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Documentación pendiente",
+        "scope": "Precisar qué documento falta, quién podría conservarlo y qué conclusión cambiaría al obtenerlo.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/registro-abierto-pruebas-divulgacion/"
+        ]
+      },
+      "en": {
+        "name": "Outstanding evidence",
+        "scope": "Identify the missing document, possible custodian and conclusion that its production could change.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/open-evidence-disclosure-register/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Registro de fuentes penales",
+        "scope": "Relacionar cada comunicación con su justificante y sus anexos. Comprobar qué órgano lo recibió y qué resolvió.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/registro-fuentes-penales/"
+        ]
+      },
+      "en": {
+        "name": "Criminal source register",
+        "scope": "Match each submission with its receipt and exhibits. Check which authority received it and what it decided.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/criminal-source-register/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Mapa probatorio penal",
+        "scope": "Contrastar las hipótesis con documentos favorables y adversos. Individualizar el acto, el conocimiento y el posible perjuicio.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/mapa-probatorio-penal-unitario/"
+        ]
+      },
+      "en": {
+        "name": "Criminal evidence map",
+        "scope": "Test hypotheses against supporting and adverse documents. Identify each act, what the person knew and any potential harm.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/unitary-criminal-evidence-map/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Referencias 21, 22 y 24",
+        "scope": "Separar los escritos y sus ampliaciones por referencia, fecha, extensión y destinatario. Conservar su paginación original.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/control-21-22-24-corpus-integridad/"
+        ]
+      },
+      "en": {
+        "name": "References 21, 22 and 24",
+        "scope": "Separate each submission and supplement by reference, date, length and recipient. Preserve the original pagination.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/control-21-22-24-corpus-integrity/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Referencia 21 · particulares",
+        "scope": "Identificar las alegaciones dirigidas a cada particular y comprobar su tramitación con el asiento de registro y la resolución.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/control-21-denuncia-actores-privados-25-junio-2026/"
+        ]
+      },
+      "en": {
+        "name": "Reference 21 · private parties",
+        "scope": "Identify allegations concerning each private party and check how the submission was handled against the filing record and decision.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/control-21-private-actors-complaint-25-june-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Referencia 22 · administración concursal",
+        "scope": "Separar lo denunciado de las actuaciones posteriores y del incidente concursal de separación.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/control-22-denuncia-administrador-concursal/"
+        ]
+      },
+      "en": {
+        "name": "Reference 22 · insolvency administrator",
+        "scope": "Keep the allegations, later procedural events and the application to remove the administrator distinct.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/control-22-insolvency-administrator-complaint/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Referencia 24 · decisiones judiciales",
+        "scope": "Identificar la resolución concreta, su lectura alternativa y la constancia de remisión o recepción. No presumir el destino del escrito.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/control-24-denuncia-juez-concurso-36-2012/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/control-24-denuncia-juez-concurso-36-2012/"
+        ]
+      },
+      "en": {
+        "name": "Reference 24 · judicial decisions",
+        "scope": "Identify the specific ruling, alternative interpretation and proof of referral or receipt. Do not assume where the submission went.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/control-24-insolvency-judge-complaint-36-2012/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/control-24-insolvency-judge-complaint-36-2012/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "DP 1901/2026 · auto de 14 de septiembre",
+        "scope": "Leer los fundamentos y el fallo del sobreseimiento libre. Verificar el objeto y la firmeza antes de extender sus efectos.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/dp-1901-2026-auto-14-septiembre-2026/"
+        ]
+      },
+      "en": {
+        "name": "DP 1901/2026 · order of 14 September",
+        "scope": "Read the grounds and operative part of the dismissal described as sobreseimiento libre. Check its scope and finality before applying it elsewhere.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/dp-1901-2026-order-14-september-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "DP 1956/2026 · archivo provisional",
+        "scope": "Comprobar qué decidió el juzgado y sobre qué hechos. Mantener separado el sobreseimiento libre de DP 1901/2026.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/dp-1956-2026/"
+        ]
+      },
+      "en": {
+        "name": "DP 1956/2026 · provisional dismissal",
+        "scope": "Check which facts the court addressed and what it decided. Keep the different dismissal in DP 1901/2026 separate.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/dp-1956-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Arrecife · 3205/2014",
+        "scope": "Comparar la citación, la eventual celebración del acto y el resultado documentado. Señalar los eslabones pendientes.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/dp-3205-2014-arrecife/"
+        ]
+      },
+      "en": {
+        "name": "Arrecife · 3205/2014",
+        "scope": "Compare the summons, any evidence that the hearing took place and the documented outcome. Flag missing steps.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/dp-3205-2014-arrecife/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "DP 748/2026 · impugnaciones",
+        "scope": "Cotejar el escrito, la resolución recurrida, la tramitación del recurso y la última actuación localizada.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/dp-748-2026/"
+        ]
+      },
+      "en": {
+        "name": "DP 748/2026 · challenges",
+        "scope": "Compare the filing, challenged decision, processing of the appeal and latest identified act.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/dp-748-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Fiscalía · DIP 2/2026",
+        "scope": "Distinguir las diligencias fiscales, su archivo y cualquier ulterior actuación judicial. Atribuir cada decisión a su autor.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/fiscalia-dip-2-2026/"
+        ]
+      },
+      "en": {
+        "name": "Prosecution service · DIP 2/2026",
+        "scope": "Distinguish the prosecution inquiry, its closure and any later court action. Attribute each decision to its author.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/fiscalia-dip-2-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Inspección Fiscal · E.G. 745/2026",
+        "scope": "Cotejar el archivo, la petición de reconsideración y su respuesta. Un acuse de recibo solo acredita recepción.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/fiscalia-inspeccion-exp-gub-745-2026/"
+        ]
+      },
+      "en": {
+        "name": "Prosecutorial inspection · E.G. 745/2026",
+        "scope": "Check the closure, request for reconsideration and response. An acknowledgement establishes receipt only.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/public-prosecution-inspection-exp-gub-745-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Ministerio Fiscal · documentos públicos",
+        "scope": "Abrir el documento subyacente y anotar órgano, fecha, página y parte dispositiva. Comprobar las traducciones con el texto español.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/ministerio-fiscal-documentos-pdf/"
+        ]
+      },
+      "en": {
+        "name": "Prosecution service · public documents",
+        "scope": "Open the underlying document and record its issuer, date, page and operative text. Check translations against the Spanish original.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/public-prosecution-pdf-document-room/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Concurso 36/2012 · resoluciones y escritos",
+        "scope": "Localizar cada resolución por su identificador y comprobar el texto, el fundamento y el fallo en la copia íntegra.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/"
+        ]
+      },
+      "en": {
+        "name": "Insolvency 36/2012 · orders and filings",
+        "scope": "Find each order by its ID and check the wording, reasoning and operative part against the full copy.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Recusación y control judicial",
+        "scope": "Comparar la sección IV, el punto segundo de la respuesta y el relato del auto. Exigir justificante para afirmar la presentación de una recusación.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-magistrado-juez/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/concurso-36-2012-magistrado-juez/"
+        ]
+      },
+      "en": {
+        "name": "Recusal and judicial oversight",
+        "scope": "Compare section IV, point two of the response and the order’s account. Require proof before stating that a recusal application was filed.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-mercantile-court-1/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/insolvency-36-2012-mercantile-court-1/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Administración concursal · separación y honorarios",
+        "scope": "Separar la causa de separación de la retribución. Para cada importe comprobar periodo, autorización, pago y destinatario.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-separacion-ac-honorarios/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/concurso-36-2012-separacion-ac-honorarios/"
+        ]
+      },
+      "en": {
+        "name": "Administrator removal and fees",
+        "scope": "Distinguish the grounds for removal from remuneration. For each sum check the period, authority, payment and recipient.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-administrator-removal-fees/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/insolvency-36-2012-administrator-removal-fees/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Audiencia Provincial · recursos distintos",
+        "scope": "Distinguir calificación, separación de la administración concursal y legitimación. Registrar petición, oposición y resolución en cada rollo.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-ap-seccion-4/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/concurso-36-2012-ap-seccion-4/"
+        ]
+      },
+      "en": {
+        "name": "Provincial Court · separate appeals",
+        "scope": "Separate classification, removal of the administrator and standing. Record the request, opposition and decision in each appeal.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-ap-section-4/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/insolvency-36-2012-ap-section-4/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "RPL 2523/2025 · calificación",
+        "scope": "Relacionar cada motivo con la prueba admitida, la controvertida y la respuesta judicial comprobada.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/calificacion-rpl-2523-mapa-prueba/"
+        ]
+      },
+      "en": {
+        "name": "RPL 2523/2025 · classification",
+        "scope": "Match each ground to the evidence admitted, the disputed material and the verified judicial response.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/calificacion-rpl-2523-evidence-map/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "RPL 3304/2025 · separación",
+        "scope": "Precisar la pretensión de separación, las partes y las actuaciones acreditadas en este rollo.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/"
+        ]
+      },
+      "en": {
+        "name": "RPL 3304/2025 · removal",
+        "scope": "Identify the removal application, parties and documented steps in this appeal.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-administrator-removal-rpl-3304-2025/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "RPL 3304/2025 · escrito de oposición",
+        "scope": "Incluir la versión de la administración concursal, sus documentos y las objeciones que debe responder el escrito.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-oposicion-ac-apelacion-lpb-septiembre-2026/"
+        ]
+      },
+      "en": {
+        "name": "RPL 3304/2025 · opposing submission",
+        "scope": "Include the administrator’s account, supporting documents and objections the proposed filing must address.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-ac-opposition-lpb-appeal-september-2026/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Autorizaciones y ejecución · 2018–2022",
+        "scope": "Contrastar el acto solicitado, la autorización concedida, sus condiciones y la operación finalmente ejecutada.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/cadena-responsabilidad-2018-2022/"
+        ]
+      },
+      "en": {
+        "name": "Authority and implementation · 2018–2022",
+        "scope": "Compare what was requested, what was authorised, the conditions and the transaction ultimately carried out.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/accountability-chain-2018-2022/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Posesión y control material",
+        "scope": "Fechar el acceso, la gestión y la posesión por separado. Identificar para cada cambio la fuente y el título invocado.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/cronologia-control-material-sun-park/"
+        ]
+      },
+      "en": {
+        "name": "Possession and physical control",
+        "scope": "Date access, management and possession separately. Identify the source and claimed authority for each change.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/sun-park-material-control-chronology/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Fincas y unidades de alojamiento",
+        "scope": "Relacionar cada finca con su folio, titular y cargas. Exigir correspondencia documental antes de asignarla a una habitación.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/mapa-forense-sun-park-262-fincas/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/mapa-forense-sun-park-262-fincas/"
+        ]
+      },
+      "en": {
+        "name": "Registered properties and accommodation units",
+        "scope": "Match each property with its register entry, owner and charges. Require documentation before linking it to a hotel room.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/sun-park-forensic-map-262-properties/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-forensic-map-262-properties/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Escritura 457",
+        "scope": "Comparar las fincas, la contraprestación y las obligaciones consignadas en la escritura con los informes y el título anterior.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/implementacion-notarial-protocolo-457/"
+        ]
+      },
+      "en": {
+        "name": "Deed 457",
+        "scope": "Compare properties, consideration and obligations recorded in the deed with the reports and earlier title.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/notarial-implementation-protocol-457/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Ejecución registral finca por finca",
+        "scope": "Distinguir presentación, calificación, inscripción y cancelación de cargas. Solicitar la secuencia completa de cada asiento.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/implementacion-registral-finca-por-finca/"
+        ]
+      },
+      "en": {
+        "name": "Property-by-property registration",
+        "scope": "Separate presentation, examination, registration and discharge of charges. Obtain the full sequence for each entry.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/land-registry-implementation-property-by-property/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Vínculos ob rem y alcance de las resoluciones",
+        "scope": "Contrastar la vinculación registral invocada con el título y con el alcance exacto de cada resolución.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-aviso-registro-ob-rem/"
+        ]
+      },
+      "en": {
+        "name": "Ob rem links and scope of orders",
+        "scope": "Compare the claimed registry link with the title and precise scope of each order.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-registry-ob-rem-notice/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Comunidad de propietarios",
+        "scope": "Cotejar convocatoria, representación, voto, acta y ejecución. Verificar el mandato de quien actuó por cada titular.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/comunidad-instrumentalizacion/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/comunidad-instrumentalizacion/"
+        ]
+      },
+      "en": {
+        "name": "Owners’ community",
+        "scope": "Check the meeting notice, representation, vote, minutes and implementation. Verify each representative’s authority.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/community-instrumentalisation/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/community-instrumentalisation/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Acreedor, gestión y facultades",
+        "scope": "Examinar por separado la titularidad del crédito, la instrucción concreta y los actos efectivos de gestión.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/control-acreedor-cam-administracion-hecho-omision-judicial/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/control-acreedor-cam-administracion-hecho-omision-judicial/"
+        ]
+      },
+      "en": {
+        "name": "Creditor, management and authority",
+        "scope": "Examine ownership of the debt, each specific instruction and actual management acts separately.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/cam-creditor-control-shadow-administration-judicial-omission/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/cam-creditor-control-shadow-administration-judicial-omission/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Tanteo, retracto y crédito litigioso",
+        "scope": "Identificar el objeto transmitido y el derecho alegado antes de analizar la fecha y los requisitos de cada vía.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/retracto-tanteo-cuatro-vias/"
+        ]
+      },
+      "en": {
+        "name": "Pre-emption, redemption and disputed debt",
+        "scope": "Identify the transferred asset and claimed right before assessing dates and requirements for each route.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/retracto-tanteo-four-tracks/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Financiación · RICPE y HNT",
+        "scope": "Conciliar por separado los dos préstamos y las tres disposiciones con las cuentas. Verificar el destino con soporte específico.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/ric-private-equity-sun-park/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/ric-private-equity-sun-park/"
+        ]
+      },
+      "en": {
+        "name": "Financing · RICPE and HNT",
+        "scope": "Reconcile the two loans and three drawdowns against the accounts. Verify the use of funds with separate evidence.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/ric-private-equity-sun-park/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/ric-private-equity-sun-park/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Control societario y titularidad real · Q31",
+        "scope": "Distinguir accionista, titular real, operador y marca. Una solicitud de información no identifica al titular real.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/ricpe-hnt-gc836-trazabilidad/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/ricpe-hnt-gc836-trazabilidad/"
+        ]
+      },
+      "en": {
+        "name": "Corporate control and beneficial ownership · Q31",
+        "scope": "Separate shareholder, beneficial owner, operator and brand. A request for information does not identify a beneficial owner.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/ricpe-hnt-gc836-traceability/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/ricpe-hnt-gc836-traceability/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Incentivos regionales · GC/836/P06",
+        "scope": "Diferenciar concesión, aceptación, cumplimiento, justificación y abono. Indicar qué documento acredita cada fase.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/incentivos-regionales-gc836-p06/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/incentivos-regionales-gc836-p06/"
+        ]
+      },
+      "en": {
+        "name": "Regional incentives · GC/836/P06",
+        "scope": "Separate award, acceptance, compliance, substantiation and payment. Identify the document proving each stage.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/regional-incentives-gc836-p06/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/regional-incentives-gc836-p06/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "FTI y Meeting Point · relaciones contractuales",
+        "scope": "Identificar la sociedad contratante, la obligación, el periodo y la prueba de ejecución o incumplimiento.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/fti-meeting-point-ricpe-alertador-continuidad/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/fti-meeting-point-ricpe-alertador-continuidad/"
+        ]
+      },
+      "en": {
+        "name": "FTI and Meeting Point · contracts",
+        "scope": "Identify the contracting entity, obligation, period and evidence of performance or breach.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/fti-meeting-point-ricpe-whistleblower-continuity/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/fti-meeting-point-ricpe-whistleblower-continuity/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Asesoramiento profesional y conocimiento",
+        "scope": "Atribuir cada encargo a la entidad y al profesional documentados. Verificar fecha, alcance y acceso a la información.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/pwc-canarias-carlos-saavedra-sun-park/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/pwc-canarias-carlos-saavedra-sun-park/"
+        ]
+      },
+      "en": {
+        "name": "Professional advice and knowledge",
+        "scope": "Attribute each engagement to the documented firm and professional. Check its date, scope and access to information.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/pwc-canarias-carlos-saavedra-sun-park/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/pwc-canarias-carlos-saavedra-sun-park/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Comunicaciones institucionales",
+        "scope": "Vincular solicitud, justificante, destinatario y respuesta. Distinguir traslado, recepción y decisión sobre el fondo.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/registros-institucionales/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/registros-institucionales/"
+        ]
+      },
+      "en": {
+        "name": "Institutional communications",
+        "scope": "Link each request, receipt, recipient and response. Distinguish referral, receipt and a decision on the merits.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/institutional-records/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/institutional-records/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "CGPJ · Comisión Permanente",
+        "scope": "Identificar qué se pidió al órgano de supervisión y qué contestó. Mantener separada la revisión de resoluciones jurisdiccionales.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/cgpj-comision-permanente-sala-lectura/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/cgpj-comision-permanente-sala-lectura/"
+        ]
+      },
+      "en": {
+        "name": "Judicial Council · Standing Committee",
+        "scope": "Identify what the supervisory body was asked and what it answered. Keep review of court rulings separate.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/cgpj-permanent-commission-reader-room/",
+          "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/cgpj-permanent-commission-reader-room/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Red SARA y AGE · trazabilidad",
+        "scope": "Cotejar número y fecha del asiento, anexos, destino y respuesta efectiva antes de alegar conocimiento.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/registros-redsara-age-y-respuestas-autoridades/"
+        ]
+      },
+      "en": {
+        "name": "Red SARA and central government · filing trail",
+        "scope": "Check the registration number, date, exhibits, destination and actual reply before alleging knowledge.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/red-sara-age-filings-authority-responses/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Audiencia de Cuentas de Canarias",
+        "scope": "Separar la documentación remitida del ámbito de fiscalización y del pronunciamiento del órgano de control.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/audiencia-cuentas-canarias/"
+        ]
+      },
+      "en": {
+        "name": "Canary Islands external audit",
+        "scope": "Distinguish the material submitted from the scope of audit and the body’s actual decision.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/canary-islands-external-audit/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Restitución y reparación",
+        "scope": "Precisar titular, acción, bien o importe y perjuicio neto. Evitar duplicar una misma pérdida entre personas o patrimonios.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/objetivos-recuperacion-restitucion/"
+        ]
+      },
+      "en": {
+        "name": "Restitution and redress",
+        "scope": "Identify the claimant, cause of action, asset or sum and net harm. Avoid counting the same loss across parties or estates.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/recovery-restitution-objectives/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "Plazos y medidas cautelares",
+        "scope": "Verificar para cada pretensión el acto inicial, la notificación, las posibles interrupciones y el riesgo acreditado. No calcular un vencimiento sin soporte.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/prescripcion-caducidad-danos-medidas-cautelares/"
+        ]
+      },
+      "en": {
+        "name": "Time limits and interim measures",
+        "scope": "For each claim check the triggering event, service, possible interruptions and documented risk. Do not calculate a deadline without supporting records.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/limitation-prescription-damages-interim-relief/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "P.O. 641/2024 · primera instancia",
+        "scope": "Identificar la resolución de primera instancia. Separar las incidencias de presentación del examen del fondo.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-civ-027/"
+        ]
+      },
+      "en": {
+        "name": "P.O. 641/2024 · first instance",
+        "scope": "Identify the first-instance ruling. Separate filing issues from the decision on the merits.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-civ-027/"
+        ]
+      }
+    },
+    {
+      "es": {
+        "name": "RPL 421/2026 · legitimación",
+        "scope": "Cotejar la sentencia recurrida, los motivos y el último acto firmado. Verificar el estado del recurso con la documentación vigente.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-app-028/"
+        ]
+      },
+      "en": {
+        "name": "RPL 421/2026 · standing",
+        "scope": "Compare the challenged judgment, appeal grounds and latest signed act. Verify the status from current records.",
+        "urls": [
+          "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-app-028/"
+        ]
+      }
+    }
+  ],
+  "catalogue": {
+    "LZ-JUD-001": {
+      "caption": {
+        "es": "Apelación civil · AP 89/2014",
+        "en": "Civil appeal · AP 89/2014"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-JUD-002": {
+      "caption": {
+        "es": "DP 332/2014 · Diligencias previas",
+        "en": "DP 332/2014 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-002/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-JUD-003": {
+      "caption": {
+        "es": "DP 1132/2018 · Diligencias previas",
+        "en": "DP 1132/2018 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-APP-004"
+        ]
+      }
+    },
+    "LZ-JUD-042": {
+      "caption": {
+        "es": "DP 974/2023 · Diligencias previas",
+        "en": "DP 974/2023 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-042/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-042/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-JUD-002",
+          "LZ-JUD-003",
+          "LZ-APP-004",
+          "GC-FIS-013",
+          "GC-JUD-001"
+        ]
+      }
+    },
+    "LZ-APP-004": {
+      "caption": {
+        "es": "Rollo 1010/2018",
+        "en": "Appeal 1010/2018"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-app-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-app-004/"
+      },
+      "catalogue_links": {
+        "parent": "LZ-JUD-003",
+        "linked": [
+          "LZ-JUD-003"
+        ]
+      }
+    },
+    "LZ-JUD-005": {
+      "caption": {
+        "es": "Ejecución hipotecaria y dación",
+        "en": "Mortgage enforcement and transfer in payment"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-005/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-005/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-JUD-FAM-006": {
+      "caption": {
+        "es": "Grupo de asuntos civiles sobre la comunidad",
+        "en": "Community-related civil matters"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-fam-006/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-fam-006/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-FIS-007": {
+      "caption": {
+        "es": "Fiscalía · EG 86/2026",
+        "en": "Prosecution service · EG 86/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-fis-007/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-fis-007/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TUR-008": {
+      "caption": {
+        "es": "Acta de inspección turística 027951/2012",
+        "en": "Tourism inspection report 027951/2012"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tur-008/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tur-008/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TUR-009": {
+      "caption": {
+        "es": "Turismo · GE-014212/2014",
+        "en": "Tourism · GE-014212/2014"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tur-009/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tur-009/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TUR-010": {
+      "caption": {
+        "es": "Acta de inspección turística 35328/2016",
+        "en": "Tourism inspection report 35328/2016"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tur-010/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tur-010/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-011": {
+      "caption": {
+        "es": "Cabildo · 498/2020",
+        "en": "Island council · 498/2020"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-011/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-011/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-012": {
+      "caption": {
+        "es": "Cabildo · 547/2020",
+        "en": "Island council · 547/2020"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-012/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-012/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-013": {
+      "caption": {
+        "es": "Cabildo · 21219/2021",
+        "en": "Island council · 21219/2021"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-013/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-013/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-014": {
+      "caption": {
+        "es": "Yaiza · 1748/2022",
+        "en": "Yaiza · 1748/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-014/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-014/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-015": {
+      "caption": {
+        "es": "Yaiza · 7043/2022",
+        "en": "Yaiza · 7043/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-015/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-015/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-016": {
+      "caption": {
+        "es": "Yaiza · 7059/2022",
+        "en": "Yaiza · 7059/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-016/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-016/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-017": {
+      "caption": {
+        "es": "Yaiza · 10356/2022",
+        "en": "Yaiza · 10356/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-017/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-017/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-018": {
+      "caption": {
+        "es": "Yaiza · 5854/2022",
+        "en": "Yaiza · 5854/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-018/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-018/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-019": {
+      "caption": {
+        "es": "Cabildo · 3671/2022",
+        "en": "Island council · 3671/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-019/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-019/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-020": {
+      "caption": {
+        "es": "Cabildo · 2984/2023",
+        "en": "Island council · 2984/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-020/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-020/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-021": {
+      "caption": {
+        "es": "Cabildo · 17070/2023",
+        "en": "Island council · 17070/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-021/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-021/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-022": {
+      "caption": {
+        "es": "Cabildo · 19995/2023",
+        "en": "Island council · 19995/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-022/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-022/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-023": {
+      "caption": {
+        "es": "Cabildo · 7206/2024",
+        "en": "Island council · 7206/2024"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-023/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-023/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-024": {
+      "caption": {
+        "es": "Cabildo · 4887/2025",
+        "en": "Island council · 4887/2025"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-024/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-024/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CAB-025": {
+      "caption": {
+        "es": "Cabildo · 614/2026",
+        "en": "Island council · 614/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-cab-025/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-cab-025/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-026": {
+      "caption": {
+        "es": "Yaiza · 5891/2026",
+        "en": "Yaiza · 5891/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-026/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-026/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TRA-027": {
+      "caption": {
+        "es": "Reclamación de transparencia",
+        "en": "Access to information complaint"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tra-027/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tra-027/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TRA-028": {
+      "caption": {
+        "es": "Transparencia · Resolución 28/2026",
+        "en": "Access to information · Decision 28/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tra-028/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tra-028/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-PRO-029": {
+      "caption": {
+        "es": "Control profesional · Lanzarote",
+        "en": "Professional oversight · Lanzarote"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-pro-029/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-pro-029/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TEC-030": {
+      "caption": {
+        "es": "Referencia técnica · Lanzarote",
+        "en": "Technical reference · Lanzarote"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tec-030/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tec-030/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-JUD-001": {
+      "caption": {
+        "es": "Concurso ordinario 36/2012",
+        "en": "Insolvency 36/2012"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-jud-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-jud-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-CAL-002": {
+      "caption": {
+        "es": "Calificación · Sentencia 163/2023",
+        "en": "Insolvency classification · Judgment 163/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-cal-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-cal-002/"
+      },
+      "catalogue_links": {
+        "parent": "GC-JUD-001",
+        "linked": []
+      }
+    },
+    "GC-CIV-003": {
+      "caption": {
+        "es": "Diligencias preliminares 1041/2017",
+        "en": "Preliminary disclosure 1041/2017"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-civ-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-civ-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-APP-004": {
+      "caption": {
+        "es": "RPL 2523/2025 · Calificación",
+        "en": "RPL 2523/2025 · Classification"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-app-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-app-004/"
+      },
+      "catalogue_links": {
+        "parent": "GC-CAL-002",
+        "linked": []
+      }
+    },
+    "GC-APP-005": {
+      "caption": {
+        "es": "RPL 3304/2025 · Separación de la administración concursal",
+        "en": "RPL 3304/2025 · Removal of the administrator"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-app-005/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-app-005/"
+      },
+      "catalogue_links": {
+        "parent": "GC-JUD-001",
+        "linked": [
+          "GC-APP-006"
+        ]
+      }
+    },
+    "GC-APP-006": {
+      "caption": {
+        "es": "RPL 3319/2025 · Apelación",
+        "en": "RPL 3319/2025 · Appeal"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-app-006/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-app-006/"
+      },
+      "catalogue_links": {
+        "parent": "GC-JUD-001",
+        "linked": [
+          "GC-APP-005"
+        ]
+      }
+    },
+    "GC-APP-007": {
+      "caption": {
+        "es": "Grupo de recursos sobre separación",
+        "en": "Removal appeals group"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-app-007/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-app-007/"
+      },
+      "catalogue_links": {
+        "parent": "GC-JUD-001",
+        "linked": [
+          "GC-APP-005",
+          "GC-APP-006"
+        ]
+      }
+    },
+    "GC-CIV-027": {
+      "caption": {
+        "es": "P.O. 641/2024 · Procedimiento ordinario",
+        "en": "P.O. 641/2024 · Ordinary proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-civ-027/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-civ-027/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-APP-028"
+        ]
+      }
+    },
+    "GC-CIV-030": {
+      "caption": {
+        "es": "Diligencias preliminares 459/2024",
+        "en": "Preliminary disclosure 459/2024"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-civ-030/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-civ-030/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-CIV-027"
+        ]
+      }
+    },
+    "GC-APP-028": {
+      "caption": {
+        "es": "RPL 421/2026 · Apelación civil",
+        "en": "RPL 421/2026 · Civil appeal"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-app-028/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-app-028/"
+      },
+      "catalogue_links": {
+        "parent": "GC-CIV-027",
+        "linked": []
+      }
+    },
+    "GC-REF-029": {
+      "caption": {
+        "es": "Registro de entrada · Referencia 22",
+        "en": "Intake record · Reference 22"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-ref-029/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-ref-029/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-CRI-008": {
+      "caption": {
+        "es": "DP 1901/2026 · Diligencias previas",
+        "en": "DP 1901/2026 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-cri-008/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-cri-008/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-FIS-017",
+          "NAT-FIS-004"
+        ]
+      }
+    },
+    "GC-CRI-009": {
+      "caption": {
+        "es": "DP 1956/2026 · Diligencias previas",
+        "en": "DP 1956/2026 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-cri-009/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-cri-009/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-HC-010": {
+      "caption": {
+        "es": "Competencia penal · Concurso · 2026",
+        "en": "Criminal jurisdiction · Insolvency · 2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-hc-010/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-hc-010/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-FIS-011": {
+      "caption": {
+        "es": "Fiscalía · DI 273/2013",
+        "en": "Prosecution service · DI 273/2013"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-011/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-011/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-FIS-012": {
+      "caption": {
+        "es": "Fiscalía · 39/2014",
+        "en": "Prosecution service · 39/2014"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-012/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-012/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-FIS-013": {
+      "caption": {
+        "es": "Fiscalía · DI 248/2018",
+        "en": "Prosecution service · DI 248/2018"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-013/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-013/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-CAL-002"
+        ]
+      }
+    },
+    "GC-FIS-014": {
+      "caption": {
+        "es": "Fiscalía · DI 113/2022",
+        "en": "Prosecution service · DI 113/2022"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-014/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-014/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-JUD-046"
+        ]
+      }
+    },
+    "GC-FIS-015": {
+      "caption": {
+        "es": "Fiscalía · EG 352/2025",
+        "en": "Prosecution service · EG 352/2025"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-015/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-015/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-FIS-016": {
+      "caption": {
+        "es": "Fiscalía · DI 22/2026",
+        "en": "Prosecution service · DI 22/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-016/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-016/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "TF-FIS-007",
+          "GC-FIS-015"
+        ]
+      }
+    },
+    "GC-FIS-017": {
+      "caption": {
+        "es": "Fiscalía · DIP 2/2026",
+        "en": "Prosecution service · DIP 2/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-017/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-017/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-CRI-008",
+          "GC-FIS-033",
+          "NAT-FIS-004"
+        ]
+      }
+    },
+    "GC-FIS-018": {
+      "caption": {
+        "es": "Fiscalía · EG 49/2026",
+        "en": "Prosecution service · EG 49/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-018/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-018/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-GOV-019": {
+      "caption": {
+        "es": "Gobierno judicial · DI 169/2026",
+        "en": "Judicial governance · DI 169/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-gov-019/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-gov-019/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-GOV-020": {
+      "caption": {
+        "es": "Recurso de alzada 286/2026",
+        "en": "Administrative appeal 286/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-gov-020/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-gov-020/"
+      },
+      "catalogue_links": {
+        "parent": "GC-GOV-019",
+        "linked": []
+      }
+    },
+    "GC-LAJ-021": {
+      "caption": {
+        "es": "Registro · Oficina judicial",
+        "en": "Registration · Court office"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-laj-021/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-laj-021/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-PRO-022": {
+      "caption": {
+        "es": "Disciplina profesional · DIP 79/2026",
+        "en": "Professional discipline · DIP 79/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-pro-022/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-pro-022/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-PRO-023": {
+      "caption": {
+        "es": "Disciplina profesional · DIP 80/2026",
+        "en": "Professional discipline · DIP 80/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-pro-023/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-pro-023/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-POL-024": {
+      "caption": {
+        "es": "Registro policial · Enero de 2026",
+        "en": "Police registration · January 2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-pol-024/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-pol-024/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-CONT-025": {
+      "caption": {
+        "es": "Referencia concursal · 357/2024",
+        "en": "Insolvency reference · 357/2024"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-cont-025/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-cont-025/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-TEC-026": {
+      "caption": {
+        "es": "Referencia técnica · Gran Canaria",
+        "en": "Technical reference · Gran Canaria"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-tec-026/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-tec-026/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "TF-CIV-001": {
+      "caption": {
+        "es": "Juicio cambiario 1048/2019",
+        "en": "Negotiable instrument proceedings 1048/2019"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-civ-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-civ-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "TF-CIV-002",
+          "TF-CRI-003"
+        ]
+      }
+    },
+    "TF-CIV-002": {
+      "caption": {
+        "es": "Ejecución · ETJ 163/2020",
+        "en": "Enforcement · ETJ 163/2020"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-civ-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-civ-002/"
+      },
+      "catalogue_links": {
+        "parent": "TF-CIV-001",
+        "linked": [
+          "TF-CIV-001",
+          "TF-CRI-003",
+          "TF-APP-004"
+        ]
+      }
+    },
+    "TF-CRI-003": {
+      "caption": {
+        "es": "DP 748/2026 · Diligencias previas",
+        "en": "DP 748/2026 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-cri-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-cri-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "TF-CIV-001",
+          "TF-CIV-002",
+          "TF-FIS-008",
+          "TF-XFR-005",
+          "TF-APP-004"
+        ]
+      }
+    },
+    "TF-APP-004": {
+      "caption": {
+        "es": "Referencia de recurso · DP 748/2026",
+        "en": "Appeal reference · DP 748/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-app-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-app-004/"
+      },
+      "catalogue_links": {
+        "parent": "TF-CRI-003",
+        "linked": [
+          "TF-CRI-003",
+          "TF-CIV-002"
+        ]
+      }
+    },
+    "TF-XFR-005": {
+      "caption": {
+        "es": "Remisión documental entre expedientes",
+        "en": "Document transfers between files"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-xfr-005/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-xfr-005/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "X-REG-001": {
+      "caption": {
+        "es": "CNMV · ED/36/2021",
+        "en": "CNMV · ED/36/2021"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/x-reg-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/x-reg-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "X-TAX-002": {
+      "caption": {
+        "es": "Comunicaciones tributarias · AEAT · 2021",
+        "en": "Tax communications · AEAT · 2021"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/x-tax-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/x-tax-002/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "X-EU-003": {
+      "caption": {
+        "es": "SNCA · 141-2026-IRR02",
+        "en": "SNCA · 141-2026-IRR02"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/x-eu-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/x-eu-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "X-INT-004": {
+      "caption": {
+        "es": "Intervención General · 184368/2026, 497011/2026 y 699645/2026",
+        "en": "Comptroller · 184368/2026, 497011/2026 and 699645/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/x-int-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/x-int-004/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "X-WB-005": {
+      "caption": {
+        "es": "Tramitación administrativa · Ley 2/2023",
+        "en": "Administrative routing · Law 2/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/x-wb-005/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/x-wb-005/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-031": {
+      "caption": {
+        "es": "Yaiza · 7066/2026",
+        "en": "Yaiza · 7066/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-031/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-031/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-TRA-032": {
+      "caption": {
+        "es": "Transparencia · Resolución municipal 2026-2",
+        "en": "Access to information · Municipal decision 2026-2"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-tra-032/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-tra-032/"
+      },
+      "catalogue_links": {
+        "parent": "LZ-TRA-027",
+        "linked": []
+      }
+    },
+    "LZ-CIV-033": {
+      "caption": {
+        "es": "P.O. 562/2014 · Procedimiento ordinario",
+        "en": "P.O. 562/2014 · Ordinary proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-033/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-033/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CIV-034": {
+      "caption": {
+        "es": "P.O. 213/2015 · Procedimiento ordinario",
+        "en": "P.O. 213/2015 · Ordinary proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-034/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-034/"
+      },
+      "catalogue_links": {
+        "parent": "LZ-CIV-033",
+        "linked": []
+      }
+    },
+    "LZ-CIV-035": {
+      "caption": {
+        "es": "Juicio verbal 1260/2011",
+        "en": "Verbal proceedings 1260/2011"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-035/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-035/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-APP-046"
+        ]
+      }
+    },
+    "LZ-CIV-040": {
+      "caption": {
+        "es": "P.O. 1241/2011 · Procedimiento ordinario",
+        "en": "P.O. 1241/2011 · Ordinary proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-040/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-040/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-APP-054"
+        ]
+      }
+    },
+    "LZ-CIV-041": {
+      "caption": {
+        "es": "Medidas cautelares 1355/2011",
+        "en": "Interim measures 1355/2011"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-041/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-041/"
+      },
+      "catalogue_links": {
+        "parent": "LZ-CIV-040",
+        "linked": []
+      }
+    },
+    "LZ-FIS-036": {
+      "caption": {
+        "es": "Fiscalía · EG 19/26",
+        "en": "Prosecution service · EG 19/26"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-fis-036/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-fis-036/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-YAI-037": {
+      "caption": {
+        "es": "Yaiza · 3224/2026",
+        "en": "Yaiza · 3224/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-yai-037/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-yai-037/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-REF-038": {
+      "caption": {
+        "es": "DP 168/2015 · Diligencias previas",
+        "en": "DP 168/2015 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-ref-038/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-ref-038/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-JUD-047"
+        ]
+      }
+    },
+    "LZ-REF-039": {
+      "caption": {
+        "es": "Juicio verbal 268/2016",
+        "en": "Verbal proceedings 268/2016"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-ref-039/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-ref-039/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-REF-044": {
+      "caption": {
+        "es": "Referencia documental · 1304/2014",
+        "en": "Document reference · 1304/2014"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-ref-044/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-ref-044/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-AN-CONT-001": {
+      "caption": {
+        "es": "Contencioso-administrativo · PO 496/2026",
+        "en": "Administrative litigation · PO 496/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-an-cont-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-an-cont-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-AN-CONT-002": {
+      "caption": {
+        "es": "Pieza separada de cautelares · PO 496/2026",
+        "en": "Separate interim application · PO 496/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-an-cont-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-an-cont-002/"
+      },
+      "catalogue_links": {
+        "parent": "MAD-AN-CONT-001",
+        "linked": []
+      }
+    },
+    "NAT-AEAT-001": {
+      "caption": {
+        "es": "AEAT · Recaudación",
+        "en": "AEAT · Collection"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-aeat-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-aeat-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "MAD-AN-CONT-001"
+        ]
+      }
+    },
+    "NAT-AEAT-002": {
+      "caption": {
+        "es": "AEAT · Procedimiento sancionador",
+        "en": "AEAT · Penalty proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-aeat-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-aeat-002/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-AEAT-COM-003": {
+      "caption": {
+        "es": "Comunicación tributaria · AEAT y ONIF · 2026",
+        "en": "Tax communication · AEAT and ONIF · 2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-aeat-com-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-aeat-com-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-ICAM-001": {
+      "caption": {
+        "es": "ICAM · Expediente 434/26",
+        "en": "ICAM · File 434/26"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-icam-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-icam-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-CCACM-002": {
+      "caption": {
+        "es": "Revisión colegial · Exp. 193/2026",
+        "en": "Professional review · File 193/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-ccacm-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-ccacm-002/"
+      },
+      "catalogue_links": {
+        "parent": "MAD-ICAM-001",
+        "linked": []
+      }
+    },
+    "MAD-ICAM-003": {
+      "caption": {
+        "es": "ICAM · Expediente 1487/26",
+        "en": "ICAM · File 1487/26"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-icam-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-icam-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-ICAM-004": {
+      "caption": {
+        "es": "ICAM · Expediente 493/26",
+        "en": "ICAM · File 493/26"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-icam-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-icam-004/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-ICAM-005": {
+      "caption": {
+        "es": "ICAM · Expediente 1566/26",
+        "en": "ICAM · File 1566/26"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-icam-005/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-icam-005/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-CNMV-001": {
+      "caption": {
+        "es": "CNMV · Registro de 2024 · NAT-CNMV-001",
+        "en": "CNMV · 2024 filing · NAT-CNMV-001"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-cnmv-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-cnmv-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-CNMV-002": {
+      "caption": {
+        "es": "CNMV · Registro de 2024 · NAT-CNMV-002",
+        "en": "CNMV · 2024 filing · NAT-CNMV-002"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-cnmv-002/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-cnmv-002/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-AID-001": {
+      "caption": {
+        "es": "Incentivos regionales · GC/836/P06",
+        "en": "Regional incentives · GC/836/P06"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-aid-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-aid-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-TES-001": {
+      "caption": {
+        "es": "Tesoro · Transparencia 7/2026",
+        "en": "Treasury · Transparency 7/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-tes-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-tes-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "X-WB-005"
+        ]
+      }
+    },
+    "CAN-OMB-001": {
+      "caption": {
+        "es": "Supervisión institucional · Canarias",
+        "en": "Institutional oversight · Canary Islands"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/can-omb-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/can-omb-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-AN-CRI-003": {
+      "caption": {
+        "es": "Procedimiento abreviado · 91/2023",
+        "en": "Abbreviated criminal proceedings · 91/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-an-cri-003/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-an-cri-003/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "MAD-AN-CRI-004": {
+      "caption": {
+        "es": "Recurso penal · 120/2024",
+        "en": "Criminal appeal · 120/2024"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/mad-an-cri-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/mad-an-cri-004/"
+      },
+      "catalogue_links": {
+        "parent": "MAD-AN-CRI-003",
+        "linked": []
+      }
+    },
+    "ESP-TS-001": {
+      "caption": {
+        "es": "Casación penal · 001/0001867/2024",
+        "en": "Criminal cassation · 001/0001867/2024"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/esp-ts-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/esp-ts-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "MAD-AN-CRI-004"
+        ]
+      }
+    },
+    "VAL-CIV-001": {
+      "caption": {
+        "es": "Procedimiento civil · ORD 1859/2023-9",
+        "en": "Civil proceedings · ORD 1859/2023-9"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/val-civ-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/val-civ-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "TF-CIV-006": {
+      "caption": {
+        "es": "P.O. 344/2013 · Procedimiento ordinario",
+        "en": "P.O. 344/2013 · Ordinary proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-civ-006/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-civ-006/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-JUD-043": {
+      "caption": {
+        "es": "Referencia penal · Arrecife 3205/2014",
+        "en": "Criminal reference · Arrecife 3205/2014"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-043/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-043/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-REF-031": {
+      "caption": {
+        "es": "Referencia documental · 548/2023",
+        "en": "Document reference · 548/2023"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-ref-031/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-ref-031/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-REF-042": {
+      "caption": {
+        "es": "Referencia documental · 4009/2015",
+        "en": "Document reference · 4009/2015"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-ref-042/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-ref-042/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-FIS-045": {
+      "caption": {
+        "es": "Fiscalía · DI preprocesal 114/2025",
+        "en": "Prosecution service · DI 114/2025"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-fis-045/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-fis-045/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "TF-FIS-007": {
+      "caption": {
+        "es": "Fiscalía · DIP 20/2026",
+        "en": "Prosecution service · DIP 20/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-fis-007/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-fis-007/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-FIS-016"
+        ]
+      }
+    },
+    "GC-FIS-032": {
+      "caption": {
+        "es": "Fiscalía · EG 44/2026",
+        "en": "Prosecution service · EG 44/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-032/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-032/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "TF-FIS-008": {
+      "caption": {
+        "es": "Fiscalía · EG 95/2026",
+        "en": "Prosecution service · EG 95/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-fis-008/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-fis-008/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "TF-CRI-003",
+          "TF-CIV-001",
+          "TF-CIV-002",
+          "TF-FIS-007"
+        ]
+      }
+    },
+    "GC-FIS-033": {
+      "caption": {
+        "es": "Fiscalía · EG 112/2026",
+        "en": "Prosecution service · EG 112/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-033/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-033/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-FIS-017"
+        ]
+      }
+    },
+    "NAT-FIS-004": {
+      "caption": {
+        "es": "Inspección Fiscal · E.G. 745/2026",
+        "en": "Prosecution inspectorate · E.G. 745/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-fis-004/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-fis-004/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-FIS-013",
+          "GC-FIS-014",
+          "GC-FIS-016",
+          "GC-FIS-017",
+          "GC-FIS-018",
+          "GC-CRI-008"
+        ]
+      }
+    },
+    "LZ-JUD-046": {
+      "caption": {
+        "es": "DP 668/2021 · Diligencias previas",
+        "en": "DP 668/2021 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-046/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-046/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "GC-FIS-014"
+        ]
+      }
+    },
+    "GC-FIS-034": {
+      "caption": {
+        "es": "Fiscalía · EG 33/2025",
+        "en": "Prosecution service · EG 33/2025"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-034/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-034/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-FIS-005": {
+      "caption": {
+        "es": "Fiscalía · CC/CA 12/2025",
+        "en": "Prosecution service · CC/CA 12/2025"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-fis-005/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-fis-005/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "GC-FIS-035": {
+      "caption": {
+        "es": "Fiscalía · EG 6/2026",
+        "en": "Prosecution service · EG 6/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/gc-fis-035/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/gc-fis-035/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-FIS-006": {
+      "caption": {
+        "es": "Fiscalía · ST 553/2026",
+        "en": "Prosecution service · ST 553/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-fis-006/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-fis-006/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "NAT-FIS-007": {
+      "caption": {
+        "es": "Fiscalía · ST 104/2025",
+        "en": "Prosecution service · ST 104/2025"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/nat-fis-007/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/nat-fis-007/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "TF-FIS-009": {
+      "caption": {
+        "es": "Fiscalía · DIP 7/2026",
+        "en": "Prosecution service · DIP 7/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-fis-009/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-fis-009/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "TF-FIS-008"
+        ]
+      }
+    },
+    "TF-FIS-010": {
+      "caption": {
+        "es": "Fiscalía · DIP 12/2026",
+        "en": "Prosecution service · DIP 12/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/tf-fis-010/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/tf-fis-010/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "TF-FIS-008"
+        ]
+      }
+    },
+    "UNK-FIS-001": {
+      "caption": {
+        "es": "Fiscalía · EG 58/2026",
+        "en": "Prosecution service · EG 58/2026"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/unk-fis-001/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/unk-fis-001/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-CIV-045": {
+      "caption": {
+        "es": "P.O. 467/2010 · Procedimiento ordinario",
+        "en": "P.O. 467/2010 · Ordinary proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-045/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-045/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-APP-046": {
+      "caption": {
+        "es": "Rollo 793/2012",
+        "en": "Appeal 793/2012"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-app-046/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-app-046/"
+      },
+      "catalogue_links": {
+        "parent": "LZ-CIV-035",
+        "linked": [
+          "LZ-CIV-035"
+        ]
+      }
+    },
+    "LZ-JUD-047": {
+      "caption": {
+        "es": "DP 3017/2014 · Diligencias previas",
+        "en": "DP 3017/2014 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-047/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-047/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-REF-038"
+        ]
+      }
+    },
+    "LZ-JUD-048": {
+      "caption": {
+        "es": "DP 2084/2016 · Diligencias previas",
+        "en": "DP 2084/2016 · Preliminary criminal proceedings"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-jud-048/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-jud-048/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-FIS-049": {
+      "caption": {
+        "es": "Fiscalía · 273/2013",
+        "en": "Prosecution service · 273/2013"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-fis-049/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-fis-049/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": [
+          "LZ-JUD-002"
+        ]
+      }
+    },
+    "LZ-FIS-051": {
+      "caption": {
+        "es": "Fiscalía · 302/2018",
+        "en": "Prosecution service · 302/2018"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-fis-051/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-fis-051/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-REF-052": {
+      "caption": {
+        "es": "Referencia documental · 49/2018",
+        "en": "Document reference · 49/2018"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-ref-052/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-ref-052/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-REF-053": {
+      "caption": {
+        "es": "Referencia documental · 92/2012",
+        "en": "Document reference · 92/2012"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-ref-053/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-ref-053/"
+      },
+      "catalogue_links": {
+        "parent": null,
+        "linked": []
+      }
+    },
+    "LZ-APP-054": {
+      "caption": {
+        "es": "Rollo 526/2013",
+        "en": "Appeal 526/2013"
+      },
+      "pages": {
+        "es": "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-app-054/",
+        "en": "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-app-054/"
+      },
+      "catalogue_links": {
+        "parent": "LZ-CIV-040",
+        "linked": [
+          "LZ-CIV-040"
+        ]
+      }
+    }
+  }
+}

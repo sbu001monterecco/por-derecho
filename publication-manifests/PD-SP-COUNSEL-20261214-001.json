@@ -1,0 +1,198 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-COUNSEL-20261214-001",
+  "control_date": "2026-12-14",
+  "current_state": "PR_OPEN",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "expected_routes": {
+    "es": [
+      "es/cuaderno-juridico/index.html",
+      "es/mesa-juridica/index.html",
+      "es/registros-institucionales/index.html",
+      "es/sun-park-36/index.html"
+    ],
+    "en": [
+      "en/counsel-desk/index.html",
+      "en/institutional-records/index.html",
+      "en/legal-notebook/index.html",
+      "en/sun-park-36/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/counsel/desk.css",
+    "assets/counsel/desk.js",
+    "assets/counsel/directory.json",
+    "assets/counsel/en.txt",
+    "assets/counsel/es.txt",
+    "assets/data/unitary-route-registry-v1.json",
+    "sitemap-discovery-navigation.xml"
+  ],
+  "scope": "Additional public legal research tools for the two legal notebooks and institutional records, including a bilingual task picker, local copy and export, accessible static sources, reference directory and 30 screened cards. Read the underlying records before relying on any fact. No private client data or new claims.",
+  "authority": "Owner instruction of 14 December 2026 to improve the two public sites for counsel preparation with public links and AI.",
+  "review": {
+    "status": "NATIVE_CHECKS_REQUIRED",
+    "legal_review": "No professional sign-off claimed. Summaries and links only.",
+    "verification_method": "Source and advisory review, public resource hashes, reference checks, native publication controller, anonymous browser tests."
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "mirror_base": "c301ac596f5ac200d87af97c202ea1ff8e5e4950",
+  "canonical_candidate": "b311603a6a6e9130536cd6444c9a843d3b6839a2",
+  "files": {
+    "assets/counsel/desk.css": {
+      "before": null,
+      "after": {
+        "sha256": "53bec882d3da543442cfdd05145011c76292c1854f1f3a6d3788e9699dbb7fc7",
+        "bytes": 6858,
+        "git_blob_sha": "5c742cb25b2baccbd3e705771d102b94e0c6f1bd"
+      }
+    },
+    "assets/counsel/desk.js": {
+      "before": null,
+      "after": {
+        "sha256": "1e88660bb19d383c0cc575d92e42ad610948982fdbc0a21a7cb797fc5e97b113",
+        "bytes": 5849,
+        "git_blob_sha": "f527337b75418b532ff6c8822d865c450962116a"
+      }
+    },
+    "assets/counsel/directory.json": {
+      "before": null,
+      "after": {
+        "sha256": "678f27abfd15e59c29c1f4207a27d3c04f63b546807d52e846925148a867ccfe",
+        "bytes": 98916,
+        "git_blob_sha": "8e389be1fca6e81b5cc78624056ee1f2936f2e8c"
+      }
+    },
+    "assets/counsel/en.txt": {
+      "before": null,
+      "after": {
+        "sha256": "2bb55242b52a4e3c5866acd5b50c79dc2c8acc4cdfb360af2b6843bc41c141bd",
+        "bytes": 37577,
+        "git_blob_sha": "e1846147802fb088c313cfb1526c215882eec980"
+      }
+    },
+    "assets/counsel/es.txt": {
+      "before": null,
+      "after": {
+        "sha256": "be5399e35960b60f6c4c26ee680a6d2e53dbf49abf90ae051d9731e775f6236f",
+        "bytes": 39336,
+        "git_blob_sha": "137febcceaa06450545b29ad74176cd79a21ad2a"
+      }
+    },
+    "assets/data/unitary-route-registry-v1.json": {
+      "before": {
+        "sha256": "1bac9beea109325495858200be8c0b80646e46829fa9a95ed3a901481a67cbfb",
+        "bytes": 71610,
+        "git_blob_sha": "7b6eef9a0eb7245eaaaf350fe6ed06c32e2c48d7"
+      },
+      "after": {
+        "sha256": "0f82f8402e2ce0378160d629082221464fc8d8be90ad14806af7cfd7b60e451c",
+        "bytes": 72805,
+        "git_blob_sha": "83d06c114bbb216714936eece082bb2fcfe9ac1e"
+      }
+    },
+    "en/counsel-desk/index.html": {
+      "before": null,
+      "after": {
+        "sha256": "e17d74c8e97af5adcdebfa931784d896b5829fbcfe9160e1851e0e9d97e4bb1a",
+        "bytes": 116032,
+        "git_blob_sha": "652192df26e97eac38f297adeb5850087b78187d"
+      }
+    },
+    "en/institutional-records/index.html": {
+      "before": {
+        "sha256": "b39b7994b92df81e75bc6db97ee6ac46173f835a9d4969fdd0a633a46088ebaf",
+        "bytes": 121559,
+        "git_blob_sha": "13528bcc15d6535b6b9c552b80050f3005861602"
+      },
+      "after": {
+        "sha256": "ec66878c68ddb4ac6fc9f7b691255714cadc1d7cf3eea616ca486f275f68d187",
+        "bytes": 122124,
+        "git_blob_sha": "9ed41604a9ea428bf32a5b50464beb3e31386646"
+      }
+    },
+    "en/legal-notebook/index.html": {
+      "before": {
+        "sha256": "159ca32c7970377058468dea444fdd8e39859f166459f91b511eaf67d14a2190",
+        "bytes": 14037,
+        "git_blob_sha": "54aa20eef07fc9c5e5f0ba61ba057615b7e44796"
+      },
+      "after": {
+        "sha256": "0e78757e1908e5e55994160ca6eabfb2cd772abfe39878e5f73e68369daf1fd4",
+        "bytes": 24978,
+        "git_blob_sha": "9f1fef2274c2b1b724286c86dc8e996b7343949a"
+      }
+    },
+    "en/sun-park-36/index.html": {
+      "before": {
+        "sha256": "f365adc523d362d38a50d88fe264644786937cdc303f98a71ede6bb1d4a7371c",
+        "bytes": 70578,
+        "git_blob_sha": "1046052e209592c6f96370bdcfc85ad952228be8"
+      },
+      "after": {
+        "sha256": "05503f7055da2f281938635bd17df8999cf764c57ced8df93fe31b529fb3a263",
+        "bytes": 70629,
+        "git_blob_sha": "0c0ebb654b1f2df1111a25f065d1d45c4fea0769"
+      }
+    },
+    "es/cuaderno-juridico/index.html": {
+      "before": {
+        "sha256": "89941074c97a1efa6ea1637dcd5cbc14f77e65f3aaae7556c33462a5217ed791",
+        "bytes": 14706,
+        "git_blob_sha": "b007504e36b2737f830fdf4976f234236571a605"
+      },
+      "after": {
+        "sha256": "931671f89a51fef5862a40324ce98eb5761977631ddfb268b9b45e1bc891fbb6",
+        "bytes": 25958,
+        "git_blob_sha": "6f33a65102f909da3d43e836014dd0f39112ce6c"
+      }
+    },
+    "es/mesa-juridica/index.html": {
+      "before": null,
+      "after": {
+        "sha256": "44d5200adb478dc4baee17c5a153158054c1e4addbcdbc50754b4cc00cd43394",
+        "bytes": 119263,
+        "git_blob_sha": "c23fb744fd1439cca551b6e92e2be71cf390f4a7"
+      }
+    },
+    "es/registros-institucionales/index.html": {
+      "before": {
+        "sha256": "b639133d23b992b80545e12f9c34dcbb263ec14ca10fe23eabeda1ed4cdff73f",
+        "bytes": 123832,
+        "git_blob_sha": "775c85bbeb1d6af9eb0efa40da4e8115a2c96640"
+      },
+      "after": {
+        "sha256": "b87aff88a70256ada9daed56cc81ecfe8ffa8d8a00f707aeb1c5525474f7a9b5",
+        "bytes": 124422,
+        "git_blob_sha": "b4966a14efeef9313d8f78a35cdd54812649b667"
+      }
+    },
+    "es/sun-park-36/index.html": {
+      "before": {
+        "sha256": "8f9d34a83e31f6c6b7ecea867d708bf668a8d8caba6fc5cb25dea13789bd1d50",
+        "bytes": 72826,
+        "git_blob_sha": "432d8348eb93783ebccbf51bfdcfe15dc242dd1f"
+      },
+      "after": {
+        "sha256": "1c44765e4bceb907a1320eeede6b67bbf56fcad620ff44d8384997f5ac0c2b32",
+        "bytes": 72877,
+        "git_blob_sha": "724c1dbe778a37bf6da5cbfd98fadd204c590cd4"
+      }
+    },
+    "sitemap-discovery-navigation.xml": {
+      "before": {
+        "sha256": "bea24a392bc350ae74ca338b5ea6d837c77d9f82c7544cb15c4d3d8dc9ffa2a8",
+        "bytes": 7380,
+        "git_blob_sha": "8be1909a50536833253f1bd1eac1728fb0c79b4d"
+      },
+      "after": {
+        "sha256": "f449a8b5820af2a16837bce748b92d6bb8f09dda325f51579ee8283c279e57dd",
+        "bytes": 8317,
+        "git_blob_sha": "3e7c543d2f3fa364c54477e7f72dde9bcbcdb277"
+      }
+    }
+  }
+}
