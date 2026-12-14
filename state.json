@@ -2,11 +2,11 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 82,
   "owner": "2171:9835e357fca3cff4d335ca4d67fe460d98c5ea08",
-  "phase": "ACCEPTED",
+  "phase": "MERGE_PENDING",
   "pr": 2171,
   "base_sha": "6a72d9b473903227e04583af57e075dc53034088",
   "candidate_sha": "9835e357fca3cff4d335ca4d67fe460d98c5ea08",
-  "run_id": 49214747455,
+  "run_id": 49215050393,
   "claimed_at": "2026-12-14T04:47:53.500146Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
@@ -4074,7 +4074,14 @@
           }
         ]
       }
+    },
+    {
+      "phase": "MERGE_PENDING",
+      "at": "2026-12-14T04:50:33.011033Z",
+      "evidence": {
+        "pr": 2171
+      }
     }
   ],
-  "updated_at": "2026-12-14T04:47:54.843937Z"
+  "updated_at": "2026-12-14T04:50:33.011033Z"
 }
