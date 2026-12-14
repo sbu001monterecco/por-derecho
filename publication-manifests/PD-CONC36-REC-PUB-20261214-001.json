@@ -23,12 +23,12 @@
     "en/cuatrecasas-sun-park/index.html",
     "es/cuatrecasas-sun-park/index.html"
   ],
-  "scope": "Eight existing pages with reversible bilingual sections. Match GitHub complaint terminology and repair the two existing incoming link captions from the Cuatrecasas pages. Identical destinations and no changes to underlying evidence.",
+  "scope": "Eight existing pages with reversible bilingual sections. Match GitHub complaint terminology and repair two incoming captions on the Cuatrecasas pages with source links for registry notice, opportunity and the reported 2024 applications. Identical destinations and no changes to underlying evidence.",
   "authority": "Owner update mandate of 14 December 2026. Public text and inline graphics only. GitLab is the upstream source.",
   "review": {
     "status": "PENDING_CURRENT_NATIVE_CI_AND_TECHNICAL_REVIEW",
     "legal_review": "Public position and evidence limitations. No human legal sign-off asserted.",
-    "verification_method": "Compare GitLab section bytes after the single documented locator-label substitution per language. Reverse the eight insertions and two caption changes to recover every original GitHub file. Check workflow and public readback independently."
+    "verification_method": "Compare GitLab section bytes after the single documented locator-label substitution per language. Reverse the eight insertions and two caption and source-link updates to recover every original GitHub file. Check workflow and public readback independently."
   },
   "production": {
     "merged_to_main": false,
@@ -131,8 +131,8 @@
         "bytes": 54307
       },
       "after": {
-        "git_blob_sha": "c226b28a67f10b0a708652d982f1647fcdda210d",
-        "bytes": 54333
+        "git_blob_sha": "796170416a9cbc28af076e2360c12964dc8f5413",
+        "bytes": 55226
       },
       "verified_reversible_scope": true
     },
@@ -142,8 +142,8 @@
         "bytes": 109667
       },
       "after": {
-        "git_blob_sha": "33b593367fbef19e3d690aea9f733dae0636114c",
-        "bytes": 109699
+        "git_blob_sha": "469bb99dd23927a3880ea0678d3295b44d3e0f2d",
+        "bytes": 110563
       },
       "verified_reversible_scope": true
     }
