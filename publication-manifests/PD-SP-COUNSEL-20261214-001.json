@@ -40,7 +40,7 @@
     "live_browser_verified": false
   },
   "mirror_base": "c301ac596f5ac200d87af97c202ea1ff8e5e4950",
-  "canonical_candidate": "b311603a6a6e9130536cd6444c9a843d3b6839a2",
+  "canonical_candidate": "d3c6aea4a9afc51c363ff47c150093a7ddcda1da",
   "files": {
     "assets/counsel/desk.css": {
       "before": null,
@@ -121,9 +121,9 @@
         "git_blob_sha": "54aa20eef07fc9c5e5f0ba61ba057615b7e44796"
       },
       "after": {
-        "sha256": "0e78757e1908e5e55994160ca6eabfb2cd772abfe39878e5f73e68369daf1fd4",
-        "bytes": 24978,
-        "git_blob_sha": "9f1fef2274c2b1b724286c86dc8e996b7343949a"
+        "sha256": "337b035d23153428a7e7a5f6d3b6e0dcc250bd3cd370fee56c5c02e256138fc4",
+        "bytes": 25006,
+        "git_blob_sha": "5673125a6115805f91d0c197d81adc699ab094f7"
       }
     },
     "en/sun-park-36/index.html": {
@@ -145,9 +145,9 @@
         "git_blob_sha": "b007504e36b2737f830fdf4976f234236571a605"
       },
       "after": {
-        "sha256": "931671f89a51fef5862a40324ce98eb5761977631ddfb268b9b45e1bc891fbb6",
-        "bytes": 25958,
-        "git_blob_sha": "6f33a65102f909da3d43e836014dd0f39112ce6c"
+        "sha256": "693a0d1ea4008f0beee8ed5aa9b396b744aa4781a3004ceb4a450057aab653d5",
+        "bytes": 25962,
+        "git_blob_sha": "287cbf02993a4eb7363bb07faa01297c781758ec"
       }
     },
     "es/mesa-juridica/index.html": {
