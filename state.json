@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 84,
-  "owner": "2173:f5f5a659f119074d2f04ae4af2d1bcd7e0a5b121",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2173,
-  "base_sha": "c301ac596f5ac200d87af97c202ea1ff8e5e4950",
-  "candidate_sha": "f5f5a659f119074d2f04ae4af2d1bcd7e0a5b121",
-  "run_id": 49243341164,
-  "claimed_at": "2026-12-14T08:21:01.301723Z",
+  "fence": 85,
+  "owner": "2174:241eeada7aa4b41815d2a2e190b36656d034d493",
+  "phase": "CLAIMED",
+  "pr": 2174,
+  "base_sha": "7164aff536f64ba4c085df8a56547795058f476e",
+  "candidate_sha": "241eeada7aa4b41815d2a2e190b36656d034d493",
+  "run_id": 49244140945,
+  "claimed_at": "2026-12-14T08:26:49.536217Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -4439,144 +4439,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-14T08:21:03.054370Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "publication-integrity",
-            "id": 151493092828,
-            "conclusion": "success"
-          },
-          {
-            "name": "PD release acceptance",
-            "id": 151493092123,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-14T08:21:45.773686Z",
-      "evidence": {
-        "pr": 2173
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-14T08:21:47.133282Z",
-      "evidence": {
-        "merge_sha": "7164aff536f64ba4c085df8a56547795058f476e"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-14T08:22:54.644343Z",
-      "evidence": {
-        "pages_run_id": 49243328103,
-        "merge_sha": "7164aff536f64ba4c085df8a56547795058f476e"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-14T08:23:03.840789Z",
-      "evidence": {
-        "merge_sha": "7164aff536f64ba4c085df8a56547795058f476e",
-        "pages_run_id": 49243328103,
-        "exact_matches": [
-          {
-            "path": "assets/counsel/desk.css",
-            "sha256": "53bec882d3da543442cfdd05145011c76292c1854f1f3a6d3788e9699dbb7fc7",
-            "bytes": 6858
-          },
-          {
-            "path": "assets/counsel/desk.js",
-            "sha256": "1e88660bb19d383c0cc575d92e42ad610948982fdbc0a21a7cb797fc5e97b113",
-            "bytes": 5849
-          },
-          {
-            "path": "assets/counsel/directory.json",
-            "sha256": "678f27abfd15e59c29c1f4207a27d3c04f63b546807d52e846925148a867ccfe",
-            "bytes": 98916
-          },
-          {
-            "path": "assets/counsel/en.txt",
-            "sha256": "2bb55242b52a4e3c5866acd5b50c79dc2c8acc4cdfb360af2b6843bc41c141bd",
-            "bytes": 37577
-          },
-          {
-            "path": "assets/counsel/es.txt",
-            "sha256": "be5399e35960b60f6c4c26ee680a6d2e53dbf49abf90ae051d9731e775f6236f",
-            "bytes": 39336
-          },
-          {
-            "path": "assets/data/unitary-route-registry-v1.json",
-            "sha256": "0f82f8402e2ce0378160d629082221464fc8d8be90ad14806af7cfd7b60e451c",
-            "bytes": 72805
-          },
-          {
-            "path": "en/counsel-desk/index.html",
-            "sha256": "e17d74c8e97af5adcdebfa931784d896b5829fbcfe9160e1851e0e9d97e4bb1a",
-            "bytes": 116032
-          },
-          {
-            "path": "en/index.html",
-            "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
-            "bytes": 236819
-          },
-          {
-            "path": "en/institutional-records/index.html",
-            "sha256": "ec66878c68ddb4ac6fc9f7b691255714cadc1d7cf3eea616ca486f275f68d187",
-            "bytes": 122124
-          },
-          {
-            "path": "en/legal-notebook/index.html",
-            "sha256": "337b035d23153428a7e7a5f6d3b6e0dcc250bd3cd370fee56c5c02e256138fc4",
-            "bytes": 25006
-          },
-          {
-            "path": "en/sun-park-36/index.html",
-            "sha256": "05503f7055da2f281938635bd17df8999cf764c57ced8df93fe31b529fb3a263",
-            "bytes": 70629
-          },
-          {
-            "path": "es/cuaderno-juridico/index.html",
-            "sha256": "693a0d1ea4008f0beee8ed5aa9b396b744aa4781a3004ceb4a450057aab653d5",
-            "bytes": 25962
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
-            "bytes": 246618
-          },
-          {
-            "path": "es/mesa-juridica/index.html",
-            "sha256": "44d5200adb478dc4baee17c5a153158054c1e4addbcdbc50754b4cc00cd43394",
-            "bytes": 119263
-          },
-          {
-            "path": "es/registros-institucionales/index.html",
-            "sha256": "b87aff88a70256ada9daed56cc81ecfe8ffa8d8a00f707aeb1c5525474f7a9b5",
-            "bytes": 124422
-          },
-          {
-            "path": "es/sun-park-36/index.html",
-            "sha256": "1c44765e4bceb907a1320eeede6b67bbf56fcad620ff44d8384997f5ac0c2b32",
-            "bytes": 72877
-          },
-          {
-            "path": "publication-manifests/PD-SP-COUNSEL-20261214-001.json",
-            "sha256": "327e6ca420a49624d051a22de401de50bdc683cfc2a1f622180acb9328a6d05a",
-            "bytes": 7393
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-14T08:23:03.840789Z"
+  "checkpoints": []
 }
