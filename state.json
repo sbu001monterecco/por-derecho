@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 85,
   "owner": "2174:241eeada7aa4b41815d2a2e190b36656d034d493",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2174,
   "base_sha": "7164aff536f64ba4c085df8a56547795058f476e",
   "candidate_sha": "241eeada7aa4b41815d2a2e190b36656d034d493",
@@ -4437,6 +4437,47 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2174,
+      "candidate_sha": "241eeada7aa4b41815d2a2e190b36656d034d493",
+      "at": "2026-12-14T08:28:57.278600Z",
+      "merge_sha": "d764bd2b5f984fb6b25939ee2d4071a7a8413259",
+      "pages_run_id": 49244262421,
+      "exact_matches": [
+        {
+          "path": "assets/counsel/desk.js",
+          "sha256": "f66fcd0e6528b51fc7b0ace4fd685614fb9a6aa8210cbdf4b6dc739f3783e766",
+          "bytes": 6127
+        },
+        {
+          "path": "en/counsel-desk/index.html",
+          "sha256": "90a7b85dfeb6cbb87591d41946964a312dd9fee99464305474074ac295c1289f",
+          "bytes": 116214
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+          "bytes": 236819
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+          "bytes": 246618
+        },
+        {
+          "path": "es/mesa-juridica/index.html",
+          "sha256": "125a5831d9d241a40dd018f05ff1b03f3610a4ad6846d888ddeaa5807188e3f2",
+          "bytes": 119476
+        },
+        {
+          "path": "publication-manifests/PD-SP-COUNSEL-20261214-002.json",
+          "sha256": "bd564d10a108b03be0173c47bc2ac874c3c0579c3e8b93ce04ca1de3b7f7cca1",
+          "bytes": 2728
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -4479,7 +4520,49 @@
         "pages_run_id": 49244262421,
         "merge_sha": "d764bd2b5f984fb6b25939ee2d4071a7a8413259"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-14T08:28:57.278542Z",
+      "evidence": {
+        "merge_sha": "d764bd2b5f984fb6b25939ee2d4071a7a8413259",
+        "pages_run_id": 49244262421,
+        "exact_matches": [
+          {
+            "path": "assets/counsel/desk.js",
+            "sha256": "f66fcd0e6528b51fc7b0ace4fd685614fb9a6aa8210cbdf4b6dc739f3783e766",
+            "bytes": 6127
+          },
+          {
+            "path": "en/counsel-desk/index.html",
+            "sha256": "90a7b85dfeb6cbb87591d41946964a312dd9fee99464305474074ac295c1289f",
+            "bytes": 116214
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+            "bytes": 236819
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+            "bytes": 246618
+          },
+          {
+            "path": "es/mesa-juridica/index.html",
+            "sha256": "125a5831d9d241a40dd018f05ff1b03f3610a4ad6846d888ddeaa5807188e3f2",
+            "bytes": 119476
+          },
+          {
+            "path": "publication-manifests/PD-SP-COUNSEL-20261214-002.json",
+            "sha256": "bd564d10a108b03be0173c47bc2ac874c3c0579c3e8b93ce04ca1de3b7f7cca1",
+            "bytes": 2728
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-14T08:28:53.384397Z"
+  "updated_at": "2026-12-14T08:28:57.278542Z"
 }
