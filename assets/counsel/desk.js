@@ -66,9 +66,12 @@
  const normal=str=>str.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/(\d)[.,](?=\d{3}\b)/g,'$1').replace(/[^a-z0-9]+/g,' ').trim();
  const sets=[entries,tips,register].map(list=>list.map(node=>[node,normal(text(node)+' '+(node.id||''))]));
  function filter(){
+  const code=q.value.trim().toUpperCase().replace(/^#/,'').replace(/[‐‑‒–—−]/g,'-');
+  const exact=el(code);
+  const isID=/^(?:PD-SP36-[0-9]{2}|[A-Z]{1,4}(?:-[A-Z]{1,8})+-[0-9]{3})$/.test(code);
   const words=normal(q.value).split(/\s+/).filter(Boolean);
   const counts=sets.map(list=>list.reduce((num,[node,val])=>{
-   const hit=words.every(word=>val.includes(word));
+   const hit=isID||(exact&&exact.matches('[data-record],.matter')) ? node===exact : words.every(word=>val.includes(word));
    node.hidden=!hit;
    return num+Number(hit);
   },0));
