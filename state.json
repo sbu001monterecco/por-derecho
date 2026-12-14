@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 82,
   "owner": "2171:9835e357fca3cff4d335ca4d67fe460d98c5ea08",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2171,
   "base_sha": "6a72d9b473903227e04583af57e075dc53034088",
   "candidate_sha": "9835e357fca3cff4d335ca4d67fe460d98c5ea08",
@@ -4054,6 +4054,87 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2171,
+      "candidate_sha": "9835e357fca3cff4d335ca4d67fe460d98c5ea08",
+      "at": "2026-12-14T04:51:38.274869Z",
+      "merge_sha": "79f60b3804e89bd026283b4e4a47ac5c1cf4d294",
+      "pages_run_id": 49215033441,
+      "exact_matches": [
+        {
+          "path": "en/index.html",
+          "sha256": "68bbcdf2db7f0fa9180f4939986f03d4a0f222ade5cbd3ad529be8712ebe5554",
+          "bytes": 235110
+        },
+        {
+          "path": "en/institutional-records/index.html",
+          "sha256": "06bb2ffdf5d5ac59feb20477c04c47e48e09a5fc9e8841c7e1c3d9fcdebdb0ff",
+          "bytes": 120570
+        },
+        {
+          "path": "en/red-sara-age-filings-authority-responses/index.html",
+          "sha256": "2394a73fbd299a232046c9b9171ae098fd3694e7f3cf50bf27c61d505e1f37e8",
+          "bytes": 7750
+        },
+        {
+          "path": "en/regional-incentives-gc836-p06/index.html",
+          "sha256": "e07ad80a2cb04f3656514765da8bfb1c7e1dbfbfd3674e87950f76c05ddde5f7",
+          "bytes": 34871
+        },
+        {
+          "path": "en/ricpe-hnt-gc836-traceability/index.html",
+          "sha256": "51650cb89fc43e3399530ab785b126addd99290a5d829cda27decb8b59db1956",
+          "bytes": 18995
+        },
+        {
+          "path": "en/sun-park-mynd-yaiza/index.html",
+          "sha256": "2cd5e8a80e02c7ac35d94a557250f9ae60f66f784e701c5170431592b3f5f1d2",
+          "bytes": 14533
+        },
+        {
+          "path": "en/updates/index.html",
+          "sha256": "045ffea284211f1c887dbdc19fedad3ba92a52665ef921ff7e72800e02a4b629",
+          "bytes": 100534
+        },
+        {
+          "path": "es/actualizaciones/index.html",
+          "sha256": "a8383a092c5fe351a44e943333a0bd30595d108031d856143b80332ae1d41189",
+          "bytes": 104895
+        },
+        {
+          "path": "es/incentivos-regionales-gc836-p06/index.html",
+          "sha256": "2fab09ceb8ab2875464dd8e8c284d215ce7d0a38c13c52947112482d4092fab4",
+          "bytes": 36154
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "73b923c45010384fbb8b08b7c27ceda483cd548e4d5e1cb24119fcd621cf02d9",
+          "bytes": 244847
+        },
+        {
+          "path": "es/registros-institucionales/index.html",
+          "sha256": "213b42f42528c266eab5d900c885588800ea388221cb7fa1a5affad7c39b9904",
+          "bytes": 122839
+        },
+        {
+          "path": "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+          "sha256": "21309f946a5eb363010b25ebffb63dda05094832d89e62ad53ae6d8ff281c202",
+          "bytes": 7954
+        },
+        {
+          "path": "es/ricpe-hnt-gc836-trazabilidad/index.html",
+          "sha256": "a20cf4b75785b862890f99d52c762811ceef16198d13676e5a5ffc21f60ff0fd",
+          "bytes": 19582
+        },
+        {
+          "path": "es/sun-park-mynd-yaiza/index.html",
+          "sha256": "c5a0f59941822b1b38b9293ccd6c0cc76eb616cc87d8c854d9de51da87e31805",
+          "bytes": 14902
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -4096,7 +4177,89 @@
         "pages_run_id": 49215033441,
         "merge_sha": "79f60b3804e89bd026283b4e4a47ac5c1cf4d294"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-14T04:51:38.274808Z",
+      "evidence": {
+        "merge_sha": "79f60b3804e89bd026283b4e4a47ac5c1cf4d294",
+        "pages_run_id": 49215033441,
+        "exact_matches": [
+          {
+            "path": "en/index.html",
+            "sha256": "68bbcdf2db7f0fa9180f4939986f03d4a0f222ade5cbd3ad529be8712ebe5554",
+            "bytes": 235110
+          },
+          {
+            "path": "en/institutional-records/index.html",
+            "sha256": "06bb2ffdf5d5ac59feb20477c04c47e48e09a5fc9e8841c7e1c3d9fcdebdb0ff",
+            "bytes": 120570
+          },
+          {
+            "path": "en/red-sara-age-filings-authority-responses/index.html",
+            "sha256": "2394a73fbd299a232046c9b9171ae098fd3694e7f3cf50bf27c61d505e1f37e8",
+            "bytes": 7750
+          },
+          {
+            "path": "en/regional-incentives-gc836-p06/index.html",
+            "sha256": "e07ad80a2cb04f3656514765da8bfb1c7e1dbfbfd3674e87950f76c05ddde5f7",
+            "bytes": 34871
+          },
+          {
+            "path": "en/ricpe-hnt-gc836-traceability/index.html",
+            "sha256": "51650cb89fc43e3399530ab785b126addd99290a5d829cda27decb8b59db1956",
+            "bytes": 18995
+          },
+          {
+            "path": "en/sun-park-mynd-yaiza/index.html",
+            "sha256": "2cd5e8a80e02c7ac35d94a557250f9ae60f66f784e701c5170431592b3f5f1d2",
+            "bytes": 14533
+          },
+          {
+            "path": "en/updates/index.html",
+            "sha256": "045ffea284211f1c887dbdc19fedad3ba92a52665ef921ff7e72800e02a4b629",
+            "bytes": 100534
+          },
+          {
+            "path": "es/actualizaciones/index.html",
+            "sha256": "a8383a092c5fe351a44e943333a0bd30595d108031d856143b80332ae1d41189",
+            "bytes": 104895
+          },
+          {
+            "path": "es/incentivos-regionales-gc836-p06/index.html",
+            "sha256": "2fab09ceb8ab2875464dd8e8c284d215ce7d0a38c13c52947112482d4092fab4",
+            "bytes": 36154
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "73b923c45010384fbb8b08b7c27ceda483cd548e4d5e1cb24119fcd621cf02d9",
+            "bytes": 244847
+          },
+          {
+            "path": "es/registros-institucionales/index.html",
+            "sha256": "213b42f42528c266eab5d900c885588800ea388221cb7fa1a5affad7c39b9904",
+            "bytes": 122839
+          },
+          {
+            "path": "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+            "sha256": "21309f946a5eb363010b25ebffb63dda05094832d89e62ad53ae6d8ff281c202",
+            "bytes": 7954
+          },
+          {
+            "path": "es/ricpe-hnt-gc836-trazabilidad/index.html",
+            "sha256": "a20cf4b75785b862890f99d52c762811ceef16198d13676e5a5ffc21f60ff0fd",
+            "bytes": 19582
+          },
+          {
+            "path": "es/sun-park-mynd-yaiza/index.html",
+            "sha256": "c5a0f59941822b1b38b9293ccd6c0cc76eb616cc87d8c854d9de51da87e31805",
+            "bytes": 14902
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-14T04:51:30.620440Z"
+  "updated_at": "2026-12-14T04:51:38.274808Z"
 }
