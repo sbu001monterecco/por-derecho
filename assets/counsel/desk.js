@@ -76,7 +76,8 @@
    return num+Number(hit);
   },0));
   for (const section of document.querySelectorAll('.family'))section.hidden=!section.querySelector('[data-tip]:not([hidden])');
-  el('counts').textContent=counts.map((n,i)=>n+' '+(es?['fichas','temas','entradas del índice']:['records','topics','register entries'])[i]).join('  ·  ');
+  const labels=es ? [['ficha','fichas'],['tema','temas'],['entrada del índice','entradas del índice']] : [['record','records'],['topic','topics'],['register entry','register entries']];
+  el('counts').textContent=counts.map((n,i)=>n+' '+labels[i][n===1?0:1]).join('  ·  ');
  }
  q.addEventListener('input',filter);
  el('clear').addEventListener('click',()=>{q.value='';filter();q.focus()});
