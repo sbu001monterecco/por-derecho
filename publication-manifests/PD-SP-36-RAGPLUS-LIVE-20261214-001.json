@@ -50,7 +50,8 @@
     "assets/images/sun-park-nine-block-approved-1408749b09a9.png",
     "assets/sun-park-36/map.pdf",
     "assets/sun-park-36/rag.json",
-    "sitemap-discovery-navigation.xml"
+    "sitemap-discovery-navigation.xml",
+    "scripts/validate_fti_meeting_point_professional_institutional_caret.py"
   ],
   "scope": "Bilingual Sun Park reader. Link 30 records and the deed comparison to the court, private and public roles, adverse decisions and possible remedies. Recusal sought. No assertion of filing or criminal finding. Preserve later releases and use only screened public records.",
   "authority": "Owner authorisation of 14 December 2026 for this integrated release, its publication checks, public search and restricted custody. No additional disclosure.",
@@ -64,7 +65,7 @@
     "live_browser_verified": false
   },
   "mirror_base": "79f60b3804e89bd026283b4e4a47ac5c1cf4d294",
-  "canonical_candidate": "7d2748080ac6df9a90329769dac8efe4d6af979c",
+  "canonical_candidate": "152c4ab71139b63ad438859efa7b977d738205cc",
   "files": {
     "es/index.html": {
       "before": {
@@ -144,9 +145,9 @@
         "bytes": 24950
       },
       "after": {
-        "sha256": "c7112fb041f93b177f7d0c52b5018f9cbd1c6361ba979fce8b7cfaf8762e47cc",
-        "bytes": 27379,
-        "git_blob_sha": "3f44fa53c20e7137709dd0f8a77e406f8868dfea"
+        "sha256": "423fd2cc6a20adc22466255eabdce2b7efbdbccadcf27f75051bb2dbb8e9913c",
+        "bytes": 27394,
+        "git_blob_sha": "725e22878c21553765eaf9b21cad4fd7faf5877b"
       },
       "verified_reversible_scope": true
     },
@@ -156,9 +157,9 @@
         "bytes": 24493
       },
       "after": {
-        "sha256": "3cbaa49ae6332e365fa288c37e6d705c2e59d0dcf03d16f53ad6a60ee115d4d2",
-        "bytes": 26546,
-        "git_blob_sha": "f55f46ea4ca44b3456109709eefa8bc57e720a70"
+        "sha256": "f0e9b12aeab1c810584aa03cd40b5aa12b23fcabf6df73e409144615b8003bfd",
+        "bytes": 26557,
+        "git_blob_sha": "f017d81df5bcd1435b43a08ae7f01f5ca71828e4"
       },
       "verified_reversible_scope": true
     },
@@ -168,9 +169,9 @@
         "bytes": 42124
       },
       "after": {
-        "sha256": "984f097ca5dc4a097f82551a981df0663121a0a5eefd7a9b50d54dab56d563bf",
-        "bytes": 43929,
-        "git_blob_sha": "f60a79c567727ab07569bafa25188d42081d1f93"
+        "sha256": "daa660f75d8bd6c94a6c279b702b8cd1ebc51bdcde6619f8fbec106cebbb39cf",
+        "bytes": 43940,
+        "git_blob_sha": "2532b2b20876f5650a479ad9004ac6d6c8bda567"
       },
       "verified_reversible_scope": true
     },
@@ -180,9 +181,9 @@
         "bytes": 41163
       },
       "after": {
-        "sha256": "d801953ff500b20c33f377e99a5a7a8c4faa5c13bec05ee0329edf1e1d9263c8",
-        "bytes": 42828,
-        "git_blob_sha": "0cb644268f5bed8ffd13143ef7e0d73bbe8c841f"
+        "sha256": "b5a1bcb51a172da8f70dfa47021c533b6bfc31038cdf07ab509a0a20330bc792",
+        "bytes": 42895,
+        "git_blob_sha": "5b9146fdf8c2b758f23a1611054109a38e80d5bf"
       },
       "verified_reversible_scope": true
     },
@@ -477,18 +478,18 @@
     "es/sun-park-36/index.html": {
       "before": null,
       "after": {
-        "sha256": "18b353c7d66efb5780a2c6595b6f1e0c25fff8a26d7bb232374e46f0c6712b98",
-        "bytes": 72684,
-        "git_blob_sha": "6accd0d507ed795f04a0ce030a783d7c49297984"
+        "sha256": "8f9d34a83e31f6c6b7ecea867d708bf668a8d8caba6fc5cb25dea13789bd1d50",
+        "bytes": 72826,
+        "git_blob_sha": "432d8348eb93783ebccbf51bfdcfe15dc242dd1f"
       },
       "verified_reversible_scope": true
     },
     "en/sun-park-36/index.html": {
       "before": null,
       "after": {
-        "sha256": "c0970a07f2afdf9d9488c6a9bc43c34bc845703aeec8cf70c3952adc5f0baa7f",
-        "bytes": 70436,
-        "git_blob_sha": "75a71efe17e8d41221e6850bc941b045b9d2cf63"
+        "sha256": "f365adc523d362d38a50d88fe264644786937cdc303f98a71ede6bb1d4a7371c",
+        "bytes": 70578,
+        "git_blob_sha": "1046052e209592c6f96370bdcfc85ad952228be8"
       },
       "verified_reversible_scope": true
     },
@@ -516,6 +517,18 @@
         "sha256": "1408749b09a970e31b638a4de514c521f5889cfeb9558c816e378c16fdf10e93",
         "bytes": 2814842,
         "git_blob_sha": "942a0abf6daa486dc578d703355849f1bbde8a6e"
+      },
+      "verified_reversible_scope": true
+    },
+    "scripts/validate_fti_meeting_point_professional_institutional_caret.py": {
+      "before": {
+        "sha256": "0b295123874cf53070cf95d9954bf5332f76cc379090a216fd2ff39825b79bbd",
+        "bytes": 16724
+      },
+      "after": {
+        "sha256": "2669f2d748fb4114bb7bac16f4749cce100e5c47c931ee9bdd9450c6a4e47d59",
+        "bytes": 17704,
+        "git_blob_sha": "4cec8218117721c11571ed879dfde9074bf5d186"
       },
       "verified_reversible_scope": true
     }
