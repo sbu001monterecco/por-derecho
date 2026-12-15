@@ -61,5 +61,7 @@
     "deployed_artifact_routes_verified": true,
     "public_readback": false
   },
-  "publication_boundary": "DEPLOYED is proven. LIVE_VERIFIED is intentionally not claimed for the four target routes because independent direct live-HTTP readback was unavailable in this environment."
+  "publication_boundary": "DEPLOYED is proven. LIVE_VERIFIED is intentionally not claimed for the four target routes because independent direct live-HTTP readback was unavailable in this environment.",
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0"
 }

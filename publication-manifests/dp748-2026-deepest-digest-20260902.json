@@ -1,5 +1,5 @@
 {
-  "schema": "por-derecho.publication-manifest.v1",
+  "schema": "por-derecho.publication-state.v1",
   "publication_id": "dp748-2026-deepest-digest-20260902",
   "manifest_id": "PD-PUB-DP748-DEEPEST-20260902-01",
   "date": "2026-09-02",
@@ -131,5 +131,7 @@
       }
     ]
   },
-  "state_boundary": "MERGED records source presence on main only. This repair does not promote the package to DEPLOYED, LIVE_VERIFIED or DELETION_SAFE without separate deployment and readback evidence."
+  "state_boundary": "MERGED records source presence on main only. This repair does not promote the package to DEPLOYED, LIVE_VERIFIED or DELETION_SAFE without separate deployment and readback evidence.",
+  "predecessor_schema": "por-derecho.publication-manifest.v1",
+  "schema_version": "1.0.0"
 }

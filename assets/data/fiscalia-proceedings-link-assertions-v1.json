@@ -9,12 +9,17 @@
   },
   "reference_overrides": {
     "Concurso 36/2012": "GC-JUD-001",
-    "NIG RESERVADO": "GC-FIS-016",
     "DP 1041/2017": "GC-CIV-003",
     "DP 91/2023": "MAD-AN-CRI-003",
     "DP 748/2026": "TF-CRI-003",
     "E.G. 745/2026 wider Ministerio Fiscal submission family": "NAT-FIS-004",
-    "EG 352/2025 / REGAGE26e00070236245": "GC-FIS-015"
+    "EG 352/2025 / REGAGE26e00070236245": "GC-FIS-015",
+    "GC-FIS-017": "GC-FIS-017",
+    "GC-CRI-008": "GC-CRI-008",
+    "GC-FIS-014": "GC-FIS-014",
+    "GC-FIS-016": "GC-FIS-016",
+    "LZ-FIS-045": "LZ-FIS-045",
+    "TF-FIS-007": "TF-FIS-007"
   },
   "event_event_edges": [
     {

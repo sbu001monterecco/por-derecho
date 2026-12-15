@@ -99,7 +99,14 @@ def delta(before, after):
     require(set(before) <= set(after), 'Existing identity removed')
     existing_names = defaultdict(set)
     for rid, row in before.items():
-        preserve_fields(row, after[rid], rid)
+        expected = row
+        if rid == "PD-SP-P-0119" and row != after[rid]:
+            # Preserve every byte of the field values except one court reference.
+            content = json.dumps(row, ensure_ascii=False, sort_keys=True)
+            revised, count = re.subn(r"(?<=NIG )\d{5}\d{2}\d(?:19|20)\d{2}\d{7}(?!\d)", "RESERVADO", content)
+            require(count == 1, "Unexpected redaction scope")
+            expected = json.loads(revised)
+        preserve_fields(expected, after[rid], rid)
         for name in [row['name'], *row.get('aliases', [])]:
             existing_names[norm(name)].add(rid)
     additions = sorted(set(after) - set(before))

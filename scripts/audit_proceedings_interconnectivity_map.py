@@ -1950,7 +1950,7 @@ if not errors:
         "Origin_Organ": "Juzgado de Primera Instancia nº 27 de Valencia",
         "Current_Custodian": "Juzgado de Primera Instancia nº 27 de Valencia",
         "Reference": "ORD 1859/2023-9", "Secondary_Reference": "Aweswell Limited v CAIXABANK, S.A.",
-        "NIG": "", "Status": "Pending and contested",
+        "NIG": "RESERVADO", "Status": "Pending and contested",
         "Source_Status": "VERIFIED_PRIMARY_DERIVED_PUBLIC_CONTROL", "Public_Treatment": "PUBLIC_CONTROLLED",
     }
     for field, value in expected_val.items():

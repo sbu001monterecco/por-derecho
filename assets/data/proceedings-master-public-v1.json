@@ -3,7 +3,7 @@
   "dataset": "por-derecho.public-proceedings-projection",
   "canonical_source_id": "PROCEEDINGS_MASTER_REGISTER",
   "derivation": "DETERMINISTIC_ALLOWLIST",
-  "canonical_source_sha256": "f3e3304b800e45db958944dc7fdca71939c2489dfef87a0a8b0c28c2ec53f740",
+  "canonical_source_sha256": "0161e851a4c208df98421754a5d1f02db9099a20bb7db9055f09c0d40845aa27",
   "publication_policy": {
     "eligibility_field": "Public_Treatment",
     "public_treatment_allowlist": [

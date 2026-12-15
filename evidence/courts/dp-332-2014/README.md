@@ -16,7 +16,7 @@ The public PDF is a verified text transcription derivative of the controlled jud
 - native SHA-256: `2effd2f225797e013939a36d2cee255755873790c023aba3ec53f5deabc4473c`
 - source class: official judicial act received through private source custody
 - proceeding: DP `0000332/2014`
-- NIG: `3500443220140001497`
+- NIG: `RESERVADO`
 - IUP: `AI2014000474`
 - organ: Juzgado de Instrucción nº 3 de Arrecife (antiguo Mixto nº 8)
 - act date: 31 May 2016

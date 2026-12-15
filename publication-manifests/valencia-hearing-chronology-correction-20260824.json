@@ -1,5 +1,5 @@
 {
-  "schema": "por-derecho.publication-manifest.v1",
+  "schema": "por-derecho.publication-state.v1",
   "publication_id": "VALENCIA-HEARING-CHRONOLOGY-CORRECTION-20260824",
   "control_marker": "valencia-hearing-chronology-correction-20260824",
   "owner": "Gil Marer / Por Derecho",
@@ -143,5 +143,7 @@
       "HTML, JSON, JavaScript and Atom syntax checks",
       "exact-SHA Pages deployment and live readback"
     ]
-  }
+  },
+  "predecessor_schema": "por-derecho.publication-manifest.v1",
+  "schema_version": "1.0.0"
 }

@@ -14,7 +14,7 @@ def sha(path):
 response={
 "drafts/cgpj/2026-09-19_DP1901_CGPJ_RESPONSE_PROPOSED.docx":"81e9d6afaabeab00a343fc9e96d372e0ae88f78b734f1a72e1edb94b33d14ffc",
 "drafts/cgpj/2026-09-19_DP1901_CGPJ_RESPONSE_PROPOSED.pdf":"cc72caa9884b1cd362687525c7d086533f8c0a2ab5e0621a68b025975dd9586c",
-"drafts/cgpj/2026-09-19_DP1901_CGPJ_RESPONSE_PROPOSED.md":"5264a784d74da5da51e779a08dee086e21234d1e837aeed2e5932178a05eb2b1",
+"drafts/cgpj/2026-09-19_DP1901_CGPJ_RESPONSE_PROPOSED.md":"dccfa63b8edcc6c9ba46717103f84676cfbf4a9026948dd9ba1a33fc63b937f0",
 }
 images={
 "assets/visuals/dp1901-20260919/01-single-grave.png":"a6bbe9e4f53fd2e1c6566454bd9d32b7860ffdee78eded2394be8d8244cf6dea",
