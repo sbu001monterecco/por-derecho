@@ -62,11 +62,13 @@ for path,pin in pins['files'].items():
   assert keys<=labels.keys() and len(labels)==42
   assert [labels[x] for x in ('same_actor','context','context_for','review','ordered','opposes','notice')]==[
    'actor in common','context','context for','requests scrutiny of','orders action on','opposes','records receipt']
-  groups=json.loads(re.search(r'const historicalBlock=(\{.*?\});',block)[1])
+  groups=json.loads(re.search(r'const historicalKind=(\{.*?\});',block)[1])
   from collections import Counter
   assert {str(n) for n in g['folios']}==groups.keys()
-  assert groups['8584']=='9' and groups['8653']==groups['8654']=='C'
-  assert Counter(groups.values())==dict(zip('123456789FC',[27,20,28,16,28,32,32,23,14,40,2]))
+  assert groups['8584']=='A' and groups['8653']==groups['8654']=='C'
+  assert Counter(groups.values())=={'A':220,'F':40,'C':2}
+  assert json.loads(re.search(r'const planCounts=(\[.*?\]);',block)[1])==[27,20,28,16,28,32,32,23,14]
+  assert 'facilitación alegada por' in names and 'posible facilitación' not in names
   for k,n in nodes.items():
    if 'text' in n:
     for field in ('title','text','counter'):assert model['nodes'][k][field]==n[field][lang],k
@@ -131,8 +133,8 @@ with sync_playwright() as p:
        assert page.locator('#uc-panel select option').count()==262
        for n in [8584,8588,8718,8541,8712]:page.locator('#uc-panel select').select_option(str(n));assert str(n) in page.locator('#uc-panel h3').inner_text()
        page.locator('#uc-panel select').select_option('8584')
-       page.locator('#uc-panel details summary').click()
-       assert page.locator('#uc-panel details button').count()==14
+       page.locator('#uc-panel details summary').first.click()
+       assert page.locator('#uc-panel details button[aria-label]').count()==20
        page.locator('#uc-panel details button[aria-label="Finca 8588"]').click()
        assert '8588' in page.locator('#uc-panel h3').inner_text()
        expect(page.locator('#uc-panel img')).to_have_js_property('naturalWidth',1122,timeout=14000)
