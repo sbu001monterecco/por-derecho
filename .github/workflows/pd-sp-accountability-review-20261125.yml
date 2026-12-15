@@ -138,22 +138,51 @@ jobs:
           # including subresources. Preserve normal responses and fail on HTTP errors.
           request_lock = threading.Lock()
           next_request = 0.0
-          def same_site(route):
+          def same_site(route, cache, stats):
               global next_request
               if not route.request.url.startswith(base):
                   return route.abort()
-              if live:
-                  with request_lock:
-                      time.sleep(max(0.0, next_request - time.monotonic()))
-                      next_request = time.monotonic() + 0.28
-              return route.continue_()
+              if not live:
+                  return route.continue_()
+              # Routing turns off the normal browser cache. Reuse only fresh static
+              # responses from this viewport and origin. Pages and data always go live.
+              req = route.request
+              asset = (req.method=='GET' and req.resource_type in ('script','stylesheet','image','font')
+                       and req.url.startswith(base+'assets/') and not req.is_navigation_request()
+                       and 'range' not in req.headers)
+              if asset and req.url in cache:
+                  expiry, response = cache[req.url]
+                  if time.monotonic() < expiry:
+                      stats['hits'] += 1
+                      return route.fulfill(response=response)
+              with request_lock:
+                  time.sleep(max(0.0, next_request - time.monotonic()))
+                  next_request = time.monotonic() + 0.045
+              stats['network'] += 1
+              if not asset:
+                  return route.continue_()
+              response = route.fetch(max_redirects=0,timeout=30000)
+              headers = response.headers
+              cc = headers.get('cache-control','').lower()
+              import re
+              ttl = re.search(r'(?:^|,)\s*max-age=(\d+)',cc)
+              if (response.status==200 and response.url==req.url and ttl and
+                  not any(d in cc for d in ('no-store','no-cache','private')) and
+                  'set-cookie' not in headers and
+                  headers.get('vary','').lower().strip() in ('','accept-encoding')):
+                  remaining = int(ttl.group(1))-int(headers.get('age','0'))
+                  if remaining>0:
+                      cache[req.url]=(time.monotonic()+min(remaining,600),response)
+              return route.fulfill(response=response)
           def exercise(mode):
               report = {'live':live, 'sha':sha, 'release':release, 'mode':mode, 'routes':[], 'errors':[]}
               with sync_playwright() as pw:
                   browser = pw.chromium.launch()
                   viewport = dict(width=1440,height=900) if mode=='desktop' else dict(width=390,height=844)
                   ctx = browser.new_context(viewport=viewport,service_workers='block')
-                  ctx.route('**/*',same_site)
+                  cache = {}
+                  report['traffic'] = {'hits':0,'network':0}
+                  ctx.route('**/*',lambda route: same_site(route,cache,report['traffic']))
                   for idx, path in enumerate(pages):
                       page = ctx.new_page()
                       page.set_default_timeout(10000)
