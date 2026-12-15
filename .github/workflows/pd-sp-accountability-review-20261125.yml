@@ -143,7 +143,10 @@ jobs:
                           assert sec.count()==1 and sec.locator('h2').is_visible() and '15.12.2026' in sec.inner_text(), 'release panel'
                           assert page.locator('html').get_attribute('lang').startswith(path[:2]), 'wrong language'
                           row.update(heading=sec.locator('h2').inner_text(),links=sec.locator('a').count())
-                          sec.scroll_into_view_if_needed()
+                          page.wait_for_load_state('load',timeout=30000)
+                          # Some historical readers regroup sections after loading their scripts.
+                          sec.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+                          sec.locator('h2').wait_for(state='visible')
                           row['widths']=sec.evaluate('e=>[e.clientWidth,e.scrollWidth,innerWidth,document.documentElement.scrollWidth]')
                           assert row['widths'][1]<=row['widths'][0]+2, 'release panel overflows'
                           row['images']=page.locator('img').evaluate_all('xs=>xs.filter(x=>x.offsetWidth>0).map(x=>[x.naturalWidth,x.naturalHeight])')
@@ -187,8 +190,14 @@ jobs:
                               assert 0<row['hits']<30, 'record search'
                               page.locator('#reset').press('Enter')
                               assert page.locator('#list .record:visible').count()==30
-                              page.locator('#focus a.jump').press('Enter')
-                              assert page.locator('#list .record[open]').count()>=1, 'record jump'
+                              link=page.locator('#focus a.jump')
+                              target=link.get_attribute('href')
+                              assert target in {'#'+r['id'] for r in rag['records']}
+                              link.press('Enter')
+                              # Hash navigation and the hashchange disclosure occur on distinct event turns.
+                              page.wait_for_url(url+'?revision='+sha+target)
+                              page.locator(target+'[open] > summary').wait_for(state='visible')
+                              row['jump']=target
                           row['passed']=True
                       except Exception as exc:
                           report['errors'].append([path,type(exc).__name__,str(exc)[:155]])
