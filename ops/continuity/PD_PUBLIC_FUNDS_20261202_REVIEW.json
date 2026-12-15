@@ -104,5 +104,27 @@
   "search": "Focused institutional register free-text and state filtering plus both search-page gateways; sitewide generated index rebuild and verification remain release gates.",
   "review_record_namespace": "ops/continuity",
   "publication_integrity_classification": "REVIEW_ONLY_NOT_RELEASE_MANIFEST",
-  "review_scope": "27 page files; six visuals; 17 events; 6 exact legacy public dependencies; source/redaction/legal and merge/deploy HOLD"
+  "review_scope": "27 page files; six visuals; 17 events; 6 exact legacy public dependencies; source/redaction/legal and merge/deploy HOLD",
+  "closeout_checkpoint": {
+    "date": "2026-12-15",
+    "predecessor_review_tips": {
+      "github": "b4f584b6e44df3c61bb3c2c4b5d218c9e1f30975",
+      "gitlab": "6211233be33940b88452a20b3e14d93093b252a6"
+    },
+    "previous_source_browser_review": "PASS (GitHub run 46896686633; GitLab job 18571063559)",
+    "failed_existing_ci": "GitHub insolvency canonical-name gate on one inherited public derivative; GitLab legacy gate refused context outside its exact predecessor MR/protected main",
+    "derivative_editorial_correction": {
+      "path": "assets/ctbg-ac1007594/A02_transcripcion_publica.txt",
+      "previous_blob": "9416dd3c00e237e7cfbf4c278561ecd52d0f3971",
+      "previous_sha256": "ef6423134e54c889318df7d57f87f61966bf2fcf0c5bc56ac77d1d9812139ebc",
+      "description": "One spelling normalization to canonical E003, annotated. Original historical derivative retained at pinned commits; not an original-document edit."
+    },
+    "latest_observed_main": {
+      "github": "9f314e5c1d680f7a57e7fdf6900c6bd7feb01774",
+      "gitlab": "5051913f977fbe6f1065416802211c235866acf1"
+    },
+    "release": "HOLD; branch predates subsequent main changes; reconcile overlays, successor releases, redaction and exact reviewed scope, do not blind merge",
+    "full_site_search": "NOT VERIFIED",
+    "live": "NOT DEPLOYED"
+  }
 }
