@@ -93,7 +93,22 @@ jobs:
               assert digest(Path(name).read_bytes())==row['after']['sha256'], name
           rag = json.loads(Path(dataset).read_bytes())
           assert rag['release_id']==release and len({r['record_id'] for r in rag['records']})==30
-          live = os.environ['GITHUB_EVENT_NAME']=='push'
+          # A read-only rerun for the already-published release. Match the exact
+          # deployed parent and every local web pin before any production access.
+          event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_bytes())
+          pr = event.get('pull_request') or {}
+          prior = '28f0f3620df2743a5a9d56d54dfdf3ff13345fe2'
+          verify_release = (
+              pr.get('base',{}).get('sha') == prior and
+              pr.get('head',{}).get('repo',{}).get('full_name') == 'sbu001monterecco/por-derecho' and
+              pr.get('head',{}).get('ref') == 'release/pd-connected-examination-20261215' and
+              pr.get('changed_files', 1) == 1
+          )
+          live = os.environ['GITHUB_EVENT_NAME']=='push' or verify_release
+          if verify_release:
+              assert digest(Path('publication-manifests', release+'.json').read_bytes()) == '3074eb9f1d54c32dc15436ed8c6b1e2ecfc6a58b133a22e422424d08ab6ee27c'
+              print('Checking live release', prior, 'from verification revision', sha, flush=True)
+              sha = prior
           out = Path(os.environ['RUNNER_TEMP'])/'pd-connected'
           out.mkdir()
           if live:
@@ -119,13 +134,55 @@ jobs:
               server = http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
               threading.Thread(target=server.serve_forever,daemon=True).start()
               base = 'http://127.0.0.1:%s/por-derecho/' % server.server_port
+          # Two browser contexts share the same origin. Pace all live requests,
+          # including subresources. Preserve normal responses and fail on HTTP errors.
+          request_lock = threading.Lock()
+          next_request = 0.0
+          def same_site(route, cache, stats):
+              global next_request
+              if not route.request.url.startswith(base):
+                  return route.abort()
+              if not live:
+                  return route.continue_()
+              # Routing turns off the normal browser cache. Reuse only fresh static
+              # responses from this viewport and origin. Pages and data always go live.
+              req = route.request
+              asset = (req.method=='GET' and req.resource_type in ('script','stylesheet','font')
+                       and req.url.startswith(base+'assets/') and not req.is_navigation_request()
+                       and 'range' not in req.headers)
+              if asset and req.url in cache:
+                  expiry, response = cache[req.url]
+                  if time.monotonic() < expiry:
+                      stats['hits'] += 1
+                      return route.fulfill(response=response)
+              with request_lock:
+                  time.sleep(max(0.0, next_request - time.monotonic()))
+                  next_request = time.monotonic() + 0.045
+              stats['network'] += 1
+              if not asset:
+                  return route.continue_()
+              response = route.fetch(max_redirects=0,timeout=30000)
+              headers = response.headers
+              cc = headers.get('cache-control','').lower()
+              import re
+              ttl = re.search(r'(?:^|,)\s*max-age=(\d+)',cc)
+              if (response.status==200 and response.url==req.url and ttl and
+                  not any(d in cc for d in ('no-store','no-cache','private')) and
+                  'set-cookie' not in headers and
+                  headers.get('vary','').lower().strip() in ('','accept-encoding')):
+                  remaining = int(ttl.group(1))-int(headers.get('age','0'))
+                  if remaining>0:
+                      cache[req.url]=(time.monotonic()+min(remaining,600),response)
+              return route.fulfill(response=response)
           def exercise(mode):
               report = {'live':live, 'sha':sha, 'release':release, 'mode':mode, 'routes':[], 'errors':[]}
               with sync_playwright() as pw:
                   browser = pw.chromium.launch()
                   viewport = dict(width=1440,height=900) if mode=='desktop' else dict(width=390,height=844)
                   ctx = browser.new_context(viewport=viewport,service_workers='block')
-                  ctx.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
+                  cache = {}
+                  report['traffic'] = {'hits':0,'network':0}
+                  ctx.route('**/*',lambda route: same_site(route,cache,report['traffic']))
                   for idx, path in enumerate(pages):
                       page = ctx.new_page()
                       page.set_default_timeout(10000)
@@ -136,7 +193,7 @@ jobs:
                       try:
                           url=base+path.removesuffix('index.html')
                           resp=page.goto(url+'?revision='+sha,wait_until='domcontentloaded',timeout=45000)
-                          assert resp.status==200 and resp.url.split('?')[0]==url, 'unexpected route or redirect'
+                          assert resp.status==200 and resp.url.split('?')[0]==url, ('unexpected route or redirect',resp.status,urlsplit(resp.url).path)
                           row.update(http=resp.status,sha256=digest(resp.body()),url=url)
                           assert row['sha256']==pins[path]['after']['sha256'], 'HTML digest differs'
                           sec=page.locator('#pd-response-20261215')
@@ -154,7 +211,15 @@ jobs:
                           for image in page.locator("img:visible").all():
                               if not image.evaluate('e=>e.naturalWidth>0'):
                                   image.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
-                                  image.evaluate('e=>Promise.race([e.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,7000))])')
+                                  # Lazy-load intersections and decode() run on separate browser turns.
+                                  # Require the actual visible image to finish in the viewport.
+                                  image.evaluate("""async e => {
+                                      const deadline=performance.now()+20000;
+                                      while ((!e.complete || !e.naturalWidth) && performance.now()<deadline) {
+                                          e.scrollIntoView({block:'center',behavior:'instant'});
+                                          await new Promise(resolve=>setTimeout(resolve,150));
+                                      }
+                                  }""",timeout=22000)
                           sec.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
                           row['images']=page.locator('img').evaluate_all('xs=>xs.filter(x=>x.offsetWidth>0).map(x=>[x.naturalWidth,x.naturalHeight])')
                           row['unloaded']=page.locator('img:visible').evaluate_all('xs=>xs.filter(e=>!e.naturalWidth).map(e=>new URL(e.src).pathname)')
@@ -207,6 +272,14 @@ jobs:
                               page.wait_for_url(url+'?revision='+sha+target)
                               page.locator(target+'[open] > summary').wait_for(state='visible')
                               row['jump']=target
+                          if row['widths'][3]>row['widths'][2]+2:
+                              # Retain the first measurement and record late layout separately.
+                              page.wait_for_timeout(1500)
+                              row['settled_widths']=sec.evaluate('e=>[e.clientWidth,e.scrollWidth,innerWidth,document.documentElement.scrollWidth]')
+                              row['wide_elements']=page.locator('main *').evaluate_all("""xs=>xs.filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,6).map(e=>[e.tagName,e.id,e.className?.toString()?.slice(0,90),Math.round(e.getBoundingClientRect().right)])""")
+                              assert row['settled_widths'][1]<=row['settled_widths'][0]+2, 'release panel overflows after settlement'
+                          assert not row['http_errors'], ('HTTP failures', row['http_errors'][:3])
+                          assert not row['runtime_errors'], ('runtime failures', row['runtime_errors'][:3])
                           row['passed']=True
                       except Exception as exc:
                           report['errors'].append([path,type(exc).__name__,str(exc)[:155]])
