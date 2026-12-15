@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 88,
   "owner": "2176:5c79b314118c955cd386ba87ade1821ce063561d",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2176,
   "base_sha": "9f314e5c1d680f7a57e7fdf6900c6bd7feb01774",
   "candidate_sha": "5c79b314118c955cd386ba87ade1821ce063561d",
@@ -4619,6 +4619,317 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2176,
+      "candidate_sha": "5c79b314118c955cd386ba87ade1821ce063561d",
+      "at": "2026-12-15T09:35:51.765079Z",
+      "merge_sha": "28f0f3620df2743a5a9d56d54dfdf3ff13345fe2",
+      "pages_run_id": 49509059373,
+      "exact_matches": [
+        {
+          "path": "assets/sun-park-36/rag.json",
+          "sha256": "42727a583b91623073bbe5a457999d752b513b1548753679742b691f927f38db",
+          "bytes": 120083
+        },
+        {
+          "path": "en/caixabank-valencia-claim/index.html",
+          "sha256": "b76fa0f64c1fb4d56e260cd81e825015da2f0c158d6289522fdc3c5487c0a7d8",
+          "bytes": 38716
+        },
+        {
+          "path": "en/control-24-insolvency-judge-complaint-36-2012/index.html",
+          "sha256": "55a598f2b79ecb47d439355df2cf0cf45fecc6ff5d1b43a8514764afac8a8ace",
+          "bytes": 47322
+        },
+        {
+          "path": "en/cuatrecasas-icam-ccacm-2026/index.html",
+          "sha256": "795c37f968cccf5947a9cab8ed9d2a2db3be9019ed7ef7c255b9f34f77b56a92",
+          "bytes": 29259
+        },
+        {
+          "path": "en/dp-1901-2026/index.html",
+          "sha256": "9307de676a852eb0a99475166fdc55a00fe66394ce05a921d7a7a32f89bcde5b",
+          "bytes": 27539
+        },
+        {
+          "path": "en/google-sun-park-evidence-cooperation/index.html",
+          "sha256": "e72ad85b4d6661a8673a8a517489c3b884b44295ec574396c41e5e984db8d6a1",
+          "bytes": 15901
+        },
+        {
+          "path": "en/icalpa-correspondence-2025-2026/index.html",
+          "sha256": "4dff4e37ef2ff21c5ef0a05e06514d20cdd949a2c47e40060ad26644acd86dbc",
+          "bytes": 31536
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+          "bytes": 236819
+        },
+        {
+          "path": "en/insolvency-36-2012-administrator-removal-fees/index.html",
+          "sha256": "13931e169e5b0addfb8a5cd992aa1215db4fb225f75f3fae149ee1ef22410f7d",
+          "bytes": 42011
+        },
+        {
+          "path": "en/insolvency-36-2012-administrator-removal-rpl-3304-2025/index.html",
+          "sha256": "3feda7c4bf00f13857ed69fe75556288bb9c082b9b1c1edefd4445a8f0d2f840",
+          "bytes": 38614
+        },
+        {
+          "path": "en/insolvency-36-2012-ap-section-4/index.html",
+          "sha256": "c2b4c8661976c8b95070ab4e75702882afc83dc1fef4c83ce78bde177e26dfca",
+          "bytes": 30741
+        },
+        {
+          "path": "en/insolvency-36-2012-insolvency-administrator/index.html",
+          "sha256": "6676e29d8d3fbf7e2e99f154678845066399e6264ee40233acf0de71a69b68a0",
+          "bytes": 22961
+        },
+        {
+          "path": "en/insolvency-36-2012-institutional-accountability/index.html",
+          "sha256": "becd09193b1265d86b5888e0737838f7967f65969496389bb2305a9483fa4392",
+          "bytes": 11803
+        },
+        {
+          "path": "en/insolvency-36-2012-mercantile-court-1/index.html",
+          "sha256": "9ead7b8cdbc683ab21cfcf64049de0662c5cb2c14a6b2ab78d2a0886382c5762",
+          "bytes": 32613
+        },
+        {
+          "path": "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+          "sha256": "812dbc336ca05a798c747396d9477dc780ff6019c6f5448d1efad1edbccc9c63",
+          "bytes": 29740
+        },
+        {
+          "path": "en/institutional-records-bar-bodies-2026/index.html",
+          "sha256": "303b26b21c276e19b1197b2867c2a410b44681f651d89da2c3f17464a7dad993",
+          "bytes": 15559
+        },
+        {
+          "path": "en/legal-notebook/index.html",
+          "sha256": "53ea8fdb0b460a62db40748ef4c0281d1afa0e4edf94fe0748b7e13ef7478c26",
+          "bytes": 29133
+        },
+        {
+          "path": "en/lender-of-record/index.html",
+          "sha256": "b0a7ac277aff06146f580c316288d249979a2a7b73b0ff275e7596c1ece8fda4",
+          "bytes": 38626
+        },
+        {
+          "path": "en/master-proceedings-register/index.html",
+          "sha256": "666f87a5deaf2f3b50b39d4b45fc106d2f08e51210f5890fc7c21766d7aab7e4",
+          "bytes": 30702
+        },
+        {
+          "path": "en/public-authority-unitary-case-reconstruction/index.html",
+          "sha256": "7f2154c58683f3310280a87fb3e0de60b5c5ac57623ea4eefa225e29ee35f727",
+          "bytes": 32506
+        },
+        {
+          "path": "en/public-interest-support/index.html",
+          "sha256": "ef5dcead6156dc0e146f45bf85ef56c3706194f02db52e0f8479fa20897cc791",
+          "bytes": 28670
+        },
+        {
+          "path": "en/public-prosecution-communications-proceedings/index.html",
+          "sha256": "1004eb4ff58cd83b5252140f9546c1779c14e95931bbaff61d1f49c37a1f5ba4",
+          "bytes": 8978
+        },
+        {
+          "path": "en/r33-truth-machine-visual/index.html",
+          "sha256": "66db149c54751126a2da05510a30ec4ca96ee06d0d0297b3c9d5dc8ceeccd315",
+          "bytes": 14742
+        },
+        {
+          "path": "en/recovery-restitution-objectives/index.html",
+          "sha256": "45e803068877c5eb4bed38b2aeda2a99e80b41f30797f66b8154791ac7008c2e",
+          "bytes": 23862
+        },
+        {
+          "path": "en/red-sara-age-filings-authority-responses/index.html",
+          "sha256": "f4725ca60ed5169c59b2b782d950d40c2072d879013501704dd0182a317b6826",
+          "bytes": 12745
+        },
+        {
+          "path": "en/regional-incentives-gc836-p06/index.html",
+          "sha256": "4b4952538247a47fe1be37ca8d13f4e0edcc6b43fadbc9563f5067c92655e212",
+          "bytes": 39666
+        },
+        {
+          "path": "en/specialisation-without-fragmentation/index.html",
+          "sha256": "43e92d30b763c3db61b7b8ee6932b5877d046886a519ffb89bca6c34a0f7f9db",
+          "bytes": 47955
+        },
+        {
+          "path": "en/sun-park-36/index.html",
+          "sha256": "40d2d6e4f834bbbd466ec5c16c48354750b4fa570e748fb23c25c0cd3ccfa012",
+          "bytes": 99113
+        },
+        {
+          "path": "en/sun-park-forensic-map-262-properties/index.html",
+          "sha256": "dac2db03e528c39ccf0caff8d08651c060f4d6a071493faddb9de84be879538b",
+          "bytes": 23956
+        },
+        {
+          "path": "en/unitary-criminal-reverse-engineering/index.html",
+          "sha256": "af68b0a5a6965f59ce451907b904c391b89d2baa8eb075506d6db38c63cebec4",
+          "bytes": 31192
+        },
+        {
+          "path": "es/acreedor-de-registro/index.html",
+          "sha256": "f953e0ec978f5e2c64bb4d939383cab2331a177844ce53e822779b27f1c0ed8e",
+          "bytes": 41075
+        },
+        {
+          "path": "es/apoyo-interes-publico/index.html",
+          "sha256": "205e4a3dbb3d8d1b4d59d7ce00e4e2356a4836eeb62ef9c2599bf954e8025a98",
+          "bytes": 30305
+        },
+        {
+          "path": "es/concurso-36-2012-administrador-concursal/index.html",
+          "sha256": "8444ef02d0efd94a137c2e487ce2e2033615fdf5c937dfacedc13a8d534ee064",
+          "bytes": 26542
+        },
+        {
+          "path": "es/concurso-36-2012-ap-seccion-4/index.html",
+          "sha256": "72321d5c7242c591e0d90a79a1a433bcf040e0c0f402ab337b10dc6eb9ee63d4",
+          "bytes": 31665
+        },
+        {
+          "path": "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+          "sha256": "e9b280081918419dd0044c3b5a06beb5f00fa44eae584c37336f352a7f877bb1",
+          "bytes": 30805
+        },
+        {
+          "path": "es/concurso-36-2012-magistrado-juez/index.html",
+          "sha256": "be5499c3dc24291c6cf2c7aa26bd9926f8714767207a9e7ff3c13ad9c2ad1088",
+          "bytes": 33621
+        },
+        {
+          "path": "es/concurso-36-2012-responsabilidad-institucional/index.html",
+          "sha256": "6fd3c64f0234ab99c8c4e28f7ae01ef01bda7e9bd744e1ef0e395fbdc33a5ce5",
+          "bytes": 11788
+        },
+        {
+          "path": "es/concurso-36-2012-separacion-ac-honorarios/index.html",
+          "sha256": "19a21b9b7974abbbf4de91a450c4d019188b8a1a543632fbdd2e39f30cf848ac",
+          "bytes": 44243
+        },
+        {
+          "path": "es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/index.html",
+          "sha256": "617669aa981db29041bcaf2e31f0c2dc6439b4645a7a72a81b14809748f0ea39",
+          "bytes": 51734
+        },
+        {
+          "path": "es/control-24-denuncia-juez-concurso-36-2012/index.html",
+          "sha256": "f09747df8ba4825a87f1f374483e62d490af677e40be6a338938b14725e5cc50",
+          "bytes": 48411
+        },
+        {
+          "path": "es/cuaderno-juridico/index.html",
+          "sha256": "bbb11d61e6280e899556bf0fe37934bb59c0fb77b2b67f8184f32dba7dba5f26",
+          "bytes": 30105
+        },
+        {
+          "path": "es/cuatrecasas-icam-ccacm-2026/index.html",
+          "sha256": "e5479a46a95fddcc4a16cb8f4e9644af94fd5202793e691d5249a851a7849379",
+          "bytes": 30068
+        },
+        {
+          "path": "es/dp-1901-2026/index.html",
+          "sha256": "32a1ff28f579c8ffa49802879fc8fd552be59b8b4d87d6012f785ec2e2ed4b7e",
+          "bytes": 36216
+        },
+        {
+          "path": "es/especializacion-sin-fragmentacion/index.html",
+          "sha256": "8e9bcf1dc3458a39d0d4cce99dc476f6c10a516931a2ec7e008c38f7adb9258e",
+          "bytes": 49397
+        },
+        {
+          "path": "es/fiscalia-comunicaciones-procedimientos/index.html",
+          "sha256": "ff93a0dc49e005778608ebde6db6247d179898e8808dfbaa62ce19948cf075aa",
+          "bytes": 9213
+        },
+        {
+          "path": "es/google-sun-park-cooperacion-evidencia/index.html",
+          "sha256": "3ef49dc8b5d8f43306dedeb1a08e95ae6fdf1a37424ba6b4e1b255f16cc17803",
+          "bytes": 16251
+        },
+        {
+          "path": "es/icalpa-correspondencia-2025-2026/index.html",
+          "sha256": "cafaba85b9eea65665c278a68584650cf865d0ff50018226b9e1c9c60a8aaf0a",
+          "bytes": 31988
+        },
+        {
+          "path": "es/incentivos-regionales-gc836-p06/index.html",
+          "sha256": "7503450ba977b63df42357bab3f6236b1055bac5d9a18036dfe3184da6ce4dac",
+          "bytes": 41011
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+          "bytes": 246618
+        },
+        {
+          "path": "es/ingenieria-inversa-criminal-unitaria/index.html",
+          "sha256": "f4b28e7284661f73bea3f42437814a762b563a833c5da942027046f60ee6e16f",
+          "bytes": 31485
+        },
+        {
+          "path": "es/mapa-forense-sun-park-262-fincas/index.html",
+          "sha256": "e5154dd1308c305d2f6fb493938d75ca04ebc2f97fd93a506a69ae016fcd0fa8",
+          "bytes": 24296
+        },
+        {
+          "path": "es/objetivos-recuperacion-restitucion/index.html",
+          "sha256": "88b91fd231b8750bac3884decdc08788ed309026d3beeb9d50a209b2c8bd9ec5",
+          "bytes": 24543
+        },
+        {
+          "path": "es/r33-maquina-verdad-visual/index.html",
+          "sha256": "02e34b0c63a2e2747eafcc7dcf8d35ab3d142653aac404d1b7786e8d18ac849a",
+          "bytes": 15017
+        },
+        {
+          "path": "es/reclamacion-caixabank-valencia/index.html",
+          "sha256": "7a2f6114165c698bfbe44a8c477046a994bf0374310808044612eae81bf933e0",
+          "bytes": 41057
+        },
+        {
+          "path": "es/reconstruccion-unitaria-autoridades-publicas/index.html",
+          "sha256": "66cb26e520fd6a9bcf2c1229269e58e56228586921a7c899ba8f4760671d1efc",
+          "bytes": 33502
+        },
+        {
+          "path": "es/registro-maestro-procedimientos/index.html",
+          "sha256": "5d7e93a57761171f3d7e96fdfd1660074a408542c7aef6705045e09a05a10c61",
+          "bytes": 32050
+        },
+        {
+          "path": "es/registros-institucionales-colegios-abogacia-2026/index.html",
+          "sha256": "107b8dfaf9627ffbedcfe2017d7c335060714b52095bf44eb19af7208de02f99",
+          "bytes": 16035
+        },
+        {
+          "path": "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+          "sha256": "a9d195b07951ac66cc1a393af0237b291fcc1e4cdca9e51d2cf0119b61a5ee99",
+          "bytes": 13126
+        },
+        {
+          "path": "es/sun-park-36/index.html",
+          "sha256": "cb2139b87b8f21cc96bb347ed3a1c260bc9f3d9672a37af32877e483ba24e73d",
+          "bytes": 102318
+        },
+        {
+          "path": "publication-manifests/PD-SP-CONNECTED-20261215-001.json",
+          "sha256": "3074eb9f1d54c32dc15436ed8c6b1e2ecfc6a58b133a22e422424d08ab6ee27c",
+          "bytes": 29987
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -4661,7 +4972,319 @@
         "pages_run_id": 49509059373,
         "merge_sha": "28f0f3620df2743a5a9d56d54dfdf3ff13345fe2"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-15T09:35:51.765023Z",
+      "evidence": {
+        "merge_sha": "28f0f3620df2743a5a9d56d54dfdf3ff13345fe2",
+        "pages_run_id": 49509059373,
+        "exact_matches": [
+          {
+            "path": "assets/sun-park-36/rag.json",
+            "sha256": "42727a583b91623073bbe5a457999d752b513b1548753679742b691f927f38db",
+            "bytes": 120083
+          },
+          {
+            "path": "en/caixabank-valencia-claim/index.html",
+            "sha256": "b76fa0f64c1fb4d56e260cd81e825015da2f0c158d6289522fdc3c5487c0a7d8",
+            "bytes": 38716
+          },
+          {
+            "path": "en/control-24-insolvency-judge-complaint-36-2012/index.html",
+            "sha256": "55a598f2b79ecb47d439355df2cf0cf45fecc6ff5d1b43a8514764afac8a8ace",
+            "bytes": 47322
+          },
+          {
+            "path": "en/cuatrecasas-icam-ccacm-2026/index.html",
+            "sha256": "795c37f968cccf5947a9cab8ed9d2a2db3be9019ed7ef7c255b9f34f77b56a92",
+            "bytes": 29259
+          },
+          {
+            "path": "en/dp-1901-2026/index.html",
+            "sha256": "9307de676a852eb0a99475166fdc55a00fe66394ce05a921d7a7a32f89bcde5b",
+            "bytes": 27539
+          },
+          {
+            "path": "en/google-sun-park-evidence-cooperation/index.html",
+            "sha256": "e72ad85b4d6661a8673a8a517489c3b884b44295ec574396c41e5e984db8d6a1",
+            "bytes": 15901
+          },
+          {
+            "path": "en/icalpa-correspondence-2025-2026/index.html",
+            "sha256": "4dff4e37ef2ff21c5ef0a05e06514d20cdd949a2c47e40060ad26644acd86dbc",
+            "bytes": 31536
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+            "bytes": 236819
+          },
+          {
+            "path": "en/insolvency-36-2012-administrator-removal-fees/index.html",
+            "sha256": "13931e169e5b0addfb8a5cd992aa1215db4fb225f75f3fae149ee1ef22410f7d",
+            "bytes": 42011
+          },
+          {
+            "path": "en/insolvency-36-2012-administrator-removal-rpl-3304-2025/index.html",
+            "sha256": "3feda7c4bf00f13857ed69fe75556288bb9c082b9b1c1edefd4445a8f0d2f840",
+            "bytes": 38614
+          },
+          {
+            "path": "en/insolvency-36-2012-ap-section-4/index.html",
+            "sha256": "c2b4c8661976c8b95070ab4e75702882afc83dc1fef4c83ce78bde177e26dfca",
+            "bytes": 30741
+          },
+          {
+            "path": "en/insolvency-36-2012-insolvency-administrator/index.html",
+            "sha256": "6676e29d8d3fbf7e2e99f154678845066399e6264ee40233acf0de71a69b68a0",
+            "bytes": 22961
+          },
+          {
+            "path": "en/insolvency-36-2012-institutional-accountability/index.html",
+            "sha256": "becd09193b1265d86b5888e0737838f7967f65969496389bb2305a9483fa4392",
+            "bytes": 11803
+          },
+          {
+            "path": "en/insolvency-36-2012-mercantile-court-1/index.html",
+            "sha256": "9ead7b8cdbc683ab21cfcf64049de0662c5cb2c14a6b2ab78d2a0886382c5762",
+            "bytes": 32613
+          },
+          {
+            "path": "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+            "sha256": "812dbc336ca05a798c747396d9477dc780ff6019c6f5448d1efad1edbccc9c63",
+            "bytes": 29740
+          },
+          {
+            "path": "en/institutional-records-bar-bodies-2026/index.html",
+            "sha256": "303b26b21c276e19b1197b2867c2a410b44681f651d89da2c3f17464a7dad993",
+            "bytes": 15559
+          },
+          {
+            "path": "en/legal-notebook/index.html",
+            "sha256": "53ea8fdb0b460a62db40748ef4c0281d1afa0e4edf94fe0748b7e13ef7478c26",
+            "bytes": 29133
+          },
+          {
+            "path": "en/lender-of-record/index.html",
+            "sha256": "b0a7ac277aff06146f580c316288d249979a2a7b73b0ff275e7596c1ece8fda4",
+            "bytes": 38626
+          },
+          {
+            "path": "en/master-proceedings-register/index.html",
+            "sha256": "666f87a5deaf2f3b50b39d4b45fc106d2f08e51210f5890fc7c21766d7aab7e4",
+            "bytes": 30702
+          },
+          {
+            "path": "en/public-authority-unitary-case-reconstruction/index.html",
+            "sha256": "7f2154c58683f3310280a87fb3e0de60b5c5ac57623ea4eefa225e29ee35f727",
+            "bytes": 32506
+          },
+          {
+            "path": "en/public-interest-support/index.html",
+            "sha256": "ef5dcead6156dc0e146f45bf85ef56c3706194f02db52e0f8479fa20897cc791",
+            "bytes": 28670
+          },
+          {
+            "path": "en/public-prosecution-communications-proceedings/index.html",
+            "sha256": "1004eb4ff58cd83b5252140f9546c1779c14e95931bbaff61d1f49c37a1f5ba4",
+            "bytes": 8978
+          },
+          {
+            "path": "en/r33-truth-machine-visual/index.html",
+            "sha256": "66db149c54751126a2da05510a30ec4ca96ee06d0d0297b3c9d5dc8ceeccd315",
+            "bytes": 14742
+          },
+          {
+            "path": "en/recovery-restitution-objectives/index.html",
+            "sha256": "45e803068877c5eb4bed38b2aeda2a99e80b41f30797f66b8154791ac7008c2e",
+            "bytes": 23862
+          },
+          {
+            "path": "en/red-sara-age-filings-authority-responses/index.html",
+            "sha256": "f4725ca60ed5169c59b2b782d950d40c2072d879013501704dd0182a317b6826",
+            "bytes": 12745
+          },
+          {
+            "path": "en/regional-incentives-gc836-p06/index.html",
+            "sha256": "4b4952538247a47fe1be37ca8d13f4e0edcc6b43fadbc9563f5067c92655e212",
+            "bytes": 39666
+          },
+          {
+            "path": "en/specialisation-without-fragmentation/index.html",
+            "sha256": "43e92d30b763c3db61b7b8ee6932b5877d046886a519ffb89bca6c34a0f7f9db",
+            "bytes": 47955
+          },
+          {
+            "path": "en/sun-park-36/index.html",
+            "sha256": "40d2d6e4f834bbbd466ec5c16c48354750b4fa570e748fb23c25c0cd3ccfa012",
+            "bytes": 99113
+          },
+          {
+            "path": "en/sun-park-forensic-map-262-properties/index.html",
+            "sha256": "dac2db03e528c39ccf0caff8d08651c060f4d6a071493faddb9de84be879538b",
+            "bytes": 23956
+          },
+          {
+            "path": "en/unitary-criminal-reverse-engineering/index.html",
+            "sha256": "af68b0a5a6965f59ce451907b904c391b89d2baa8eb075506d6db38c63cebec4",
+            "bytes": 31192
+          },
+          {
+            "path": "es/acreedor-de-registro/index.html",
+            "sha256": "f953e0ec978f5e2c64bb4d939383cab2331a177844ce53e822779b27f1c0ed8e",
+            "bytes": 41075
+          },
+          {
+            "path": "es/apoyo-interes-publico/index.html",
+            "sha256": "205e4a3dbb3d8d1b4d59d7ce00e4e2356a4836eeb62ef9c2599bf954e8025a98",
+            "bytes": 30305
+          },
+          {
+            "path": "es/concurso-36-2012-administrador-concursal/index.html",
+            "sha256": "8444ef02d0efd94a137c2e487ce2e2033615fdf5c937dfacedc13a8d534ee064",
+            "bytes": 26542
+          },
+          {
+            "path": "es/concurso-36-2012-ap-seccion-4/index.html",
+            "sha256": "72321d5c7242c591e0d90a79a1a433bcf040e0c0f402ab337b10dc6eb9ee63d4",
+            "bytes": 31665
+          },
+          {
+            "path": "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+            "sha256": "e9b280081918419dd0044c3b5a06beb5f00fa44eae584c37336f352a7f877bb1",
+            "bytes": 30805
+          },
+          {
+            "path": "es/concurso-36-2012-magistrado-juez/index.html",
+            "sha256": "be5499c3dc24291c6cf2c7aa26bd9926f8714767207a9e7ff3c13ad9c2ad1088",
+            "bytes": 33621
+          },
+          {
+            "path": "es/concurso-36-2012-responsabilidad-institucional/index.html",
+            "sha256": "6fd3c64f0234ab99c8c4e28f7ae01ef01bda7e9bd744e1ef0e395fbdc33a5ce5",
+            "bytes": 11788
+          },
+          {
+            "path": "es/concurso-36-2012-separacion-ac-honorarios/index.html",
+            "sha256": "19a21b9b7974abbbf4de91a450c4d019188b8a1a543632fbdd2e39f30cf848ac",
+            "bytes": 44243
+          },
+          {
+            "path": "es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/index.html",
+            "sha256": "617669aa981db29041bcaf2e31f0c2dc6439b4645a7a72a81b14809748f0ea39",
+            "bytes": 51734
+          },
+          {
+            "path": "es/control-24-denuncia-juez-concurso-36-2012/index.html",
+            "sha256": "f09747df8ba4825a87f1f374483e62d490af677e40be6a338938b14725e5cc50",
+            "bytes": 48411
+          },
+          {
+            "path": "es/cuaderno-juridico/index.html",
+            "sha256": "bbb11d61e6280e899556bf0fe37934bb59c0fb77b2b67f8184f32dba7dba5f26",
+            "bytes": 30105
+          },
+          {
+            "path": "es/cuatrecasas-icam-ccacm-2026/index.html",
+            "sha256": "e5479a46a95fddcc4a16cb8f4e9644af94fd5202793e691d5249a851a7849379",
+            "bytes": 30068
+          },
+          {
+            "path": "es/dp-1901-2026/index.html",
+            "sha256": "32a1ff28f579c8ffa49802879fc8fd552be59b8b4d87d6012f785ec2e2ed4b7e",
+            "bytes": 36216
+          },
+          {
+            "path": "es/especializacion-sin-fragmentacion/index.html",
+            "sha256": "8e9bcf1dc3458a39d0d4cce99dc476f6c10a516931a2ec7e008c38f7adb9258e",
+            "bytes": 49397
+          },
+          {
+            "path": "es/fiscalia-comunicaciones-procedimientos/index.html",
+            "sha256": "ff93a0dc49e005778608ebde6db6247d179898e8808dfbaa62ce19948cf075aa",
+            "bytes": 9213
+          },
+          {
+            "path": "es/google-sun-park-cooperacion-evidencia/index.html",
+            "sha256": "3ef49dc8b5d8f43306dedeb1a08e95ae6fdf1a37424ba6b4e1b255f16cc17803",
+            "bytes": 16251
+          },
+          {
+            "path": "es/icalpa-correspondencia-2025-2026/index.html",
+            "sha256": "cafaba85b9eea65665c278a68584650cf865d0ff50018226b9e1c9c60a8aaf0a",
+            "bytes": 31988
+          },
+          {
+            "path": "es/incentivos-regionales-gc836-p06/index.html",
+            "sha256": "7503450ba977b63df42357bab3f6236b1055bac5d9a18036dfe3184da6ce4dac",
+            "bytes": 41011
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+            "bytes": 246618
+          },
+          {
+            "path": "es/ingenieria-inversa-criminal-unitaria/index.html",
+            "sha256": "f4b28e7284661f73bea3f42437814a762b563a833c5da942027046f60ee6e16f",
+            "bytes": 31485
+          },
+          {
+            "path": "es/mapa-forense-sun-park-262-fincas/index.html",
+            "sha256": "e5154dd1308c305d2f6fb493938d75ca04ebc2f97fd93a506a69ae016fcd0fa8",
+            "bytes": 24296
+          },
+          {
+            "path": "es/objetivos-recuperacion-restitucion/index.html",
+            "sha256": "88b91fd231b8750bac3884decdc08788ed309026d3beeb9d50a209b2c8bd9ec5",
+            "bytes": 24543
+          },
+          {
+            "path": "es/r33-maquina-verdad-visual/index.html",
+            "sha256": "02e34b0c63a2e2747eafcc7dcf8d35ab3d142653aac404d1b7786e8d18ac849a",
+            "bytes": 15017
+          },
+          {
+            "path": "es/reclamacion-caixabank-valencia/index.html",
+            "sha256": "7a2f6114165c698bfbe44a8c477046a994bf0374310808044612eae81bf933e0",
+            "bytes": 41057
+          },
+          {
+            "path": "es/reconstruccion-unitaria-autoridades-publicas/index.html",
+            "sha256": "66cb26e520fd6a9bcf2c1229269e58e56228586921a7c899ba8f4760671d1efc",
+            "bytes": 33502
+          },
+          {
+            "path": "es/registro-maestro-procedimientos/index.html",
+            "sha256": "5d7e93a57761171f3d7e96fdfd1660074a408542c7aef6705045e09a05a10c61",
+            "bytes": 32050
+          },
+          {
+            "path": "es/registros-institucionales-colegios-abogacia-2026/index.html",
+            "sha256": "107b8dfaf9627ffbedcfe2017d7c335060714b52095bf44eb19af7208de02f99",
+            "bytes": 16035
+          },
+          {
+            "path": "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+            "sha256": "a9d195b07951ac66cc1a393af0237b291fcc1e4cdca9e51d2cf0119b61a5ee99",
+            "bytes": 13126
+          },
+          {
+            "path": "es/sun-park-36/index.html",
+            "sha256": "cb2139b87b8f21cc96bb347ed3a1c260bc9f3d9672a37af32877e483ba24e73d",
+            "bytes": 102318
+          },
+          {
+            "path": "publication-manifests/PD-SP-CONNECTED-20261215-001.json",
+            "sha256": "3074eb9f1d54c32dc15436ed8c6b1e2ecfc6a58b133a22e422424d08ab6ee27c",
+            "bytes": 29987
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-15T09:35:32.876408Z"
+  "updated_at": "2026-12-15T09:35:51.765023Z"
 }
