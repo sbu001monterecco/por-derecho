@@ -147,7 +147,7 @@ jobs:
               # Routing turns off the normal browser cache. Reuse only fresh static
               # responses from this viewport and origin. Pages and data always go live.
               req = route.request
-              asset = (req.method=='GET' and req.resource_type in ('script','stylesheet','image','font')
+              asset = (req.method=='GET' and req.resource_type in ('script','stylesheet','font')
                        and req.url.startswith(base+'assets/') and not req.is_navigation_request()
                        and 'range' not in req.headers)
               if asset and req.url in cache:
@@ -211,7 +211,15 @@ jobs:
                           for image in page.locator("img:visible").all():
                               if not image.evaluate('e=>e.naturalWidth>0'):
                                   image.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
-                                  image.evaluate('e=>Promise.race([e.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,7000))])')
+                                  # Lazy-load intersections and decode() run on separate browser turns.
+                                  # Require the actual visible image to finish in the viewport.
+                                  image.evaluate("""async e => {
+                                      const deadline=performance.now()+20000;
+                                      while ((!e.complete || !e.naturalWidth) && performance.now()<deadline) {
+                                          e.scrollIntoView({block:'center',behavior:'instant'});
+                                          await new Promise(resolve=>setTimeout(resolve,150));
+                                      }
+                                  }""",timeout=22000)
                           sec.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
                           row['images']=page.locator('img').evaluate_all('xs=>xs.filter(x=>x.offsetWidth>0).map(x=>[x.naturalWidth,x.naturalHeight])')
                           row['unloaded']=page.locator('img:visible').evaluate_all('xs=>xs.filter(e=>!e.naturalWidth).map(e=>new URL(e.src).pathname)')
@@ -264,6 +272,12 @@ jobs:
                               page.wait_for_url(url+'?revision='+sha+target)
                               page.locator(target+'[open] > summary').wait_for(state='visible')
                               row['jump']=target
+                          if row['widths'][3]>row['widths'][2]+2:
+                              # Retain the first measurement and record late layout separately.
+                              page.wait_for_timeout(1500)
+                              row['settled_widths']=sec.evaluate('e=>[e.clientWidth,e.scrollWidth,innerWidth,document.documentElement.scrollWidth]')
+                              row['wide_elements']=page.locator('main *').evaluate_all("""xs=>xs.filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,6).map(e=>[e.tagName,e.id,e.className?.toString()?.slice(0,90),Math.round(e.getBoundingClientRect().right)])""")
+                              assert row['settled_widths'][1]<=row['settled_widths'][0]+2, 'release panel overflows after settlement'
                           assert not row['http_errors'], ('HTTP failures', row['http_errors'][:3])
                           assert not row['runtime_errors'], ('runtime failures', row['runtime_errors'][:3])
                           row['passed']=True
