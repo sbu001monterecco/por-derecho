@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 89,
   "owner": "2177:d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
-  "phase": "CLAIMED",
+  "phase": "ACCEPTED",
   "pr": 2177,
   "base_sha": "28f0f3620df2743a5a9d56d54dfdf3ff13345fe2",
   "candidate_sha": "d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
@@ -4931,6 +4931,27 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [],
-  "recovery_basis": "Explicit owner recovery of exact completed merge; not a retrospective exclusive-lock claim."
+  "checkpoints": [
+    {
+      "phase": "ACCEPTED",
+      "at": "2026-12-15T10:06:10.586235Z",
+      "evidence": {
+        "checks": [
+          {
+            "name": "PD release acceptance",
+            "id": 152435401603,
+            "conclusion": "success"
+          },
+          {
+            "name": "publication-integrity",
+            "id": 152435401246,
+            "conclusion": "success"
+          }
+        ],
+        "bootstrap_recovery": true
+      }
+    }
+  ],
+  "recovery_basis": "Explicit owner recovery of exact completed merge; not a retrospective exclusive-lock claim.",
+  "updated_at": "2026-12-15T10:06:10.586235Z"
 }
