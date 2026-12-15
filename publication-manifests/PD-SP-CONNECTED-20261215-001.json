@@ -75,14 +75,14 @@
   "review": {
     "status": "NATIVE_CHECKS_REQUIRED",
     "legal_review": "Dated public extracts. No private originals.",
-    "verification_method": "57 reversible files matched the public baseline and the reviewed change set. Verify the exact pull request head and the deployed bytes through the existing publication controller."
+    "verification_method": "57 reversible files matched the public baseline. On both institutional accountability pages the unchanged new section follows the existing hero to preserve first-read order. Native verification uses the exact head and the deployed bytes."
   },
   "production": {
     "merged_to_main": false,
     "live_browser_verified": false
   },
   "mirror_base": "9f314e5c1d680f7a57e7fdf6900c6bd7feb01774",
-  "canonical_candidate": "01cc20f3d3db0f032e17c0000484c12d63de2631",
+  "canonical_candidate": "0d1a928c9ea756c51900e2e48ee68223aa91c33e",
   "files": {
     "assets/sun-park-36/rag.json": {
       "before": {
@@ -222,9 +222,9 @@
         "sha256": "97e34308e9306ec6b215875ec1a9acf80dab32dd8de1b25310459058a1e6c2e0"
       },
       "after": {
+        "sha256": "becd09193b1265d86b5888e0737838f7967f65969496389bb2305a9483fa4392",
         "bytes": 11803,
-        "sha256": "38ac9f7b8db0fb33b3c2ac3a3847170b2de28f24daedb349a9dc1fba183d8d09",
-        "git_blob_sha": "69a96e0f4e9d0378d3f5f0477bd6048399d2a265"
+        "git_blob_sha": "767d8cfb74fefe85c5b9ae847a38a73417185b97"
       },
       "verified_reversible_scope": true
     },
@@ -510,9 +510,9 @@
         "sha256": "033b7710668f20ea92104e1becf816159546144fb3ff1f351b88c7a1c0a0498a"
       },
       "after": {
+        "sha256": "6fd3c64f0234ab99c8c4e28f7ae01ef01bda7e9bd744e1ef0e395fbdc33a5ce5",
         "bytes": 11788,
-        "sha256": "f0daa0aa7503fd93f84027154083a1da4ac3eea9b39c539226bba2c6c26d63a2",
-        "git_blob_sha": "581cf18e2143f3c29caa2836a34aa8be8255c3cc"
+        "git_blob_sha": "4a48f5f4982db9a9e52eaf9a3be80f7ba2249817"
       },
       "verified_reversible_scope": true
     },
