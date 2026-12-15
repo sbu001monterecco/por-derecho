@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 89,
   "owner": "2177:d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2177,
   "base_sha": "28f0f3620df2743a5a9d56d54dfdf3ff13345fe2",
   "candidate_sha": "d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
@@ -4929,6 +4929,27 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2177,
+      "candidate_sha": "d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
+      "at": "2026-12-15T10:06:19.457432Z",
+      "merge_sha": "284885bfe074666e858517183c88d346fae99973",
+      "pages_run_id": 49514489541,
+      "exact_matches": [
+        {
+          "path": "en/index.html",
+          "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+          "bytes": 236819
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+          "bytes": 246618
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -4972,8 +4993,30 @@
         "pages_run_id": 49514489541,
         "merge_sha": "284885bfe074666e858517183c88d346fae99973"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-15T10:06:19.457379Z",
+      "evidence": {
+        "merge_sha": "284885bfe074666e858517183c88d346fae99973",
+        "pages_run_id": 49514489541,
+        "exact_matches": [
+          {
+            "path": "en/index.html",
+            "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+            "bytes": 236819
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+            "bytes": 246618
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
   "recovery_basis": "Explicit owner recovery of exact completed merge; not a retrospective exclusive-lock claim.",
-  "updated_at": "2026-12-15T10:06:16.056310Z"
+  "updated_at": "2026-12-15T10:06:19.457379Z"
 }
