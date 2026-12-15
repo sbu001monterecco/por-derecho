@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 89,
   "owner": "2177:d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
-  "phase": "ACCEPTED",
+  "phase": "MERGE_PENDING",
   "pr": 2177,
   "base_sha": "28f0f3620df2743a5a9d56d54dfdf3ff13345fe2",
   "candidate_sha": "d8b4d8595fdb125a9613914e2b1c8c1b38f06910",
@@ -4950,8 +4950,15 @@
         ],
         "bootstrap_recovery": true
       }
+    },
+    {
+      "phase": "MERGE_PENDING",
+      "at": "2026-12-15T10:06:12.429995Z",
+      "evidence": {
+        "pr": 2177
+      }
     }
   ],
   "recovery_basis": "Explicit owner recovery of exact completed merge; not a retrospective exclusive-lock claim.",
-  "updated_at": "2026-12-15T10:06:10.586235Z"
+  "updated_at": "2026-12-15T10:06:12.429995Z"
 }
