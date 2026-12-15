@@ -3,7 +3,7 @@
 **Órgano:** Plaza nº 3 del Tribunal de Instancia (Sección Civil), San Cristóbal de La Laguna  
 **Procedimiento:** Ejecución de títulos judiciales 163/2020  
 **Procedimiento de origen:** Juicio cambiario 1048/2019  
-**NIG:** 3802342120190009565  
+**NIG:** RESERVADO  
 **Ejecutante:** Cuatrecasas Gonçalves Pereira, S.L.P.  
 **Ejecutada:** MATKATOR, S.L.  
 **Magistrada-Juez:** Carmen Rosa Marrero Fumero  

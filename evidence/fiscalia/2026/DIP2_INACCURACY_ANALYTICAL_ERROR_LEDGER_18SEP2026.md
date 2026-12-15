@@ -1,7 +1,7 @@
 # DIP 2/2026 - inaccuracy and analytical-error ledger - 18 September 2026
 
 **Authority:** Fiscalía de la Comunidad Autónoma de Canarias  
-**Proceeding:** DIP 2/2026 · NIG 3501670220260000245  
+**Proceeding:** DIP 2/2026 · NIG RESERVADO  
 **Purpose:** distinguish source-proved discrepancies from attributed analytical criticism.  
 **Rule:** no discrepancy below is, by itself, a finding of deliberate falsehood, prevaricación, capture, coordination or criminality.
 

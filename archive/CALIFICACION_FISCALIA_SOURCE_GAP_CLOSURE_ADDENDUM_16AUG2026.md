@@ -21,7 +21,7 @@ Native attachment recovered from a contemporaneous Fiscalía private-mailbox/for
 - SHA-256 of the recovered attachment: `efd4eee1d4c9f4bddf2d5ca1f0c413f18bbb83ad19d2535b554cdb2f66ffb501`;
 - document heading: **Fiscalía Provincial de Santa Cruz de Tenerife**;
 - procedure: **Diligencias de investigación preprocesal nº 0000020/2026**;
-- NIG: `3803870220260000387`;
+- NIG: `RESERVADO`;
 - date: **27 January 2026**;
 - signed by Fiscal Jefe **José Luis Sánchez Jáuregui y Alcaide**.
 

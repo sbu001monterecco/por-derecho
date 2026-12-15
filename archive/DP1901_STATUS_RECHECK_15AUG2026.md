@@ -1,7 +1,7 @@
 # DP 1901/2026 — STATUS RECHECK — 15 AUG 2026
 
 ## Verified procedural anchor
-The located 12 July 2026 providencia identifies DP 1901/2026, NIG 3501643220260016977, before Plaza nº 6 / Sección de Instrucción in Las Palmas de Gran Canaria and records a five-day transfer to Ministerio Fiscal to report on admission in relation to DIP 2/2026.
+The located 12 July 2026 providencia identifies DP 1901/2026, NIG RESERVADO, before Plaza nº 6 / Sección de Instrucción in Las Palmas de Gran Canaria and records a five-day transfer to Ministerio Fiscal to report on admission in relation to DIP 2/2026.
 
 ## 15 Aug Gmail/Drive recheck
 A targeted Gmail search for "1901/2026", "DP 1901" and "Diligencias Previas 1901" after 12 July 2026 located numerous preservation emails, filings and annexes reproducing/relying on the 12 July providencia, but did NOT locate in the reviewed search results:

@@ -1,7 +1,7 @@
 # Judge, LAJ and party-communication register — Concurso 36/2012
 
 **Control date:** 23 August 2026
-**Proceeding:** Concurso ordinario 36/2012 · NIG 3501647120120000351
+**Proceeding:** Concurso ordinario 36/2012 · NIG RESERVADO
 **Canonical source:** `assets/data/concurso36-complete-record-v1.json`
 **Status:** public-safe crosswalk of the located corpus; no certified docket, no official denominator and no claim that every communication or response is present
 

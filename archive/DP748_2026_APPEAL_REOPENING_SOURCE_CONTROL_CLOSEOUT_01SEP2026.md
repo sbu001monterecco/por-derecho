@@ -5,7 +5,7 @@ Status: **P0 RIGHTS-PRESERVATION PACKAGE PREPARED — NO FILING OR EXTERNAL COMM
 Workspace: `PD-WS-20260901-0005`
 Master proceeding: `TF-CRI-003`
 CAEPR proceeding: `PD-SP-R-0003`
-NIG: `3802343220260002351`
+NIG: `RESERVADO`
 
 This is a public-source-safe continuity record. The private pleadings, LexNET packets, email content, contact data, signatures and litigation drafts are not committed to the public repository. The machine control is `assets/data/dp748-2026-appeal-reopening-control-v1.json`.
 

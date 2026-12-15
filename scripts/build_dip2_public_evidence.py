@@ -48,7 +48,7 @@ SOURCES = {
 
 BANNED_TEXT = (
     "JANUBIO-HOTEL SUN PARK",
-    "sbu001@monterecco.com",
+    "[contact withheld]",
     "A05003250",
     "sede.justiciaencanarias.es/sede/tramites-comprobacion-documentos",
     "357bfa7692450dac8cab2269fb61773051453501",
@@ -173,7 +173,7 @@ def build_transcription(kind: str, public_pdf: Path) -> Path:
         f"- Source date: {spec['date']}",
         f"- Signatory: {spec['signatory']}",
         f"- Procedure: Diligencias de investigación preprocesal n.º 2/2026",
-        f"- NIG: `3501670220260000245`",
+        f"- NIG: `RESERVADO`",
         f"- Source pages: {spec['pages']}",
         "- Language: Spanish",
         "- Status: public-safe, page-accounted transcription from the official PDF derivative",

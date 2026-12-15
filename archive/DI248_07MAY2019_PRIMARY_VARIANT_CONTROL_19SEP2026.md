@@ -6,7 +6,7 @@
 ## Native records read
 
 1. **January-2019 amplification** — 12 pages; party filing. It identifies the original complaint as dated **17 October 2018**, identifies **Francisco de Borja Rodríguez-Batllori Laffitte** and **Construcciones Acosta Matos S.A.** in the complaint perimeter, and identifies **Gil Marer / AWESWELL LIMITED** in the filing.
-2. **Archive decree and notification** — four pages. The notification identifies DI `0000248/2018`, says the file arose from a **12 September 2018** writing, and is electronically signed by **Beatriz Sánchez Carreras** on **16 May 2019**. The decree identifies NIG `3501670220180002532`, is dated **7 May 2019**, and is signed by **Elena Herrera Rodríguez**.
+2. **Archive decree and notification** — four pages. The notification identifies DI `0000248/2018`, says the file arose from a **12 September 2018** writing, and is electronically signed by **Beatriz Sánchez Carreras** on **16 May 2019**. The decree identifies NIG `RESERVADO`, is dated **7 May 2019**, and is signed by **Elena Herrera Rodríguez**.
 
 ## `PROVED` propositions
 

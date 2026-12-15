@@ -9,7 +9,7 @@ Primary court source reviewed from Gmail attachment supplied with the 24 July 20
 - Auto 00426/2026, dated 6 July 2026.
 - PSS Pieza Separada de Medidas Cautelares 0000496/2026 0001.
 - Linked PO Procedimiento Ordinario 0000496/2026.
-- NIG 28079 23 3 2026 0002648.
+- NIG RESERVADO.
 - Matter: Recaudación.
 - Pink Canary Services S.L. v Administración del Estado / Ministerio de Hacienda.
 - Operative effect reviewed: requested suspension refused; no costs; no merits determination of the ordinary proceeding.

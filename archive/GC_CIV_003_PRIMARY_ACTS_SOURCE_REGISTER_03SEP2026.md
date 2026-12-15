@@ -3,7 +3,7 @@
 **Workspace:** `PD-WS-20260902-0001`  
 **Canonical proceeding:** `GC-CIV-003`  
 **Reference:** Diligencias Preliminares 1041/2017  
-**NIG:** `3501642120170028407`  
+**NIG:** `RESERVADO`  
 **Court:** Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria (`PD-SP-I-0048`)  
 **Judge:** Juan Avello Formoso (`PD-SP-P-0124`)  
 **LAJ:** Fernando Pérez Polo (`PD-SP-P-0165`)  
@@ -21,7 +21,7 @@ Connected-source locators, native emails and native docket files remain outside 
 **Source class:** authentic electronic judicial act / primary court source  
 **Act date:** 19 December 2017  
 **Proceeding:** Diligencias preliminares `0001041/2017`  
-**NIG:** `3501642120170028407`  
+**NIG:** `RESERVADO`  
 **IUP:** `LR2017147858`  
 **Court:** Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria  
 **Applicant:** Luchy Playa Blanca, S.L.  
@@ -53,7 +53,7 @@ The scheduled date is not proof that the diligence occurred. The result of 19 Fe
 **LAJ:** Fernando Pérez Polo  
 **Order date:** 23 January 2018  
 **Electronic signature:** 24/01/2018 09:35  
-**Proceeding/NIG:** same `0001041/2017` / `3501642120170028407`.
+**Proceeding/NIG:** same `0001041/2017` / `RESERVADO`.
 
 The LAJ records receipt of the SCNE diligence with a positive result and records that the respondent entity had been cited and required on **18 January 2018**.
 
@@ -94,7 +94,7 @@ The recovered contemporaneous communication to Cristo Pimentel:
 **Act date:** 5 March 2018  
 **Electronic signature:** Fernando Pérez Polo — 06/03/2018 09:51:31  
 **Proceeding:** `0001041/2017`  
-**NIG:** `3501642120170028407`.
+**NIG:** `RESERVADO`.
 
 The Decree records that:
 
@@ -124,7 +124,7 @@ Targeted recovery has not yet surfaced an acta, diligence, production receipt, n
 
 ## Separate proceeding — contextual only
 
-The 8 February 2018 Mercantil Auto concerning recognition of Construcciones Acosta Matos as holder of certain credits belongs to **Concurso ordinario 36/2012**, NIG `3501647120120000351`, before Juzgado de lo Mercantil nº 1 de Las Palmas. Its Judge/LAJ are not GC-CIV-003 authorities. Any link to GC-CIV-003 is contextual only unless a source establishes a formal procedural bridge.
+The 8 February 2018 Mercantil Auto concerning recognition of Construcciones Acosta Matos as holder of certain credits belongs to **Concurso ordinario 36/2012**, NIG `RESERVADO`, before Juzgado de lo Mercantil nº 1 de Las Palmas. Its Judge/LAJ are not GC-CIV-003 authorities. Any link to GC-CIV-003 is contextual only unless a source establishes a formal procedural bridge.
 
 ## Criminal-first publication boundary
 

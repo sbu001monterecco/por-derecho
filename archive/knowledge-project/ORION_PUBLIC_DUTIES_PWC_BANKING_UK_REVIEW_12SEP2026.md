@@ -69,7 +69,7 @@ The reciprocal hypothesis is specific: borrower-side representations and benefit
 
 ## Valencia: live recovery and limits on downstream conclusions
 
-The controlling 8 September reconciliation identifies **ORD 1859/2023-9**, **NIG 4625042120230049579**, and the 6 November 2025 court direction fixing **28 January 2027, 10:00**, historically JPI 27 Valencia. Earlier references to an October 2026 hearing at noon and the other NIG are superseded. This is the latest controlled record, not a real-time court certification. [8]
+The controlling 8 September reconciliation identifies **ORD 1859/2023-9**, **NIG RESERVADO**, and the 6 November 2025 court direction fixing **28 January 2027, 10:00**, historically JPI 27 Valencia. Earlier references to an October 2026 hearing at noon and the other NIG are superseded. This is the latest controlled record, not a real-time court certification. [8]
 
 Aweswell's action invokes creditor standing under article 122 TRLC in LPB's estate interest. Standing and substantive liability are disputed. EUR1,124,445.84 is the located claim's provisional procedural amount, not an award, available cash or the universal limit on loss. The defendant's native defence package is strongly reconciled; the exact claimant-filed payload and expert-copy/receipt matching retain identified gaps. CaixaBank's defences concerning standing, scope, prior recognition, timing, information/consent, causation and quantum remain part of the analysis.
 

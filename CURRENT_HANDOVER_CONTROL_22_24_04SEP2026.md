@@ -66,7 +66,7 @@ The public digest records:
 
 - principal candidate: 55-page complaint, internally dated 17 June and presented on 18 June 2026;
 - nature: denuncia/notitia criminis, not querella;
-- later identifiers associated with the court route: DP 1956/2026, NIG `3501643220260016826`, IUP `LI2026016921`, Plaza no. 1 of the Las Palmas Investigation Section;
+- later identifiers associated with the court route: DP 1956/2026, NIG `RESERVADO`, IUP `LI2026016921`, Plaza no. 1 of the Las Palmas Investigation Section;
 - provisional dismissal communicated on 21 July 2026;
 - drafts of reform/appeal located, but no receipt proving filing located;
 - no statement that the Insolvency Administrator committed an offence or acted in concert.

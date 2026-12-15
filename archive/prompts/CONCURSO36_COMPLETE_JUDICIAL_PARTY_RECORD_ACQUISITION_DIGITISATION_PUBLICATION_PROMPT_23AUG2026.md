@@ -4,7 +4,7 @@
 
 **Status:** controlling umbrella execution prompt
 
-**Scope:** Concurso ordinario 36/2012, NIG `3501647120120000351`, Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria; every section, piece, incident, appeal and implementation record materially connected to LPB's insolvency proceeding
+**Scope:** Concurso ordinario 36/2012, NIG `RESERVADO`, Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria; every section, piece, incident, appeal and implementation record materially connected to LPB's insolvency proceeding
 
 **Default mode:** `AUDIT_ACQUIRE_DIGITISE_PREPARE`
 

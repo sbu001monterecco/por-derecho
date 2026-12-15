@@ -2,7 +2,7 @@
 
 **Primary control:** `PD-ETJ163-FIL-20260903-EN`  
 **Proceeding:** Enforcement of Judicial Titles 163/2020 (`TF-CIV-002`)  
-**NIG:** `3802342120190009565`  
+**NIG:** `RESERVADO`  
 **Court:** Seat No. 3, Civil Section, Court of First Instance of San Cristóbal de La Laguna (`PD-SP-I-0038`)  
 **Enforcement creditor named in the filing:** Cuatrecasas Gonçalves Pereira, S.L.P. / currently Cuatrecasas Legal, S.L.P.  
 **Enforcement debtor:** Matkator, S.L.  

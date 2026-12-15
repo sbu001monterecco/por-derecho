@@ -10,7 +10,7 @@ Public live read-back: **finite verification item remains open until a successfu
 
 1. **Pink Canary / AEAT / Audiencia Nacional 496/2026**
    - New bilingual pages: `en/pink-canary-aeat-496-2026/` and `es/pink-canary-aeat-496-2026/`.
-   - Primary source reviewed: Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección 7ª, Auto 00426/2026 of 6 July 2026, PSS 0000496/2026 0001, linked PO 0000496/2026, NIG 28079 23 3 2026 0002648.
+   - Primary source reviewed: Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección 7ª, Auto 00426/2026 of 6 July 2026, PSS 0000496/2026 0001, linked PO 0000496/2026, NIG RESERVADO.
    - Controlled proposition: interim suspension refused; no merits determination of PO 496/2026.
    - Lawyer strategy emails and predictions deliberately excluded.
 

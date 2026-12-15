@@ -2,7 +2,7 @@
 
 **Control ID:** `PD-ETJ163-RSP-MAT8584-20260903`  
 **Status:** source-safe public work product; **not filed; instructed counsel must select the available procedural vehicle**  
-**Proceeding:** ETJ 163/2020 · NIG 3802342120190009565  
+**Proceeding:** ETJ 163/2020 · NIG RESERVADO  
 **Related:** Cambiario 1048/2019 · DP 748/2026 · DP 552/2025 → DP 711/2025 · Concurso 36/2012
 
 ## 1. Current procedural anchors

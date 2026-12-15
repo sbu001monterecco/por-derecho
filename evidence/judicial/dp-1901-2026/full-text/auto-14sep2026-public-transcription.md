@@ -3,7 +3,7 @@
 - Evidence ID: `EVID-2026-DP1901-AUTO-14SEP-001`
 - Court: Plaza nº 6 del Tribunal de Instancia, Sección de Instrucción, Las Palmas de Gran Canaria
 - Procedure: Diligencias Previas 1901/2026
-- NIG: `3501643220260016977`
+- NIG: `RESERVADO`
 - IUP: `LI2026017152`
 - Date: 14 de septiembre de 2026
 - Magistrado-Juez: Luis Francisco Galván Mesa

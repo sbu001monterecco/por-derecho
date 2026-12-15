@@ -4,7 +4,7 @@
 **Control LexNET:** `PD-ETJ163-LEXNET-20260903`  
 **Anexo societario:** `PD-ETJ163-ANN-20260903-01`  
 **Procedimiento:** Ejecución de Títulos Judiciales 163/2020 (`TF-CIV-002`)  
-**NIG:** `3802342120190009565`  
+**NIG:** `RESERVADO`  
 **Órgano:** Plaza nº 3, Sección Civil del Tribunal de Instancia de San Cristóbal de La Laguna (`PD-SP-I-0038`)  
 **Ejecutante indicada en el escrito:** Cuatrecasas Gonçalves Pereira, S.L.P. / actualmente Cuatrecasas Legal, S.L.P.  
 **Ejecutada:** Matkator, S.L.  

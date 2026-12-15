@@ -3,7 +3,7 @@
 **Court:** Plaza No. 3 of the Tribunal de Instancia (Civil Section), San Cristóbal de La Laguna  
 **Proceeding:** Enforcement of judicial titles 163/2020  
 **Originating proceeding:** Cambiario 1048/2019  
-**NIG:** 3802342120190009565  
+**NIG:** RESERVADO  
 **Enforcing party:** Cuatrecasas Gonçalves Pereira, S.L.P.  
 **Enforced party:** MATKATOR, S.L.  
 **Judge:** Carmen Rosa Marrero Fumero  

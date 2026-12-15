@@ -33,7 +33,7 @@ The strongest controlled May-2012 material supports that the relevant key copies
 
 The banking-origin control now contains a serious but bounded tension. The second facility fixes the first principal instalment at 1-Jan-2012; the 29-Nov-2011 outgoing Bankia demand accelerated the full €839,441 capital and the later execution claim alleged non-payment of principal amortisation from July 2011. Interest, swap, cross-default or another contractual trigger may still supply an innocent/legal explanation.
 
-**Required bridge:** complete monthly debt certificate, native statements, notices/service, cure record, contractual acceleration basis and the complete EH 90/2012 docket. The located 1-Feb-2012 order identifies JPI nº1 Arrecife, proceeding 90/2012, Bankia v LPB, NIG 3500442120120000465 and the 27-May-2010 mortgage title.
+**Required bridge:** complete monthly debt certificate, native statements, notices/service, cure record, contractual acceleration basis and the complete EH 90/2012 docket. The located 1-Feb-2012 order identifies JPI nº1 Arrecife, proceeding 90/2012, Bankia v LPB, NIG RESERVADO and the 27-May-2010 mortgage title.
 
 ### D. Recognised credit / transfer economics / €13,168,082.02 / single satisfaction
 
@@ -49,7 +49,7 @@ The ONA/Clubotel/Carlos Sanz/Daniel Irigoyen/Cuatrecasas/Stoneweg-Varia/Elaia-La
 
 ## 3. PP 1041/2017 remains a P0 authority test
 
-The proceeding is now source-identifiable as **Diligencias preliminares 1041/2017, Juzgado de Primera Instancia nº2 de Las Palmas de Gran Canaria, NIG 3501642120170028407, LPB v Construcciones Acosta Matos, S.A.** The 19-Dec-2017 signed order granted the requested preliminary production of the 20-Oct-2017 PH122→CAM assignment deed and price/payment/cost information.
+The proceeding is now source-identifiable as **Diligencias preliminares 1041/2017, Juzgado de Primera Instancia nº2 de Las Palmas de Gran Canaria, NIG RESERVADO, LPB v Construcciones Acosta Matos, S.A.** The 19-Dec-2017 signed order granted the requested preliminary production of the 20-Oct-2017 PH122→CAM assignment deed and price/payment/cost information.
 
 The compact chain remains:
 

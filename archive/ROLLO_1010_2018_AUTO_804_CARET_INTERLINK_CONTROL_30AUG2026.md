@@ -9,7 +9,7 @@
 The source-reconciled chain is:
 
 1. `Diligencias Indeterminadas 1103/2018-00` at Juzgado de Instrucción nº 2 de Arrecife;
-2. `Diligencias Previas 1132/2018`, NIG `3500443220180003508`, at that court; and
+2. `Diligencias Previas 1132/2018`, NIG `RESERVADO`, at that court; and
 3. `Rollo 1010/2018`, resolved by `Auto 804/2018` of 13 November 2018, Audiencia Provincial de Las Palmas — Sección Segunda.
 
 DI 1103/2018-00 and DP 1132/2018 are identifiers within the same first-instance criminal route, not two independently counted proceedings. The appeal is a legally distinct appellate object linked as child of `LZ-JUD-003`.

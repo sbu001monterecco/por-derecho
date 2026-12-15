@@ -24,7 +24,7 @@ jud = rows.get("LZ-JUD-003", {})
 app = rows.get("LZ-APP-004", {})
 require(jud.get("Reference") == "DP 1132/2018", "LZ-JUD-003 DP reference drift")
 require("1103/2018-00" in jud.get("Secondary_Reference", ""), "1103 origin missing from LZ-JUD-003")
-require(jud.get("NIG") == "3500443220180003508", "LZ-JUD-003 NIG drift")
+require(jud.get("NIG") == "RESERVADO", "LZ-JUD-003 NIG drift")
 require(jud.get("Linked_Proceedings") == "LZ-APP-004", "DP→appeal link missing")
 require("Rollo 1010/2018" in jud.get("Appeal_or_Review", ""), "DP appeal roll missing")
 require(app.get("Reference") == "Rollo 1010/2018", "LZ-APP-004 roll drift")
@@ -73,7 +73,7 @@ dossier_pages = {
     "es": (ROOT / "es/toma-control-sun-park-7-junio-2018/index.html").read_text(encoding="utf-8"),
 }
 required_page_tokens = (
-    "1103/2018-00", "1132/2018", "1010/2018", "804/2018", "3500443220180003508",
+    "1103/2018-00", "1132/2018", "1010/2018", "804/2018", "RESERVADO",
     "PD-SP-R-0023", "LZ-JUD-003", "LZ-APP-004",
 )
 for lang, page in caret_pages.items():

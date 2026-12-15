@@ -64,7 +64,7 @@ It does not claim visual/manual verification of every source page unless separat
 
 ### Current procedural presentation
 
-The existing DP 1901 public route records NIG `3501643220260016977`, position no. 6 of the Investigation Section of the Court of Instance of Las Palmas de Gran Canaria, and a located 12 July 2026 providencia giving the Ministerio Fiscal five days to report on admission in relation to DIP 2/2026. That providencia is not promoted into a later merits decision.
+The existing DP 1901 public route records NIG `RESERVADO`, position no. 6 of the Investigation Section of the Court of Instance of Las Palmas de Gran Canaria, and a located 12 July 2026 providencia giving the Ministerio Fiscal five days to report on admission in relation to DIP 2/2026. That providencia is not promoted into a later merits decision.
 
 The full-digitisation layer must preserve the five-private-actor perimeter already controlled elsewhere and must not import the Insolvency Administrator or the insolvency judge as additional private defendants by association.
 
@@ -83,7 +83,7 @@ The full-digitisation layer must preserve the five-private-actor perimeter alrea
 ### Procedural identity/status
 
 - Procedure: `DP 1956/2026`
-- NIG: `3501643220260016826`
+- NIG: `RESERVADO`
 - IUP: `LI2026016921`
 - Organ: Plaza n.º 1, Sección de Instrucción, Tribunal de Instancia de Las Palmas de Gran Canaria
 - Controlled current status: **sobreseimiento provisional communicated 21 July 2026**

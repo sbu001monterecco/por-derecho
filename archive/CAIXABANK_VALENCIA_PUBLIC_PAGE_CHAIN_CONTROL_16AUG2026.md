@@ -68,7 +68,7 @@ Current controlled scheduling:
 - status: pending and contested;
 - no merits judgment / adjudicated recovery located.
 
-The signed 6-Nov-2025 diligence and the earlier witness citations reviewed in the same ORD carry N.I.G. `46250-42-1-2023-0049579`. The different later-order N.I.G. formerly recorded here was a transcription error and is superseded.
+The signed 6-Nov-2025 diligence and the earlier witness citations reviewed in the same ORD carry N.I.G. `RESERVADO`. The different later-order N.I.G. formerly recorded here was a transcription error and is superseded.
 
 ## 4. Pleaded recovery
 

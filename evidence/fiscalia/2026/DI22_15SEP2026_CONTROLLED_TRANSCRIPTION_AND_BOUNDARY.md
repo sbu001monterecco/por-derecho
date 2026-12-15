@@ -8,7 +8,7 @@
 
 - Office: **Fiscalía Provincial de Las Palmas**
 - Procedure: **Diligencias de investigación preprocesal 0000022/2026**
-- NIG: **3501670220260000369**
+- NIG: **RESERVADO**
 - Act: **Decreto de tramitación**
 - Date/signature: **15 September 2026, 13:03:35**
 - Signatory: **Beatriz Sánchez Carreras — Fiscal**

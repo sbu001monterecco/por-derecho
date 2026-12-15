@@ -2,7 +2,7 @@
 
 **Date:** 18 August 2026  
 **Status:** CONSOLIDATED IN CORRECTIVE SOURCE TREE — public/main effect begins on merge and deployment; correction control retained for provenance
-**Applies to:** DP 1956/2026 · NIG 3501643220260016826 · Control 22 shorthand · AC/concurso documentary/accounting track
+**Applies to:** DP 1956/2026 · NIG RESERVADO · Control 22 shorthand · AC/concurso documentary/accounting track
 
 ## 1. Why this correction exists
 

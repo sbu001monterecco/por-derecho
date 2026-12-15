@@ -67,7 +67,7 @@ REQUIRED = {
     "closeout": ["THREAD_REASONING_CONTINUITY", "PRIMARY_EVIDENCE_COMPLETENESS"],
     "sitemap": ["es/reclamacion-caixabank-valencia/", "en/caixabank-valencia-claim/", "2026-08-26"],
     "actors": ["ACT-BFA", "ACT-AWESWELL", "ACT-CAIXABANK", "not_established_as_credit_holder_or_assignee"],
-    "proceedings": ["ACT-AWESWELL", "ACT-CAIXABANK", "46250-42-1-2023-0049579"],
+    "proceedings": ["ACT-AWESWELL", "ACT-CAIXABANK", "RESERVADO"],
     "transfers": ["TR-2011-CAJA-INSULAR-BFA", "TR-2011-BFA-BANKIA", "TR-2021-BANKIA-CAIXABANK"],
     "instruments": ["counterparty_successor_actor_refs", "2012-01-01", "5.55"],
 }

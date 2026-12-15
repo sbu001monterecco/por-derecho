@@ -27,14 +27,14 @@ Use **Luchy Playa Blanca, S.L.U. (LPB)** as the controlled first reference. `Luc
 - **Class:** Diligencias de Investigación Penal.
 - **Office:** Fiscalía Provincial de Las Palmas.
 - **Reference:** 000248/2018.
-- **NIG:** 3501670220180002532.
+- **NIG:** RESERVADO.
 - **Known milestone:** archive decree dated 7 May 2019.
 - **Boundary:** any earlier or related `DP 302/2018` reference must remain separate unless the native record proves a procedural parent/child or referral relationship.
 
 ### DI 113/2022^
 
 - **Office:** Fiscalía Provincial de Las Palmas.
-- **NIG:** 3501670220220003722.
+- **NIG:** RESERVADO.
 - **Known milestone:** signed archive decree dated 8 February 2023; signed copy/information decision dated 23 February 2026 and official notice dated 25 February 2026.
 - **Attribution ceiling:** the located signed acts are attributable to Beatriz Sánchez Carreras; complete file/index, source inventory, diligences, remittal proof and the DP 668/2021 native court chain remain open.
 - **Boundary:** act identity and signatory do not prove the complaint's allegations, complete merits examination or the relationship to later files beyond a source-proved link.
@@ -42,7 +42,7 @@ Use **Luchy Playa Blanca, S.L.U. (LPB)** as the controlled first reference. `Luc
 ### DI 22/2026^
 
 - **Office:** Fiscalía Provincial de Las Palmas.
-- **NIG:** 3501670220260000369.
+- **NIG:** RESERVADO.
 - **Status of identity:** office, reference and February/March signed act sequence resolved.
 - **Known record:** 11 acts are independently event-registered, including two distinct acts on 11 February and two on 13 February; later June/July acts remain office-attributed where personal signature is not source-fixed.
 - **Open metadata:** complete file/index, annex-to-decision matrix, performed diligences, remittal receipts, later signatures and every parent/child link require native-source completion.
@@ -51,7 +51,7 @@ Use **Luchy Playa Blanca, S.L.U. (LPB)** as the controlled first reference. `Luc
 
 - **Class:** Diligencias de Investigación Penal 2/2026.
 - **Office:** Fiscalía Provincial de Las Palmas.
-- **NIG:** 3501670220260000245.
+- **NIG:** RESERVADO.
 - **Known record:** complaint filed 13 January 2026; archive decree dated 6 March 2026.
 - **Cross-link:** later judicial material in DP 1901/2026 refers to diligencias de investigación preprocesal 2/26.
 
@@ -65,7 +65,7 @@ Use **Luchy Playa Blanca, S.L.U. (LPB)** as the controlled first reference. `Luc
 
 - **Class:** Diligencias Previas 1901/2026.
 - **Court:** Plaza nº 6 del Tribunal de Instancia, Sección de Instrucción, Las Palmas de Gran Canaria.
-- **NIG:** 3501643220260016977.
+- **NIG:** RESERVADO.
 - **Known judicial record:** 12 July 2026 providencia; five-day transfer to Fiscalía on admission; links to diligencias de investigación preprocesal 2/26.
 - **Boundary:** this is a criminal proceeding and must not be conflated with the AC-separation application inside Concurso 36/2012.
 

@@ -13,7 +13,7 @@ This addendum does not erase the earlier missing-evidence register. It records w
 | `ME-OC-04` | 2008 exploitation/meeting chain | **PARTIAL / OPEN** | native 26-May-2008 transfer + April/July minutes + authority/title material | `26 mayo 2008 explotación`, CEXP, Monte Lanza, Multimatrix, April/July 2008 |
 | `ME-OC-05` | Monterecco→Pink corporate continuity | **OPEN** | Registro Mercantil/BORME/certificate showing same Spanish company/name change | exact old/new names + company number/CIF variants |
 | `ME-OC-07` | Pink/CEXP/LPB role transition | **PARTIAL / CONFLICTING** | 2017 possession act + CEXP minutes + booking/revenue/staff/keys/tourism evidence | `22 mayo 2017`, CEXP reactivación, booking manager, keys, reservations, staff |
-| `ME-OC-08` | original 23-Apr-2018 DP1132 complaint | **OPEN** | native complaint + attachments/filing receipt | NIG `3500443220180003508`, `23 abril 2018`, CAM/JDAM |
+| `ME-OC-08` | original 23-Apr-2018 DP1132 complaint | **OPEN** | native complaint + attachments/filing receipt | NIG `RESERVADO`, `23 abril 2018`, CAM/JDAM |
 | `ME-OC-09` | 18/19-Jul-2018 DP1132 Autos | **PARTIAL** | isolated signed Autos + notification | dates + NIG + exact LexNET-linked appeal wording |
 | `ME-OC-10` | 31-Jul-2018 AC statement | **CLOSED** | — | native Gmail attachment fingerprinted |
 | `ME-OC-11` | Fiscalía report after 1-Aug reforms | **OPEN** | signed Fiscalía report and routing/receipt metadata | `1 agosto 2018`, Fiscalía, reforma, DP1132 |

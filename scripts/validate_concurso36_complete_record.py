@@ -314,7 +314,7 @@ def check_catalogue(failures: list[str]) -> None:
     if isinstance(case, dict):
         require(case.get("proceeding") == "Concurso ordinario 36/2012",
                 "catalogue proceeding identity changed", failures)
-        require(case.get("nig") == "3501647120120000351",
+        require(case.get("nig") == "RESERVADO",
                 "catalogue NIG changed", failures)
 
     result = payload.get("result")

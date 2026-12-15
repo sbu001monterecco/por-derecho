@@ -2,7 +2,7 @@
 
 **Control ID:** `PD-DP748-RSP-MAT8584-20260903`  
 **Status:** source-safe public work product; **not filed; instructed counsel must verify and adapt**  
-**Proceeding:** DP 748/2026 · NIG 3802343220260002351  
+**Proceeding:** DP 748/2026 · NIG RESERVADO  
 **Related:** Cambiario 1048/2019 · ETJ 163/2020 · DP 552/2025 → DP 711/2025 · Concurso 36/2012
 
 ## 1. Procedural posture

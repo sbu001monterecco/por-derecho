@@ -516,7 +516,7 @@
   "effective_register_update": {
     "date": "2026-12-15",
     "event": "AP1126-20261215",
-    "base_sha256": "bd2f641d0ee9599dd36c2fdbc57d6093c900f2dd84c9b289b67a036e3b863398",
+    "base_sha256": "0161e851a4c208df98421754a5d1f02db9099a20bb7db9055f09c0d40845aa27",
     "preserves_historical_projection": true,
     "updates": {
       "TF-CRI-003": {

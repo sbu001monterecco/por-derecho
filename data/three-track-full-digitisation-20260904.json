@@ -43,7 +43,7 @@
     "supervening_event_20260918": {
       "order_date": "2026-09-14",
       "dp": "DP 1901/2026",
-      "nig": "3501643220260016977",
+      "nig": "RESERVADO",
       "iup": "LI2026017152",
       "fiscal_report_date": "2026-07-29",
       "fiscal_requested_outcome": "archive",
@@ -87,7 +87,7 @@
         "repository_digitisation_status": "FULL_PAGE_AWARE_DIGITISATION_IN_GIT"
       },
       "official_status_control": {
-        "nig": "3501643220260016977",
+        "nig": "RESERVADO",
         "court_position": "Plaza n.º 6, Sección de Instrucción, Tribunal de Instancia de Las Palmas de Gran Canaria",
         "latest_primary_event_on_public_page": "Auto dated 2026-09-14: proceeding described as alleged prevarication; records Ministerio Fiscal report dated 2026-07-29 seeking archive; orders sobreseimiento libre/archive",
         "boundary": "The 25-Jun stamped Ref21 filing, same-day 11:23 email to Procuradora María Díaz Vecino, 9-Jul correspondence mapping 1901 to CAM/private Community actors and the 9-Jul stamped private-actor tender under DP1901 contemporaneously corroborate Gil's Ref21 → DP1901 chronology. The 12-Jul providencia and 14-Sep order prove later judicial treatment involving DIP2/prevaricación. The official electronic creation/reparto event and the later Ref24 association mechanism remain authority-production gaps; the signed Fiscal report also remains open.",
@@ -156,7 +156,7 @@
         "repository_digitisation_status": "FULL_PAGE_AWARE_DIGITISATION_IN_GIT"
       },
       "official_status_control": {
-        "nig": "3501643220260016826",
+        "nig": "RESERVADO",
         "iup": "LI2026016921",
         "court_position": "Plaza n.º 1, Sección de Instrucción, Tribunal de Instancia de Las Palmas de Gran Canaria",
         "status": "sobreseimiento provisional communicated 2026-07-21",

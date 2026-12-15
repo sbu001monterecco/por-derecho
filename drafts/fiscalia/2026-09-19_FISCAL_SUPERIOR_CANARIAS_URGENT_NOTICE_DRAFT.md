@@ -19,7 +19,7 @@ No se solicita revocar el Auto ni resolver un recurso judicial.
 
 ## 2. Hecho sobrevenido
 
-The 14-Sep Auto of DP1901, NIG 3501643220260016977 and IUP LI2026017152, signed by Luis Francisco Galván Mesa at Plaza 6, describes a complaint for alleged judicial prevaricación, records a Ministerio Fiscal report of 29 July requesting archive and orders sobreseimiento libre y archivo.
+The 14-Sep Auto of DP1901, NIG RESERVADO and IUP LI2026017152, signed by Luis Francisco Galván Mesa at Plaza 6, describes a complaint for alleged judicial prevaricación, records a Ministerio Fiscal report of 29 July requesting archive and orders sobreseimiento libre y archivo.
 
 The Auto establishes the report's existence/date/requested result. It does not produce its author, Fiscalía, assignment, corpus, index, reasoning, visado or competence analysis.
 

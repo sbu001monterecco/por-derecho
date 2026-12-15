@@ -67,7 +67,7 @@
       "sources": [
         {
           "path": "evidence/judicial/dp-1901-2026/full-text/auto-14sep2026-public-transcription.md",
-          "github_blob_sha": "1f4b4108dc0d61b48e061277e0caadb0036863f5",
+          "github_blob_sha": "4238d035fb947f5e440a410540efd7d26b300425",
           "gitlab_blob_sha": null,
           "gitlab_gap": "PUBLIC_TRANSCRIPTION_NOT_MIRRORED_AT_CANONICAL_PATH"
         }
@@ -107,7 +107,7 @@
         },
         {
           "path": "en/sun-park-takeover-7-june-2018/index.html",
-          "github_blob_sha": "8610e5934e3054d4383bf544e9ebf3f12c8e6ade",
+          "github_blob_sha": "3c5209b7d59225cdb89849cf8897f045e3df00f0",
           "gitlab_blob_sha": "079d94b52195fdb744bad9c6e3b6a1c705766636",
           "host_versions_intentionally_distinct": true
         }

@@ -64,7 +64,7 @@ This allegation is **not** recorded as a finding that CAM, HNT, MYND, RICPE, JDA
 
 ### VERIFIED PROCEDURAL STATUS
 
-DP 1901/2026, NIG 3501643220260016977, is a distinct criminal/documentary-verification proceeding. The currently located 12-Jul-2026 providencia transferred the complaint to the Ministerio Fiscal for five days to report on admissibility. The signed Fiscal report and subsequent judicial decision remain outstanding in the controlled record.
+DP 1901/2026, NIG RESERVADO, is a distinct criminal/documentary-verification proceeding. The currently located 12-Jul-2026 providencia transferred the complaint to the Ministerio Fiscal for five days to report on admissibility. The signed Fiscal report and subsequent judicial decision remain outstanding in the controlled record.
 
 Accordingly:
 

@@ -14,7 +14,7 @@ The reviewed source copies establish this lineage:
 
 - `Diligencias Indeterminadas 0001103/2018-00`
 - `Diligencias Previas 0001132/2018`
-- NIG `3500443220180003508`
+- NIG `RESERVADO`
 - Juzgado de Instrucción nº 2 de Arrecife (antiguo Juzgado Mixto nº 7)
 - Auto of 20 August 2018 ordering provisional dismissal/archive
 - `Rollo 0001010/2018` before the Audiencia Provincial de Las Palmas, Sección Segunda

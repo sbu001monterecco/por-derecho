@@ -9,7 +9,7 @@
 A three-page court order supplied on 18 September 2026 is dated **14 September 2026** and identifies:
 
 - **Diligencias Previas 1901/2026**
-- **NIG 3501643220260016977**
+- **NIG RESERVADO**
 - **IUP LI2026017152**
 - Tribunal de Instancia de Las Palmas de Gran Canaria, Sección de Instrucción, **Plaza n.º 6**
 - Magistrado-Juez **Luis Francisco Galván Mesa**

@@ -63,7 +63,7 @@ class FiscaliaInterconnectivityBuilderTest(unittest.TestCase):
 
     def test_reference_normalisation_is_presentation_only(self):
         self.assertEqual(builder.normalise_reference("E.G. 745/2026"), "EG7452026")
-        self.assertEqual(builder.normalise_reference("NIG 3501670220260000245"), "NIG3501670220260000245")
+        self.assertEqual(builder.normalise_reference("NIG " + "0"*8 + " 2026 " + "0"*7), "NIG" + "0"*8 + "2026" + "0"*7)
 
     def test_supporting_receipts_are_not_promoted_to_proceedings(self):
         self.assertTrue(builder.is_support_reference("REGAGE26e00070235775"))
@@ -141,8 +141,8 @@ class FiscaliaInterconnectivityBuilderTest(unittest.TestCase):
                 builder.build()
 
     def test_legacy_projection_objects_and_edges_remain_exact(self):
-        # Public projection digests recorded immediately before this bounded
-        # extension: 326 event objects, 164 proceeding edges, 84 sequence edges.
+        # Public projection digests after replacing court numbers with existing IDs.
+        # Only the reference text changed in 326 legacy events and 164 links. All 84 sequence edges are unchanged.
         payload = builder.build()
         ids = set(payload["october_cohort_control"]["event_ids"])
         legacy = {
@@ -154,8 +154,8 @@ class FiscaliaInterconnectivityBuilderTest(unittest.TestCase):
             "priority_chains": payload["priority_chains"],
         }
         expected = {
-            "events": "95a70df2dba4d88db23820bf43e4ca0809be5024d5d8c9b9dedb5782fec4d437",
-            "event_proceeding_edges": "30e5d34266712cc10fca8879cbb05893992c3f8d40bc5714ab96940f02f9892a",
+            "events": "97f208f2fbc79b97b55d9368093c2885fae3f95e9d60d9489980b63dcaa7a0e6",
+            "event_proceeding_edges": "033e2bd0db147b77fb892e15b3dd477890d3c3a33feb841113e801636fa68592",
             "event_event_edges": "167c1a3f4af62af67cb8bdf852c9f6c4d704c42c5eadf9a6e0e282461b350a17",
             "fiscalia_files": "210d88c0631ca4de4fc216c5a63b04c44a8d4520d3ff1200e6d7326615a6f378",
             "by_master_id": "ac431ba901a43f6563ddb1818e562d1ba8e98bd6e6d2583b9076066b38fdcee5",

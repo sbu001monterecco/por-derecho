@@ -45,7 +45,7 @@ Do not use a generic `CUATRECASAS_DID_NOTHING` theory. The controlled record con
 ### 4.1 Locked procedural identity
 
 - `TF-CIV-002` — ETJ 163/2020.
-- NIG: `3802342120190009565`.
+- NIG: `RESERVADO`.
 - Direct civil lineage from `TF-CIV-001` — Juicio Cambiario 1048/2019 under the same NIG.
 - Historic JPI nº3 → current Plaza nº3, Sección Civil, La Laguna, canonical institution `PD-SP-I-0038`.
 - ETJ is maintained as **ACTIVE** in the current canonical proceeding-page control.

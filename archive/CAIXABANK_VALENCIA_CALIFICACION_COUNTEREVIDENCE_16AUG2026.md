@@ -20,7 +20,7 @@ Read together with `archive/CAIXABANK_AC_WITNESS_ORIGIN_ADHESION_CONTROL_16AUG20
 
 The controlled primary court record identifies the live proceeding as:
 
-**Procedimiento ordinario [ORD] 1859/2023-9, N.I.G. 46250-42-1-2023-0049579, Juzgado de Primera Instancia nº 27 de Valencia, Aweswell Limited c. CAIXABANK, S.A.**
+**Procedimiento ordinario [ORD] 1859/2023-9, N.I.G. RESERVADO, Juzgado de Primera Instancia nº 27 de Valencia, Aweswell Limited c. CAIXABANK, S.A.**
 
 A signed Diligencia dated **6 November 2025** records that the hearing listed for that day at **10:00** did not proceed and relists it for **28 January 2027 at 10:00**. Contemporaneous counsel correspondence records notice on the evening before that the opposing expert's flight had been cancelled and records Aweswell's decision not to oppose suspension because it wished to question him personally.
 
@@ -102,13 +102,13 @@ The project/client's present strategic objective is to obtain a favourable separ
 
 ## 4. N.I.G. source-control discrepancy
 
-The witness citations and signed 6-Nov-2025 diligence reviewed for ORD 1859/2023-9 carry **N.I.G. 46250-42-1-2023-0049579**. The different N.I.G. formerly recorded in the repository was a transcription error.
+The witness citations and signed 6-Nov-2025 diligence reviewed for ORD 1859/2023-9 carry **N.I.G. RESERVADO**. The different N.I.G. formerly recorded in the repository was a transcription error.
 
 Preserve both identifiers as document metadata. Do not silently merge, correct or infer the reason for the discrepancy without the court's own reconciliation.
 
 For current procedural naming, use the later controlled order:
 
-**Procedimiento ordinario [ORD] 1859/2023-9, N.I.G. 46250-42-1-2023-0049579, Juzgado de Primera Instancia nº 27 de Valencia, Aweswell Limited c. CAIXABANK, S.A.**
+**Procedimiento ordinario [ORD] 1859/2023-9, N.I.G. RESERVADO, Juzgado de Primera Instancia nº 27 de Valencia, Aweswell Limited c. CAIXABANK, S.A.**
 
 ## 5. Evidential use against the Calificación narrative
 
@@ -193,7 +193,7 @@ Controlled source documents/correspondence read for this refresh:
 
 Future searches touching any of these terms must retrieve this control and `archive/CAIXABANK_AC_WITNESS_ORIGIN_ADHESION_CONTROL_16AUG2026.md`:
 
-`CaixaBank` · `CAIXABANK, S.A.` · `Aweswell c. CaixaBank` · `1859/2023-9` · `46250-42-1-2023-0049579` · `Juzgado 27 Valencia` · `6 noviembre 2025` · `28 enero 2027` · `€1,124,445.84` · `Francisco de Borja Rodríguez-Batllori Laffitte` · `testigo propuesto por la parte actora y demandada` · `a petición de Caixabank` · `nos adherimos` · `adhesión` · `riesgo procesal` · `separación AC` · `3304/2025` · `3319/2025` · `Calificación culpable` · `Sentencia 163/2023` · `bank recovery` · `recuperación bancaria`.
+`CaixaBank` · `CAIXABANK, S.A.` · `Aweswell c. CaixaBank` · `1859/2023-9` · `RESERVADO` · `Juzgado 27 Valencia` · `6 noviembre 2025` · `28 enero 2027` · `€1,124,445.84` · `Francisco de Borja Rodríguez-Batllori Laffitte` · `testigo propuesto por la parte actora y demandada` · `a petición de Caixabank` · `nos adherimos` · `adhesión` · `riesgo procesal` · `separación AC` · `3304/2025` · `3319/2025` · `Calificación culpable` · `Sentencia 163/2023` · `bank recovery` · `recuperación bancaria`.
 
 ## Control sentence
 

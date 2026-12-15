@@ -10,7 +10,7 @@ A unitary rerun of the canonical `archive/PROCEEDINGS_MASTER_REGISTER.csv` locat
 
 `VAL-CIV-001` — `JPI nº 27 Valencia` — `Procedimiento 1859/2023`.
 
-That is the same litigation now source-controlled as **Aweswell Limited v CAIXABANK, S.A., ORD 1859/2023-9, NIG 46250-42-1-2023-0049579**.
+That is the same litigation now source-controlled as **Aweswell Limited v CAIXABANK, S.A., ORD 1859/2023-9, NIG RESERVADO**.
 
 The earlier characterization of this file as a **missing-row/new-ID overlay** is superseded. No second master identity is to be created.
 
@@ -28,7 +28,7 @@ This overlay controlled the correction and enrichment of the existing `VAL-CIV-0
 - `Current_Custodian`: `Juzgado de Primera Instancia nº 27 de Valencia`
 - `Reference`: `ORD 1859/2023-9`
 - `Secondary_Reference`: `Aweswell Limited v CAIXABANK, S.A.`
-- `NIG`: `46250-42-1-2023-0049579`
+- `NIG`: `RESERVADO`
 - `Date_or_Period`: `2023–2027`
 - `Connection`: `historic banking / financial-product package; Bankia enforcement; Arrecife Mortgage Enforcement 90/2012; Concurso 36/2012; hotel-asset economic history`
 - `Object_or_Purpose`: `Nullity/restitution and subsidiary damages concerning the mortgage/floor/swap/refinancing/pledge/account/enforcement package, as described in the controlled public dossier`

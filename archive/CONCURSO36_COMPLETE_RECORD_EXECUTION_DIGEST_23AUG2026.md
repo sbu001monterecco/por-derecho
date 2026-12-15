@@ -1,9 +1,9 @@
 # Concurso ordinario 36/2012 — complete-record execution digest
 
 **Control date:** 23 August 2026
-**Proceeding:** Concurso ordinario 36/2012 · NIG 3501647120120000351
+**Proceeding:** Concurso ordinario 36/2012 · NIG RESERVADO
 **Machine-readable control:** `assets/data/concurso36-complete-record-v1.json`
-**Control-file SHA-256 at this run:** `073c275627ec39326f84121001edcf393a692967cde30180eeefb691317b9475`
+**Control-file SHA-256 at this run:** `f7b90b6740966f4114edaa79936cb2daca95a805a09aa6127b143341247f9954`
 **Status:** public-safe analytical digest; not a certified court-file index and not a representation that every court or party document has been obtained or uploaded
 
 ## 1. Result

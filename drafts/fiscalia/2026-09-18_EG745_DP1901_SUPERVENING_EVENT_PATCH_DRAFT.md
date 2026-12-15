@@ -7,7 +7,7 @@
 
 ### HECHO SOBREVINIENTE — DP 1901/2026
 
-Con posterioridad a la versión de control de 12 de septiembre de 2026, el recurrente ha recibido copia de un Auto de 14 de septiembre de 2026 dictado en DP 1901/2026, NIG 3501643220260016977 e IUP LI2026017152. El Auto declara que el procedimiento se incoó por denuncia de presunta prevaricación y hace constar expresamente que el Ministerio Fiscal, mediante informe de 29 de julio de 2026, interesó el archivo de la causa. El propio Auto acuerda sobreseimiento libre y archivo.
+Con posterioridad a la versión de control de 12 de septiembre de 2026, el recurrente ha recibido copia de un Auto de 14 de septiembre de 2026 dictado en DP 1901/2026, NIG RESERVADO e IUP LI2026017152. El Auto declara que el procedimiento se incoó por denuncia de presunta prevaricación y hace constar expresamente que el Ministerio Fiscal, mediante informe de 29 de julio de 2026, interesó el archivo de la causa. El propio Auto acuerda sobreseimiento libre y archivo.
 
 Este hecho modifica una cuestión probatoria concreta del recurso: ya no es hipotética la existencia de una intervención fiscal en DP 1901. Quedan pendientes de producción e identificación el autor del informe, su texto íntegro, el reparto o asignación, el corpus puesto a su disposición, cualquier índice u oficio de remisión, el razonamiento seguido, cualquier visado o instrucción y la trazabilidad que explique la relación entre Control 21, Control 24 y DIP 2/2026.
 

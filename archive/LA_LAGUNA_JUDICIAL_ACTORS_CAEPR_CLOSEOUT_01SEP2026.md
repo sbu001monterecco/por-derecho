@@ -8,9 +8,9 @@ The registration is identity- and capacity-specific only. It does **not** transf
 
 ## Controlled proceedings
 
-- `TF-CIV-001` — Juicio Cambiario 1048/2019 — NIG `3802342120190009565`.
+- `TF-CIV-001` — Juicio Cambiario 1048/2019 — NIG `RESERVADO`.
 - `TF-CIV-002` — ETJ 163/2020 — same NIG and direct enforcement lineage from the cambiario.
-- `TF-CRI-003` / `PD-SP-R-0003` — DP 748/2026 — NIG `3802343220260002351`.
+- `TF-CRI-003` / `PD-SP-R-0003` — DP 748/2026 — NIG `RESERVADO`.
 - `TF-CIV-006` — Procedimiento Ordinario 344/2013 / Sentencia 41/2014.
 - `TF-APP-004` remains an unverified appellate placeholder and receives no invented judicial actor.
 

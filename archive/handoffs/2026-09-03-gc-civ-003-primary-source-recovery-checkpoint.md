@@ -19,7 +19,7 @@ Post-release correction #1376 advanced `main` to `231d25c12108579efdf92365cf7860
 - `GC-CIV-003`
 - Diligencias Preliminares 1041/2017
 - Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria — `PD-SP-I-0048`
-- NIG `3501642120170028407`
+- NIG `RESERVADO`
 - Juan Avello Formoso — `PD-SP-P-0124`
 - Fernando Pérez Polo — `PD-SP-P-0165`
 
@@ -81,7 +81,7 @@ A future deterministic Master-register rebuild should ingest this overlay and re
 
 ## Separate 8-Feb-2018 Mercantil act
 
-The 8-Feb-2018 Mercantil Auto belongs to Concurso ordinario 36/2012, NIG `3501647120120000351`, not to GC-CIV-003. It remains context only. Its Judge/LAJ identities must not be imported into GC-CIV-003.
+The 8-Feb-2018 Mercantil Auto belongs to Concurso ordinario 36/2012, NIG `RESERVADO`, not to GC-CIV-003. It remains context only. Its Judge/LAJ identities must not be imported into GC-CIV-003.
 
 ## Publication state at this checkpoint
 

@@ -4,7 +4,7 @@
 - Source date: 13 de enero de 2026
 - Source pages: 5
 - Source SHA-256: `d42051eea0ff28bc230ef58315333729a84454b8376b23ad7bbc5db35e3a77a4`
-- Later proceeding: DIP 2/2026, NIG `3501670220260000245`
+- Later proceeding: DIP 2/2026, NIG `RESERVADO`
 - Source role: escrito de parte que originó el módulo posteriormente recibido por Fiscalía de la Comunidad Autónoma de Canarias
 - Privacy: NIE y otros identificadores personales directos omitidos en esta transcripción pública; texto sustantivo conservado
 - Status: transcription from the source PDF located in the controlled mailbox

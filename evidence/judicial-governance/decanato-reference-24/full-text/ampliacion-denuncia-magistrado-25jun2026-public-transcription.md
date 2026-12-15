@@ -530,7 +530,7 @@ control 24; e indicación manuscrita «Al Juzgado de Instrucción que por turno 
 Las  fuentes  principales  cuya  obtención  se  interesa  son  documentos  judiciales  oficialmente
 localizables. En particular:
   Concurso Ordinario 36/2012, Sección 5.ª, seguido ante el Juzgado de lo Mercantil nº 1 de Las
-   Palmas, NIG 3501647120120000351.
+   Palmas, NIG RESERVADO.
 
                     D. Gil Marer - Aportación complementaria autosuficiente de 25 de junio de 2026 | Página
 
@@ -547,7 +547,7 @@ APORTACIÓN COMPLEMENTARIA AUTOSUFICIENTE - CONTROL 24 - CONCURSO
   Auto de 6 de mayo de 2021 dictado en el Concurso Ordinario 36/2012, documento electrónico
    A05003250-35d110b63a457e35e4ac75a77ac1620305768949.
    Ejecución Hipotecaria 86/2013, dimanante del Concurso Abreviado 38/2012 de Talleres Jinámar,
-    S.L., NIG 3501647120120000388.
+    S.L., NIG RESERVADO.
   Auto de 16 de enero de 2020 dictado en dicha Ejecución Hipotecaria 86/2013, documento
     electrónico A05003250-35e62b2f45cd62b54d78edf41941579180234365.
 El Auto 78/2019, de 23 de julio de 2019, de la Sección Cuarta de la Audiencia Provincial de Las

@@ -10,7 +10,7 @@ D. Gil Marer, cuyos datos identificativos constan en las actuaciones relacionada
 3. el asiento de reparto o remisión generado por Ref.24, incluida cualquier rectificación, devolución, reasignación o cambio de destino;
 4. el asiento de la referencia diaria n.º 21 de 25/06/2026, su digitalización, reparto, órgano receptor y NIG/IUP al que quedó asociada;
 5. el asiento de la referencia diaria n.º 22 de 18/06/2026 y su correspondencia posterior con DP 1956/2026, sólo como comparador de trazabilidad;
-6. la fecha y acto mediante el cual Ref.21, Ref.24 o la ampliación de Ref.24 quedaron vinculadas, en su caso, a DP 1901/2026, NIG 3501643220260016977, IUP LI2026017152;
+6. la fecha y acto mediante el cual Ref.21, Ref.24 o la ampliación de Ref.24 quedaron vinculadas, en su caso, a DP 1901/2026, NIG RESERVADO, IUP LI2026017152;
 7. cualquier acto de desglose, acumulación, unión, reasignación, devolución o segregación aplicable a esos documentos;
 8. el índice o certificado suficiente para identificar el documento que originó electrónicamente DP 1901/2026.
 

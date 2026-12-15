@@ -11,7 +11,7 @@ The repository's source-controlled public CaixaBank/Valencia dossier records, fr
 - **Parties:** Aweswell Limited v CAIXABANK, S.A.;
 - **proceeding:** Ordinary Proceeding `[ORD] 1859/2023-9`;
 - **court:** Juzgado de Primera Instancia nº 27 de Valencia;
-- **N.I.G.:** `46250-42-1-2023-0049579`;
+- **N.I.G.:** `RESERVADO`;
 - **current hearing:** **28 January 2027 at 10:00**;
 - **status:** pending and contested; no merits judgment or adjudicated recovery located in the controlled public record.
 
@@ -42,7 +42,7 @@ The prior **field-completeness / canonical-consolidation defect** is closed. On 
 - `Stream`: `Civil / banking / financial products`
 - `Reference`: `ORD 1859/2023-9`
 - `Secondary_Reference`: `Aweswell Limited v CAIXABANK, S.A.`
-- `NIG`: `46250-42-1-2023-0049579`
+- `NIG`: `RESERVADO`
 - `Date_or_Period`: `2023–2027`
 - `Connection`: `historic banking / financial-product package; Bankia enforcement; Arrecife Mortgage Enforcement 90/2012; Concurso 36/2012; hotel-asset economic history`
 - `Object_or_Purpose`: `Nullity/restitution and subsidiary damages concerning the mortgage/floor/swap/refinancing/pledge/account/enforcement package, as described in the controlled public dossier`

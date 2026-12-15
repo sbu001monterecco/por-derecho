@@ -2,7 +2,7 @@
 
 **Court:** Plaza No. 4 of the Tribunal de Instancia (Investigation Section), San Cristóbal de La Laguna  
 **Proceeding:** Diligencias Previas 748/2026  
-**NIG:** 3802343220260002351  
+**NIG:** RESERVADO  
 **Complainant:** Gil Marer  
 **Reported parties:** Cuatrecasas / Gonçalves Pereira, S.L.P.  
 **Counsel for complainant:** Carlos Llamas Sanz  

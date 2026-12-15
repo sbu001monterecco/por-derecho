@@ -39,6 +39,13 @@ assert digest(Path('archive/PROCEEDINGS_MASTER_REGISTER.csv').read_bytes())==jso
 def screen(s):
  assert not re.search(r'(?i)mail\.google|docs\.google|drive\.google|@monterecco|regage\d+|lexnet|libfile_|[0-9]{17,}|gitlab.com/|/private/|(?:^|\W)NIG\b',s)
 screen(canonical(g).decode())
+privacy=re.compile(r"(?<![0-9A-Za-z])\d{5}[ .-]?\d{2}[ .-]?\d[ .-]?(?:19|20)\d{2}[ .-]?\d{7}(?![0-9A-Za-z])")
+assert len(pins["components"])==24 and set(pins["components"])<=set(pins["panels"])
+assert all(sum(p.startswith(lang+"/") for p in pins["components"])==12 for lang in ("en","es"))
+for filename in pins["privacy_paths"]:
+ body=Path(filename).read_text()
+ assert not privacy.search(body),filename
+ assert not re.search(r"(?i)mail\.google|docs\.google|drive\.google|@monterecco|regage\d{10,}",body),filename
 for path,pin in pins['files'].items():
  if path==data_path:continue
  if not path.endswith('/index.html'):
@@ -47,6 +54,15 @@ for path,pin in pins['files'].items():
  raw=get(path)
  assert digest(raw)==pin,path
  html=raw.decode()
+ assert not privacy.search(html),path
+ if path in pins["components"]:
+  assert html.count('id="uc-evidence-path"')==1,path
+  widget=html.split("<!--pd-ucf-close-->",1)[1].split("</section>",1)[0]+"</section>"
+  assert digest(widget.encode())==pins["components"][path],path
+  screen(widget)
+  assert widget.count("<details ")==8 and widget.count("<summary ")==8
+  ids=re.findall(r'href="[^"]*sun-park-36/#uc-([^"]+)"',widget)
+  assert len(set(ids))==8 and set(ids)<=set(nodes),path
  assert html.count('<!--pd-ucf-open-->')==html.count('<!--pd-ucf-close-->')==1
  block=html.split('<!--pd-ucf-open-->')[1].split('<!--pd-ucf-close-->')[0]
  screen(block)
@@ -76,7 +92,7 @@ print('PASS',len(pins['panels']),'public pages',len(g['edges']),'edges',proof,fl
 
 
 def peer_readback():
- # QA only for the already published R1 candidate. Never send local content or credentials.
+ # Verify the shared R1 panels and artwork throughout this incremental release. Never send local content or credentials.
  root='https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/'
  art='assets/images/sun-park-nine-block-approved-1408749b09a9.png'
  checks={data_path:pins['files'][data_path],art:'1408749b09a970e31b638a4de514c521f5889cfeb9558c816e378c16fdf10e93'}
@@ -122,7 +138,7 @@ def peer_readback():
 
 import os
 if '--peer' in sys.argv or (
- pins.get('revision')=='PD-SP-UCF-20261215-001-R1'
+ pins.get('revision') in {'PD-SP-UCF-20261215-001-R1','PD-SP-UCF-20261215-001-R2'}
  and pins.get('canonical_candidate')=='61c89669dcabd6f2fbf36e377e67764e0b0f3c29'
  and (live or ('--source' not in sys.argv and os.environ.get('GITHUB_EVENT_NAME')=='pull_request'))
 ):

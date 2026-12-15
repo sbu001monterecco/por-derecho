@@ -4,7 +4,7 @@
 - Source date: 8 de febrero de 2026
 - Source pages: 5
 - Source SHA-256: `07dc79179397f680f0201075618d6782af31a6432c823a1addf341a0f75bf1be`
-- Later proceeding: DIP 2/2026, NIG `3501670220260000245`
+- Later proceeding: DIP 2/2026, NIG `RESERVADO`
 - Privacy: NIE omitido; texto sustantivo conservado
 - Status: transcription from source PDF located in the controlled mailbox
 
@@ -80,7 +80,7 @@ Mediante Decreto de fecha 27 de enero de 2026, dictado en:
 
 Procedimiento: Diligencias de investigación preprocesal  
 Nº Procedimiento: 0000020/2026  
-NIG: 3803870220260000387
+NIG: RESERVADO
 
 la Fiscalía Provincial de Santa Cruz de Tenerife acordó:
 

@@ -2,7 +2,7 @@
 
 **Control:** `PD-DP748-ACT-004-FULLTEXT`  
 **Procedimiento:** Diligencias Previas 748/2026  
-**NIG:** `3802343220260002351`  
+**NIG:** `RESERVADO`  
 **Órgano:** Plaza nº 4 del Tribunal de Instancia, Sección Instrucción, San Cristóbal de La Laguna (`PD-SP-I-0037`)  
 **Magistrada-Juez:** Graciela Pérez-Valencia Díaz (`PD-SP-P-0147`)  
 **Fecha de firma electrónica:** 16 de julio de 2026  

@@ -90,7 +90,7 @@ The minimum acceptable treatment demonstrated by the current control separates a
 
 - proceeding: **Rollo 1010/2018**;
 - decision: **Auto 804/2018**;
-- NIG: **3500443220180003508**;
+- NIG: **RESERVADO**;
 - exact organ: **Audiencia Provincial de Las Palmas — Sección Segunda**;
 - parent route: **DI 1103/2018-00 → DP 1132/2018 → Rollo 1010/2018 / Auto 804/2018**;
 - panel, parties, party-specific professional appearances, date, disposition and costs where supported;

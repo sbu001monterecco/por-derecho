@@ -5,7 +5,7 @@
 - Evidence ID: `EVID-2026-DP1901-AUTO-14SEP-001`
 - Court: Plaza n.º 6 del Tribunal de Instancia (Sección Instrucción), Las Palmas de Gran Canaria
 - Procedure: Diligencias Previas 1901/2026
-- NIG: `3501643220260016977`
+- NIG: `RESERVADO`
 - IUP: `LI2026017152`
 - Complainant: Gil Marer
 - Date of order: 14 de septiembre de 2026

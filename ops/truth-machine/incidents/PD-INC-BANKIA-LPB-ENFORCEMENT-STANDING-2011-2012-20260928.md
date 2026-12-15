@@ -171,7 +171,7 @@ No hypothesis is a finding.
 
 The present live case is controlled as:
 
-**Aweswell Limited v CaixaBank, S.A. — ORD 1859/2023-9 — JPI nº 27 Valencia — NIG 46250-42-1-2023-0049579 — preserved hearing 28-Jan-2027 at 10:00.**
+**Aweswell Limited v CaixaBank, S.A. — ORD 1859/2023-9 — JPI nº 27 Valencia — NIG RESERVADO — preserved hearing 28-Jan-2027 at 10:00.**
 
 The evidence/litigation layer and engagement/resolution layer are coordinated but separate.
 

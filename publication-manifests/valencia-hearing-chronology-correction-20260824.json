@@ -1,5 +1,5 @@
 {
-  "schema": "por-derecho.publication-manifest.v1",
+  "schema": "por-derecho.publication-state.v1",
   "publication_id": "VALENCIA-HEARING-CHRONOLOGY-CORRECTION-20260824",
   "control_marker": "valencia-hearing-chronology-correction-20260824",
   "owner": "Gil Marer / Por Derecho",
@@ -10,7 +10,7 @@
   "controlling_status": {
     "court": "Juzgado de Primera Instancia nº 27 de Valencia",
     "proceeding": "1859/2023-9",
-    "nig": "46250-42-1-2023-0049579",
+    "nig": "RESERVADO",
     "original_hearing": "2025-11-06 10:00 Europe/Madrid — did not proceed",
     "short_notice": "Opposing expert reported a cancelled flight on the evening before; Aweswell did not oppose because it wished to question him personally.",
     "relisted_hearing": "2027-01-28 10:00 Europe/Madrid — current verified setting",
@@ -143,5 +143,7 @@
       "HTML, JSON, JavaScript and Atom syntax checks",
       "exact-SHA Pages deployment and live readback"
     ]
-  }
+  },
+  "predecessor_schema": "por-derecho.publication-manifest.v1",
+  "schema_version": "1.0.0"
 }

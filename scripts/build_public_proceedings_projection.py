@@ -141,6 +141,9 @@ def build_projection() -> dict[str, object]:
                 f"canonical CSV line {line_number} is not covered by the public policy"
             )
         public_record = {field: row.get(field, "") or "" for field in FIELD_ALLOWLIST}
+        if public_record.get("NIG") not in ("","RESERVADO") or re.search(r"(?<![0-9A-Za-z])\d{5}[ .-]?\d{2}[ .-]?\d[ .-]?(?:19|20)\d{2}[ .-]?\d{7}(?![0-9A-Za-z])", str(public_record)):
+            raise ProjectionError("court identifier in public data")
+        public_record["NIG"] = ""
         for field, value in public_record.items():
             for label, pattern in FORBIDDEN_PUBLIC_VALUE_PATTERNS.items():
                 if pattern.search(value):

@@ -144,7 +144,7 @@ The recovered private archive contains **30 PDF objects / 42 pages**. Its exact 
 
 ### 16.1 The 24 February 2015 event is now primary-record proved
 
-The one-page providencia identifies JI nº 3 Arrecife, DP 0000332/2014, NIG 3500443220140001497, and **Rafael Lis Estévez** as the magistrate issuing this act. Its operative text admits:
+The one-page providencia identifies JI nº 3 Arrecife, DP 0000332/2014, NIG RESERVADO, and **Rafael Lis Estévez** as the magistrate issuing this act. Its operative text admits:
 
 | Side | Representative admitted | Represented parties expressly named |
 |---|---|---|
