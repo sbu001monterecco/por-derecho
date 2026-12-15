@@ -123,6 +123,15 @@ with sync_playwright() as p:
      reports.append([host,lang,width,'pass',over])
     except Exception as e:print(host,lang,width,str(e)[:240],errs[:3],flush=True);reports.append([host,lang,width,'fail',str(e)[:280]])
     page.close()
+ for lang,slug in [('en','master-proceedings-register'),('es','registro-maestro-procedimientos')]:
+  page=b.new_page(viewport=dict(width=390,height=844))
+  page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base+'/') else r.abort())
+  assert page.goto(base+'/'+lang+'/'+slug+'/#record-TF-APP-004',wait_until='domcontentloaded').ok
+  row=page.locator('tr[data-master-id="TF-APP-004"]')
+  row.wait_for(timeout=30000)
+  assert '1126/2026' in row.inner_text() and 'UNVERIFIED' not in row.inner_text()
+  assert row.locator('[data-isolation-master-id="TF-APP-004"]').count()==1
+  page.close()
  b.close()
 srv.shutdown()
 print(reports)
