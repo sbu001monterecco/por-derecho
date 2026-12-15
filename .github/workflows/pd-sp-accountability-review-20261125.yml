@@ -149,7 +149,16 @@ jobs:
                           sec.locator('h2').wait_for(state='visible')
                           row['widths']=sec.evaluate('e=>[e.clientWidth,e.scrollWidth,innerWidth,document.documentElement.scrollWidth]')
                           assert row['widths'][1]<=row['widths'][0]+2, 'release panel overflows'
+                          # Exercise lazy images by visiting their actual positions. Keep the
+                          # native resource URL and normal decoding behaviour throughout.
+                          for image in page.locator("img:visible").all():
+                              if not image.evaluate('e=>e.naturalWidth>0'):
+                                  image.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
+                                  image.evaluate('e=>Promise.race([e.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,7000))])')
+                          sec.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
                           row['images']=page.locator('img').evaluate_all('xs=>xs.filter(x=>x.offsetWidth>0).map(x=>[x.naturalWidth,x.naturalHeight])')
+                          row['unloaded']=page.locator('img:visible').evaluate_all('xs=>xs.filter(e=>!e.naturalWidth).map(e=>new URL(e.src).pathname)')
+                          assert not row['unloaded'], 'visible image failed to load'
                           file=out/('%s-%02d.png'%(mode,idx))
                           page.screenshot(path=file,animations='disabled')
                           row['screenshot']=[file.name,digest(file.read_bytes())]
