@@ -100,11 +100,12 @@ def delta(before, after):
     existing_names = defaultdict(set)
     for rid, row in before.items():
         expected = row
-        if rid == "PD-SP-P-0119" and row != after[rid]:
-            # Preserve every byte of the field values except one court reference.
+        budget = {"PD-SP-R-0001":1,"PD-SP-R-0003":1,"PD-SP-R-0006":1,"PD-SP-R-0023":2,"PD-SP-R-0024":2,"PD-SP-R-0025":2,"PD-SP-R-0027":2,"PD-SP-R-0028":2,"PD-SP-P-0119":1}
+        if rid in budget and row != after[rid]:
+            # Preserve every byte of the field values except court references.
             content = json.dumps(row, ensure_ascii=False, sort_keys=True)
-            revised, count = re.subn(r"(?<=NIG )\d{5}\d{2}\d(?:19|20)\d{2}\d{7}(?!\d)", "RESERVADO", content)
-            require(count == 1, "Unexpected redaction scope")
+            revised, count = re.subn(r"(?<![0-9A-Za-z])\d{5}\d{2}\d(?:19|20)\d{2}\d{7}(?!\d)", "RESERVADO", content)
+            require(count == budget[rid], "Unexpected redaction scope")
             expected = json.loads(revised)
         preserve_fields(expected, after[rid], rid)
         for name in [row['name'], *row.get('aliases', [])]:
