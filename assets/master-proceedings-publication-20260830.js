@@ -193,7 +193,7 @@
         }
         body.innerHTML = visible.map((r) => {
           const stateValue = norm(r.Is_Proceeding).toUpperCase() || 'UNVERIFIED';
-          const traceHref = r.Master_ID === "TF-APP-004" ? detailRoutes[r.Master_ID][lang] : `${mapRoutes[lang]}#trace-proceeding=${encodeURIComponent(r.Master_ID)}`;
+          const traceHref = `${mapRoutes[lang]}#trace-proceeding=${encodeURIComponent(r.Master_ID)}`;
           const isExactProceeding = stateValue === 'TRUE';
           const isolationHref = `${mapRoutes[lang]}#isolation-test=${encodeURIComponent(r.Master_ID)}`;
           const isolationLink = isExactProceeding && prismIds.has(r.Master_ID)
