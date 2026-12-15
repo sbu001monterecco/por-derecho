@@ -242,7 +242,7 @@ if valencia:
         errors.append("PROC-VALENCIA-1859-2023-9: claimant must be ACT-AWESWELL")
     if refs(valencia, "defendant_actor_refs") != ["ACT-CAIXABANK"]:
         errors.append("PROC-VALENCIA-1859-2023-9: defendant must be ACT-CAIXABANK")
-    if valencia.get("nig") != "46250-42-1-2023-0049579":
+    if valencia.get("nig") != "RESERVADO":
         errors.append("PROC-VALENCIA-1859-2023-9: controlled NIG mismatch")
 
 haya = by_id("actors.json", "ACT-HAYA")

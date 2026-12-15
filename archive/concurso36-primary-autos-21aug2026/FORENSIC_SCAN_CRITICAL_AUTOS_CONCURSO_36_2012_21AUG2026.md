@@ -203,7 +203,7 @@ Completeness constraints remain material. The full court expediente was not avai
 
 ## Record 1 — declaration of concurso, 6 June 2012
 
-**A. Identification.** Auto, Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria, Concurso Ordinario 36/2012, NIG 3501647120120000351; Judge Alberto López Villarrubia; 9 pages; complete scanned copy, S01. No schedules are appended to the copy. The act was dated 6 June, electronically/physically notified in the following days.
+**A. Identification.** Auto, Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria, Concurso Ordinario 36/2012, NIG RESERVADO; Judge Alberto López Villarrubia; 9 pages; complete scanned copy, S01. No schedules are appended to the copy. The act was dated 6 June, electronically/physically notified in the following days.
 
 **B. Parties and application.** LPB, through procurador Tomás Ramírez Hernández, applied on 4 June for voluntary insolvency. The order records no opposing party because it was the debtor's voluntary application. The application asserted LPB's centre of main interests at its Yaiza registered office and present insolvency. Creditors and third-party Sun Park owners were not adjudicated against by this opening act.
 

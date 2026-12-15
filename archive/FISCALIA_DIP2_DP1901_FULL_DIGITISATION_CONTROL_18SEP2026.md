@@ -46,7 +46,7 @@ These are attributed analytical criticisms, not adjudicated findings of prosecut
 A page-accounted public transcription has been created for the 14 September 2026 order:
 
 - DP 1901/2026
-- NIG 3501643220260016977
+- NIG RESERVADO
 - IUP LI2026017152
 - Magistrado-Juez Luis Francisco Galván Mesa
 - three source photographs supplied 18 September 2026

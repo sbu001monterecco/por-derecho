@@ -146,7 +146,7 @@ def main() -> int:
     app_master={**app_master,**delta["updates"]["TF-APP-004"]["en"]}
     require(app_master.get("Is_Proceeding") == "TRUE" and app_master.get("Reference")=="RPL 1126/2026", "appeal reference drift")
     require(app_master.get("Parent_Master_ID") == "TF-CRI-003", "TF-APP-004 parent drift")
-    require(etj_master.get("NIG") == "3802342120190009565", "ETJ NIG missing")
+    require(etj_master.get("NIG") == "RESERVADO", "ETJ NIG missing")
 
     proceeding_by_id = {row.get("id"): row for row in records(PROCEEDINGS)}
     dp_identity = proceeding_by_id.get("PD-SP-R-0003", {})

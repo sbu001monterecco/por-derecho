@@ -3,7 +3,7 @@
 **Control:** `PD-DP748-HANDOVER-20260902-01`  
 **As of:** 2 September 2026  
 **Canonical proceeding:** `TF-CRI-003 / PD-SP-R-0003`  
-**Identity lock:** DP 748/2026 + NIG 3802343220260002351 + Plaza nº 4, Sección Instrucción, San Cristóbal de La Laguna.
+**Identity lock:** DP 748/2026 + NIG RESERVADO + Plaza nº 4, Sección Instrucción, San Cristóbal de La Laguna.
 
 ## Controlling correction
 

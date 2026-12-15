@@ -56,7 +56,7 @@ The reusable ripple overlay adds a visible thumbnail/card on both ES and EN Caix
 - Aweswell Limited v CAIXABANK, S.A.
 - Procedimiento Ordinario 1859/2023-9.
 - Juzgado de Primera Instancia nº 27 de Valencia.
-- NIG 46250-42-1-2023-0049579.
+- NIG RESERVADO.
 - Signed diligence dated 6 November 2025.
 - Live hearing: 28 January 2027 at 10:00.
 - Pending and contested; no merits judgment is asserted by this publication.

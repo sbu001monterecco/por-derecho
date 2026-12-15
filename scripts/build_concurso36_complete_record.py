@@ -315,7 +315,7 @@ def main() -> None:
             "court": "Juzgado de lo Mercantil n.º 1 de Las Palmas de Gran Canaria",
             "proceeding": "Concurso ordinario 36/2012",
             "debtor": "Luchy Playa Blanca, S.L.U. (LPB)",
-            "nig": "3501647120120000351",
+            "nig": "RESERVADO",
         },
         "result": {
             "inventory_status": "INVENTORY PARTIAL — CERTIFIED DOCKET OR RECORDS STILL MISSING",

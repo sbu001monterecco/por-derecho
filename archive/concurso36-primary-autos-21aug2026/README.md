@@ -2,7 +2,7 @@
 
 **Status:** public-safe analytical archive
 **Cut-off:** 21 August 2026
-**Proceeding:** Concurso ordinario 36/2012, Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria, NIG 3501647120120000351
+**Proceeding:** Concurso ordinario 36/2012, Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria, NIG RESERVADO
 **Debtor:** Luchy Playa Blanca, S.L.U. (LPB)
 
 > **Supersession control — 23 August 2026.** This directory preserves an analytical snapshot of an unmerged 21 August branch. Its description of the creditor-substitution order as body-dated 8 February with 9/14 February signature layers conflicts with the later repository primary-source control. The current canonical date is **15 February 2018**. The 8/9/14 reconstruction requires direct reinspection of the complete three-page source and must not be repeated as an established fact. The machine-readable index and gap register in this public derivative have been corrected to that current control; historical report bodies remain visibly marked as superseded evidence of the earlier analysis. See `../CORRECTION_REGISTER_RETRACTO_DP1041_ADDENDUM_19AUG2026.md`, `../CORRECTION_REGISTER_CAM_7JUNE_CRIMINAL_LEAD_ADDENDUM_23AUG2026.md` and `../../assets/data/concurso36-what-court-ordered-v1.json`.

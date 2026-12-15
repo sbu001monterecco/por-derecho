@@ -30,7 +30,7 @@ The material reasoning, correction, implementation state, limitations and next a
 - Original hearing: **6 November 2025 at 10:00 Europe/Madrid**.
 - Short-notice event: the opposing expert reported a cancelled flight on the evening before; Aweswell did not oppose suspension because it wished to question him personally.
 - Current relisted hearing: **28 January 2027 at 10:00 Europe/Madrid**.
-- Proceeding: Juzgado de Primera Instancia nº 27 de Valencia, ORD 1859/2023-9, N.I.G. `46250-42-1-2023-0049579`.
+- Proceeding: Juzgado de Primera Instancia nº 27 de Valencia, ORD 1859/2023-9, N.I.G. `RESERVADO`.
 - Status: pending and contested; no merits judgment or adjudicated recovery has been located.
 - The former **October 2026 at noon** entry is a superseded repository transcription error, not a second postponement.
 - The correspondence does not establish tactical delay. Native correspondence and the unredacted court record remain outside public Git.

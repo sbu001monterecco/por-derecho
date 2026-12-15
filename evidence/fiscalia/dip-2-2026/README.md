@@ -2,7 +2,7 @@
 
 This directory preserves the public-safe official-record layer for the opening,
 closure and notification of **Diligencias de investigación preprocesal n.º
-2/2026**, NIG `3501670220260000245`.
+2/2026**, NIG `RESERVADO`.
 
 The native official PDFs remain the source of truth for signatures, layout and
 verification. The public repository contains reproducible redacted derivatives

@@ -3,7 +3,7 @@
 > **SUPERSEDED DATE LAYER — 23 August 2026.** This 21 August report body preserves an earlier 8/9/14-February reconstruction for the creditor-substitution order. It is not the current publication control. The repository now uses **15 February 2018** and a twenty-day appeal, while direct reinspection of the complete three-page source remains open. Do not quote the earlier date layers as established fact.
 
 **Court:** Juzgado de lo Mercantil nº 1 de Las Palmas de Gran Canaria
-**Proceeding:** Concurso ordinario 36/2012, NIG 3501647120120000351
+**Proceeding:** Concurso ordinario 36/2012, NIG RESERVADO
 **Debtor:** Luchy Playa Blanca, S.L.U. (LPB)
 **Cut-off:** 21 August 2026
 **Repository/live deployment audited:** `127054053b750cb1d2a32591da3ce5dc04921a04`

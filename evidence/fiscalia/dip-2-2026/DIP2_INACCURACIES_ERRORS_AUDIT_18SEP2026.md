@@ -1,7 +1,7 @@
 # DIP 2/2026 — inexactitudes, contradicciones y errores alegados — control 18 septiembre 2026
 
 **Authority:** Fiscalía de la Comunidad Autónoma de Canarias  
-**Procedure:** DIP 2/2026 · NIG 3501670220260000245  
+**Procedure:** DIP 2/2026 · NIG RESERVADO  
 **Source basis:** 6-Mar archive decree, 9-Mar notice, 11-Mar registered update, subsequent RPL 3304/2025 / 3319/2025 record, and 14-Sep-2026 DP 1901 order.  
 **Rule:** distinguish source-proved factual discrepancy from attributed legal/analytical criticism. No item below, standing alone, proves intentional falsehood, prevaricación, capture, coordination or criminal liability.
 

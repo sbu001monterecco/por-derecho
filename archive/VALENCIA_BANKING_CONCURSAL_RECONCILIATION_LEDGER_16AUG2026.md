@@ -19,7 +19,7 @@ Read together with `archive/CAIXABANK_VALENCIA_CALIFICACION_COUNTEREVIDENCE_16AU
 
 The current controlled proceeding is:
 
-**Procedimiento ordinario [ORD] 1859/2023-9, N.I.G. 46250-42-1-2023-0049579, Juzgado de Primera Instancia nº 27 de Valencia, Aweswell Limited c. CAIXABANK, S.A.**
+**Procedimiento ordinario [ORD] 1859/2023-9, N.I.G. RESERVADO, Juzgado de Primera Instancia nº 27 de Valencia, Aweswell Limited c. CAIXABANK, S.A.**
 
 - Latest controlled scheduling order: Diligencia de Ordenación, 6-Nov-2025.
 - Original hearing: **6 November 2025 at 10:00**; it did not proceed after short-notice notice that the opposing expert's flight had been cancelled.
@@ -29,7 +29,7 @@ The current controlled proceeding is:
 
 ### N.I.G. metadata control
 
-The signed 6-Nov-2025 diligence and the earlier witness citations reviewed for ORD 1859/2023-9 carry **N.I.G. 46250-42-1-2023-0049579**. The former repository reference to a different N.I.G. was a transcription error and is superseded.
+The signed 6-Nov-2025 diligence and the earlier witness citations reviewed for ORD 1859/2023-9 carry **N.I.G. RESERVADO**. The former repository reference to a different N.I.G. was a transcription error and is superseded.
 
 ## Pending recovery / pleaded quantum
 

@@ -37,7 +37,7 @@ The source-controlled CaixaBank/Valencia dossier already records the signed-dili
 - Aweswell Limited v CAIXABANK, S.A.;
 - `ORD 1859/2023-9`;
 - JPI nº27 Valencia;
-- NIG `46250-42-1-2023-0049579`;
+- NIG `RESERVADO`;
 - 28 January 2027 at 10:00;
 - pending and contested.
 

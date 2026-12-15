@@ -2,7 +2,7 @@
 
 **Control:** `PD-DP748-ACT-004-FULLTEXT-EN`  
 **Proceeding:** Preliminary Criminal Proceedings 748/2026  
-**NIG:** `3802343220260002351`  
+**NIG:** `RESERVADO`  
 **Court:** Seat No. 4, Court of First Instance, Criminal Investigation Section, San Cristóbal de La Laguna (`PD-SP-I-0037`)  
 **Judge:** Graciela Pérez-Valencia Díaz (`PD-SP-P-0147`)  
 **Electronically signed:** 16 July 2026  

@@ -168,7 +168,7 @@ The raw complaint is not public because it contains the complainant's NIE, addre
 
 ## 8. DP 1901/2026, additions and cross-evidence
 
-DP 1901/2026 has NIG `3501643220260016977`. The located 12 July 2026 providencia gave the Public Prosecutor five days to report on admission in relation to DIP 2/2026. No later signed admission/dismissal decision was located at the control date.
+DP 1901/2026 has NIG `RESERVADO`. The located 12 July 2026 providencia gave the Public Prosecutor five days to report on admission in relation to DIP 2/2026. No later signed admission/dismissal decision was located at the control date.
 
 DP 1901 is primarily the private-actor/CAM lane. Its relevance to AC analysis is evidential and finite:
 

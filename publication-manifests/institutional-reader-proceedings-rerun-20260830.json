@@ -22,7 +22,7 @@
   "canonical_correction": {
     "master_id": "VAL-CIV-001",
     "proceeding": "ORD 1859/2023-9",
-    "nig": "46250-42-1-2023-0049579",
+    "nig": "RESERVADO",
     "hearing": "2027-01-28T10:00:00+01:00",
     "correction_type": "existing-row field consolidation; no duplicate Master ID",
     "remaining_technical_gap": "physical consolidation of stale raw VAL-CIV-001 CSV fields; correction overlay remains controlling until that rewrite"

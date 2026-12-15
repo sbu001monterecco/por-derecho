@@ -32,12 +32,12 @@ if MAN.exists():
 for page in (ES,EN):
     if page.exists():
         s=page.read_text()
-        for marker in ("dp332-auto-31may2016-public-transcription.pdf","LINKAGE","3500443220140001497","2effd2f225797e013939a36d2cee255755873790c023aba3ec53f5deabc4473c"):
+        for marker in ("dp332-auto-31may2016-public-transcription.pdf","LINKAGE","RESERVADO","2effd2f225797e013939a36d2cee255755873790c023aba3ec53f5deabc4473c"):
             if marker not in s: errors.append(f"{page.relative_to(ROOT)} missing {marker}")
 
 if LINK.exists():
     data=json.loads(LINK.read_text())
-    if data.get("proceeding",{}).get("nig")!="3500443220140001497": errors.append("linkage NIG mismatch")
+    if data.get("proceeding",{}).get("nig")!="RESERVADO": errors.append("linkage NIG mismatch")
     if "conspiracy" not in data.get("not_established",[]): errors.append("linkage proof boundary missing")
 
 if GOV.exists():

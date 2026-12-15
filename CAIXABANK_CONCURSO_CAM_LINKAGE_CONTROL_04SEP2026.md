@@ -15,7 +15,7 @@ Add an evidence-led bridge to the canonical Spanish CaixaBank Valencia dossier e
 - Aweswell Limited v CAIXABANK, S.A.
 - Procedimiento Ordinario 1859/2023-9
 - Juzgado de Primera Instancia nº 27 de Valencia
-- N.I.G. 46250-42-1-2023-0049579
+- N.I.G. RESERVADO
 - Current hearing: 28 January 2027 at 10:00
 - Pending and contested; no merits judgment is represented as having been issued.
 

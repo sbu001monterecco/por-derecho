@@ -38,7 +38,7 @@ The browser gate exercised the actual public Pages site and proved:
 2. `GC-CIV-003` Spanish and English proceeding pages load.
 3. Las Palmas historic civil justice-authority pages load in ES/EN.
 4. Master Proceedings register and proceedings map load in ES/EN.
-5. The locked `GC-CIV-003` page exposes NIG `3501642120170028407`, court `PD-SP-I-0048`, Juan Avello Formoso `PD-SP-P-0124`, Fernando Pérez Polo `PD-SP-P-0165`, and the explicit open documentary gap text.
+5. The locked `GC-CIV-003` page exposes NIG `RESERVADO`, court `PD-SP-I-0048`, Juan Avello Formoso `PD-SP-P-0124`, Fernando Pérez Polo `PD-SP-P-0165`, and the explicit open documentary gap text.
 6. Homepage search click-throughs resolve the 1041/2017 reference, NIG, `GC-CIV-003`, Juan Avello Formoso, Fernando Pérez Polo, `PD-SP-P-0165`, `^P-0165`, the exact court name, `PD-SP-I-0048`, `^I-0048`, representative `PD-SP-R-0001` / `^R-0001`, and representative organisation `PD-SP-O-0003` to controlled destinations.
 7. `/es/procedimientos/lz-civ-050/` and `/en/proceedings/lz-civ-050/` return 404.
 8. Homepage search returns no result for `LZ-CIV-050` in ES or EN.
@@ -79,7 +79,7 @@ The controlling identity is:
 - Proceeding: **Diligencias Preliminares 1041/2017**.
 - Court: **Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria**.
 - Court CAEPR: **`PD-SP-I-0048`**.
-- NIG: **`3501642120170028407`**.
+- NIG: **`RESERVADO`**.
 - Magistrado-Juez: **Juan Avello Formoso — `PD-SP-P-0124`**.
 - LAJ: **Fernando Pérez Polo — `PD-SP-P-0165`**.
 - Primary located act: **Providencia 12 January 2018**; LAJ electronic signature dated **15 January 2018**.

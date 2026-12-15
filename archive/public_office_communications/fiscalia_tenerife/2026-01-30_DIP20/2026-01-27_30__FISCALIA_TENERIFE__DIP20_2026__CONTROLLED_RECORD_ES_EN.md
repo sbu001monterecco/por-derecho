@@ -5,7 +5,7 @@
 **Email subject category:** official DIP 20/2026 procedural notice (exact private-mailbox subject withheld)<br>
 **Public source reference for preserved forwarded copy:** `MF-DIP20-MSG-01`<br>
 **Procedure:** Diligencias de Investigación Penal / pre-procedural investigation no. `0000020/2026`  
-**NIG:** `3803870220260000387`
+**NIG:** `RESERVADO`
 
 ## Native-source manifest
 
@@ -59,7 +59,7 @@ Santa Cruz de Tenerife
 Procedimiento: Diligencias preprocesales  
 Fiscalía - Diligencias de investigación preprocesal  
 Nº Procedimiento: 0000020/2026  
-NIG: 3803870220260000387
+NIG: RESERVADO
 
 ## DECRETO
 
@@ -87,7 +87,7 @@ Santa Cruz de Tenerife
 Proceedings: Pre-procedural proceedings  
 Public Prosecutor's Office — pre-procedural investigation proceedings  
 Proceeding no.: 0000020/2026  
-NIG: 3803870220260000387
+NIG: RESERVADO
 
 ### DECREE
 
@@ -117,7 +117,7 @@ Santa Cruz de Tenerife
 Procedimiento: Diligencias preprocesales  
 Fiscalía - Diligencias de investigación preprocesal  
 Nº Procedimiento: 0000020/2026  
-NIG: 3803870220260000387
+NIG: RESERVADO
 
 ## OFICIO
 
@@ -145,7 +145,7 @@ Santa Cruz de Tenerife
 Proceedings: Pre-procedural proceedings  
 Public Prosecutor's Office — pre-procedural investigation proceedings  
 Proceeding no.: 0000020/2026  
-NIG: 3803870220260000387
+NIG: RESERVADO
 
 ### OFFICIAL COMMUNICATION
 

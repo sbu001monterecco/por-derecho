@@ -101,7 +101,7 @@ def main() -> int:
         "explicit evidenced gap",
         "Rollo 1010/2018",
         "Auto 804/2018",
-        "3500443220180003508",
+        "RESERVADO",
         "Audiencia Provincial de Las Palmas — Sección Segunda",
     ):
         if phrase not in storying:
@@ -195,7 +195,7 @@ def main() -> int:
         errors.append("canonical CSV contains unreviewed public treatments")
 
     expected_public = [
-        {field: row.get(field, "") or "" for field in FIELD_ALLOWLIST}
+        {field: "" if field=="NIG" else row.get(field, "") or "" for field in FIELD_ALLOWLIST}
         for row in rows
         if (row.get("Public_Treatment") or "").strip() in PUBLIC_TREATMENTS
     ]

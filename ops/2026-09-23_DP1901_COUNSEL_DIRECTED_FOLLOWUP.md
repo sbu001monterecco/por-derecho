@@ -47,7 +47,7 @@ The judicial system showed both with status **“Aceptado en Decanato”**. This
 - Method: Telemática
 - Court: Plaza nº 6 del Tribunal de Instancia (Sección Instrucción), Las Palmas de Gran Canaria
 - Procedure: DP 0001901/2026
-- NIG: 3501643220260016977
+- NIG: RESERVADO
 - Presenter: Gil Marer
 - Purpose: brief documentary identification only; no merits argument, rectification request, formal personation or appeal.
 

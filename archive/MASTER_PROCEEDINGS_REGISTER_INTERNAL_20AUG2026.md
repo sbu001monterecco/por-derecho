@@ -24,15 +24,15 @@ It is deliberately **not** a publication instruction. The public website may dis
 
 | ID | Organ / reference | Track | Current controlled status | Notes / next control step |
 |---|---|---|---|---|
-| JUD-GC-001 | Mercantil nº 1 / Sección Mercantil Plaza 1 Las Palmas — **Concurso ordinario 36/2012**, NIG 3501647120120000351 | DIRECT / insolvency | Long-running core matter; multiple sections/incidents/appeals | Maintain certified section-by-section index; do not collapse LPB, Matkator or CEXP rights into one perimeter |
+| JUD-GC-001 | Mercantil nº 1 / Sección Mercantil Plaza 1 Las Palmas — **Concurso ordinario 36/2012**, NIG RESERVADO | DIRECT / insolvency | Long-running core matter; multiple sections/incidents/appeals | Maintain certified section-by-section index; do not collapse LPB, Matkator or CEXP rights into one perimeter |
 | JUD-GC-002 | Mercantil nº 1 — **Sentencia 163/2023**, calificación | DIRECT / qualification | Materially adverse first instance; appealed | Keep separate from the concurso number; update appellate result when issued |
 | JUD-GC-003 | JPI nº 2 Las Palmas — **Diligencias Preliminares 1041/2017** | DIRECT / credit disclosure | Historical / concluded procedural route | Maintain production order, disclosure, archive/discontinuance and assignment-deed linkage |
 | JUD-GC-004 | AP Las Palmas Sec. 4 — **RPL 2523/2025** | DIRECT / appellate | Current status incomplete | Obtain complete roll and present status |
 | JUD-GC-005 | AP Las Palmas Sec. 4 — **RPL 3304/2025** | DIRECT / appellate | Live appellate family / later acts located | Track judgment/order and finality |
 | JUD-GC-006 | AP Las Palmas Sec. 4 — **RPL 3319/2025** | DIRECT / appellate | Accumulated into RPL 3304/2025 by Auto 15 Jul 2026 | Preserve as separate roll but show accumulation relationship |
 | JUD-GC-007 | AP Las Palmas — AC separation/removal appeal family | DIRECT / AC supervision | Exact roll mapping incomplete | Map each challenged order to exact appellate roll |
-| JUD-GC-008 | Instrucción Plaza 6 Las Palmas — **DP 1901/2026**, NIG 3501643220260016977 | DIRECT / criminal | Live / admission-treatment sequence pending complete read-back | Obtain signed Fiscalía report and subsequent order |
-| JUD-GC-009 | Instrucción Plaza 1 Las Palmas — **DP 1956/2026**, NIG 3501643220260016826 | DIRECT / criminal | Provisional archive + reform/subsidiary appeal reported | Obtain full signed archive, reform, fiscal response and appellate allocation |
+| JUD-GC-008 | Instrucción Plaza 6 Las Palmas — **DP 1901/2026**, NIG RESERVADO | DIRECT / criminal | Live / admission-treatment sequence pending complete read-back | Obtain signed Fiscalía report and subsequent order |
+| JUD-GC-009 | Instrucción Plaza 1 Las Palmas — **DP 1956/2026**, NIG RESERVADO | DIRECT / criminal | Provisional archive + reform/subsidiary appeal reported | Obtain full signed archive, reform, fiscal response and appellate allocation |
 | JUD-GC-010 | TSJ Canarias, Sala Civil y Penal — 2026 complaint/notitia concerning Concurso judge | SUPERVISION / high-court criminal competence | Exact assigned reference/status incomplete | Obtain registration, competence decision and treatment |
 | JUD-LZ-011 | **AP 89/2014** — exact roll/first instance pending | DIRECT / civil appellate | Primary signed judgment not yet fully controlled | Obtain complete signed judgment and first-instance mapping |
 | JUD-LZ-012 | Juzgado Instrucción nº 3 Arrecife — **DP 332/2014** | DIRECT / criminal | Archive in 2021 reported secondarily; exact date/grounds/finality unresolved and contemporaneous reactivation reports require reconciliation | Obtain signed final disposition, notice, appeal/finality and complete docket |

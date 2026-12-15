@@ -6,7 +6,7 @@
 
 La fuente pública oficial del Gobierno de Canarias comunicó una incidencia de rendimiento de ATLANTE en la provincia de Las Palmas detectada el 08/07/2026 y resuelta el 17/07/2026, permaneciendo el sistema operativo.
 
-Dado que actuaciones relevantes de DP 1901/2026, NIG 3501643220260016977, IUP LI2026017152, se produjeron durante esa ventana, se solicita exclusivamente:
+Dado que actuaciones relevantes de DP 1901/2026, NIG RESERVADO, IUP LI2026017152, se produjeron durante esa ventana, se solicita exclusivamente:
 
 1. preservación, durante el plazo legalmente procedente, de logs, tickets, colas, reintentos, reindexaciones, eventos de asociación/reasociación, errores y actuaciones manuales relacionados con el NIG/IUP y documentos definidos, si tales registros existen y se conservan;
 2. identificación del número/alcance del incidente general, módulos afectados y cronología técnica;

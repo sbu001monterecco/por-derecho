@@ -2,7 +2,7 @@
 
 **Órgano:** Plaza nº 4 del Tribunal de Instancia (Sección Instrucción), San Cristóbal de La Laguna  
 **Procedimiento:** Diligencias Previas 748/2026  
-**NIG:** 3802343220260002351  
+**NIG:** RESERVADO  
 **Denunciante:** Gil Marer  
 **Denunciados:** Cuatrecasas / Gonçalves Pereira, S.L.P.  
 **Letrado del denunciante:** Carlos Llamas Sanz  

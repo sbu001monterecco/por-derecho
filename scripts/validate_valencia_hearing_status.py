@@ -14,7 +14,7 @@ DATA_PATH = ROOT / "assets/data/valencia-hearing-status-v1.json"
 EXPECTED = {
     ("proceeding", "court"): "Juzgado de Primera Instancia nº 27 de Valencia",
     ("proceeding", "number"): "1859/2023-9",
-    ("proceeding", "nig"): "46250-42-1-2023-0049579",
+    ("proceeding", "nig"): "RESERVADO",
     ("original_hearing", "date"): "2025-11-06",
     ("original_hearing", "time"): "10:00",
     ("relisted_hearing", "date"): "2027-01-28",
@@ -27,13 +27,13 @@ REQUIRED = {
     "en/caixabank-valencia-claim/index.html": (
         "6 November 2025 at 10:00",
         "28 January 2027 at 10:00",
-        "46250-42-1-2023-0049579",
+        "RESERVADO",
         "cancelled flight the evening before",
     ),
     "es/reclamacion-caixabank-valencia/index.html": (
         "6 de noviembre de 2025 a las 10:00",
         "28 de enero de 2027 a las 10:00",
-        "46250-42-1-2023-0049579",
+        "RESERVADO",
         "cancelación de su vuelo la tarde anterior",
     ),
     "en/lender-of-record/index.html": ("6 November 2025 at 10:00", "28 January 2027 at 10:00"),
@@ -55,7 +55,7 @@ FORBIDDEN_HEARING_DATES = (
     (r"(?<!\d)9 octubre 2026(?!\d)", "9 octubre 2026"),
 )
 FORBIDDEN_GLOBAL_IDENTIFIERS = (
-    (r"46250-42-1-2023-0057718", "46250-42-1-2023-0057718"),
+    (r"(?<![0-9A-Za-z])\d{5}[ .-]?\d{2}[ .-]?\d[ .-]?(?:19|20)\d{2}[ .-]?\d{7}(?![0-9A-Za-z])", "unredacted court identifier"),
     (
         r"Juzgado de Primera Instancia e Instrucción nº 27 de Valencia",
         "Juzgado de Primera Instancia e Instrucción nº 27 de Valencia",
@@ -105,7 +105,7 @@ def main() -> int:
             for match in re.finditer(pattern, text):
                 context = text[max(0, match.start() - 300):match.end() + 300]
                 if (relative in REQUIRED or "valencia" in relative.lower()
-                    or re.search(r"Valencia|1859/2023-9|46250-42-1-2023-0049579", context, re.I)):
+                    or re.search(r"Valencia|1859/2023-9|VAL-CIV-001", context, re.I)):
                     errors.append(f"{relative}: forbidden superseded Valencia hearing marker {marker!r}")
 
     if errors:

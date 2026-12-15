@@ -4,7 +4,7 @@
 - Source date: 9 de marzo de 2026
 - Signatory: Ernesto Vieira Morante - Fiscal
 - Procedure: Diligencias de investigación preprocesal n.º 2/2026
-- NIG: `3501670220260000245`
+- NIG: `RESERVADO`
 - Source pages: 1
 - Language: Spanish
 - Status: public-safe, page-accounted transcription from the official PDF derivative
@@ -37,7 +37,7 @@ Las Palmas de Gran Canaria
 Procedimiento: Diligencias preprocesales
 Fiscalía - Diligencias de investigación preprocesal
 Nº Procedimiento: 0000002/2026
-NIG: 3501670220260000245
+NIG: RESERVADO
 1
 Este documento ha sido firmado electrónicamente por:
 ERNESTO VIEIRA MORANTE - Fiscal

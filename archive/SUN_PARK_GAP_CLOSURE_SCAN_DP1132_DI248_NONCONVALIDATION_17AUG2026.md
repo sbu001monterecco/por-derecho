@@ -32,7 +32,7 @@ Where this scan conflicts with an older shorthand, the stronger current source a
 | `ME-OC-04` 2008 exploitation transfer/meeting chain | later judicial/party sources refer to it; no new authenticated primary transfer package | **PARTIAL / OPEN** |
 | `ME-OC-05` Monterecco Sun Park → Pink Canary corporate change | no native Registro/BORME/certificate located in finite Drive/Files search | **OPEN** |
 | `ME-OC-07` Pink/CEXP/LPB transition | native AC testimony 31-Jul-2018 located; conflicts with Sep-2018 complainant account | **PARTIALLY CLOSED / CONFLICTING SOURCES** |
-| `ME-OC-08` original DP 1132 complaint | 30-Aug review located a complaint copy and verified the 2-May judicial origin chain: DI 1103/2018-00 → DP 1132/2018, NIG 3500443220180003508; certified native package/annexes remain open | **PARTIALLY CLOSED** |
+| `ME-OC-08` original DP 1132 complaint | 30-Aug review located a complaint copy and verified the 2-May judicial origin chain: DI 1103/2018-00 → DP 1132/2018, NIG RESERVADO; certified native package/annexes remain open | **PARTIALLY CLOSED** |
 | `ME-OC-09` 18/19-Jul-2018 DP 1132 Autos | exact downstream locators recovered; standalone signed binaries not isolated | **PARTIAL** |
 | `ME-OC-10` AC statement 31-Jul-2018 | native Gmail attachment located and fingerprinted | **CLOSED** |
 | `ME-OC-11` Fiscalía report following 1-Aug reforms | routing event verified; signed report not located | **OPEN** |
@@ -520,7 +520,7 @@ The AP 2014 judgment makes a zero-control Monterecco thesis for 2011–12 untena
 
 ## D. DP 1132 primary closure
 
-1. exact NIG `3500443220180003508`
+1. exact NIG `RESERVADO`
 2. `20 agosto 2018` + `1132/2018`
 3. `Auto 804/2018` + `Rollo 1010/2018`
 4. `13 noviembre 2018` + Sección Segunda + 1132

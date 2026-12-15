@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Run a source-first, unitary and non-fragmented reconstruction of **Diligencias Previas 748/2026, NIG 3802343220260002351, Plaza nº 4 del Tribunal de Instancia (Sección Instrucción), San Cristóbal de La Laguna**. Digest the repository, live website, court notifications, complete Gmail/file record and every prior filing. Then update the dedicated Spanish and English pages, controlled data, interlinks, handover and publication manifest.
+Run a source-first, unitary and non-fragmented reconstruction of **Diligencias Previas 748/2026, NIG RESERVADO, Plaza nº 4 del Tribunal de Instancia (Sección Instrucción), San Cristóbal de La Laguna**. Digest the repository, live website, court notifications, complete Gmail/file record and every prior filing. Then update the dedicated Spanish and English pages, controlled data, interlinks, handover and publication manifest.
 
 The short number **748/2026 is never sufficient identity**. Lock the matter by number + NIG + court + jurisdiction. Do not conflate it with any Madrid or other proceeding carrying the same short reference.
 

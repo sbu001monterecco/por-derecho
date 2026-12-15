@@ -88,7 +88,7 @@ Following Javier Sixto-Seijas's advice, Gil Marer submitted a narrow written doc
 - Jurisdiction: Penal
 - Court: Plaza nº 6 del Tribunal de Instancia (Sección Instrucción)
 - Procedure: DP `0001901/2026`
-- NIG: `3501643220260016977`
+- NIG: `RESERVADO`
 - Controlled private receipt: `326195_acuserecibo.pdf`
 - Controlled private filed PDF: `DP1901_CONSULTA_DOCUMENTAL_23SEP2026_FINAL.pdf`
 

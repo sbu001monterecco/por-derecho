@@ -4,7 +4,7 @@ Source state: `PROVED` from the primary Ministerio Fiscal report and the 15-June
 
 ## Proved procedural identity
 
-- Proceeding: DP 748/2026, NIG 3802343220260002351, Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna.
+- Proceeding: DP 748/2026, NIG RESERVADO, Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna.
 - Ministerio Fiscal report: dated 8 June 2026 and signed by María Francisca Sánchez Álvarez, Fiscal.
 - Position taken: partial estimation of the reform/appeal only because the challenged archive order required sufficiently concrete reasoning. The report does not request investigation and does not endorse the underlying criminal allegations.
 - Judicial incorporation: on 15 June 2026, LAJ Mª Pilar Luis Medina ordered the Fiscal report joined to the proceedings, treated the transfer as completed and sent the file to the judge for decision.

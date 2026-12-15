@@ -8,7 +8,7 @@
     {
       "master_id": "LZ-CIV-045",
       "reference": "Procedimiento Ordinario 467/2010",
-      "nig": "3500441120100004798",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Juzgado de Instrucción nº 3 de Arrecife (antiguo Mixto nº 8; civil function in source)",
       "judge_or_magistrate": {
         "state": "SOURCE_IDENTIFIED",
@@ -35,7 +35,7 @@
     {
       "master_id": "LZ-CIV-035",
       "reference": "Juicio Verbal 1260/2011",
-      "nig": "3500442120110008131",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Juzgado de Primera Instancia nº 4 de Arrecife",
       "judge_or_magistrate": {
         "state": "SOURCE_GAP",
@@ -58,7 +58,7 @@
     {
       "master_id": "LZ-APP-046",
       "reference": "Rollo 793/2012",
-      "nig": "3500442120110008131",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Audiencia Provincial de Las Palmas — Sección Cuarta",
       "judge_or_magistrate": {
         "state": "SOURCE_IDENTIFIED_PANEL",
@@ -92,7 +92,7 @@
     {
       "master_id": "LZ-JUD-047",
       "reference": "DP 3017/2014",
-      "nig": "3500443220140012080",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Juzgado de Instrucción nº 4 de Arrecife",
       "judge_or_magistrate": {
         "state": "SOURCE_GAP",
@@ -307,7 +307,7 @@
     {
       "master_id": "LZ-JUD-003",
       "reference": "DP 1132/2018",
-      "nig": "3500443220180003508",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Juzgado de Instrucción nº 2 de Arrecife (antiguo Juzgado Mixto nº 7)",
       "judge_or_magistrate": {
         "state": "SOURCE_GAP",
@@ -330,7 +330,7 @@
     {
       "master_id": "LZ-APP-004",
       "reference": "Rollo 1010/2018",
-      "nig": "3500443220180003508",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Audiencia Provincial de Las Palmas, Sección Segunda",
       "judge_or_magistrate": {
         "state": "SOURCE_IDENTIFIED_PANEL",
@@ -359,7 +359,7 @@
     {
       "master_id": "GC-CIV-003",
       "reference": "Diligencias Preliminares 1041/2017",
-      "nig": "3501642120170028407",
+      "nig": "RESERVADO",
       "court_or_fiscalia": "Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria",
       "judge_or_magistrate": {
         "state": "SOURCE_IDENTIFIED",

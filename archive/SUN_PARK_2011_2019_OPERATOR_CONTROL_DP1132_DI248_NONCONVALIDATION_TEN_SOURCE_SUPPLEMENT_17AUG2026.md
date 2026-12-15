@@ -179,7 +179,7 @@ The annex inventory gives a concrete recovery plan for the operational-history r
 
 **Source class:** official judicial procedural record.
 
-The Auto records that on 23-Apr-2018 the Arrecife court received a complaint by Gil concerning CAM/José Daniel Acosta Matos and alleged offences including usurpation, damage, extortion, fraud/procedural fraud and disloyal administration. The document identifies the proceeding as **DP 1132/2018**, with NIG **3500443220180003508**.
+The Auto records that on 23-Apr-2018 the Arrecife court received a complaint by Gil concerning CAM/José Daniel Acosta Matos and alleged offences including usurpation, damage, extortion, fraud/procedural fraud and disloyal administration. The document identifies the proceeding as **DP 1132/2018**, with NIG **RESERVADO**.
 
 ### What it proves
 
@@ -665,7 +665,7 @@ Expected source classes: court pleadings/judgment, Tourism expediente, notarial 
 ### C. DP 1132/2018
 
 1. `"0001132/2018"`
-2. `"1132/2018" "3500443220180003508"`
+2. `"1132/2018" "RESERVADO"`
 3. `"201810223963870"`
 4. `"GIL 020818 1.pdf"`
 5. `"5b4f250cb02b24b9174798eb084e94f08e3eba4c"`
@@ -682,7 +682,7 @@ Expected source classes: court pleadings/judgment, Tourism expediente, notarial 
 ### D. DI 248/2018
 
 1. `"0000248/2018"`
-2. `"248/2018" "3501670220180002532"`
+2. `"248/2018" "RESERVADO"`
 3. `"Elena Herrera Rodríguez" "7 de mayo de 2019"`
 4. `"16/05/2019" "248/2018"`
 5. `"12 de septiembre de 2018" Rodríguez-Batllori "Acosta Matos"`

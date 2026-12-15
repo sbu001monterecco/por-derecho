@@ -59,7 +59,7 @@ The source-controlled public CaixaBank/Valencia dossier records the live proceed
 - **parties:** Aweswell Limited v CAIXABANK, S.A.;
 - **proceeding:** Ordinary Proceeding `[ORD] 1859/2023-9`;
 - **court:** Juzgado de Primera Instancia nº 27 de Valencia;
-- **N.I.G.:** `46250-42-1-2023-0049579`;
+- **N.I.G.:** `RESERVADO`;
 - **current hearing:** **28 January 2027 at 10:00**; and
 - **status:** pending and contested; no merits judgment or adjudicated recovery located in the controlled public record.
 

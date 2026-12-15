@@ -35,7 +35,7 @@ Material apparently in the court file but without proof of personal judicial rev
 | Date | Event | Knowledge class | What it proves | Status / limits |
 |---|---|---|---|---|
 | 19 Apr 2017 | `Propuesta de Convenio de Luchy Playa Blanca, S.L.` signed by Gil Marer for LPB/Aweswell and signature notarially legitimated before Alfonso Cavallé Cruz | precursor to B | Authentic rescue proposal: overcome financial crisis, preserve business activity, satisfy creditors | Primary signed/notarial document; filing proved separately by 27 Apr LexNET |
-| 27 Apr 2017 15:41 | LexNET IdLexNet **1201710147863429** to JDO. MERCANTIL N. 1, Concurso 36/2012, NIG 3501647120120000351 | **B** | Principal pleading presented proposal de convenio with plan de viabilidad and plan de pagos; annex list includes legitimated convenio, viability plan, Aweswell power and name-change certificate | **VERIFIED FACT**. This is the earliest presently proved formal court-record rescue event in this ledger |
+| 27 Apr 2017 15:41 | LexNET IdLexNet **1201710147863429** to JDO. MERCANTIL N. 1, Concurso 36/2012, NIG RESERVADO | **B** | Principal pleading presented proposal de convenio with plan de viabilidad and plan de pagos; annex list includes legitimated convenio, viability plan, Aweswell power and name-change certificate | **VERIFIED FACT**. This is the earliest presently proved formal court-record rescue event in this ledger |
 | 19 Apr 2018 | ONA Corporation `Gestión Sun Park` proposal | corroborative commercial evidence | 15-year management proposal; 220 units/common areas; minimum-rent structure; refurbishment required to reach ONA standards/projections | **VERIFIED DOCUMENT**; do not say judge personally saw it unless filing/meeting evidence establishes that bridge |
 | May 2018 | `SUN PARK Lanzarote - Mayo 2018.pptx` | corroborative commercial evidence | Planned 2018–19 reforms/upgrade; changes subject to validation by new hotel operator | **VERIFIED DOCUMENT**; judge-knowledge bridge not yet independently proved |
 | 7 Jun 2018 | Irigoyen email re improved-offer route, special privilege and judicial appearance | precursor to A | Active procedural strategy to avoid passive loss and clarify CAM privilege/offer mechanics | Contemporaneous professional email |
@@ -60,7 +60,7 @@ Material apparently in the court file but without proof of personal judicial rev
 - **Destination:** JDO. MERCANTIL N. 1 de Palmas de Gran Canaria / OF. REGISTRO Y REPARTO MERCANTIL
 - **Sent:** 27/04/2017 15:41 (LexNET states its times are peninsular)
 - **Destination proceeding:** Concurso ordinario Nº 36/2012
-- **NIG:** 3501647120120000351
+- **NIG:** RESERVADO
 
 ### Documents identified by the receipt
 1. `presentacion propuesta convenio...pdf` — principal pleading, “PRESENTACION PROPUESTA”

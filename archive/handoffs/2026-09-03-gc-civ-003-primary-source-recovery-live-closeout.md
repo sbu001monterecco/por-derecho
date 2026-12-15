@@ -39,7 +39,7 @@ The verifier confirmed against the production Pages host:
 1. ES GC-CIV-003 route returns HTTP 200 and contains the 03-Sep source update, locked ID/NIG/court/Judge/LAJ identifiers, 19-Dec Auto, 23-Jan LAJ order, unresolved 19-Feb result and strongly traced/pending 5-Mar decree state.
 2. EN GC-CIV-003 route returns HTTP 200 with the same evidential distinctions.
 3. `assets/data/gc-civ-003-primary-source-state-20260903.json` returns HTTP 200 and preserves `OPEN_NOT_CERTIFIED_COMPLETE`, the locked IDs, the 19-Feb `SOURCE_GAP`, and `STRONGLY_TRACED_PRIMARY_FILE_STILL_TO_RECOVER` for the 5-Mar decree.
-4. Homepage search resolves `GC-CIV-003` and NIG `3501642120170028407` to the correct bilingual proceeding routes.
+4. Homepage search resolves `GC-CIV-003` and NIG `RESERVADO` to the correct bilingual proceeding routes.
 5. Homepage search resolves Juan Avello Formoso to `PD-SP-P-0124`, Fernando Pérez Polo to `PD-SP-P-0165`, and `PD-SP-I-0048` to the correct authority register.
 6. Deprecated `LZ-CIV-050` returns 404 on ES and EN routes and is absent from ES/EN homepage search.
 7. `LZ-CIV-050` is absent from live `sitemap.xml`, public Master JSON and public proceeding-route data.
@@ -93,7 +93,7 @@ Do not claim that the old CSV row itself was corrected in #1377.
 
 ## Separate-proceeding boundary
 
-The 8-Feb-2018 Mercantil Auto belongs to Concurso ordinario 36/2012, NIG `3501647120120000351`. It remains contextual only. Its Judge/LAJ identities must not be transferred into GC-CIV-003 and it does not create a formal procedural edge absent a source.
+The 8-Feb-2018 Mercantil Auto belongs to Concurso ordinario 36/2012, NIG `RESERVADO`. It remains contextual only. Its Judge/LAJ identities must not be transferred into GC-CIV-003 and it does not create a formal procedural edge absent a source.
 
 ## Current source-recovery state
 

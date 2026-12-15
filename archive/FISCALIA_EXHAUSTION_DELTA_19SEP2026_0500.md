@@ -21,7 +21,7 @@ The 8-February-2023 native archive decree materially closes several previously u
 
 `PROVED` from the primary act:
 
-- DI 113/2022 is Fiscalía Provincial de Las Palmas proceeding `0000113/2022`, NIG `3501670220220003722`;
+- DI 113/2022 is Fiscalía Provincial de Las Palmas proceeding `0000113/2022`, NIG `RESERVADO`;
 - **Beatriz Sánchez Carreras** signed the 8-February-2023 archive decree, the 23-February-2026 copy/information decree and the 24-February-2026 notification oficio;
 - the archive decree expressly records that Fiscalía checked with the Decanato de los Juzgados de Arrecife and understood the same complaint had earlier been presented there and assigned to Juzgado de Instrucción nº 2 de Arrecife, with the decree identifying DP 668/2021 in substance;
 - the archive decree expressly recites the reported factual nucleus beginning with Construcciones Acosta Matos's taking possession of Sun Park on **7 June 2018**, alleged demolition/damage to LPB property, and alleged public attribution of ownership said to deter third-party bidders and favour adjudication;

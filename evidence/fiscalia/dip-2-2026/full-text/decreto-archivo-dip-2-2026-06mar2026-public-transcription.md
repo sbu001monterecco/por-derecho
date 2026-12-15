@@ -4,7 +4,7 @@
 - Source date: 6 de marzo de 2026
 - Signatory: Juan Manuel González-Casanova Ruiz - Fiscal
 - Procedure: Diligencias de investigación preprocesal n.º 2/2026
-- NIG: `3501670220260000245`
+- NIG: `RESERVADO`
 - Source pages: 10
 - Language: Spanish
 - Status: public-safe, page-accounted transcription from the official PDF derivative
@@ -55,7 +55,7 @@ Las Palmas de Gran Canaria
 Procedimiento: Diligencias preprocesales
 Fiscalía - Diligencias de investigación preprocesal
 Nº Procedimiento: 0000002/2026
-NIG: 3501670220260000245
+NIG: RESERVADO
 1
 
 ## Página 2 de 10

@@ -1,6 +1,6 @@
 # DP 1901/2026 — 14 September 2026 order source control
 
-This directory preserves the public-safe text layer for the three-page court order dated 14 September 2026 in **DP 1901/2026**, NIG `3501643220260016977`, IUP `LI2026017152`.
+This directory preserves the public-safe text layer for the three-page court order dated 14 September 2026 in **DP 1901/2026**, NIG `RESERVADO`, IUP `LI2026017152`.
 
 ## Controlled source
 

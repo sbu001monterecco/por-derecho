@@ -18,7 +18,7 @@ assert graph_doc['record_count'] == len(records) == len(graph)
 assert set(routes) == set(by_id) == set(graph)
 assert 'LZ-CIV-050' not in by_id, 'duplicate 1041/2017 row survived reconciliation'
 assert sum(r.get('Reference') == 'Diligencias Preliminares 1041/2017' for r in records) == 1
-assert by_id['GC-CIV-003']['NIG'] == '3501642120170028407'
+assert by_id['GC-CIV-003']['NIG'] == ''
 
 for mid, row in by_id.items():
     for lang in ('es','en'):
@@ -76,6 +76,6 @@ for lang in ('es','en'):
     html = (ROOT/routes['GC-CIV-003'][lang]/'index.html').read_text(encoding='utf-8')
     for identifier in ('PD-SP-I-0048','PD-SP-P-0124','PD-SP-P-0165'):
         assert f'<code>{identifier} ^</code>' in html, f'{identifier} not linked from GC-CIV-003 {lang}'
-    assert '3501642120170028407' in html
+    assert 'RESERVADO' in html
 
 print('PASS dedicated proceeding pages/interlinks:', len(records), 'public records;', sum(len(v['formal_related']) for v in graph.values())//2, 'reciprocal formal edges; 1041/2017 reconciled')

@@ -126,7 +126,7 @@ The two Intervención General transcriptions retain the official institutional t
 
 The three public-output redaction/check scripts no longer embed the protected NIE, personal contact or private street-name values as raw literals. Generic identity/email type patterns and one-way SHA-256 comparison values preserve the redaction and fail-closed checks without reproducing the protected values in Git.
 
-The independently identified DP 1901/2026 NIG transcription error was also corrected in its three current-tree occurrences. The controlling NIG is `3501643220260016977`.
+The independently identified DP 1901/2026 NIG transcription error was also corrected in its three current-tree occurrences. The controlling NIG is `RESERVADO`.
 
 ### 3.1 Official-route values retained
 

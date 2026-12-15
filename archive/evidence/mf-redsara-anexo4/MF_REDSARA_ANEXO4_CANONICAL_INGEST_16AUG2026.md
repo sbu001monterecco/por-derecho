@@ -34,9 +34,9 @@ Each page is an official registration receipt and therefore verifies **what text
 - 1: EA0052807 - Unidad de Apoyo a la Fiscalía Europea
 
 ## High-value references surfaced or sharpened
-- **DI 113/2022 — NIG 3501670220220003722.** The 12 Feb 2026 registered request says the file arose from a 2 Jun 2022 filing concerning Construcciones Acosta Matos and was archived. The receipt proves that representation/request; obtain the primary file/archive order before upgrading merits/status.
+- **DI 113/2022 — NIG RESERVADO.** The 12 Feb 2026 registered request says the file arose from a 2 Jun 2022 filing concerning Construcciones Acosta Matos and was archived. The receipt proves that representation/request; obtain the primary file/archive order before upgrading merits/status.
 - **Expediente Gubernativo 33/2025.** A 12 Feb 2026 registered request describes a 28 Feb 2025 archive resolution signed by Beatriz Sánchez Carreras and antecedents received from Anticorrupción, Fiscalía de la Comunidad Autónoma, Secretaría Técnica and Unidad de Apoyo de la FGE. Primary file still required.
-- **DIP 20/2026 (Tenerife) — NIG 3803870220260000387.** Several Feb registrations describe a 27 Jan 2026 decree opening pre-procedural investigation and territorial inhibition/remission to Las Palmas. The signed decree/file must control exact scope and later routing.
+- **DIP 20/2026 (Tenerife) — NIG RESERVADO.** Several Feb registrations describe a 27 Jan 2026 decree opening pre-procedural investigation and territorial inhibition/remission to Las Palmas. The signed decree/file must control exact scope and later routing.
 - **EG 19/2026 (Valencia → Arrecife).** Two 2 Feb registrations describe a 28 Jan 2026 Valencia territorial inhibition and transfer to Arrecife, expressly saying no merits determination/opening occurred in Valencia. Primary decree and Arrecife destination reference/outcome remain open.
 - **DP 91/2023 / Rollo 120/2024** and **OC/2024/0532** appear in 21 Dec 2025 traceability/SAIP communications to Madrid/European bodies and should be reconciled against primary files.
 
@@ -51,7 +51,7 @@ Each page is an official registration receipt and therefore verifies **what text
 1. Primary DIP 20/2026 decree/file, exact transfer package, destination reference, assigned fiscal and outcome.
 2. Primary EG 19/2026 Valencia decree and Arrecife file/reference/outcome.
 3. Complete EG 33/2025 file and 28 Feb 2025 archive resolution.
-4. Complete DI 113/2022 file/archive order using NIG `3501670220220003722` as retrieval key.
+4. Complete DI 113/2022 file/archive order using NIG `RESERVADO` as retrieval key.
 5. Primary DP 91/2023 / Rollo 120/2024 / OC/2024/0532 records.
 6. For high-value annexes, recover the native submitted document and compare it to the SHA-512 listed on the relevant receipt.
 

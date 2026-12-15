@@ -1,6 +1,6 @@
 # RECURSO DE REFORMA Y SUBSIDIARIO DE APELACIÓN — DP 1901/2026
 
-NIG 3501643220260016977 · IUP LI2026017152  
+NIG RESERVADO · IUP LI2026017152  
 Estado: DRAFT / NOT FILED / COUNSEL REVIEW REQUIRED
 
 Use only after verifying legal notification date, standing, representation and exact procedural route. The Auto itself records three days for reforma and five days for appeal; this file does not calculate a deadline from 14 September alone.

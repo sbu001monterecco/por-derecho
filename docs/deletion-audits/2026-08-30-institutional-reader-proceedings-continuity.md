@@ -44,7 +44,7 @@ The controlled public Valencia dossier records, from a signed court diligence da
 - Aweswell Limited v CAIXABANK, S.A.;
 - `ORD 1859/2023-9`;
 - Juzgado de Primera Instancia nº 27 de Valencia;
-- N.I.G. `46250-42-1-2023-0049579`;
+- N.I.G. `RESERVADO`;
 - hearing **28 January 2027 at 10:00**; and
 - pending/contested status, with no merits judgment or adjudicated recovery located in the controlled public record.
 

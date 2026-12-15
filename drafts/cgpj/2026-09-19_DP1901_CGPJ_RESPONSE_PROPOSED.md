@@ -16,7 +16,7 @@ EXPONE
 
 I. OBJETO PRECISO Y HECHO SOBREVINIENTE
 
-1. El 14 de septiembre de 2026 el Magistrado-Juez D. Luis Francisco Galván Mesa dictó Auto en las Diligencias Previas 1901/2026, NIG 3501643220260016977, IUP LI2026017152, acordando SOBRESEIMIENTO LIBRE Y ARCHIVO. La resolución llegó al conocimiento del compareciente el 18 de septiembre de 2026.
+1. El 14 de septiembre de 2026 el Magistrado-Juez D. Luis Francisco Galván Mesa dictó Auto en las Diligencias Previas 1901/2026, NIG RESERVADO, IUP LI2026017152, acordando SOBRESEIMIENTO LIBRE Y ARCHIVO. La resolución llegó al conocimiento del compareciente el 18 de septiembre de 2026.
 
 2. El Auto afirma que DP 1901/2026 se incoó por denuncia de D. Gil Marer por presunta prevaricación judicial y registra que el Ministerio Fiscal emitió informe el 29 de julio de 2026 interesando el archivo.
 
@@ -146,7 +146,7 @@ SEGUNDO. Que, si las cuestiones relativas a Plaza n.º 6, DP 1901/2026 y D. Luis
 
 TERCERO. Que se dé traslado funcional al Servicio de Inspección de las cuestiones estrictamente relativas a organización y funcionamiento del órgano, reparto, trazabilidad, incorporación documental y Oficina Judicial, sin confundirlas con la revisión del mérito jurisdiccional.
 
-CUARTO. Que se recabe del Decanato y de los sistemas oficiales certificación de los asientos completos de las referencias diarias 24 (18/06/2026), 22 (18/06/2026) y 21 (25/06/2026), incluyendo destino inicial, fecha/hora de registro y reparto, escaneo/digitalización, asignación, remisión y toda asociación ulterior; y que se identifique el documento que originó DP 1901/2026, NIG 3501643220260016977 e IUP LI2026017152, así como el registro que dio lugar a DP 1956/2026.
+CUARTO. Que se recabe del Decanato y de los sistemas oficiales certificación de los asientos completos de las referencias diarias 24 (18/06/2026), 22 (18/06/2026) y 21 (25/06/2026), incluyendo destino inicial, fecha/hora de registro y reparto, escaneo/digitalización, asignación, remisión y toda asociación ulterior; y que se identifique el documento que originó DP 1901/2026, NIG RESERVADO e IUP LI2026017152, así como el registro que dio lugar a DP 1956/2026.
 
 QUINTO. Que se obtenga el índice electrónico certificado completo de DP 1901/2026, identificando cada documento incorporado, fecha, procedencia y, dentro de los límites legales, su trazabilidad técnica.
 

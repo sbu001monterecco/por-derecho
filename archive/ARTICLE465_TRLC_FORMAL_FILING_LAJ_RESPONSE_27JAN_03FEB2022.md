@@ -31,7 +31,7 @@ The first is false as to the 27 January 2022 filing. The second is not yet prove
 
 Gmail message ID `17e98b1a44301bd9`:
 
-- sender: **Cristo Ayose Suárez Pimentel**, `abogadospimentel@gmail.com`;
+- sender: **Cristo Ayose Suárez Pimentel**, `[contact withheld]`;
 - recipient: procuradora **Tania Alejandra Domínguez Limiñana**;
 - subject: `ESCRITO PARA PRESENTACIÓN.`;
 - attachment: `comunicandoacuerdoaweswell.pdf`;
@@ -58,7 +58,7 @@ Verified metadata:
 - **date/time:** 27 January 2022, 10:31:12
 - **proceeding:** Concurso ordinario 36/2012
 - **section:** Sección 5ª / Convenio y liquidación
-- **NIG:** `3501647120120000351`
+- **NIG:** `RESERVADO`
 - **principal document:** `comunicandoacuerdoaweswell.pdf`
 - **classification:** escrito de alegaciones
 - **description:** `comunicando acuerdo aweswell`

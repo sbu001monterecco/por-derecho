@@ -8,7 +8,7 @@
     {
       "master_id": "TF-CIV-001",
       "reference": "Juicio Cambiario 1048/2019",
-      "nig": "3802342120190009565",
+      "nig": "RESERVADO",
       "relationship": "CIVIL_ORIGIN_OF_ETJ_163_2020",
       "routes": {
         "en": "/en/cambiario-1048-2019/",
@@ -20,7 +20,7 @@
     {
       "master_id": "TF-CIV-002",
       "reference": "ETJ 163/2020",
-      "nig": "3802342120190009565",
+      "nig": "RESERVADO",
       "relationship": "CIVIL_ENFORCEMENT_CONTINUATION_OF_CAMBIARIO_1048_2019_AND_DIRECT_CONTEXT_OF_DP_748_2026",
       "routes": {
         "en": "/en/etj-163-2020/",
@@ -65,11 +65,11 @@
       "master_id": "TF-CRI-003",
       "caepr_id": "PD-SP-R-0003",
       "reference": "DP 748/2026",
-      "nig": "3802343220260002351",
+      "nig": "RESERVADO",
       "court_id": "PD-SP-I-0037",
       "judge_id": "PD-SP-P-0147",
       "laj_id": "PD-SP-P-0148",
-      "identity_lock": "DP_748_2026_PLUS_NIG_3802343220260002351_PLUS_LA_LAGUNA_INSTRUCTION_PLAZA_4",
+      "identity_lock": "DP_748_2026_PLUS_NIG_RESERVADO_PLUS_LA_LAGUNA_INSTRUCTION_PLAZA_4",
       "anti_conflation": "DO_NOT_IDENTIFY_BY_SHORT_NUMBER_ALONE_AND_DO_NOT_CLASSIFY_AS_MADRID",
       "relationship": "DISTINCT_CRIMINAL_PROCEEDING_CONTEXTUALLY_AND_EVIDENTIALLY_LINKED_TO_ETJ_163_2020",
       "routes": {

@@ -390,7 +390,7 @@ def check_json(failures: list[str]) -> None:
     else:
         if case.get("proceeding") != "Concurso ordinario 36/2012":
             failures.append(f"{rel(DATA)} has the wrong proceeding")
-        if case.get("nig") != "3501647120120000351":
+        if case.get("nig") != "RESERVADO":
             failures.append(f"{rel(DATA)} has the wrong NIG")
 
     labels = data.get("evidence_labels")

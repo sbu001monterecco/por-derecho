@@ -5,7 +5,7 @@
   "proceeding": {
     "master_id": "GC-CIV-003",
     "reference": "Diligencias Preliminares 1041/2017",
-    "nig": "3501642120170028407",
+    "nig": "RESERVADO",
     "court": {
       "name": "Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria",
       "id": "PD-SP-I-0048"
@@ -35,7 +35,7 @@
       "source_class": "PRIMARY_ELECTRONIC_JUDICIAL_ACT",
       "source_filename": "Auto admite Diligencia (LPB Tanteo y Retracto - Proc 1041) 19DIC17.pdf",
       "proceeding_reference": "0001041/2017",
-      "nig": "3501642120170028407",
+      "nig": "RESERVADO",
       "iup": "LR2017147858",
       "applicant": "Luchy Playa Blanca, S.L.",
       "applicant_procurador": "Andrés Castellano Rivero",
@@ -83,7 +83,7 @@
       "source_filename": "Documento N 11 - Decreto 5 de marzo.pdf",
       "decree_number": "000139/2018",
       "proceeding_reference": "0001041/2017",
-      "nig": "3501642120170028407",
+      "nig": "RESERVADO",
       "laj": "Fernando Pérez Polo",
       "electronic_signature": "2018-03-06 09:51:31",
       "recorded_requester": "Luchy Playa Blanca, S.L. as party",

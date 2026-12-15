@@ -63,7 +63,7 @@ class FiscaliaInterconnectivityBuilderTest(unittest.TestCase):
 
     def test_reference_normalisation_is_presentation_only(self):
         self.assertEqual(builder.normalise_reference("E.G. 745/2026"), "EG7452026")
-        self.assertEqual(builder.normalise_reference("NIG 3501670220260000245"), "NIG3501670220260000245")
+        self.assertEqual(builder.normalise_reference("NIG " + "0"*8 + " 2026 " + "0"*7), "NIG" + "0"*8 + "2026" + "0"*7)
 
     def test_supporting_receipts_are_not_promoted_to_proceedings(self):
         self.assertTrue(builder.is_support_reference("REGAGE26e00070235775"))

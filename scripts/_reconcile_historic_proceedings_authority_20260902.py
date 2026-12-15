@@ -33,7 +33,7 @@ r.update({
     'Current_Custodian': 'Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria',
     'Reference': 'Diligencias Preliminares 1041/2017',
     'Secondary_Reference': '0001041/2017; Providencia 12/01/2018; IUP LR2017147858',
-    'NIG': '3501642120170028407',
+    'NIG': 'RESERVADO',
     'Date_or_Period': '2017-2018',
     'Connection': 'LPB v Construcciones Acosta Matos — assignment-document disclosure route',
     'Object_or_Purpose': 'Exhibition and complete-copy production of the 20-Oct-2017 credit-assignment deed and economic terms',
@@ -45,7 +45,7 @@ r.update({
     'Open_Reference_Gap': 'Preceding signed Auto; complete docket; evidence of 19-Feb-2018 appearance/production; later 5-Mar-2018 decree/closure; service and finality',
     'Public_Treatment': 'PUBLIC_SUMMARY_WITH_PROCEDURAL_LIMITS',
     'Last_Scan_Date': '2026-09-02',
-    'Notes': 'Primary copy proves Las Palmas JPI nº2, NIG 3501642120170028407, Magistrado-Juez Juan Avello Formoso and LAJ Fernando Pérez Polo for the cited act. The historical-inventory Arrecife label was erroneous and the duplicate LZ-CIV-050 row is removed.'
+    'Notes': 'Primary copy proves Las Palmas JPI nº2, NIG RESERVADO, Magistrado-Juez Juan Avello Formoso and LAJ Fernando Pérez Polo for the cited act. The historical-inventory Arrecife label was erroneous and the duplicate LZ-CIV-050 row is removed.'
 })
 with CSV.open('w', encoding='utf-8', newline='') as f:
     w = csv.DictWriter(f, fieldnames=fields, lineterminator='\n')
@@ -211,12 +211,12 @@ for mid, ids in inst_by_mid.items():
         by_cov[mid]['institution_ids'] = ids
 if 'GC-CIV-003' not in by_cov:
     by_cov['GC-CIV-003'] = {
-        'master_id':'GC-CIV-003','reference':'Diligencias Preliminares 1041/2017','nig':'3501642120170028407',
+        'master_id':'GC-CIV-003','reference':'Diligencias Preliminares 1041/2017','nig':'RESERVADO',
         'court_or_fiscalia':'Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria','institution_ids':['PD-SP-I-0048'],
         'judge_or_magistrate':{},'laj':{},'fiscal':{},'source_status':'VERIFIED_PRIMARY_COPY','open_gap':r['Open_Reference_Gap']
     }
 item = by_cov['GC-CIV-003']
-item.update({'reference':'Diligencias Preliminares 1041/2017','nig':'3501642120170028407','court_or_fiscalia':'Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria','institution_ids':['PD-SP-I-0048'],'source_status':'VERIFIED_PRIMARY_COPY','open_gap':r['Open_Reference_Gap']})
+item.update({'reference':'Diligencias Preliminares 1041/2017','nig':'RESERVADO','court_or_fiscalia':'Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria','institution_ids':['PD-SP-I-0048'],'source_status':'VERIFIED_PRIMARY_COPY','open_gap':r['Open_Reference_Gap']})
 item['judge_or_magistrate'] = {'state':'SOURCE_IDENTIFIED','person_ids':['PD-SP-P-0124'],'act':'Providencia','date':'2018-01-12'}
 item['laj'] = {'state':'SOURCE_IDENTIFIED','person_ids':['PD-SP-P-0165'],'act':'Providencia (electronic LAJ signature)','date':'2018-01-15'}
 item['fiscal'] = {'state':'NOT_APPLICABLE','person_ids':[]}
@@ -243,7 +243,7 @@ def authority_page(lang: str) -> str:
     proc = '/es/procedimientos/gc-civ-003/' if es else '/en/proceedings/gc-civ-003/'
     master = '/es/registro-maestro-procedimientos/' if es else '/en/master-proceedings-register/'
     other = '/en/historic-las-palmas-civil-justice-authority-register/' if es else '/es/registro-autoridad-historica-las-palmas-civil/'
-    return f"""<!doctype html><html lang='{lang}'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{title} · Por Derecho</title><link rel='stylesheet' href='../../assets/styles.css'><script src='../../assets/site.js' defer></script></head><body><header class='site-header'><div class='shell header-inner'><a class='brand' href='../'>Por Derecho</a><nav class='main-nav'><a href='{master}'>{'Registro Maestro' if es else 'Master Register'}</a><a href='{other}'>{'EN' if es else 'ES'}</a></nav></div></header><main><section class='section'><div class='shell'><p class='eyebrow'>CAEPR · SOURCE-BOUNDED · 02-SEP-2026</p><h1>{title}</h1><p>{body}</p><p><a href='{proc}'><code>GC-CIV-003</code> · Diligencias Preliminares 1041/2017</a></p></div></section><section class='section'><div class='shell grid'><article class='card' id='pd-sp-i-0048'><h2>Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria</h2><p><code>PD-SP-I-0048 ^</code></p><p>NIG 3501642120170028407</p><p><a href='{proc}'>{'Procedimiento vinculado' if es else 'Linked proceeding'}</a></p></article><article class='card' id='pd-sp-p-0124'><h2>Juan Avello Formoso</h2><p><code>PD-SP-P-0124 ^</code> · {'Magistrado-Juez' if es else 'Judge'}</p><p>{'Providencia de 12-ene-2018' if es else 'Order dated 12-Jan-2018'}</p><p><a href='{proc}'>{'Procedimiento vinculado' if es else 'Linked proceeding'}</a></p></article><article class='card' id='pd-sp-p-0165'><h2>Fernando Pérez Polo</h2><p><code>PD-SP-P-0165 ^</code> · LAJ</p><p>{'Firma electrónica 15-ene-2018 sobre la Providencia de 12-ene-2018' if es else 'Electronic signature 15-Jan-2018 on the 12-Jan-2018 order'}</p><p><a href='{proc}'>{'Procedimiento vinculado' if es else 'Linked proceeding'}</a></p></article></div></section></main></body></html>"""
+    return f"""<!doctype html><html lang='{lang}'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{title} · Por Derecho</title><link rel='stylesheet' href='../../assets/styles.css'><script src='../../assets/site.js' defer></script></head><body><header class='site-header'><div class='shell header-inner'><a class='brand' href='../'>Por Derecho</a><nav class='main-nav'><a href='{master}'>{'Registro Maestro' if es else 'Master Register'}</a><a href='{other}'>{'EN' if es else 'ES'}</a></nav></div></header><main><section class='section'><div class='shell'><p class='eyebrow'>CAEPR · SOURCE-BOUNDED · 02-SEP-2026</p><h1>{title}</h1><p>{body}</p><p><a href='{proc}'><code>GC-CIV-003</code> · Diligencias Preliminares 1041/2017</a></p></div></section><section class='section'><div class='shell grid'><article class='card' id='pd-sp-i-0048'><h2>Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria</h2><p><code>PD-SP-I-0048 ^</code></p><p>NIG RESERVADO</p><p><a href='{proc}'>{'Procedimiento vinculado' if es else 'Linked proceeding'}</a></p></article><article class='card' id='pd-sp-p-0124'><h2>Juan Avello Formoso</h2><p><code>PD-SP-P-0124 ^</code> · {'Magistrado-Juez' if es else 'Judge'}</p><p>{'Providencia de 12-ene-2018' if es else 'Order dated 12-Jan-2018'}</p><p><a href='{proc}'>{'Procedimiento vinculado' if es else 'Linked proceeding'}</a></p></article><article class='card' id='pd-sp-p-0165'><h2>Fernando Pérez Polo</h2><p><code>PD-SP-P-0165 ^</code> · LAJ</p><p>{'Firma electrónica 15-ene-2018 sobre la Providencia de 12-ene-2018' if es else 'Electronic signature 15-Jan-2018 on the 12-Jan-2018 order'}</p><p><a href='{proc}'>{'Procedimiento vinculado' if es else 'Linked proceeding'}</a></p></article></div></section></main></body></html>"""
 for lang, path in [('es', ROOT/'es/registro-autoridad-historica-las-palmas-civil/index.html'), ('en', ROOT/'en/historic-las-palmas-civil-justice-authority-register/index.html')]:
     path.parent.mkdir(parents=True, exist_ok=True); path.write_text(authority_page(lang), encoding='utf-8')
 

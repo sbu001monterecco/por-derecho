@@ -170,10 +170,10 @@ def main() -> None:
 
     smoke_tests = {
         "Graciela Pérez-Valencia Díaz": "PD-SP-P-0147", "PD-SP-P-0147": "PD-SP-P-0147", "^P-0147": "PD-SP-P-0147",
-        "DP 748/2026": "PD-SP-R-0003", "TF-CRI-003": "PD-SP-R-0003", "3802343220260002351": "PD-SP-R-0003",
+        "DP 748/2026": "PD-SP-R-0003", "TF-CRI-003": "PD-SP-R-0003", "PD-SP-R-0003": "PD-SP-R-0003",
         "Ricardo de Mosteyrín Sampalo": "PD-SP-P-0058", "Audiencia Provincial de Las Palmas": "PD-SP-I-0044", "^I-0044": "PD-SP-I-0044",
-        "Rollo 1010/2018": "LZ-APP-004", "Procedimiento Ordinario 467/2010": "LZ-CIV-045", "3500441120100004798": "LZ-CIV-045",
-        "Emma Galcerán Solsona": "PD-SP-P-0164", "Diligencias Preliminares 1041/2017": "GC-CIV-003", "3501642120170028407": "GC-CIV-003",
+        "Rollo 1010/2018": "LZ-APP-004", "Procedimiento Ordinario 467/2010": "LZ-CIV-045", "LZ-CIV-045": "LZ-CIV-045",
+        "Emma Galcerán Solsona": "PD-SP-P-0164", "Diligencias Preliminares 1041/2017": "GC-CIV-003", "GC-CIV-003": "GC-CIV-003",
         "Fernando Pérez Polo": "PD-SP-P-0165", "PD-SP-P-0165": "PD-SP-P-0165", "^P-0165": "PD-SP-P-0165",
         "Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria": "PD-SP-I-0048", "^I-0048": "PD-SP-I-0048",
     }

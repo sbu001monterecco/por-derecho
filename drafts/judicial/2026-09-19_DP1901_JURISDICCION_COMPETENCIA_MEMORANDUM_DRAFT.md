@@ -5,7 +5,7 @@ Estado: DRAFT / NOT FILED / COUNSEL REVIEW REQUIRED
 
 ## 1. Record controlado
 
-The 14 September 2026 Auto, controlled through three source photographs and a public transcription, identifies DP 1901/2026, NIG 3501643220260016977, IUP LI2026017152, Plaza n.º 6 del Tribunal de Instancia de Las Palmas de Gran Canaria, and Magistrado-Juez Luis Francisco Galván Mesa. It says the proceeding was opened by a complaint for alleged judicial prevaricación, records a Ministerio Fiscal report dated 29 July 2026 requesting archive, and orders sobreseimiento libre y archivo.
+The 14 September 2026 Auto, controlled through three source photographs and a public transcription, identifies DP 1901/2026, NIG RESERVADO, IUP LI2026017152, Plaza n.º 6 del Tribunal de Instancia de Las Palmas de Gran Canaria, and Magistrado-Juez Luis Francisco Galván Mesa. It says the proceeding was opened by a complaint for alleged judicial prevaricación, records a Ministerio Fiscal report dated 29 July 2026 requesting archive, and orders sobreseimiento libre y archivo.
 
 The native court PDF and legal-notification metadata remain open. The report itself, its author, assignment and corpus remain unproduced.
 

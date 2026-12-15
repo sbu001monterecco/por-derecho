@@ -21,7 +21,7 @@ Controlled facts preserved:
 - PO 0000496/2026.
 - PSS 0000496/2026 0001.
 - Auto 00426/2026 of 6 July 2026.
-- NIG 28079 23 3 2026 0002648.
+- NIG RESERVADO.
 - Pink Canary Services S.L. v Administración del Estado / Ministerio de Hacienda.
 - Interim suspension refused; no merits determination of PO 496/2026.
 

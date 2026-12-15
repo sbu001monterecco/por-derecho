@@ -116,13 +116,13 @@ This is an append-only specialist register. It does not mean the listed material
 
 ## ME-OC-08 — Original 23-Apr-2018 complaint in DP 1132/2018
 
-**30-Aug-2026 status:** **PARTIALLY CLOSED.** A reviewed complaint copy and the 2-May judicial copy establish the complaint/origin chain, including Diligencias Indeterminadas 1103/2018-00, DP 1132/2018 and NIG 3500443220180003508. The court-certified native complaint package and complete annex/representation set remain open.
+**30-Aug-2026 status:** **PARTIALLY CLOSED.** A reviewed complaint copy and the 2-May judicial copy establish the complaint/origin chain, including Diligencias Indeterminadas 1103/2018-00, DP 1132/2018 and NIG RESERVADO. The court-certified native complaint package and complete annex/representation set remain open.
 
 **Known source:** reviewed complaint copy; 2-May-2018 Auto records receipt and exact origin/DP/NIG.
 
 **Need:** complete complaint, annexes, filing receipt and representation documents.
 
-**Search pivots:** `23 abril 2018`, `1132/2018`, `1103/2018`, NIG `3500443220180003508`, CAM, José Daniel Acosta Matos.
+**Search pivots:** `23 abril 2018`, `1132/2018`, `1103/2018`, NIG `RESERVADO`, CAM, José Daniel Acosta Matos.
 
 **Closure test:** native/certified court copy + filing metadata.
 
@@ -174,7 +174,7 @@ This is an append-only specialist register. It does not mean the listed material
 
 **Need:** court-certified signed 20-Aug dismissal, complete appeal(s), opposition(s), Fiscalía position, service record and court-certified complete roll. The appellate order's identity/result is no longer an open reference gap.
 
-**Search pivots:** `20 agosto 2018`, `sobreseimiento provisional`, `1132/2018`, `apelación`, NIG `3500443220180003508`.
+**Search pivots:** `20 agosto 2018`, `sobreseimiento provisional`, `1132/2018`, `apelación`, NIG `RESERVADO`.
 
 **Closure test:** court-certified complete first-instance and appeal records, including representation/service and transmitted-record completeness.
 
@@ -202,7 +202,7 @@ This is an append-only specialist register. It does not mean the listed material
 
 **Need:** native digitally signed decree, complete Fiscalía docket/index, initiation receipt, 12-Sep complaint receipt, 14/15-Jan expansion receipt, internal diligences, service record.
 
-**Search pivots:** `0000248/2018`, NIG `3501670220180002532`, `Elena Herrera Rodríguez`, `7 mayo 2019`, `16 mayo 2019`, `15 enero 2019`.
+**Search pivots:** `0000248/2018`, NIG `RESERVADO`, `Elena Herrera Rodríguez`, `7 mayo 2019`, `16 mayo 2019`, `15 enero 2019`.
 
 **Closure test:** native signed PDF(s) + registry/service metadata.
 

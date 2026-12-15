@@ -1,7 +1,7 @@
 # DI 113/2022 — archive, judicialisation and remittal primary-source control
 
 **Control date:** 19 September 2026  
-**Procedural identity:** Fiscalía Provincial de Las Palmas · Diligencias de investigación preprocesal / penal `0000113/2022` · NIG `3501670220220003722`  
+**Procedural identity:** Fiscalía Provincial de Las Palmas · Diligencias de investigación preprocesal / penal `0000113/2022` · NIG `RESERVADO`  
 **Native custody:** connected Gmail message from Fiscalía Provincial de Las Palmas dated 25 February 2026, carrying the signed 8-February-2023 archive decree, signed 23-February-2026 copy/information decree and signed 24-February-2026 notification oficio. Native PDFs remain private custody and are not republished by this control.
 
 ## Primary records directly read
@@ -35,7 +35,7 @@ The oficio contains private address/contact data and is therefore not public-saf
 
 | Proposition | Classification | Controlled result / boundary |
 |---|---|---|
-| DI 113/2022 procedural identity and NIG | `PROVED` | Native signed decrees identify `0000113/2022` and NIG `3501670220220003722`. |
+| DI 113/2022 procedural identity and NIG | `PROVED` | Native signed decrees identify `0000113/2022` and NIG `RESERVADO`. |
 | Named Fiscal on archive/copy-notice chain | `PROVED` | Beatriz Sánchez Carreras signs the 8-Feb-2023 archive decree, 23-Feb-2026 decree and 24-Feb-2026 oficio. |
 | 7 June 2018 factual allegation appears in Fiscalía primary record | `PROVED` | Archive decree expressly recites the reported CAM possession date and alleged demolition/ownership-attribution/bid-deterrence nucleus. This proves recital/knowledge in that act, not the truth or criminality of the allegation. |
 | Prior Arrecife judicialisation | `PROVED` as authority recital | Archive decree records the earlier complaint, JI nº 2 de Arrecife, DP 668/2021 and provisional dismissal. Native underlying court orders/reparto remain independently required for court-level proof. |

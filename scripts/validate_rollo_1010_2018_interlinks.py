@@ -33,7 +33,7 @@ require("Laura Isabel Acosta Matos" not in people["PD-SP-P-0012"].get("aliases",
 require(institutions["PD-SP-I-0024"]["name"] == "Juzgado de Instrucción nº 2 de Arrecife", "first-instance organ drift")
 require(institutions["PD-SP-I-0025"]["name"] == "Audiencia Provincial de Las Palmas — Sección Segunda", "appellate organ drift")
 family = proceedings["PD-SP-R-0023"]
-require(family["nig"] == "3500443220180003508", "NIG drift")
+require(family["nig"] == "RESERVADO", "NIG drift")
 nodes = {node["master_register_id"]: node for node in family["proceeding_nodes"]}
 require(nodes["LZ-JUD-003"]["child_master_register_id"] == "LZ-APP-004", "first-instance child edge missing")
 require(nodes["LZ-APP-004"]["parent_master_register_id"] == "LZ-JUD-003", "appeal parent edge missing")
@@ -78,7 +78,7 @@ require("not an alias" in control, "Laura source-error boundary missing")
 
 storying = (ROOT / "archive/PROCEEDINGS_FULL_IDENTITY_STORYING_GOVERNANCE_30AUG2026.md").read_text(encoding="utf-8")
 require("PROCEEDINGS_FULL_IDENTITY_STORYING_GATE" in storying, "full-identity/storying governance gate missing")
-for marker in ("Rollo 1010/2018", "Auto 804/2018", "3500443220180003508", "Audiencia Provincial de Las Palmas — Sección Segunda"):
+for marker in ("Rollo 1010/2018", "Auto 804/2018", "RESERVADO", "Audiencia Provincial de Las Palmas — Sección Segunda"):
     require(marker in storying, f"full-identity/storying example missing {marker}")
 
 print("ROLLO 1010/2018 INTERLINK CONTROL: PASS")

@@ -10,7 +10,7 @@ The underlying source-closure and routing-reconciliation work is now merged on G
 
 ## Controlling source event
 
-The 14 September 2026 order in DP 1901/2026 (NIG 3501643220260016977; IUP LI2026017152), now fully transcribed from the three source photographs with page-level SHA-256 control, states that the proceeding was opened on a complaint for alleged judicial prevarication, records that a Ministerio Fiscal report dated 29 July 2026 sought archive, and orders sobreseimiento libre/archive.
+The 14 September 2026 order in DP 1901/2026 (NIG RESERVADO; IUP LI2026017152), now fully transcribed from the three source photographs with page-level SHA-256 control, states that the proceeding was opened on a complaint for alleged judicial prevarication, records that a Ministerio Fiscal report dated 29 July 2026 sought archive, and orders sobreseimiento libre/archive.
 
 This draft does not treat the underlying Fiscal report as produced and does not fix any appeal deadline from the order date alone.
 
