@@ -148,5 +148,56 @@
     "status": "open",
     "next_action": "Retrieve official judgment, ROJ/ECLI, procedural posture and exact ratio before pleading or public reliance.",
     "publication": "internal_only"
+  },
+  {
+    "id": "GAP-P0-SECURITY-INCOME-THREE-PERIODS",
+    "priority": "P0",
+    "title": "Monthly income and debt-service counterfactual, three historical review windows",
+    "needed_for": [
+      "causation",
+      "incremental_loss",
+      "creditor_rights",
+      "alternate_causes"
+    ],
+    "status": "open",
+    "next_action": "Reconstruct actual cash at each due date, operational receipts and costs, lawful alternatives, original lending terms, mitigation and recoveries. Model separate operational and banking contributions; determine which legal person suffered each loss.",
+    "publication": "public_safe",
+    "source_refs": [
+      "SRC-CC-ART-7",
+      "SRC-STS-1335-2025-PUBLISHED-REPRODUCTION"
+    ]
+  },
+  {
+    "id": "GAP-P0-SECURITY-INCOME-INTERIM-AUTHORITY",
+    "priority": "P0",
+    "title": "Interim administration or possession authority and income accounting",
+    "needed_for": [
+      "legal_authority",
+      "income",
+      "actual_control",
+      "satisfaction"
+    ],
+    "status": "open",
+    "next_action": "Locate any court order, scope, effective date, authority, income, conservation and exploitation expenditure and accounting. If no qualifying order is established, do not assert direct article 690 applicability.",
+    "publication": "public_safe",
+    "source_refs": [
+      "SRC-LEC-ART-690"
+    ]
+  },
+  {
+    "id": "GAP-P0-SECURITY-INCOME-PROVENANCE",
+    "priority": "P0",
+    "title": "Document provenance and procedural capacity",
+    "needed_for": [
+      "document_lineage",
+      "lawful_use",
+      "procedural_capacity"
+    ],
+    "status": "open",
+    "next_action": "Obtain the dated court-file record and specific lawful transmission route, distinguish universal succession, credit assignment, formal appearance, access and use; preserve contrary explanations, do not infer unlawful conduct from refusal alone.",
+    "publication": "public_safe",
+    "source_refs": [
+      "SRC-STS-1621-2024-PUBLISHED-REPRODUCTION"
+    ]
   }
 ]

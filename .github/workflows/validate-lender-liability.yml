@@ -32,6 +32,8 @@ jobs:
           python-version: "3.12"
       - name: Validate structured lender-liability data
         run: python research/lender-of-record-liability/validate.py
+      - name: Validate security and income impairment overlay
+        run: python research/lender-of-record-liability/validate_security_income_20261212.py
       - name: Check bilingual public routes and reciprocal alternates
         run: |
           test -f en/lender-of-record/liability/index.html

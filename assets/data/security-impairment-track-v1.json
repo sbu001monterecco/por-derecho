@@ -1,0 +1,557 @@
+{
+  "schema": "por-derecho.security-impairment-causation.v1",
+  "control_date": "2026-09-24",
+  "control_id": "PD-SP-TRACK-SECURITY-IMPAIRMENT-01",
+  "title": {
+    "es": "Garantía · deterioro · causación",
+    "en": "Security · impairment · causation"
+  },
+  "subtitle": {
+    "es": "De la garantía formal a la posición neta exigible",
+    "en": "From formal security to net enforceable position"
+  },
+  "core_rule": {
+    "es": "La subsistencia formal de una garantía y una posición exigible inalterada no son la misma proposición.",
+    "en": "A surviving security right and an unimpaired enforceable position are not the same proposition."
+  },
+  "lanes": {
+    "property": {
+      "es": [
+        "hipoteca inscrita",
+        "fincas/unidades",
+        "valor inmobiliario",
+        "indemnizaciones legalmente vinculadas"
+      ],
+      "en": [
+        "registered mortgage",
+        "properties/units",
+        "real-estate value",
+        "legally linked indemnities"
+      ]
+    },
+    "operating": {
+      "es": [
+        "acceso",
+        "explotación",
+        "clientes y reservas",
+        "ingresos",
+        "contratos de operador",
+        "reputación/goodwill",
+        "DD",
+        "valoración",
+        "garantía sustitutiva",
+        "capacidad de cierre",
+        "tesorería disponible para el servicio de la deuda"
+      ],
+      "en": [
+        "access",
+        "operation",
+        "customers and bookings",
+        "revenue",
+        "operator contracts",
+        "reputation/goodwill",
+        "DD",
+        "valuation",
+        "replacement security",
+        "closing capacity",
+        "cash available for debt service"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "id": "formal-right",
+      "label": {
+        "es": "1 · Derecho formal",
+        "en": "1 · Formal right"
+      },
+      "state": "documented",
+      "body": {
+        "es": "Una hipoteca o garantía puede seguir formalmente inscrita pese a cambios o deterioros del activo.",
+        "en": "A mortgage or security right may remain formally registered despite changes or deterioration affecting the asset."
+      }
+    },
+    {
+      "id": "conduct",
+      "label": {
+        "es": "2 · Conducta atribuible",
+        "en": "2 · Attributable conduct"
+      },
+      "state": "attribution-required",
+      "body": {
+        "es": "Debe probarse qué actor hizo qué, en qué capacidad y si su conducta es jurídicamente atribuible al acreedor cuya posición se analiza.",
+        "en": "The analysis must prove which actor did what, in what capacity, and whether that conduct is legally attributable to the creditor whose position is being assessed."
+      }
+    },
+    {
+      "id": "impairment",
+      "label": {
+        "es": "3 · Deterioro",
+        "en": "3 · Impairment"
+      },
+      "state": "mixed",
+      "body": {
+        "es": "El daño puede afectar al valor inmobiliario y, separadamente, al valor operativo y al paquete necesario para diligencia, refinanciación y cierre.",
+        "en": "Damage may affect real-estate value and, separately, operating value and the package needed for diligence, refinancing and closing."
+      }
+    },
+    {
+      "id": "legal-effects",
+      "label": {
+        "es": "4 · Consecuencias jurídicas",
+        "en": "4 · Legal consequences"
+      },
+      "state": "legal-open",
+      "body": {
+        "es": "La subsistencia registral no decide por sí sola daños, buena fe/abuso, restitución o compensación, posición neta del crédito ni consecuencias sobre ejecución.",
+        "en": "Registration alone does not decide damages, good faith/abuse, restitution or compensation, the net claim position, or enforcement consequences."
+      }
+    },
+    {
+      "id": "criminal-gate",
+      "label": {
+        "es": "5 · Umbral penal",
+        "en": "5 · Criminal gate"
+      },
+      "state": "criminal-gate",
+      "body": {
+        "es": "La consecuencia penal sólo entra si se prueban el tipo aplicable, conducta, autoría/participación, elemento subjetivo exigible, daño y causalidad.",
+        "en": "Criminal consequences arise only if the applicable offence, conduct, authorship/participation, required mental element, damage and causation are proved."
+      }
+    }
+  ],
+  "legal_basis": [
+    {
+      "instrument": "Ley Hipotecaria",
+      "articles": "109–110",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453",
+      "use": {
+        "es": "Contexto sobre extensión de la hipoteca a mejoras e indemnizaciones; no decide por sí mismo el deterioro causado por el acreedor.",
+        "en": "Context on extension of a mortgage to improvements and indemnities; it does not itself decide creditor-caused impairment."
+      }
+    },
+    {
+      "instrument": "Ley Hipotecaria",
+      "articles": "117",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453",
+      "use": {
+        "es": "Muestra la relevancia jurídica del deterioro que hace insuficiente la garantía; el supuesto se refiere al deterioro causado por el dueño y no debe extrapolarse sin más.",
+        "en": "Shows the legal significance of deterioration making security insufficient; the statutory case concerns owner-caused deterioration and must not be mechanically transposed."
+      }
+    },
+    {
+      "instrument": "Código Civil",
+      "articles": "7",
+      "url": "https://www.boe.es/eli/es/rd/1889/07/24/(1)/con",
+      "use": {
+        "es": "Buena fe y prohibición del abuso de derecho; puede dar lugar a indemnización y medidas para impedir la persistencia del abuso.",
+        "en": "Good faith and prohibition of abuse of rights; may give rise to damages and measures preventing continuation of the abuse."
+      }
+    },
+    {
+      "instrument": "Código Penal",
+      "articles": "263",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+      "use": {
+        "es": "Puerta de investigación para daños en propiedad ajena cuando concurran todos los elementos; no convierte el deterioro alegado en delito probado.",
+        "en": "Investigative gate for damage to another's property when all elements are met; it does not convert alleged impairment into a proven offence."
+      }
+    },
+    {
+      "instrument": "LEC",
+      "articles": "690",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a690",
+      "use": {
+        "en": "Conditional only: if a creditor is granted interim administration or possession in mortgage enforcement, the statute directs relevant income to conservation and exploitation costs before its own credit and requires end-of-management accounting. No such order is presumed in this case.",
+        "es": "Solo condicionalmente: cuando se confiera al acreedor la administración o posesión interina en la ejecución hipotecaria, la norma destina los ingresos correspondientes a conservación y explotación antes de su propio crédito y exige rendición de cuentas al finalizar la gestión. No se presume que exista tal resolución en este asunto."
+      }
+    },
+    {
+      "instrument": "TRLC",
+      "articles": "153",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a153",
+      "use": {
+        "en": "Any set-off or other net recovery requires the applicable insolvency rules and the correct claimant/debtor/creditor identity. A damages claim does not itself permit cross-entity set-off or suspend enforcement.",
+        "es": "La compensación u otra recuperación neta exige las reglas concursales aplicables y la identidad correcta del reclamante, deudor y acreedor. La pretensión indemnizatoria no permite por sí sola compensar entre sujetos distintos ni suspender la ejecución."
+      }
+    },
+    {
+      "instrument": "STS 1335/2025",
+      "articles": "FJ Segundo.3",
+      "url": "https://vlex.es/vid/1093229816",
+      "use": {
+        "en": "Distinguish the contractual acceleration clause from its exercise. The Supreme Court dismissed the borrowers’ appeal in that dispute; it did not award compensation. The decision addresses the good-faith and abuse-of-rights constraints and preserves the distinction between lawful acceleration and loss caused by a lender’s breach.",
+        "es": "Distinguir la cláusula de vencimiento anticipado de su ejercicio. El Tribunal Supremo desestimó el recurso de las prestatarias en aquel litigio; no concedió indemnización. La sentencia aborda los límites de buena fe y abuso del derecho y distingue el vencimiento lícito del daño causado por un incumplimiento del prestamista."
+      }
+    },
+    {
+      "instrument": "STS 1621/2024",
+      "articles": "FJ Segundo",
+      "url": "https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-3-12-24-48630307",
+      "use": {
+        "en": "In that particular SAREB assignment dispute, the Court confirmed Bankia/CaixaBank’s passive standing for the pleaded claims and remanded for necessary joinder regarding nullity of the novation. It was not a merits or damages award. Transfer scope, parties and retained obligations must be proved here.",
+        "es": "En aquel litigio de cesión a SAREB, el Tribunal declaró la legitimación pasiva de Bankia/CaixaBank para las acciones ejercitadas y retrotrajo las actuaciones para subsanar el litisconsorcio necesario respecto de la nulidad de la novación. No resolvió el fondo ni concedió indemnización. Deben probarse aquí el alcance de las cesiones, las partes y las obligaciones retenidas."
+      }
+    },
+    {
+      "instrument": "Ley Concursal 22/2003",
+      "articles": "historical applicable provisions",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-13813",
+      "use": {
+        "en": "For conduct during the earlier concurso, test the duties of the insolvency administration, protection of the estate, and business continuity under the historically applicable law and transitional provisions. No automatic attribution of third-party acts.",
+        "es": "Respecto de las actuaciones durante el concurso anterior, comprobar los deberes de la administración concursal, la protección de la masa y la continuidad empresarial según la legislación histórica y las disposiciones transitorias aplicables. No se presume la imputación de actos de terceros."
+      }
+    }
+  ],
+  "falsification": {
+    "es": [
+      "decisión independiente del financiador anterior al deterioro alegado",
+      "prueba de que acceso/operación no era material para DD o cierre",
+      "insuficiencia independiente de la garantía sustitutiva",
+      "causa de no cierre ajena a la conducta impugnada",
+      "ausencia de atribución jurídica al acreedor relevante"
+    ],
+    "en": [
+      "independent lender decision predating the alleged impairment",
+      "evidence that access/operation was not material to DD or closing",
+      "independent insufficiency of replacement security",
+      "non-closing cause independent of the challenged conduct",
+      "absence of legal attribution to the relevant creditor"
+    ]
+  },
+  "review_revision": "2026-12-12",
+  "projection": "static_rendered_successor_existing_routes",
+  "periods": [
+    {
+      "id": "pre-default",
+      "label": {
+        "en": "2008–2011",
+        "es": "2008–2011"
+      },
+      "title": {
+        "en": "Formation of financial distress",
+        "es": "Formación de la dificultad financiera"
+      },
+      "question": {
+        "en": "Test whether alleged interference with trading, financing costs or both reduced cash available at the original due dates. Distinguish Caja Canarias/Bankia’s own acts from those of owners and operators; test the alleged earlier Molina–Montelanza–FMMM/Pamanil relationships on dated evidence.",
+        "es": "Comprobar si la interferencia alegada en la explotación, los costes financieros o ambos redujeron la tesorería disponible en los vencimientos originales. Separar los actos propios de Caja Canarias/Bankia de los de propietarios y explotadores; contrastar mediante prueba fechada los vínculos anteriores alegados Molina–Montelanza–FMMM/Pamanil."
+      },
+      "proof": {
+        "en": "Original contracts, dated operational and payment records, notices and alternative causes.",
+        "es": "Contratos originales, registros operativos y de pago fechados, avisos y causas alternativas."
+      }
+    },
+    {
+      "id": "insolvency",
+      "label": {
+        "en": "2011–2017/18",
+        "es": "2011–2017/18"
+      },
+      "title": {
+        "en": "Default, enforcement and attempted recovery",
+        "es": "Impago, ejecución e intentos de recuperación"
+      },
+      "question": {
+        "en": "Test whether any legally attributable acts maintained or aggravated distress during enforcement, insolvency, credit transfers and attempted restructuring. Separate Bankia, SAREB, Promontoria, servicers, minority-owner actors and the insolvency administrator. Distinguish the later CAM credit acquisition from earlier alleged operational relationships.",
+        "es": "Comprobar si actos jurídicamente imputables mantuvieron o agravaron la dificultad durante la ejecución, el concurso, las cesiones y los intentos de reestructuración. Distinguir Bankia, SAREB, Promontoria, gestores, intervinientes minoritarios y administración concursal. Separar la adquisición posterior del crédito por CAM de los vínculos operativos anteriores alegados."
+      },
+      "proof": {
+        "en": "Credit title, mandates, actual notices, viable alternatives, decisions, accounts and court authority.",
+        "es": "Titularidad del crédito, mandatos, avisos efectivos, alternativas viables, decisiones, cuentas y habilitación judicial."
+      }
+    },
+    {
+      "id": "post-2018",
+      "label": {
+        "en": "2018 onward",
+        "es": "Desde 2018"
+      },
+      "title": {
+        "en": "Control, liquidation and trading",
+        "es": "Control, liquidación y explotación"
+      },
+      "question": {
+        "en": "Test the legal basis, dates and extent of disputed interference or control; determine the effect on income, value and prior economic rights, and trace debt satisfaction and recoveries. Examine CAM and the insolvency administration in their actual capacities; distinguish later ownership and the Bankia–CaixaBank corporate succession in 2021.",
+        "es": "Comprobar la habilitación, fechas y alcance de la interferencia o control controvertidos; determinar el efecto sobre ingresos, valor y derechos económicos anteriores, y conciliar la satisfacción del crédito y recuperaciones. Examinar CAM y la administración concursal en sus capacidades efectivas; distinguir la titularidad posterior y la sucesión societaria Bankia–CaixaBank de 2021."
+      },
+      "proof": {
+        "en": "Orders, contracts, actual access/operation, income and expenses, transfer and satisfaction records.",
+        "es": "Resoluciones, contratos, acceso/explotación efectivos, ingresos y gastos, transmisiones y satisfacción del crédito."
+      }
+    }
+  ],
+  "review_copy": {
+    "en": {
+      "title": "Mortgage security and the income-producing business",
+      "intro": "A mortgage secures an obligation; it does not, by itself, confer operational control of a hotel. The property’s security value and the income available to service the debt are distinct economic objects. The investigation tests whether conduct legally attributable to any relevant creditor or other actor impaired either object before, during or after default. The following periods are review windows, not findings of wrongdoing or joint responsibility. Earlier evidence remains open.",
+      "window": "Three periods, one economic reconstruction",
+      "proof": "Evidence to obtain",
+      "boundary": "Investigative model · not a judicial finding. Every link requires its own evidence; an economic relationship does not establish legal attribution.",
+      "law_title": "Rights, exercise of rights and legal consequences",
+      "law": [
+        [
+          "cc",
+          "A creditor’s exercise of rights is subject to good faith and the prohibition of abuse. A proven breach may support compensation or measures against continuing abuse; no automatic extinction of debt follows."
+        ],
+        [
+          "sts1335",
+          "Distinguish the contractual acceleration clause from its exercise. The Supreme Court dismissed the borrowers’ appeal in that dispute; it did not award compensation. The decision addresses the good-faith and abuse-of-rights constraints and preserves the distinction between lawful acceleration and loss caused by a lender’s breach."
+        ],
+        [
+          "sts1621",
+          "In that particular SAREB assignment dispute, the Court confirmed Bankia/CaixaBank’s passive standing for the pleaded claims and remanded for necessary joinder regarding nullity of the novation. It was not a merits or damages award. Transfer scope, parties and retained obligations must be proved here."
+        ],
+        [
+          "lec",
+          "Conditional only: if a creditor is granted interim administration or possession in mortgage enforcement, the statute directs relevant income to conservation and exploitation costs before its own credit and requires end-of-management accounting. No such order is presumed in this case."
+        ],
+        [
+          "trlc",
+          "Any set-off or other net recovery requires the applicable insolvency rules and the correct claimant/debtor/creditor identity. A damages claim does not itself permit cross-entity set-off or suspend enforcement."
+        ],
+        [
+          "lc",
+          "For conduct during the earlier concurso, test the duties of the insolvency administration, protection of the estate, and business continuity under the historically applicable law and transitional provisions. No automatic attribution of third-party acts."
+        ]
+      ],
+      "model": "Counterfactual financial proof",
+      "modeltext": "Reconcile actual cash available at each payment date, then model (A) actual, (B) removal of only proven operational wrongs, (C) removal of only proven banking wrongs and (D) removal of both. Test whether default would have happened anyway, quantify incremental loss, account for mitigation and all recoveries, and allocate damages by injured legal person and responsible actor. Do not equate gross hotel revenue, real-estate value, or debt with compensable damage. A bank is not generally obliged to rescue a business or accept a proposed refinancing.",
+      "provenance_title": "Related procedural and document-provenance question",
+      "provenance": "A corporate merger, credit assignment, procedural substitution, authorized court-file access and authorized use of a document are separate questions. Test each against the original dated record and possible lawful sources of possession, including inherited archives. An access refusal as made does not retrospectively determine the legality of earlier acquisition or use. No finding of unlawful conduct or intent is asserted. The pending Valencia litigation and insolvency proceedings retain their distinct scopes.",
+      "link_title": "Read the connected case reviews",
+      "reference": "Judgment links are published reproductions; official court copies remain to be obtained and checked before any case-specific pleading or reliance. Historical versions, limitations, finality and procedural scope must be assessed separately.",
+      "open": "Open questions: source authority, attribution, causation, amount, lawful alternatives, procedural admissibility and actual judicial reliance."
+    },
+    "es": {
+      "title": "Garantía hipotecaria y empresa generadora de ingresos",
+      "intro": "La hipoteca garantiza una obligación; por sí sola no atribuye el control operativo del hotel. El valor de la garantía inmobiliaria y los flujos disponibles para atender la deuda son objetos económicos distintos. Se investiga si alguna actuación jurídicamente imputable a un acreedor u otro interviniente deterioró uno u otro antes, durante o después del impago. Los siguientes períodos son ventanas de investigación, no declaraciones de ilicitud o responsabilidad conjunta. Se mantiene abierta la prueba anterior.",
+      "window": "Tres períodos, una reconstrucción económica",
+      "proof": "Prueba que debe obtenerse",
+      "boundary": "Modelo de investigación · no es una resolución judicial. Cada nexo exige su propia prueba; una relación económica no acredita imputación jurídica.",
+      "law_title": "Derechos, ejercicio de derechos y consecuencias jurídicas",
+      "law": [
+        [
+          "cc",
+          "El ejercicio de los derechos del acreedor queda sujeto a la buena fe y a la prohibición del abuso. Un incumplimiento acreditado puede dar lugar a indemnización o medidas contra la persistencia del abuso; no implica la extinción automática de la deuda."
+        ],
+        [
+          "sts1335",
+          "Distinguir la cláusula de vencimiento anticipado de su ejercicio. El Tribunal Supremo desestimó el recurso de las prestatarias en aquel litigio; no concedió indemnización. La sentencia aborda los límites de buena fe y abuso del derecho y distingue el vencimiento lícito del daño causado por un incumplimiento del prestamista."
+        ],
+        [
+          "sts1621",
+          "En aquel litigio de cesión a SAREB, el Tribunal declaró la legitimación pasiva de Bankia/CaixaBank para las acciones ejercitadas y retrotrajo las actuaciones para subsanar el litisconsorcio necesario respecto de la nulidad de la novación. No resolvió el fondo ni concedió indemnización. Deben probarse aquí el alcance de las cesiones, las partes y las obligaciones retenidas."
+        ],
+        [
+          "lec",
+          "Solo condicionalmente: cuando se confiera al acreedor la administración o posesión interina en la ejecución hipotecaria, la norma destina los ingresos correspondientes a conservación y explotación antes de su propio crédito y exige rendición de cuentas al finalizar la gestión. No se presume que exista tal resolución en este asunto."
+        ],
+        [
+          "trlc",
+          "La compensación u otra recuperación neta exige las reglas concursales aplicables y la identidad correcta del reclamante, deudor y acreedor. La pretensión indemnizatoria no permite por sí sola compensar entre sujetos distintos ni suspender la ejecución."
+        ],
+        [
+          "lc",
+          "Respecto de las actuaciones durante el concurso anterior, comprobar los deberes de la administración concursal, la protección de la masa y la continuidad empresarial según la legislación histórica y las disposiciones transitorias aplicables. No se presume la imputación de actos de terceros."
+        ]
+      ],
+      "model": "Prueba financiera contrafactual",
+      "modeltext": "Conciliar la tesorería efectivamente disponible en cada vencimiento y modelizar (A) situación real, (B) eliminación exclusiva de ilícitos operativos acreditados, (C) eliminación exclusiva de incumplimientos bancarios acreditados y (D) eliminación de ambos. Comprobar si el impago se habría producido igualmente, cuantificar el daño incremental, considerar mitigación y todas las recuperaciones, y repartir daños por sujeto perjudicado y responsable. No equiparar ingresos brutos del hotel, valor inmobiliario o deuda con daño indemnizable. No existe un deber general del banco de rescatar una empresa o aceptar una refinanciación propuesta.",
+      "provenance_title": "Cuestión procesal y de procedencia documental conexa",
+      "provenance": "La fusión societaria, la cesión del crédito, la sucesión procesal, el acceso autorizado al expediente y el uso autorizado de un documento son cuestiones distintas. Se contrasta cada una con el registro original fechado y las posibles vías lícitas de obtención, incluidos los archivos heredados. La denegación de una solicitud de acceso en los términos formulados no resuelve retroactivamente la licitud de la obtención o utilización anterior. No se afirma una conclusión de ilicitud o intención. Se mantienen diferenciados el procedimiento de Valencia y el concurso.",
+      "link_title": "Consultar los análisis conexos",
+      "reference": "Los enlaces a sentencias son reproducciones publicadas; deben obtenerse y contrastarse las copias judiciales oficiales antes de su alegación o utilización específica en el asunto. Deben analizarse por separado las versiones históricas, los plazos, la firmeza y el alcance procesal.",
+      "open": "Cuestiones abiertas: habilitación, imputación, causalidad, cuantía, alternativas lícitas, admisibilidad procesal y valoración judicial efectiva."
+    }
+  },
+  "route_overlays": [
+    {
+      "path": "en/lender-of-record/index.html",
+      "family": "Banking origin",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "The pre-default review now asks whether legally attributable conduct impaired the cash available for mortgage payments. Reconstruct the 2008–2011, 2011–2017/18 and post-2018 windows against dated contracts, operating records and actual payment dates; creditor status alone does not establish attribution."
+    },
+    {
+      "path": "es/acreedor-de-registro/index.html",
+      "family": "Banking origin",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "La revisión anterior al impago pregunta si actuaciones jurídicamente imputables deterioraron la tesorería disponible para atender la hipoteca. Reconstruir los períodos 2008–2011, 2011–2017/18 y desde 2018 con contratos, registros operativos y vencimientos fechados; la condición de acreedor no acredita por sí sola la imputación."
+    },
+    {
+      "path": "en/lender-of-record/liability/index.html",
+      "family": "Central liability",
+      "language": "en",
+      "kind": "full",
+      "text": null
+    },
+    {
+      "path": "es/acreedor-de-registro/responsabilidad/index.html",
+      "family": "Central liability",
+      "language": "es",
+      "kind": "full",
+      "text": null
+    },
+    {
+      "path": "en/caixabank-valencia-claim/index.html",
+      "family": "Valencia case",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "Separate the creditor’s corporate succession, the scope of any mortgage-credit assignments, procedural substitution, document custody and permitted use. Review whether historical lender obligations survived assignment, and whether a proven breach caused incremental harm. These are review questions; do not extend the pending claim’s parties, remedies or admitted evidence without a lawful procedural route."
+    },
+    {
+      "path": "es/reclamacion-caixabank-valencia/index.html",
+      "family": "Valencia case",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "Distinguir sucesión societaria, alcance de las cesiones hipotecarias, sucesión procesal, custodia documental y uso permitido. Examinar si subsistieron obligaciones del prestamista originario y si un incumplimiento acreditado causó daño incremental. Son cuestiones de revisión; no se amplían las partes, pretensiones ni prueba admitida sin vía procesal legal."
+    },
+    {
+      "path": "en/proceedings/val-civ-001/index.html",
+      "family": "Proceeding register",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "Contextual navigation only: the linked analysis tests income impairment, retained lender obligations and documentary provenance separately from the scope of VAL-CIV-001. This addition changes no formal party, procedural relationship, date, status, admissibility or finality field."
+    },
+    {
+      "path": "es/procedimientos/val-civ-001/index.html",
+      "family": "Proceeding register",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "Solo navegación contextual: el análisis enlazado contrasta el deterioro de ingresos, las obligaciones retenidas y la procedencia documental separadamente del alcance de VAL-CIV-001. Esta adición no modifica ningún dato formal de partes, relación procesal, fecha, estado, admisibilidad o firmeza."
+    },
+    {
+      "path": "en/insolvency-administrator-credit-to-title-gatekeeper/index.html",
+      "family": "AC gatekeeper",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "Test the relevant historical duties, actual powers, notices, choices and possible incremental injury to the estate and business. Distinguish the administrator’s own acts and omissions from those of lenders, assignees and operators; trace any report use by its source, permitted purpose and actual reliance."
+    },
+    {
+      "path": "es/administrador-concursal-puerta-credito-titulo/index.html",
+      "family": "AC gatekeeper",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "Contrastar los deberes históricos aplicables, las potestades efectivas, avisos, decisiones y posible daño incremental a la masa y a la empresa. Distinguir los actos y omisiones propios de la administración concursal de los de prestamistas, cesionarios y explotadores; rastrear el uso de informes por su procedencia, finalidad permitida y valoración efectiva."
+    },
+    {
+      "path": "en/cam-creditor-control-shadow-administration-judicial-omission/index.html",
+      "family": "CAM control",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "The Article 690 LEC comparison is conditional on actual judicial interim administration or possession; it does not establish that such a measure existed. The review separately tests the alleged operational control, its legal authority, conservation/exploitation expenditure, income, credit satisfaction and any proved incremental harm."
+    },
+    {
+      "path": "es/control-acreedor-cam-administracion-hecho-omision-judicial/index.html",
+      "family": "CAM control",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "La comparación con el art. 690 LEC está condicionada a la administración o posesión interina conferida judicialmente; no acredita que existiera esa medida. Se contrasta por separado el control operativo alegado, su habilitación, los gastos de conservación/explotación, ingresos, satisfacción del crédito y eventual daño incremental acreditado."
+    },
+    {
+      "path": "en/ph122-cerberus-haya-bankia-external-perimeter/index.html",
+      "family": "Servicer perimeter",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "Distinguish the original creditor, assignee, servicer, principal and actual decision-maker. Test mandate, instruction, authority, notice and ratification before attributing operational or financing effects to any creditor. A shared adviser or service provider does not establish common responsibility."
+    },
+    {
+      "path": "es/perimetro-ph122-cerberus-haya-bankia-externo/index.html",
+      "family": "Servicer perimeter",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "Distinguir acreedor originario, cesionario, gestor, mandante y decisor efectivo. Contrastar mandato, instrucción, potestad, aviso y ratificación antes de imputar efectos operativos o financieros a un acreedor. Un asesor o prestador común no acredita responsabilidad compartida."
+    },
+    {
+      "path": "en/acosta-matos-perimeter/index.html",
+      "family": "Actor perimeter",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "Use the three review windows to identify dated acts and legally relevant capacities. Historical functional relationships are hypotheses to test by specific source and act; later credit acquisition, ownership or benefit does not retroactively establish earlier identity, control, instruction or liability."
+    },
+    {
+      "path": "es/acosta-matos-perimetro/index.html",
+      "family": "Actor perimeter",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "Utilizar los tres períodos de revisión para identificar actos fechados y capacidades jurídicamente relevantes. Los vínculos funcionales históricos son hipótesis que se contrastan por fuente y acto concretos; la adquisición posterior del crédito, propiedad o beneficio no acredita retroactivamente identidad, control, instrucción o responsabilidad anterior."
+    },
+    {
+      "path": "en/truth-machine/index.html",
+      "family": "Truth Machine method",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "A connected review lane tests source lineage, original purpose, later use, actor/capacity, dates, alternative explanations and the causal bridge from alleged income impairment to default or loss. It does not convert documentary possession, a procedural request or a candidate marker into a finding of falsity or liability."
+    },
+    {
+      "path": "es/maquina-verdad/index.html",
+      "family": "Truth Machine method",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "Una vía conexa de revisión contrasta linaje de fuente, finalidad original, uso posterior, interviniente/capacidad, fechas, explicaciones alternativas y nexo causal desde el deterioro alegado de ingresos al impago o daño. No convierte posesión documental, petición procesal o marcador de revisión en conclusión de falsedad o responsabilidad."
+    },
+    {
+      "path": "en/r33-truth-machine-visual/index.html",
+      "family": "R33 flagship",
+      "language": "en",
+      "kind": "contextual_link",
+      "text": "The linked income-and-security review applies the same source/context/contrary-evidence discipline. It is a distinct application; the historical R33 run, its denominators and recorded results remain unchanged. No new score or completed R33 run is asserted."
+    },
+    {
+      "path": "es/r33-maquina-verdad-visual/index.html",
+      "family": "R33 flagship",
+      "language": "es",
+      "kind": "contextual_link",
+      "text": "La revisión conexa de ingresos y garantía aplica la misma disciplina de fuente, contexto y prueba contraria. Es una aplicación distinta; se conservan la pasada histórica R33, sus denominadores y resultados registrados. No se afirma nueva puntuación ni nueva pasada R33 completada."
+    }
+  ],
+  "authority_links": {
+    "cc": {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a7",
+      "label": {
+        "en": "Civil Code arts. 7, 1101, 1106, 1258 and 1902",
+        "es": "Código Civil, arts. 7, 1101, 1106, 1258 y 1902"
+      }
+    },
+    "lec": {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a690",
+      "label": {
+        "en": "LEC art. 690",
+        "es": "LEC, art. 690"
+      }
+    },
+    "trlc": {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a153",
+      "label": {
+        "en": "TRLC art. 153",
+        "es": "TRLC, art. 153"
+      }
+    },
+    "lc": {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-13813",
+      "label": {
+        "en": "Historical Insolvency Law 22/2003",
+        "es": "Ley Concursal 22/2003 histórica"
+      }
+    },
+    "sts1335": {
+      "url": "https://vlex.es/vid/1093229816",
+      "label": {
+        "en": "STS 1335/2025 · published reproduction",
+        "es": "STS 1335/2025 · reproducción publicada"
+      }
+    },
+    "sts1621": {
+      "url": "https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-3-12-24-48630307",
+      "label": {
+        "en": "STS 1621/2024 · published reproduction",
+        "es": "STS 1621/2024 · reproducción publicada"
+      }
+    }
+  },
+  "projection_boundary": {
+    "en": "Prior alternative component routes remain historical proposals; this successor does not activate a global loader or create new case routes.",
+    "es": "Las rutas alternativas anteriores permanecen como propuestas históricas; este sucesor no activa un cargador global ni crea nuevas rutas de caso."
+  }
+}

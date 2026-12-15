@@ -602,5 +602,60 @@
     "publication": "public_safe",
     "public_url": "https://www.marriott.com/es/hotels/tfnac-ac-hotel-tenerife/overview/",
     "notes": "Confirms the establishment at Calle Candelaria 31 in Edificio Maya and the current AC Hotels by Marriott presentation; it does not determine current title or every contracting entity."
+  },
+  {
+    "id": "SRC-STS-1335-2025-PUBLISHED-REPRODUCTION",
+    "title": "STS 1335/2025, 30 September 2025, ECLI:ES:TS:2025:4203",
+    "source_type": "published_judgment_reproduction",
+    "date": "2025-09-30",
+    "evidence_status": "missing_primary",
+    "availability": "published_reproduction_reviewed_official_copy_open",
+    "publication": "public_safe",
+    "public_url": "https://vlex.es/vid/1093229816",
+    "notes": "FJ Segundo.3: good faith and abuse-of-rights limits on acceleration; appeal dismissed; no damages awarded. Official CENDOJ copy to be checked before case-specific pleading or reliance."
+  },
+  {
+    "id": "SRC-STS-1621-2024-PUBLISHED-REPRODUCTION",
+    "title": "STS 1621/2024, 3 December 2024, ECLI:ES:TS:2024:5907",
+    "source_type": "published_judgment_reproduction",
+    "date": "2024-12-03",
+    "evidence_status": "missing_primary",
+    "availability": "published_reproduction_reviewed_official_copy_open",
+    "publication": "public_safe",
+    "public_url": "https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-3-12-24-48630307",
+    "notes": "Passive standing and remand for necessary joinder on nullity claim in specific SAREB assignment case. No merits award. Existing official-copy retrieval item remains open."
+  },
+  {
+    "id": "SRC-LEC-ART-690",
+    "title": "LEC article 690 — interim administration or possession of mortgaged property",
+    "source_type": "official_legislation",
+    "date": null,
+    "evidence_status": "verified_official",
+    "availability": "official_public_source",
+    "publication": "public_safe",
+    "public_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a690",
+    "notes": "Conditional on court-conferred interim administration/possession; conservation and exploitation expenses precede repayment from relevant income; end-of-management accounting. No order presumed. Verify temporal law."
+  },
+  {
+    "id": "SRC-CC-ART-7",
+    "title": "Civil Code article 7 — good faith and abuse of rights",
+    "source_type": "official_legislation",
+    "date": null,
+    "evidence_status": "verified_official",
+    "availability": "official_public_source",
+    "publication": "public_safe",
+    "public_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a7",
+    "notes": "Legal lens, not finding of misconduct."
+  },
+  {
+    "id": "SRC-TRLC-ART-153",
+    "title": "TRLC article 153 — insolvency set-off",
+    "source_type": "official_legislation",
+    "date": null,
+    "evidence_status": "verified_official",
+    "availability": "official_public_source",
+    "publication": "public_safe",
+    "public_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a153",
+    "notes": "Distinct statutory conditions and historical-law controls; no automatic cross-entity set-off."
   }
 ]

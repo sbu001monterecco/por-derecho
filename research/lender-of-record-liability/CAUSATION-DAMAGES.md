@@ -68,3 +68,10 @@ Each is to be tested, not ignored. The objective is not “one actor caused ever
 ## Mortgage/swap package control — 26 August 2026
 
 Apply `archive/CAIXABANK_MORTGAGE_SWAP_ACCOUNT_360_CONTROL_26AUG2026.md`. One transaction ledger must reconcile the first mortgage, floor, swap, second facility, pledged funds, controlled account circuit, the €110k voice-arithmetic correction against the €119k LPB-ledger sales record, cure/default, acceleration, execution and later credit chain. One economic ledger does not imply one legal cause of action or automatic joint liability.
+
+
+## Security and income impairment — 12 December 2026
+
+Review windows: 2008–2011, 2011–2017/18 and 2018 onward; earlier evidence remains open. These windows organize allegations and proof, not a finding of creditor-caused loss. Separate real security from operating income available to service debt. At each due date compare actual liquidity with counterfactuals removing only proven operational wrongdoing, only proven banking breaches, and both. Test alternative independent distress, lawful decisions, financeability, mitigation and recoveries. Allocate incremental damage by responsible actor, injured entity, applicable legal basis and time window. A surviving mortgage is not a merits determination of a damages claim; no automatic set-off or debt extinction.
+
+Read the [English](../../en/lender-of-record/liability/index.html#security-impairment-causation-track) and [Spanish](../../es/acreedor-de-registro/responsabilidad/index.html#security-impairment-causation-track) controlled review.
