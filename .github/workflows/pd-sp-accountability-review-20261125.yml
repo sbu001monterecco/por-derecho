@@ -1,7 +1,11 @@
 name: PD-SP source, privacy and visual review
 on:
+  push:
+    branches: [main]
+    paths: ['publication-manifests/PD-SP-CONNECTED-20261215-001.json']
   pull_request:
     paths:
+      - 'publication-manifests/PD-SP-CONNECTED-20261215-001.json'
       - 'en/accountability-chain-2018-2022/**'
       - 'es/cadena-responsabilidad-2018-2022/**'
       - 'en/insolvency-36-2012-registry-ob-rem-notice/**'
@@ -53,3 +57,247 @@ jobs:
           path: recovery-audit/pdsp-*.png
           if-no-files-found: ignore
           retention-days: 14
+  connected-examination:
+    if: github.event_name == 'push' || github.event.pull_request.head.ref == 'release/pd-connected-examination-20261215'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Install isolated browser
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.61.0
+          python -m playwright install --with-deps chromium
+      - name: Verify the connected examination against the manifest and exercise both editions
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import concurrent.futures, hashlib, http.server, json, os, subprocess, tempfile, threading, time
+          from urllib.request import urlopen
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          release = 'PD-SP-CONNECTED-20261215-001'
+          pins = json.loads(Path('publication-manifests', release+'.json').read_text())['files']
+          pages = sorted(k for k in pins if k.endswith('/index.html'))
+          dataset = 'assets/sun-park-36/rag.json'
+          sha = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+          assert len(pages)==56 and set(pins)==set(pages)|{dataset}
+          def digest(raw):
+              return hashlib.sha256(raw).hexdigest()
+          for name, row in pins.items():
+              assert digest(Path(name).read_bytes())==row['after']['sha256'], name
+          rag = json.loads(Path(dataset).read_bytes())
+          assert rag['release_id']==release and len({r['record_id'] for r in rag['records']})==30
+          # A read-only rerun for the already-published release. Match the exact
+          # deployed parent and every local web pin before any production access.
+          event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_bytes())
+          pr = event.get('pull_request') or {}
+          prior = '28f0f3620df2743a5a9d56d54dfdf3ff13345fe2'
+          verify_release = (
+              pr.get('base',{}).get('sha') == prior and
+              pr.get('head',{}).get('repo',{}).get('full_name') == 'sbu001monterecco/por-derecho' and
+              pr.get('head',{}).get('ref') == 'release/pd-connected-examination-20261215' and
+              pr.get('changed_files', 1) == 1
+          )
+          live = os.environ['GITHUB_EVENT_NAME']=='push' or verify_release
+          if verify_release:
+              assert digest(Path('publication-manifests', release+'.json').read_bytes()) == '3074eb9f1d54c32dc15436ed8c6b1e2ecfc6a58b133a22e422424d08ab6ee27c'
+              print('Checking live release', prior, 'from verification revision', sha, flush=True)
+              sha = prior
+          out = Path(os.environ['RUNNER_TEMP'])/'pd-connected'
+          out.mkdir()
+          if live:
+              base = 'https://sbu001monterecco.github.io/por-derecho/'
+              # Wait for propagation. The normal independent release controller also checks index.html URLs.
+              for attempt in range(60):
+                  try:
+                      with urlopen(base+dataset+'?revision='+sha, timeout=15) as result:
+                          if result.url.startswith(base) and digest(result.read())==pins[dataset]['after']['sha256']:
+                              break
+                  except OSError:
+                      pass
+                  time.sleep(10)
+              else:
+                  raise RuntimeError('Production dataset has not propagated')
+          else:
+              root = tempfile.TemporaryDirectory()
+              (Path(root.name)/'por-derecho').symlink_to(Path.cwd(),target_is_directory=True)
+              class Handler(http.server.SimpleHTTPRequestHandler):
+                  def __init__(self,*args,**kw):
+                      super().__init__(*args,directory=root.name,**kw)
+                  def log_message(self,*args): pass
+              server = http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
+              threading.Thread(target=server.serve_forever,daemon=True).start()
+              base = 'http://127.0.0.1:%s/por-derecho/' % server.server_port
+          # Two browser contexts share the same origin. Pace all live requests,
+          # including subresources. Preserve normal responses and fail on HTTP errors.
+          request_lock = threading.Lock()
+          next_request = 0.0
+          def same_site(route, cache, stats):
+              global next_request
+              if not route.request.url.startswith(base):
+                  return route.abort()
+              if not live:
+                  return route.continue_()
+              # Routing turns off the normal browser cache. Reuse only fresh static
+              # responses from this viewport and origin. Pages and data always go live.
+              req = route.request
+              asset = (req.method=='GET' and req.resource_type in ('script','stylesheet','font')
+                       and req.url.startswith(base+'assets/') and not req.is_navigation_request()
+                       and 'range' not in req.headers)
+              if asset and req.url in cache:
+                  expiry, response = cache[req.url]
+                  if time.monotonic() < expiry:
+                      stats['hits'] += 1
+                      return route.fulfill(response=response)
+              with request_lock:
+                  time.sleep(max(0.0, next_request - time.monotonic()))
+                  next_request = time.monotonic() + 0.045
+              stats['network'] += 1
+              if not asset:
+                  return route.continue_()
+              response = route.fetch(max_redirects=0,timeout=30000)
+              headers = response.headers
+              cc = headers.get('cache-control','').lower()
+              import re
+              ttl = re.search(r'(?:^|,)\s*max-age=(\d+)',cc)
+              if (response.status==200 and response.url==req.url and ttl and
+                  not any(d in cc for d in ('no-store','no-cache','private')) and
+                  'set-cookie' not in headers and
+                  headers.get('vary','').lower().strip() in ('','accept-encoding')):
+                  remaining = int(ttl.group(1))-int(headers.get('age','0'))
+                  if remaining>0:
+                      cache[req.url]=(time.monotonic()+min(remaining,600),response)
+              return route.fulfill(response=response)
+          def exercise(mode):
+              report = {'live':live, 'sha':sha, 'release':release, 'mode':mode, 'routes':[], 'errors':[]}
+              with sync_playwright() as pw:
+                  browser = pw.chromium.launch()
+                  viewport = dict(width=1440,height=900) if mode=='desktop' else dict(width=390,height=844)
+                  ctx = browser.new_context(viewport=viewport,service_workers='block')
+                  cache = {}
+                  report['traffic'] = {'hits':0,'network':0}
+                  ctx.route('**/*',lambda route: same_site(route,cache,report['traffic']))
+                  for idx, path in enumerate(pages):
+                      page = ctx.new_page()
+                      page.set_default_timeout(10000)
+                      row = {'path':path,'http_errors':[],'runtime_errors':[]}
+                      report['routes'].append(row)
+                      page.on('response', lambda r:row['http_errors'].append([urlsplit(r.url).path,r.status]) if r.status>=400 else None)
+                      page.on('pageerror', lambda e:row['runtime_errors'].append(type(e).__name__))
+                      try:
+                          url=base+path.removesuffix('index.html')
+                          resp=page.goto(url+'?revision='+sha,wait_until='domcontentloaded',timeout=45000)
+                          assert resp.status==200 and resp.url.split('?')[0]==url, ('unexpected route or redirect',resp.status,urlsplit(resp.url).path)
+                          row.update(http=resp.status,sha256=digest(resp.body()),url=url)
+                          assert row['sha256']==pins[path]['after']['sha256'], 'HTML digest differs'
+                          sec=page.locator('#pd-response-20261215')
+                          assert sec.count()==1 and sec.locator('h2').is_visible() and '15.12.2026' in sec.inner_text(), 'release panel'
+                          assert page.locator('html').get_attribute('lang').startswith(path[:2]), 'wrong language'
+                          row.update(heading=sec.locator('h2').inner_text(),links=sec.locator('a').count())
+                          page.wait_for_load_state('load',timeout=30000)
+                          # Some historical readers regroup sections after loading their scripts.
+                          sec.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+                          sec.locator('h2').wait_for(state='visible')
+                          row['widths']=sec.evaluate('e=>[e.clientWidth,e.scrollWidth,innerWidth,document.documentElement.scrollWidth]')
+                          assert row['widths'][1]<=row['widths'][0]+2, 'release panel overflows'
+                          # Exercise lazy images by visiting their actual positions. Keep the
+                          # native resource URL and normal decoding behaviour throughout.
+                          for image in page.locator("img:visible").all():
+                              if not image.evaluate('e=>e.naturalWidth>0'):
+                                  image.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
+                                  # Lazy-load intersections and decode() run on separate browser turns.
+                                  # Require the actual visible image to finish in the viewport.
+                                  image.evaluate("""async e => {
+                                      const deadline=performance.now()+20000;
+                                      while ((!e.complete || !e.naturalWidth) && performance.now()<deadline) {
+                                          e.scrollIntoView({block:'center',behavior:'instant'});
+                                          await new Promise(resolve=>setTimeout(resolve,150));
+                                      }
+                                  }""",timeout=22000)
+                          sec.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+                          row['images']=page.locator('img').evaluate_all('xs=>xs.filter(x=>x.offsetWidth>0).map(x=>[x.naturalWidth,x.naturalHeight])')
+                          row['unloaded']=page.locator('img:visible').evaluate_all('xs=>xs.filter(e=>!e.naturalWidth).map(e=>new URL(e.src).pathname)')
+                          assert not row['unloaded'], 'visible image failed to load'
+                          file=out/('%s-%02d.png'%(mode,idx))
+                          page.screenshot(path=file,animations='disabled')
+                          row['screenshot']=[file.name,digest(file.read_bytes())]
+                          drawers=sec.locator('details')
+                          row['drawers']=drawers.count()
+                          for n in range(drawers.count()):
+                              drawer=drawers.nth(n)
+                              key=drawer.locator(':scope > summary')
+                              if not drawer.evaluate('e=>e.open'):
+                                  key.press('Enter')
+                              assert key.is_visible() and drawer.evaluate('e=>e.open'), 'disclosure unavailable'
+                          row['lanes']=sec.locator('.pd-lane').count()
+                          if row['lanes']:
+                              assert sec.locator('.pd-lane:visible').count()==7, 'incomplete comparison'
+                          if sec.locator('#pd-fincas').count():
+                              row['properties']=sec.locator('#pd-fincas .pd-tile:visible strong').all_inner_texts()
+                              assert len(set(row['properties']))==4, 'four registry entries required'
+                          if path.endswith('/sun-park-36/index.html'):
+                              assert page.locator('#tiles .tile').count()==159, 'property matrix'
+                              assert page.locator('#list .record').evaluate_all('xs=>xs.map(e=>e.id).sort()')==sorted(r['id'] for r in rag['records']), 'record IDs'
+                              page.locator('#gap').press('Enter')
+                              assert page.locator('#tiles .tile:visible').count()==1
+                              page.locator('#all').press('Enter')
+                              page.locator('#tiles [data-id="8562"]').press('ArrowRight')
+                              assert page.locator('#tiles [data-id="8563"]').get_attribute('aria-pressed')=='true'
+                              labels=[]
+                              for i in range(5):
+                                  button=page.locator('#tabs button').nth(i)
+                                  button.press('Enter')
+                                  assert button.get_attribute('aria-pressed')=='true'
+                                  node=page.locator('#path button').first
+                                  node.press('Enter')
+                                  assert page.locator('#focus a.jump').get_attribute('href')=='#item'+node.get_attribute('data-id')
+                                  labels.append(button.inner_text())
+                              assert len(set(labels))==5
+                              page.locator('#search').fill('3304')
+                              row.update(views=labels, hits=page.locator('#list .record:visible').count())
+                              assert 0<row['hits']<30, 'record search'
+                              page.locator('#reset').press('Enter')
+                              assert page.locator('#list .record:visible').count()==30
+                              link=page.locator('#focus a.jump')
+                              target=link.get_attribute('href')
+                              assert target in {'#'+r['id'] for r in rag['records']}
+                              link.press('Enter')
+                              # Hash navigation and the hashchange disclosure occur on distinct event turns.
+                              page.wait_for_url(url+'?revision='+sha+target)
+                              page.locator(target+'[open] > summary').wait_for(state='visible')
+                              row['jump']=target
+                          if row['widths'][3]>row['widths'][2]+2:
+                              # Retain the first measurement and record late layout separately.
+                              page.wait_for_timeout(1500)
+                              row['settled_widths']=sec.evaluate('e=>[e.clientWidth,e.scrollWidth,innerWidth,document.documentElement.scrollWidth]')
+                              row['wide_elements']=page.locator('main *').evaluate_all("""xs=>xs.filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,6).map(e=>[e.tagName,e.id,e.className?.toString()?.slice(0,90),Math.round(e.getBoundingClientRect().right)])""")
+                              assert row['settled_widths'][1]<=row['settled_widths'][0]+2, 'release panel overflows after settlement'
+                          assert not row['http_errors'], ('HTTP failures', row['http_errors'][:3])
+                          assert not row['runtime_errors'], ('runtime failures', row['runtime_errors'][:3])
+                          row['passed']=True
+                      except Exception as exc:
+                          report['errors'].append([path,type(exc).__name__,str(exc)[:155]])
+                      finally:
+                          page.close()
+                          (out/(mode+'.json')).write_text(json.dumps(report,indent=2))
+                  browser.close()
+              print(mode, 'live',live,'routes',len(report['routes']),'failures',report['errors'],flush=True)
+              return not report['errors'] and len(report['routes'])==56
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              ok=list(pool.map(exercise,['desktop','mobile']))
+          assert all(ok), 'connected reader review failed'
+          PY
+      - name: Retain viewport images and per-route receipts
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: pd-connected-examination
+          path: ${{ runner.temp }}/pd-connected/
+          if-no-files-found: error
+          retention-days: 30

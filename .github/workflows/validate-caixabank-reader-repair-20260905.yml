@@ -41,7 +41,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
       PD_AUDIT_BASE: ${{ (github.event_name == 'push' || inputs.target == 'production') && 'https://sbu001monterecco.github.io/por-derecho/' || 'http://127.0.0.1:8899/por-derecho/' }}

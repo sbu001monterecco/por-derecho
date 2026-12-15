@@ -3,7 +3,7 @@
   "artifact": "CTBG_AC2000001007594_FILING_RECEIPT_MANIFEST_20260910",
   "matter": "AC2000001007594 / Portal 1007594 / GC/836/P06",
   "status": "FILED",
-  "registry_number": "REGAGE26e00079711254",
+  "registry_number": null,
   "presented_at_registry": "2026-09-10 23:56:45",
   "registered_at_registry": "2026-09-10 23:56:48",
   "registry_office": "Registro de la Administración General del Estado",
@@ -29,5 +29,6 @@
   "identity_reference": "^TRA-1007594-CTBG-FILED-20260910",
   "identity_boundary": "^ identifies the controlled filing object and does not prove admission, examination, merits, liability or outcome.",
   "legal_effect_note": "El justificante acredita presentación y registro electrónico AGE y la identidad del único PDF transmitido mediante SHA-512. No acredita por sí solo admisión a trámite, examen de fondo ni resolución del CTBG.",
-  "privacy_note": "El justificante oficial y el PDF transmitido contienen datos personales; sus binarios originales no se proyectan públicamente."
+  "privacy_note": "El justificante oficial y el PDF transmitido contienen datos personales; sus binarios originales no se proyectan públicamente.",
+  "registry_number_public": "withheld"
 }

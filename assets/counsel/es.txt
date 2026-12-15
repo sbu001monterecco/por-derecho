@@ -1,0 +1,524 @@
+SUN PARK  |  36/2012  |  PD-SP-COUNSEL-20261214-001  |  ES
+
+Corte documental 14.12.2026. Por Derecho pide otro magistrado. Esta edición no acredita la presentación de una recusación. DP 1901/2026 y DP 1956/2026 tuvieron sobreseimiento libre y provisional, respectivamente. Compruebe el alcance y la firmeza en cada expediente. En el registro histórico pueden faltar resoluciones posteriores.
+
+Enlaces de consulta
+https://sbu001monterecco.github.io/por-derecho/assets/counsel/es.txt
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/
+
+DOSSIER PÚBLICO · 30 FICHAS · 66 REFERENCIAS
+
+Verificación de lectura. Este texto termina con FIN / 30 / 66. Si falta esa marca, la lectura podría ser parcial. Distinga las fichas de sus fuentes. Una mención a un escrito no acredita que se haya presentado. Los documentos reservados quedan fuera de esta edición.
+
+Guía de consulta · https://sbu001monterecco.github.io/por-derecho/es/mesa-juridica/
+
+Recursos y legitimación · PD-SP36-01, PD-SP36-16, PD-SP36-17
+
+Vía penal y archivos · PD-SP36-19, PD-SP36-20, PD-SP36-21
+
+Recusación y honorarios · PD-SP36-14, PD-SP36-15, PD-SP36-16
+
+Fincas, título y cargas · PD-SP36-02, PD-SP36-04, PD-SP36-06, PD-SP36-18, PD-SP36-29
+
+Venta, deuda y ejecución · PD-SP36-03, PD-SP36-04, PD-SP36-05, PD-SP36-06, PD-SP36-29
+
+Sociedades y titularidad real · PD-SP36-07, PD-SP36-08, PD-SP36-09, PD-SP36-13
+
+Préstamos e incentivos · PD-SP36-10, PD-SP36-11, PD-SP36-12, PD-SP36-22
+
+Solicitudes y control público · PD-SP36-13, PD-SP36-21, PD-SP36-23, PD-SP36-24, PD-SP36-25
+
+Comunidad, asesores y operación · PD-SP36-26, PD-SP36-27, PD-SP36-28, PD-SP36-30
+
+FICHAS Y LÍMITES
+
+PD-SP36-01  |  Aweswell Limited  |  2018 – 2025  |  Resumen documental
+Aweswell compareció en 2018. En 2019 se rechazó su expulsión. El auto de 12 de septiembre de 2025 distinguió su condición de socio único de la de acreedor al resolver sobre la separación del administrador.
+Límite o contraste · La personación no resuelve la legitimación para reclamar en nombre de la masa.
+Localizador · R05 / R09
+Por comprobar · ¿Quién puede pedir cada remedio y para qué patrimonio?
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item01
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item01
+Fuentes · R05, R09
+
+PD-SP36-02  |  Luchy Playa Blanca, S.L.U. (LPB)  |  2012 – 2022  |  Resumen documental
+LPB es la concursada. La liquidación se abrió el 19 de diciembre de 2017. La explotación del complejo como hotel no resuelve a quién pertenecía cada finca ni qué derechos de terceros subsistían.
+Las 31 fincas de locales y piscinas se describen aparte de las 159 de la dación.
+Límite o contraste · El plano muestra 220 unidades alojativas. El recuento de 262 fincas de julio de 2021 no certifica el dominio vigente.
+Localizador · Plano de nueve bloques. Desglose de julio de 2021.
+Por comprobar · Cotejar el inventario con el título y los asientos vigentes en la fecha del acto.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item02
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item02
+Fuentes · map, split, fees, e1
+
+PD-SP36-03  |  Francisco de Borja Rodríguez-Batllori Laffitte  |  28.11.2018  |  Resumen documental
+Como administrador concursal intervino por LPB en la escritura 2150. El plan de 16 de abril contemplaba condiciones para la venta de las instalaciones. Debe distinguirse la facultad de vender de la de cancelar derechos vinculados a otras fincas.
+Límite o contraste · La venta de locales y piscinas requiere comprobar también los derechos vinculados a otras fincas.
+Localizador · Escritura 2150. Plan de 16.04.2018.
+Por comprobar · Precisar para cada bien la autorización, la contraprestación, el destinatario y el asiento.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item03
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item03
+Fuentes · e1, e3, p25
+
+PD-SP36-04  |  Registro de Tías y Juzgado de lo Mercantil n.º 1  |  2018 – 2020  |  Resumen documental
+El 9 de enero de 2019 el Registro suspendió parcialmente la inscripción. El 24 de octubre el juzgado rechazó convalidar la venta separada y dejó sin efecto la diligencia de 12 de diciembre de 2018. El auto de 12 de mayo de 2020 confirmó la decisión.
+Límite o contraste · La suspensión fue parcial. El rechazo de la convalidación no cancela por sí solo todos los asientos.
+Localizador · Nota registral de 09.01.2019. Autos de 24.10.2019 y 12.05.2020.
+Por comprobar · ¿Qué asientos se practicaron o rectificaron? No se presume la cancelación de las 31 operaciones.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item04
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item04
+Fuentes · e3, e4, e5, p25
+
+PD-SP36-05  |  Juzgado de lo Mercantil n.º 1 y CAM  |  18.05.2021  |  Resumen documental
+El juzgado aprobó la propuesta de Construcciones Acosta Matos, S.A. (CAM). También recogió el interés de un tercero por 14,8 millones de euros y que no se aportó el depósito de 735.694,02 €. No consta una compraventa alternativa consumada por aquel importe.
+Límite o contraste · A la alternativa le faltaba el depósito exigido. Comparar importes brutos no mide el daño.
+Localizador · PD-SP-EV-05 / PD-SP-EV-06 / Por Derecho · 2021–22
+Por comprobar · Identificar qué bienes, cargas y condiciones cambiaron desde 2019 antes de comparar los dos autos.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item05
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item05
+Fuentes · e5, e6, title
+
+PD-SP36-06  |  LPB y CAM  |  21.02.2022  |  Resumen documental
+La escritura de adjudicación relaciona 159 apartamentos y cifra la deuda que sirve de contraprestación en 13.168.082,02 € (p. 28). Las páginas 12 y 19 incluyen el intervalo 8.561 a 8.563. La primera página de los dos informes de 2022 salta de 8.561 a 8.563. El desfase puede ser de transcripción.
+La escritura dice «8.561 a 8.563». Cada informe dice «8.561, 8.563». Las listas contienen 159, 158 y 158 fincas. Solo difiere la finca 8.562. Los seis importes suman 13.065.186,68 €. Pasar de 3.079.104,66 € a 3.182.000 € en la demora del primer rango añade 102.895,34 € y reproduce el total.
+Límite o contraste · Una transcripción repetida explicaría el salto. La lista no acredita sustracción, pérdida ni titularidad actual. El devengo exige liquidación diaria.
+Localizador · Escritura 457, pp. 12, 19 y 28–29. Informes de 25.01 y 25.04.2022, p. 1 en ambos.
+Corrección · 2026-12-14 · La comparación distingue la fecha de cada informe y el límite de demora de la liquidación efectiva.
+Por comprobar · Seguir la finca 8.562 desde el título hasta el asiento y la cancelación de deuda. Evitar confundir deuda con dinero cobrado.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item06
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item06
+Fuentes · e7, title, crime
+
+PD-SP36-07  |  CAM y Hotel New Trend, S.L.U. (HNT)  |  30.10.2022  |  Resumen documental
+El anuncio del BORME identifica a Sun Park como la unidad económica cuya segregación a favor de HNT aprobaron ambas sociedades, para su transformación y explotación como MYND Yaiza. Laura Patricia Acosta Matos firmó como secretaria del consejo de CAM y administradora única de HNT.
+Límite o contraste · El anuncio identifica la unidad económica. Es preciso cotejar cada finca y carga con su título.
+Localizador · BORME-C-2022-7271 / Por Derecho · 2021–22
+Por comprobar · Cotejar el proyecto, la escritura y sus anexos con el historial individual de las fincas y las cargas.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item07
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item07
+Fuentes · bo1, title
+
+PD-SP36-08  |  Grupo Patrimonial Acosta Matos, S.L.  |  2023 – 2025  |  Resumen documental
+La escisión total de CAM aprobada en 2023 identifica cinco beneficiarias. El asiento de 19 de junio de 2024 identifica a Grupo Patrimonial Acosta Matos como socio único de HNT. Las cuentas de RICPE describen además su garantía personal y garantías pignoraticias de la prestataria.
+Límite o contraste · El asiento identifica al socio único. La titularidad real y cada obligación requieren comprobación propia.
+Localizador · BORME-C-2023-6632 / BORME · 287289 / RICPE 2025 · HNT (4) / Q31 · RCTIR
+Por comprobar · Determinar qué sociedad sucedió en cada obligación. El socio único y el titular real son preguntas distintas.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item08
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item08
+Fuentes · bo2, bo3, ac, control_today
+
+PD-SP36-09  |  MYND Yaiza · Grupo Acosta Matos · Canarian Hospitality  |  sin fecha  |  Versión atribuida
+La ficha del grupo identifica a Hotel New Trend, S.L. como propietaria y a Grupo Acosta Matos, S.L. como operadora. Las condiciones de MYND identifican a Canarian Hospitality, S.L. como titular de la web. Estas descripciones corresponden a funciones diferentes.
+Límite o contraste · Las descripciones comerciales no acreditan el cobro. La facturación del grupo no mide los ingresos del hotel.
+Localizador · Acosta Matos · MYND Yaiza / MYND · § 1 / BORME-C-2022-7271
+Por comprobar · ¿Quién contrataba el alojamiento, facturaba, cobraba y liquidaba los ingresos de cada temporada?
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item09
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item09
+Fuentes · h1, h2, bo1
+
+PD-SP36-10  |  RIC Private Equity Investment Partners, S.C.R., S.A. (RICPE)  |  2022 – 2023  |  Versión atribuida
+Las cuentas de 2025 identifican a Hotel New Trend, S.L. como prestataria. Las dos líneas suman 6.573.703,10 €. La segunda se dispuso en junio y julio de 2023. El total del folleto, 6.570.713,56 €, deja una diferencia de 2.989,54 € por conciliar.
+Dos préstamos participativos. Serie F, 16.12.2022, 1.598.849,32 €. Serie G, 21.06.2023, 2.818.523,76 € y 19.07.2023, 2.156.330,02 €.
+Límite o contraste · El folleto y las cuentas difieren en 2.989,54 €. La financiación no prueba destino final ni perjuicio.
+Localizador · Cuentas RICPE 2025, cuadro de financiación y detalle HNT (4), PDF p. 26.
+El enlace apunta al cuadro de préstamos. Para el desglose de las disposiciones, coteje también la p. 31 impresa del informe de 2025 y compruebe la paginación del ejemplar.
+Corrección · 2026-12-14 · El segundo préstamo se dispuso en junio y julio de 2023. No atribuir el importe íntegro a junio.
+Por comprobar · Comprobar contratos, disposiciones, garantías, destino y reembolso. La financiación no cuantifica un perjuicio.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item10
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item10
+Fuentes · ac, p24, cnmv
+
+PD-SP36-11  |  Gobierno de Canarias y AEAT  |  17.11 – 01.12.2022  |  Resumen documental
+El acuerdo F.O.D. 25 de 1 de diciembre recoge la aprobación de la idoneidad de una emisión de RICPE. La presentación de la emisora vincula el proyecto al Decreto 224/2022 y a un informe de la AEAT de 17 de noviembre. El acuerdo publicado no detalla esas condiciones.
+Límite o contraste · El emisor identifica el decreto y el informe. Falta comprobar su texto íntegro y las series cubiertas.
+Localizador · F.O.D. 25, p. 7. Documento del emisor, p. 25.
+Por comprobar · Obtener los textos íntegros, sus límites y las series cubiertas. La idoneidad fiscal no acredita la propiedad.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item11
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item11
+Fuentes · gov, commercial2, p23
+
+PD-SP36-12  |  Ministerio de Hacienda y Función Pública  |  26.05.2023  |  Resumen documental
+El BOE identifica a HNT en Yaiza con una inversión de 11.469.714 €, una subvención de 3.440.914,20 € y 60 empleos en el cuadro de condiciones. Este expediente es distinto de la financiación participativa.
+Límite o contraste · La concesión no acredita pago efectivo, empleo cumplido ni financiación duplicada. Se requieren justificantes y certificaciones.
+Localizador · BOE-A-2023-12305, PDF p. 5, fila GC/836/P06.
+Por comprobar · Verificar gastos elegibles, pago efectivo, empleos y comprobaciones. No sumar la concesión a los préstamos como dinero recibido.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item12
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item12
+Fuentes · bo4, p17, p18, p20
+
+PD-SP36-13  |  Ministerio de Justicia · RCTIR  |  08 – 14.12.2026  |  Resumen documental
+Se pidió acceso a la titularidad real de HNT el 8 de diciembre. La Dirección General de Seguridad Jurídica y Fe Pública lo denegó el día 11. El día 14 se registraron el recurso de alzada y una aportación documental.
+Límite o contraste · La denegación versa sobre el acceso. El recurso no identifica al titular real.
+Localizador · DGSJFP · 2026 / Q31 · RCTIR / BORME · 287289
+Por comprobar · La denegación versa sobre el acceso. ¿Qué resolverá el órgano competente y qué información facilitará?
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item13
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item13
+Fuentes · p26, control_today, bo3
+
+PD-SP36-14  |  Magistrado y control de los honorarios  |  25.01 – 24.02.2021  |  Resumen documental
+El administrador pidió en el suplico más tiempo y mantener la retribución. El punto segundo del escrito de Aweswell de 15 de febrero remitía al apartado IV del administrador, sobre Bankia. El antecedente quinto del auto recoge una conformidad más amplia. La parte dispositiva prorrogó la liquidación un año.
+Pedimos la recusación del magistrado en este concurso. La presentación no está verificada aquí. La admisión, el traslado, la suspensión, la decisión y su ejecución requieren constancia separada. El punto segundo acepta el litigio frente a Bankia sin expresar en ese pasaje conformidad con los honorarios.
+Límite o contraste · El antecedente quinto recoge conformidad más amplia y los fundamentos admiten una lectura favorable a la autorización implícita. Debe acreditarse interés personal actual.
+Localizador · 25.01.2021, apartado IV y suplico. 15.02, punto segundo. 24.02, antecedente quinto, fundamentos y parte dispositiva.
+Por Derecho pide la recusación. Presentación, admisión, traslado, suspensión, decisión y ejecución sin verificar.
+Corrección · 2026-12-14 · El apartado IV pertenece al escrito del administrador de 25 de enero. El escrito de Aweswell se refiere a él en el punto segundo de 15 de febrero.
+Por comprobar · Si queda una decisión pendiente, ¿obliga a valorar la propia actuación del magistrado? ¿Qué interés personal concreto y actual se acredita?
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item14
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item14
+Fuentes · judge, fees, tc, lopj, R09
+
+PD-SP36-15  |  Administrador y juzgado  |  2018 – 2025  |  Resumen documental
+Los informes repiten 27 vencimientos de marzo de 2018 a mayo de 2020, por 134.511,69 € antes del IGIC. Todos preceden a la solicitud de 2021. El juzgado exigió un desglose el 8 de julio de 2021. La motivación del auto de febrero permite sostener una autorización implícita.
+Para cada pago hay que distinguir la decisión judicial sobre la retribución de la facultad para ordenar la transferencia. Cotejar el período de servicio, la resolución aplicable, el mandato bancario, la fecha y el destinatario.
+Límite o contraste · El requerimiento de julio evidencia control. El vencimiento no acredita el devengo, la autorización individual ni el pago bancario.
+Localizador · Informes de 25.01 y 25.04.2022, pp. 2–3. Requerimiento de 08.07.2021.
+Por comprobar · Vincular cada mensualidad con su resolución, fecha bancaria y destinatario. ¿Qué quedó sin revisar, si algo quedó pendiente?
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item15
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item15
+Fuentes · judge, fees, law, R09
+
+PD-SP36-16  |  Audiencia Provincial de Las Palmas · Sección Cuarta  |  2025 – 2026  |  Resumen documental
+La separación del administrador reúne las apelaciones 3304/2025 y 3319/2025. El recurso 421/2026 se refiere a la legitimación en la demanda para la masa. El 2523/2025 trata de la calificación del concurso. La recusación tiene un cauce propio.
+Límite o contraste · La acumulación no resuelve el fondo ni fusiona la legitimación de los recurrentes.
+Localizador · AP · Sección 4 / RPL 3304/2025 / R30 / F15
+Por comprobar · Distinguir la prueba que recibió la Sala y lo que pudo contradecir cada parte en cada recurso.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item16
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item16
+Fuentes · ap, p7, R30, F15
+
+PD-SP36-17  |  Aweswell, LPB y administrador  |  2024 – 2026  |  Cuestión abierta
+La demanda de responsabilidad solicitó 110.956,97 € para la masa. La sentencia 4/2026 la desestimó por falta de legitimación. Aweswell recurrió el 23 de febrero. La diligencia firmada el 6 de abril y notificada el 7 tuvo el recurso por interpuesto. No hay aquí una condena al pago.
+Límite o contraste · La desestimación por falta de legitimación no cuantifica un perjuicio. La suma pedida para la masa no se ha concedido en esa sentencia.
+Localizador · Sentencia 4/2026 y diligencia de 06.04.2026.
+Por comprobar · ¿Quién tiene legitimación y qué daño neto se puede atribuir a un acto determinado? No duplicar partidas.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item17
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item17
+Fuentes · F13, F15, F18, fees
+
+PD-SP36-18  |  Titulares y derechos de terceros  |  sin fecha  |  Cuestión abierta
+Primero hay que determinar el titular y la fecha, la posesión, las cargas, el derecho de uso, la contraprestación y el beneficiario. La entrega de un bien ajeno en poder del deudor exige comprobar las condiciones legales. No basta una omisión en una lista.
+Identificar a quién pertenecía el derecho en la fecha del acto y quién puede reclamar por la masa o por un daño directo. No hay un beneficiario único acreditado para todas las partidas.
+Límite o contraste · La omisión no determina quién puede reclamar. El derecho de un tercero, el de la masa y el perjuicio directo tienen presupuestos distintos.
+Localizador · TRLC · 94–98, 239 / Ley 16/2022 · DT 1 / Por Derecho · 262 / PD-SP-EV-07
+Por comprobar · Separar el derecho del titular, el perjuicio de la masa y el perjuicio directo. Revisar la ley temporal, los plazos, las resoluciones previas y las defensas.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item18
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item18
+Fuentes · tr, tt, map, e7
+
+PD-SP36-19  |  Fiscalía Superior y juzgados de instrucción  |  2026  |  Resumen documental
+DIP 2/2026 se archivó el 6 de marzo. En las DP 1901/2026 se acordó el sobreseimiento libre el 14 de septiembre. Las DP 1956/2026 registran un sobreseimiento provisional. Son decisiones distintas.
+Límite o contraste · Faltan por cotejar el reparto, el alcance y la firmeza. El archivo provisional no supone reapertura ni el libre identifica por sí solo el escrito inicial.
+Localizador · DIP 2/2026, decreto de 6 de marzo. DP 1901/2026, auto de 14 de septiembre. DP 1956/2026, archivo provisional.
+Corrección · 2026-12-14 · Se distinguen los dos sobreseimientos y el archivo de la Fiscalía.
+Por comprobar · Identificar escrito de origen, remisión, objeto y firmeza. No trasladar un resultado a la denuncia de referencia 24 sin esa correspondencia.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item19
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item19
+Fuentes · dp1901, dp1956, p0, e8, e9, p3
+
+PD-SP36-20  |  Denuncia de referencia 24 y órgano competente  |  18 / 25.06.2026  |  Cuestión abierta
+Por Derecho pide investigar si se dictó a sabiendas una resolución injusta o si concurre el supuesto distinto del artículo 447. Para cada operación económica pedimos identificar la facultad ejercida, el acto, el destinatario, la conducta tipificada y el daño, si lo hubo. El reparto de la denuncia al TSJC no está verificado aquí.
+La referencia 24 corresponde a la denuncia de junio. No acredita la presentación de una recusación.
+Límite o contraste · No consta aquí el reparto de la referencia 24. Una decisión adversa no acredita delito ni conocimiento de la injusticia.
+Localizador · Denuncia de 18.06.2026, referencia 24, y ampliación de 25.06.2026.
+Por comprobar · ¿Qué sabía el autor en ese momento y qué interpretación defendible existía? Una decisión adversa no demuestra un delito.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item20
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item20
+Fuentes · dp1901, dp1956, crime, penal, e8, e9
+
+PD-SP36-21  |  CGPJ e Inspección Fiscal  |  2026  |  Resumen documental
+En la vía del CGPJ se archivaron las DI 169/2026 en mayo y se mantuvo el archivo en julio. La alzada 286/2026 es otra actuación. En la Inspección Fiscal, la reconsideración del archivo de E.G. 745/2026 fue desestimada el 29 de septiembre.
+Límite o contraste · Un recurso no revoca el archivo. La recusación en un asunto y la separación de la carrera judicial son medidas distintas.
+Localizador · DI 169/2026, alzada 286/2026 y E.G. 745/2026. La página de GitLab recoge la resolución posterior.
+La ficha de GitLab incluye una actualización posterior. Compare las fechas antes de citar la de GitHub.
+Corrección · 2026-12-14 · Se incorpora la resolución posterior de la inspección, de 29 de septiembre.
+Por comprobar · Precisar qué documentos examinó cada órgano. La separación de la carrera judicial requiere un fundamento y una decisión propios.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item21
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item21
+Fuentes · p8, p3, lopj
+
+PD-SP36-22  |  CNMV y emisora  |  2021 – 2026  |  Resumen documental
+La documentación publicada identifica una comunicación de enero de 2021 y el expediente ED/36/2021. Una respuesta de 2026 confirma actividad supervisora. La inscripción de RICPE y la supervisión no certifican la titularidad de cada finca.
+Límite o contraste · La supervisión no acredita una sanción ni la aprobación de cada operación.
+Localizador · CNMV · ED/36/2021 / CNMV · 295 / 07.2021
+Por comprobar · Comprobar el aviso exacto, su receptor, las comprobaciones y la respuesta a cada punto.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item22
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item22
+Fuentes · p21, cnmv, split
+
+PD-SP36-23  |  Ayuntamiento de Yaiza y Cabildo de Lanzarote  |  2026  |  Resumen documental
+El Comisionado de Transparencia estimó parcialmente la reclamación relativa al acceso a tres expedientes municipales. Una reclamación distinta sobre el expediente insular 18735/2026 recoge también la respuesta favorable al punto cuarto.
+Límite o contraste · Consta respuesta favorable al punto cuarto. Una resolución de acceso no acredita el dominio.
+Localizador · Yaiza · R2026000054 / Cabildo · 18735/2026
+Por comprobar · Cotejar solicitante, planos, autorizaciones y condiciones con las fincas y fechas. Una licencia no acredita dominio.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item23
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item23
+Fuentes · p15, p16
+
+PD-SP36-24  |  Audiencia de Cuentas e Intervención General  |  26.06 – 19.08.2026  |  Resumen documental
+La Audiencia de Cuentas decidió no iniciar una fiscalización. Las respuestas de la Intervención General diferenciaron la canalización de información, la idoneidad RIC y la solicitud de una auditoría general.
+Límite o contraste · La decisión de no abrir auditoría deja sin resolver el cumplimiento de los requisitos de la ayuda.
+Localizador · Audiencia de Cuentas / Intervención · 699645 / GC/836/P06
+Por comprobar · Determinar si se comprobó algún gasto o pago concreto. La negativa a auditar no decide la regularidad del proyecto.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item24
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item24
+Fuentes · p12, p13, p17
+
+PD-SP36-25  |  Ángel Víctor Torres y Román Rodríguez  |  11.2020 / 14.09.2022  |  Versión atribuida
+La prensa informó del apoyo de Ángel Víctor Torres a la iniciativa de RICPE en 2020. En 2022 Román Rodríguez destacó la inversión indirecta mediante la RIC. Sus declaraciones son contexto para examinar las decisiones administrativas.
+Límite o contraste · El respaldo público no prueba financiación de partido, beneficio personal ni acuerdo sobre el expediente.
+Localizador · Diario de Avisos · 2020 / Gobierno de Canarias · 14.09.2022 / Gobierno de Canarias · F.O.D. 25
+Por comprobar · Identificar por separado cada competencia y acto firmado. No consta aquí que un partido recibiera fondos ni que esas declaraciones decidieran una adjudicación.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item25
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item25
+Fuentes · pol1, pol2, gov
+
+PD-SP36-26  |  Comunidad de propietarios  |  2011 – 2018  |  Versión atribuida
+El expediente de Por Derecho sitúa a Francisco Mario Matos Matas en la administración de la comunidad, a Antonio Cogolludo Rojas en actuaciones de representación y a Shaila María Cogolludo Ramos en comunicaciones y votaciones. Los documentos requieren lectura individual.
+Límite o contraste · Cada actuación exige verificar el mandato vigente. Las competencias comunitarias no acreditan poderes para disponer de una finca privativa.
+Localizador · Por Derecho · 03 / Por Derecho · 01 / Por Derecho · 262
+Por comprobar · Contrastar poderes, convocatoria, cuotas, deuda, voto, llaves y órdenes de seguridad. Distinguir zonas comunes y fincas privadas.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item26
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item26
+Fuentes · comm, roles, map
+
+PD-SP36-27  |  José Daniel Acosta Matos y Laura Patricia Acosta Matos  |  2018 – 2022  |  Versión atribuida
+El dossier atribuye a José Daniel visitas previas al 7 de junio de 2018 y una presidencia posterior de la comunidad. No acredita su presencia ese día. Distingue la representación compradora de Laura Patricia de sus cargos publicados en 2022.
+Límite o contraste · Las visitas anteriores no acreditan presencia el 7 de junio. El parentesco no prueba instrucciones ni coordinación.
+Localizador · Por Derecho · 01 / Por Derecho · CAM / BORME-C-2022-7271
+Por comprobar · Atribuir cada instrucción a su autor, con fecha, poder y prueba. El parentesco o el apellido no sustituyen esa prueba.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item27
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item27
+Fuentes · roles, control, bo1
+
+PD-SP36-28  |  PwC y Carlos Saavedra Rodríguez  |  26.04.2016  |  Versión atribuida
+El dossier de la reunión de abril atribuye a Carlos Saavedra la representación de la unidad 708, finca 8.557. La investigación debe distinguir a cada profesional, cliente, sociedad y equipo en cada fecha.
+Límite o contraste · La representación de una unidad no acredita el conocimiento de otras personas o equipos.
+Localizador · 26.04.2016 / PwC / Por Derecho · 03
+Por comprobar · Comprobar el mandato y el flujo de información antes de atribuir conocimiento o conflicto a otra persona o firma.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item28
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item28
+Fuentes · pw, pw2, comm
+
+PD-SP36-29  |  Bankia y CAM  |  2017 – 2021  |  Versión atribuida
+La certificación de 20 de octubre de 2017 registra créditos privilegiados cedidos a CAM. La acción relativa a la permuta financiera es otra cuestión. La adquisición del crédito hipotecario no acredita por sí sola el dominio del inmueble.
+Límite o contraste · La cesión de un crédito hipotecario no transfiere por sí sola el dominio del inmueble.
+Localizador · Bankia / Por Derecho · CAM / PD-SP-EV-07
+Por comprobar · Vincular la cadena de cesiones, el saldo, los intereses y la garantía con cada finca y su cancelación.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item29
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item29
+Fuentes · bank, control, e7
+
+PD-SP36-30  |  Vía comercial · ONA, Meeting Point y FTI  |  2018 – 2020  |  Cuestión abierta
+Gil Marer sostiene que existía una salida financiada con ONA como apoyo operativo. Por separado, aparecen materiales comerciales de Meeting Point y FTI vinculados a la dirección del complejo. La coincidencia de dirección no acredita un contrato ejecutado.
+Límite o contraste · La viabilidad de la alternativa es una posición de parte. Compartir dirección no acredita contrato ni pérdida.
+Localizador · ONA / FTI / Meeting Point
+Por comprobar · Comprobar ofertas vinculantes, fondos disponibles, contratos, cancelaciones y perjuicio neto para cada titular. No mezclar operaciones.
+https://sbu001monterecco.github.io/por-derecho/es/sun-park-36/#item30
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/sun-park-36/#item30
+Fuentes · ona, commercial
+
+DIRECTORIO DE FUENTES · La categoría externa incluye prensa y páginas de empresa. Coteje la autoría y el original.
+
+[R05] Por Derecho · R05
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/#R05
+
+[R09] Por Derecho · R09
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/#R09
+
+[map] Por Derecho · Por Derecho · 262
+https://sbu001monterecco.github.io/por-derecho/es/mapa-forense-sun-park-262-fincas/
+
+[split] Por Derecho · 07.2021
+https://sbu001monterecco.github.io/por-derecho/es/ric-private-equity-sun-park/#alerta-2021-que-se-comunico
+
+[fees] Por Derecho · 36/2012 · 27 vencimientos / 27 maturities
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-separacion-ac-honorarios/#recusacion-36-2012-20261214
+
+[e1] Por Derecho · PD-SP-EV-01
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-01
+
+[e3] Por Derecho · PD-SP-EV-03
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-03
+
+[p25] Por Derecho · Registro · 2019
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-aviso-registro-ob-rem/#cadena
+
+[e4] Por Derecho · PD-SP-EV-04
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-04
+
+[e5] Por Derecho · PD-SP-EV-05
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-05
+
+[e6] Por Derecho · PD-SP-EV-06
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-06
+
+[title] Por Derecho · Por Derecho · 2021–22
+https://sbu001monterecco.github.io/por-derecho/es/ric-private-equity-sun-park/#cadena-conocimiento-titulo-2021-2022
+
+[e7] Por Derecho · PD-SP-EV-07
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-07
+
+[crime] Por Derecho · Ref. 24
+https://sbu001monterecco.github.io/por-derecho/es/control-24-denuncia-juez-concurso-36-2012/#recusacion-36-2012-20261214
+
+[bo1] Externa · BORME-C-2022-7271
+https://www.boe.es/buscar/doc.php?id=BORME-C-2022-7271
+
+[bo2] Externa · BORME-C-2023-6632
+https://www.boe.es/borme/dias/2023/11/10/pdfs/BORME-C-2023-6632.pdf
+
+[bo3] Externa · BORME · 287289
+https://www.boe.es/borme/dias/2024/06/26/pdfs/BORME-A-2024-122-35.pdf#page=1
+
+[ac] Externa · RICPE 2025 · HNT (4)
+https://www.cnmv.es/portal/verGesDoc.axd?t=%7B16cf00bd-2c2e-4503-9f7b-c32868c0e0af%7D#page=26
+
+[control_today] Por Derecho · Q31 · RCTIR
+https://sbu001monterecco.github.io/por-derecho/es/ricpe-hnt-gc836-trazabilidad/#q31-rctir-20261214
+
+[h1] Externa · Acosta Matos · MYND Yaiza
+https://www.acostamatos.com/hoteles/hotel-mynd-yaiza/
+
+[h2] Externa · MYND · § 1
+https://www.myndhotels.com/es/landing-pro/condiciones-generales/
+
+[p24] Por Derecho · RICPE · 2023
+https://sbu001monterecco.github.io/por-derecho/es/ric-private-equity-sun-park/#ricpe-series-fg-control
+
+[cnmv] Externa · CNMV · 295
+https://www.cnmv.es/portal/consultas/ecr/sociedad?lang=es&nif=A76335900&vista=3
+
+[gov] Externa · Gobierno de Canarias · F.O.D. 25
+https://www.gobiernodecanarias.org/cmsgob1/export/sites/transparencia/temas/accion-gobierno-normativa/consejo-gobierno/acuerdos/doc/2022/diciembre/48-orden-del-dia-gobierno-1-diciembre.pdf#page=7
+
+[commercial2] Externa · RICPE · p. 25
+https://ric.capital/cms/uploads/1687169604-RICPrivateEquityProyectos2023.pdf#page=25
+
+[p23] Por Derecho · RIC · 27.4.D.3º
+https://sbu001monterecco.github.io/por-derecho/es/ricpe-idoneidad-series-f-g/
+
+[bo4] Externa · BOE-A-2023-12305 · p. 5
+https://www.boe.es/boe/dias/2023/05/26/pdfs/BOE-A-2023-12305.pdf#page=5
+
+[p17] Por Derecho · GC/836/P06
+https://sbu001monterecco.github.io/por-derecho/es/incentivos-regionales-gc836-p06/#pd-official-documents-20261025
+
+[p18] Por Derecho · CTBG 3929/2026
+https://sbu001monterecco.github.io/por-derecho/es/incentivos-regionales-gc836-p06/#october-2026-source-reconciliation
+
+[p20] Por Derecho · SNCA / FEDER
+https://sbu001monterecco.github.io/por-derecho/es/snca-fondos-europeos-trazabilidad/
+
+[p26] Por Derecho · DGSJFP · 2026
+https://sbu001monterecco.github.io/por-derecho/es/registros-institucionales/#q31-rctir-20261214
+
+[judge] Por Derecho · 36/2012 · 14.12.2026
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-magistrado-juez/#recusacion-36-2012-20261214
+
+[tc] Externa · ATC 33/2026 · FJ 2–3
+https://hj.tribunalconstitucional.es/es/Resolucion/Show/32110
+
+[lopj] Externa · LOPJ · 219, 223, 228
+https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666
+
+[law] Externa · Ley 25/2015 · DT 3 b
+https://www.boe.es/buscar/act.php?id=BOE-A-2015-8469
+
+[ap] Por Derecho · AP · Sección 4
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-ap-seccion-4/#recusacion-36-2012-20261214
+
+[p7] Por Derecho · RPL 3304/2025
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/#convergencia
+
+[R30] Por Derecho · R30
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/#R30
+
+[F15] Por Derecho · F15
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/#F15
+
+[F13] Por Derecho · F13
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/#F13
+
+[F18] Por Derecho · F18
+https://sbu001monterecco.github.io/por-derecho/es/concurso-36-2012-autos-resoluciones/#F18
+
+[tr] Externa · TRLC · 94–98, 239
+https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859
+
+[tt] Externa · Ley 16/2022 · DT 1
+https://www.boe.es/buscar/act.php?id=BOE-A-2022-14580
+
+[dp1901] Por Derecho · DP 1901/2026
+https://sbu001monterecco.github.io/por-derecho/es/dp-1901-2026/#auto-14sep2026
+
+[dp1956] Por Derecho · DP 1956/2026
+https://sbu001monterecco.github.io/por-derecho/es/dp-1956-2026/
+
+[p0] Por Derecho · DIP 2/2026
+https://sbu001monterecco.github.io/por-derecho/es/fiscalia-dip-2-2026/#documentos-oficiales
+
+[e8] Por Derecho · PD-SP-EV-08
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-08
+
+[e9] Por Derecho · PD-SP-EV-09
+https://sbu001monterecco.github.io/por-derecho/es/cadena-responsabilidad-2018-2022/#pd-sp-ev-09
+
+[p3] Por Derecho · E.G. 745/2026
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/es/fiscalia-inspeccion-exp-gub-745-2026/#estado-actual-1oct2026
+https://sbu001monterecco.github.io/por-derecho/es/fiscalia-inspeccion-exp-gub-745-2026/#filing-completion-20260921
+
+[penal] Externa · CP · 252, 259, 446, 447
+https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444
+
+[p8] Por Derecho · CGPJ · DI 169/2026
+https://sbu001monterecco.github.io/por-derecho/es/cgpj-comision-permanente-sala-lectura/#estado
+
+[p21] Por Derecho · CNMV · ED/36/2021
+https://sbu001monterecco.github.io/por-derecho/es/registros-institucionales/#cnmv
+
+[p15] Por Derecho · Yaiza · R2026000054
+https://sbu001monterecco.github.io/por-derecho/es/registros-institucionales/#yaiza
+
+[p16] Por Derecho · Cabildo · 18735/2026
+https://sbu001monterecco.github.io/por-derecho/es/registros-institucionales/#communication-PD-SP-EVT-0607
+
+[p12] Por Derecho · Audiencia de Cuentas
+https://sbu001monterecco.github.io/por-derecho/es/audiencia-cuentas-canarias/#decision
+
+[p13] Por Derecho · Intervención · 699645
+https://sbu001monterecco.github.io/por-derecho/es/intervencion-general-699645-2026/
+
+[pol1] Externa · Diario de Avisos · 2020
+https://diariodeavisos.elespanol.com/2020/11/ric-private-equity-pilotara-con-empresarios-canarios-el-reinicio-y-transformacion-del-sector-turistico/
+
+[pol2] Externa · Gobierno de Canarias · 14.09.2022
+https://www3.gobiernodecanarias.org/noticias/hemeroteca/category/consejeria-hacienda-presupuestos-y-asuntos-europeos/asuntos-europeos/page/11/
+
+[comm] Por Derecho · Por Derecho · 03
+https://sbu001monterecco.github.io/por-derecho/es/comunidad-instrumentalizacion/
+
+[roles] Por Derecho · Por Derecho · 01
+https://sbu001monterecco.github.io/por-derecho/es/#actores-privados
+
+[control] Por Derecho · Por Derecho · CAM
+https://sbu001monterecco.github.io/por-derecho/es/control-acreedor-cam-administracion-hecho-omision-judicial/#capacidades
+
+[pw] Por Derecho · 26.04.2016
+https://sbu001monterecco.github.io/por-derecho/es/ric-private-equity-sun-park/#pregunta-pwc-unidades
+
+[pw2] Por Derecho · PwC
+https://sbu001monterecco.github.io/por-derecho/es/pwc-canarias-carlos-saavedra-sun-park/
+
+[bank] Por Derecho · Bankia
+https://sbu001monterecco.github.io/por-derecho/es/ric-private-equity-sun-park/#separacion-paquete-bankia
+
+[ona] Por Derecho · ONA
+https://sbu001monterecco.github.io/por-derecho/es/ona-hotels-salida-concurso-36-2012/
+
+[commercial] Por Derecho · FTI / Meeting Point
+https://sbu001monterecco.github.io/por-derecho/es/fti-meeting-point-ricpe-alertador-continuidad/#cadena
+
+Índice de expedientes y temas · https://sbu001monterecco.github.io/por-derecho/assets/counsel/directory.json
+
+FIN / 30 / 66 · PD-SP-COUNSEL-20261214-001

@@ -375,5 +375,290 @@
       "Obstáculo ob rem de 2019"
     ]
   ],
-  "legacy_spanish_ctbg": "ctbg-ac2000001007594-gc836.html"
+  "legacy_spanish_ctbg": "ctbg-ac2000001007594-gc836.html",
+  "event_index": {
+    "pdpf-20181228-999f758f11": {
+      "pointer": "/events/0",
+      "state": "notice",
+      "source_key": "registry",
+      "source_kind": "reader_route",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20181228-999f758f11-timeline",
+          "matrix": "en/institutional-records/#pdpf-20181228-999f758f11-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20181228-999f758f11-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20181228-999f758f11-matrix"
+        }
+      }
+    },
+    "pdpf-20190109-caa07aed6f": {
+      "pointer": "/events/1",
+      "state": "decision",
+      "source_key": "registry",
+      "source_kind": "reader_route",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20190109-caa07aed6f-timeline",
+          "matrix": "en/institutional-records/#pdpf-20190109-caa07aed6f-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20190109-caa07aed6f-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20190109-caa07aed6f-matrix"
+        }
+      }
+    },
+    "pdpf-20191024-f1d32658e8": {
+      "pointer": "/events/2",
+      "state": "decision",
+      "source_key": "registry",
+      "source_kind": "reader_route",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20191024-f1d32658e8-timeline",
+          "matrix": "en/institutional-records/#pdpf-20191024-f1d32658e8-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20191024-f1d32658e8-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20191024-f1d32658e8-matrix"
+        }
+      }
+    },
+    "pdpf-20210113-73c188417b": {
+      "pointer": "/events/3",
+      "state": "receipt",
+      "source_key": "cnmv",
+      "source_kind": "reader_route",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20210113-73c188417b-timeline",
+          "matrix": "en/institutional-records/#pdpf-20210113-73c188417b-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20210113-73c188417b-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20210113-73c188417b-matrix"
+        }
+      }
+    },
+    "pdpf-20221114-39dec1745b": {
+      "pointer": "/events/4",
+      "state": "adverse",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20221114-39dec1745b-timeline",
+          "matrix": "en/institutional-records/#pdpf-20221114-39dec1745b-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20221114-39dec1745b-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20221114-39dec1745b-matrix"
+        }
+      }
+    },
+    "pdpf-20230526-a166e66c7b": {
+      "pointer": "/events/5",
+      "state": "referral",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20230526-a166e66c7b-timeline",
+          "matrix": "en/institutional-records/#pdpf-20230526-a166e66c7b-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20230526-a166e66c7b-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20230526-a166e66c7b-matrix"
+        }
+      }
+    },
+    "pdpf-20230526-6a94a6c069": {
+      "pointer": "/events/6",
+      "state": "award",
+      "source_key": "boe",
+      "source_kind": "official_url",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20230526-6a94a6c069-timeline",
+          "matrix": "en/institutional-records/#pdpf-20230526-6a94a6c069-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20230526-6a94a6c069-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20230526-6a94a6c069-matrix"
+        }
+      }
+    },
+    "pdpf-20240624-bc88654222": {
+      "pointer": "/events/7",
+      "state": "assessment",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20240624-bc88654222-timeline",
+          "matrix": "en/institutional-records/#pdpf-20240624-bc88654222-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20240624-bc88654222-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20240624-bc88654222-matrix"
+        }
+      }
+    },
+    "pdpf-20250520-5c502489ea": {
+      "pointer": "/events/8",
+      "state": "referral",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20250520-5c502489ea-timeline",
+          "matrix": "en/institutional-records/#pdpf-20250520-5c502489ea-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20250520-5c502489ea-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20250520-5c502489ea-matrix"
+        }
+      }
+    },
+    "pdpf-20260116-7d9a5c128a": {
+      "pointer": "/events/9",
+      "state": "adverse",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20260116-7d9a5c128a-timeline",
+          "matrix": "en/institutional-records/#pdpf-20260116-7d9a5c128a-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20260116-7d9a5c128a-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20260116-7d9a5c128a-matrix"
+        }
+      }
+    },
+    "pdpf-20260126-d305811e0d": {
+      "pointer": "/events/10",
+      "state": "adverse",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20260126-d305811e0d-timeline",
+          "matrix": "en/institutional-records/#pdpf-20260126-d305811e0d-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20260126-d305811e0d-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20260126-d305811e0d-matrix"
+        }
+      }
+    },
+    "pdpf-20260615-6e20a28f4f": {
+      "pointer": "/events/11",
+      "state": "adverse",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20260615-6e20a28f4f-timeline",
+          "matrix": "en/institutional-records/#pdpf-20260615-6e20a28f4f-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20260615-6e20a28f4f-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20260615-6e20a28f4f-matrix"
+        }
+      }
+    },
+    "pdpf-20260730-f65fc651eb": {
+      "pointer": "/events/12",
+      "state": "adverse",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20260730-f65fc651eb-timeline",
+          "matrix": "en/institutional-records/#pdpf-20260730-f65fc651eb-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20260730-f65fc651eb-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20260730-f65fc651eb-matrix"
+        }
+      }
+    },
+    "pdpf-20260819-b1c264761e": {
+      "pointer": "/events/13",
+      "state": "adverse",
+      "source_key": "audit",
+      "source_kind": "reader_route",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20260819-b1c264761e-timeline",
+          "matrix": "en/institutional-records/#pdpf-20260819-b1c264761e-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20260819-b1c264761e-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20260819-b1c264761e-matrix"
+        }
+      }
+    },
+    "pdpf-20260819-6edd0d75b7": {
+      "pointer": "/events/14",
+      "state": "decision",
+      "source_key": "comptroller",
+      "source_kind": "reader_route",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20260819-6edd0d75b7-timeline",
+          "matrix": "en/institutional-records/#pdpf-20260819-6edd0d75b7-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20260819-6edd0d75b7-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20260819-6edd0d75b7-matrix"
+        }
+      }
+    },
+    "pdpf-20261027-a6610aa770": {
+      "pointer": "/events/15",
+      "state": "receipt",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20261027-a6610aa770-timeline",
+          "matrix": "en/institutional-records/#pdpf-20261027-a6610aa770-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20261027-a6610aa770-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20261027-a6610aa770-matrix"
+        }
+      }
+    },
+    "pdpf-20261029-6dbae3744a": {
+      "pointer": "/events/16",
+      "state": "referral",
+      "source_key": "review",
+      "source_kind": "clearance_pending",
+      "anchors": {
+        "en": {
+          "timeline": "en/institutional-records/#pdpf-20261029-6dbae3744a-timeline",
+          "matrix": "en/institutional-records/#pdpf-20261029-6dbae3744a-matrix"
+        },
+        "es": {
+          "timeline": "es/registros-institucionales/#pdpf-20261029-6dbae3744a-timeline",
+          "matrix": "es/registros-institucionales/#pdpf-20261029-6dbae3744a-matrix"
+        }
+      }
+    }
+  },
+  "source_details": {
+    "boe": {
+      "pdf": "https://www.boe.es/boe/dias/2023/05/26/pdfs/BOE-A-2023-12305.pdf#page=5",
+      "page": 72188,
+      "row": "GC/836/P06"
+    },
+    "plaque": {
+      "page": 1,
+      "row": "GC/0836/P06"
+    }
+  }
 }

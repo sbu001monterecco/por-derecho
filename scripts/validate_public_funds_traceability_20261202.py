@@ -78,4 +78,41 @@ class Review(unittest.TestCase):
     def test_gates(self):
         self.assertEqual(MANIFEST["protected_merge"],"HOLD")
         self.assertEqual(MANIFEST["live_deployment"],"HOLD")
+    def test_paired_event_index(self):
+        import hashlib, html
+        events=DATA['event_index']
+        self.assertEqual(len(events), len(DATA['events']))
+        self.assertEqual(sum(r['source_kind']=='clearance_pending' for r in events.values()), 10)
+        h=hashlib.sha256((ROOT/'assets/data/public-funds-institutional-events-v1.json').read_bytes()).hexdigest()
+        self.assertEqual(h, MANIFEST['current_reconciliation']['event_index_sha256'])
+        paths={}
+        for i,event in enumerate(DATA['events']):
+            key=hashlib.sha256(json.dumps(event[:3],ensure_ascii=False,separators=(',',':')).encode()).hexdigest()[:10]
+            uid='pdpf-'+event[0].replace('-','')+'-'+key
+            record=events[uid]
+            self.assertEqual(record['pointer'], '/events/'+str(i))
+            self.assertEqual((record['state'],record['source_key']),(event[3],event[6]))
+            self.assertEqual(record['source_kind']=='clearance_pending',event[6]=='review')
+            for n,language in enumerate(('en','es')):
+                pair=record['anchors'][language]
+                for kind in ('timeline','matrix'):
+                    anchor=uid+'-'+kind
+                    self.assertEqual(pair[kind],language+'/'+DATA['routes']['hub'][n]+'/#'+anchor)
+                    relative=pair[kind].partition('#')[0]+'index.html'
+                    self.assertIn(relative, MANIFEST['pages'])
+                    if relative not in paths:
+                        paths[relative]=(ROOT/relative).read_text(encoding='utf-8')
+                    document=paths[relative]
+                    self.assertEqual(document.count('id="'+anchor+'"'),1)
+                    row=document.split('id="'+anchor+'"',1)[1].split('</li>' if kind=='timeline' else '</tr>',1)[0]
+                    self.assertIn(event[4+n],html.unescape(row))
+                    self.assertIn('href="../../'+pair['matrix' if kind=='timeline' else 'timeline']+'"',row)
+                    self.assertIn('href="../../'+record['anchors'][('es','en')[n]][kind]+'"',row)
+                    if record['source_kind']=='clearance_pending':
+                        self.assertIn('class="pdpf-review"',row)
+                        self.assertNotIn('href="http',row)
+        self.assertEqual(DATA['status'], 'REVIEW_ONLY')
+        for path in MANIFEST['current_reconciliation'].get('legacy_registry_numbers_withheld',[]):
+            self.assertNotRegex((ROOT/path).read_text(encoding='utf-8'),r'(?i)REGAGE\d{2}e\d+')
+
 if __name__=="__main__": unittest.main()

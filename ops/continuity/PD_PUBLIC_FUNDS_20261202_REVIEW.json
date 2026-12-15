@@ -126,5 +126,32 @@
     "release": "HOLD; branch predates subsequent main changes; reconcile overlays, successor releases, redaction and exact reviewed scope, do not blind merge",
     "full_site_search": "NOT VERIFIED",
     "live": "NOT DEPLOYED"
+  },
+  "current_reconciliation": {
+    "mode": "DRAFT_ONLY",
+    "host": "github",
+    "main": "284885bfe074666e858517183c88d346fae99973",
+    "draft_parent": "e0aa25cc4fd01bc6ad20701bbb2889f0c9977886",
+    "event_index_sha256": "b2e8ab2dc0dd0d328d378ffa786ce0ce29dee080d2964d95763e733ae1212695",
+    "source_review_pending_ids": [
+      "pdpf-20221114-39dec1745b",
+      "pdpf-20230526-a166e66c7b",
+      "pdpf-20240624-bc88654222",
+      "pdpf-20250520-5c502489ea",
+      "pdpf-20260116-7d9a5c128a",
+      "pdpf-20260126-d305811e0d",
+      "pdpf-20260615-6e20a28f4f",
+      "pdpf-20260730-f65fc651eb",
+      "pdpf-20261027-a6610aa770",
+      "pdpf-20261029-6dbae3744a"
+    ],
+    "production": false,
+    "sitewide_index_verified": false,
+    "legacy_registry_numbers_withheld": [
+      "ctbg-ac2000001007594-gc836.html",
+      "assets/ctbg-ac1007594/A03bis_incidencia_acceso_publica.txt",
+      "assets/ctbg-ac1007594/filing-receipt-public.txt",
+      "assets/data/ctbg-ac1007594-filing-20260910.json"
+    ]
   }
 }

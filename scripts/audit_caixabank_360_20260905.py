@@ -126,11 +126,27 @@ async def browser_audit():
                         row['menu_expanded']=await toggles.first.get_attribute('aria-expanded')
                     # A cached revisit is separately observed, not inferred from the fresh navigation.
                     if index<2:
-                        await page.reload(wait_until='domcontentloaded',timeout=60000);await page.wait_for_timeout(2500)
-                        for img in await page.locator('img').all():
-                            await img.evaluate('(e)=>e.scrollIntoView({behavior:"instant",block:"center"})')
-                            await img.evaluate('(e)=>Promise.race([e.decode().catch(()=>null),new Promise(r=>setTimeout(r,4000))])')
-                        await page.evaluate('scrollTo({top:0,behavior:"instant"})')
+                        await page.reload(wait_until='load',timeout=60000)
+                        # Cached Firefox restores scroll while the two historical readers insert
+                        # their images. Observe the same images as the fresh visit after layout.
+                        fresh = next(s for s in row['viewports'] if s['width']==390)
+                        expected = [i['src'] for i in fresh['images'] if i['visible']]
+                        await page.wait_for_function(
+                            "n => document.images.length >= n", arg=len(expected), timeout=20000)
+                        for attempt in range(10):
+                            for img in await page.locator('img:visible').all():
+                                await img.evaluate('(e)=>e.scrollIntoView({behavior:"instant",block:"center"})')
+                                await img.evaluate('(e)=>Promise.race([e.decode().catch(()=>null),new Promise(r=>setTimeout(r,2000))])')
+                            await page.evaluate('scrollTo({top:0,behavior:"instant"})')
+                            await page.wait_for_timeout(500)
+                            cached = await page.evaluate(JS_SNAPSHOT)
+                            seen = [i for i in cached['images'] if i['visible']]
+                            if (sorted(i['src'] for i in seen)==sorted(expected) and
+                                    all(i['complete'] and i['naturalWidth']>0 for i in seen)):
+                                break
+                        else:
+                            raise AssertionError(('cached image load failed',engine,route,
+                                [(v['src'],v['complete'],v['naturalWidth']) for v in seen]))
                         row['cached_revisit']=await page.evaluate(JS_SNAPSHOT)
                 except Exception as e: row['error']=str(e)
                 row['page_errors']=errors;row['failed_responses']=bad;results.append(row)
