@@ -55,6 +55,20 @@ for path,pin in pins['files'].items():
   lang=path[:2]
   model=json.loads(re.search(r'<script id="uc-graph" type="application/json">(.*?)</script>',block,re.S)[1])
   assert model['edges'] and set(model['nodes'])==set(nodes)
+  # A positional table previously shifted context into the review category.
+  names=block.split('const rel={',1)[1].split('const edgeLabel=',1)[0]
+  labels=dict(re.findall(r"\b(\w+):t\('([^']+)','[^']+'\)",names))
+  keys={e[field] for e in g['edges'] for field in ('type','inverse')}
+  assert keys<=labels.keys() and len(labels)==42
+  assert [labels[x] for x in ('same_actor','context','context_for','review','ordered','opposes','notice')]==[
+   'actor in common','context','context for','requests scrutiny of','orders action on','opposes','records receipt']
+  groups=json.loads(re.search(r'const historicalKind=(\{.*?\});',block)[1])
+  from collections import Counter
+  assert {str(n) for n in g['folios']}==groups.keys()
+  assert groups['8584']=='A' and groups['8653']==groups['8654']=='C'
+  assert Counter(groups.values())=={'A':220,'F':40,'C':2}
+  assert json.loads(re.search(r'const planCounts=(\[.*?\]);',block)[1])==[27,20,28,16,28,32,32,23,14]
+  assert 'facilitación alegada por' in names and 'posible facilitación' not in names
   for k,n in nodes.items():
    if 'text' in n:
     for field in ('title','text','counter'):assert model['nodes'][k][field]==n[field][lang],k
@@ -90,6 +104,14 @@ with sync_playwright() as p:
      page.locator('#uc-reader').scroll_into_view_if_needed()
      page.evaluate("document.querySelector('#uc-reader').scrollIntoView({block:'start'})")
      
+     page.locator('.uc-compare summary').click()
+     assert page.locator('.uc-compare button').count()==14
+     page.locator('.uc-compare summary').click()
+     for key,label in [('DEC-05',('opposes','se opone a')),('SEP-16',('orders action on','ordena actuar sobre')),('TF-APP-004',('context','contexto'))]:
+      page.locator('#uc-pick').select_option(key)
+      names=page.locator('#uc-detail details button small').all_text_contents()
+      assert any(n.startswith(label[lang=='es']+' ·') for n in names) and all('undefined' not in n for n in names)
+     page.locator('#uc-clear').click()
      page.locator('#uc-filter').fill('1126')
      assert page.locator('#uc-pick option').count()>=1
      page.locator('#uc-clear').click()
@@ -110,6 +132,11 @@ with sync_playwright() as p:
       if m=='folio':
        assert page.locator('#uc-panel select option').count()==262
        for n in [8584,8588,8718,8541,8712]:page.locator('#uc-panel select').select_option(str(n));assert str(n) in page.locator('#uc-panel h3').inner_text()
+       page.locator('#uc-panel select').select_option('8584')
+       page.locator('#uc-panel details summary').first.click()
+       assert page.locator('#uc-panel details button[aria-label]').count()==20
+       page.locator('#uc-panel details button[aria-label="Finca 8588"]').click()
+       assert '8588' in page.locator('#uc-panel h3').inner_text()
        expect(page.locator('#uc-panel img')).to_have_js_property('naturalWidth',1122,timeout=14000)
       if m=='chain':
        first=page.locator('#uc-panel .uc-point').first.inner_text()
