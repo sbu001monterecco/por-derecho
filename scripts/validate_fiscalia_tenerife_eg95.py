@@ -31,6 +31,10 @@ checks = {
     ],
     "assets/site.js": [
         "site-pre-treasury-154-hq-20260828.js?v=20260828a",
+        "site-pre-matkator-8584-20260903.js?v=20260903a",
+        "data-pre-matkator-8584-site-loader",
+    ],
+    "assets/site-pre-matkator-8584-20260903.js": [
         "data-pre-treasury-154-site-loader",
     ],
     "assets/site-pre-treasury-154-hq-20260828.js": [
