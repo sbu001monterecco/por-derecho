@@ -159,8 +159,64 @@ const words={
  map:t('Connections','Conexiones'),time:t('Chronology','Cronología'),who:t('Actors','Actores'),folio:t('262 properties','262 fincas'),chain:t('Work backwards','Reconstruir'),test:t('Evidence','Prueba'),money:t('Recovery','Recuperación'),
  land:t('Title','Título'),credit:t('Credit','Crédito'),criminal:t('Criminal','Penal'),review:t('Oversight','Supervisión'),appeal:t('Appeals','Recursos'),civil:t('Civil','Civil'),estate:t('Insolvency','Concurso'),advice:t('Professionals','Profesionales'),operations:t('Operations','Explotación'),public:t('Administration','Administración'),recovery:t('Recovery','Recuperación'),
  record:t('Recorded act','Acto documentado'),open:t('To verify','Por verificar'),contrary:t('Contrary evidence','Prueba contraria'),allegation:t('Owner allegation','Alegación del denunciante'),inference:t('Inference','Inferencia'),decision:t('Judicial decision','Resolución judicial'),submitted:t('Submitted','Presentado'),appealed:t('Challenged','Impugnado'),closed:t('Closure recorded','Archivo documentado'),referred:t('Referred','Remitido'),pending:t('Pending','Pendiente'),reference:t('Reference only','Solo referencia'),recorded:t('On record','Consta'),source:t('Source record','Ficha de fuente'),context:t('Context','Contexto')};
-const relations=t('precedes|follows|originates in|gives rise to|appeals|challenged by|refers to|cited in|relies on|invoked by|challenges|contested by|same property|same actor|records receipt|receipt recorded by|allegedly enables|allegedly enabled by|alleged protection|allegedly protected by|possible contribution|possible factor|benefit to test|possible beneficiary|proof needed|needed for|potential recovery|possible protection|context|context for|reviews|review sought in|orders action on|order concerning|opposes|opposed by|qualifies|qualified by|supports|supported by','precede a|sigue a|procede de|origina|recurre|impugnado por|se refiere a|citado en|se apoya en|invocado por|cuestiona|cuestionado por|misma finca|mismo actor|acredita recepción|recepción documentada por|posible facilitación|posible facilitador|protección alegada|posible protección por|posible contribución|posible factor|beneficio por comprobar|posible beneficiario|prueba pendiente|necesario para|posible recuperación|posible tutela|contexto|contexto para|examina|examen pedido en|ordena actuar sobre|objeto de orden|se opone a|oposición de|matiza|matizado por|respalda|respaldado por').split('|');
-const rel=Object.fromEntries('precedes follows originates origin_of appeals under_appeal refers referenced_by relies cited_by contradicts challenged_by property same_property actor same_actor notice notice_from alleged_enable allegedly_enabled_by alleged_protect allegedly_protected_by contribution possible_input benefit possible_beneficiary gap needed_for recovery protects context context_for review reviewed_in ordered ordered_by opposes opposed_by corrects qualified_by supports supported_by'.split(' ').map((k,i)=>[k,relations[i]]));
+const rel={
+ precedes:t('precedes','precede a'), follows:t('follows','sigue a'),
+ originates:t('originates in','procede de'), origin_of:t('gives rise to','origina'),
+ appeals:t('challenges on appeal','recurre en apelación'), under_appeal:t('challenged on appeal in','recurrido en'),
+ refers:t('refers to','se refiere a'), referenced_by:t('mentioned in','mencionado en'),
+ relies:t('relies on','se apoya en'), cited_by:t('relied on in','invocado en'),
+ contradicts:t('challenges','cuestiona'), challenged_by:t('contested by','cuestionado por'),
+ property:t('property in common','misma finca o bien'), same_property:t('property in common','misma finca o bien'),
+ actor:t('actor in common','actor en común'), same_actor:t('actor in common','actor en común'),
+ notice:t('records receipt','documenta recepción'), notice_from:t('receipt recorded in','recepción documentada en'),
+ alleged_enable:t('allegedly enables','posible facilitación'), allegedly_enabled_by:t('allegedly enabled by','posible facilitación por'),
+ alleged_protect:t('alleged protection','protección alegada'), allegedly_protected_by:t('allegedly protected by','protección alegada por'),
+ contribution:t('alleged contribution','contribución alegada'), possible_input:t('possible contributing factor','posible factor'),
+ benefit:t('benefit to test','beneficio por comprobar'), possible_beneficiary:t('possible beneficiary','posible beneficiario'),
+ gap:t('proof needed','prueba pendiente'), needed_for:t('needed to verify','necesario para verificar'),
+ recovery:t('potential remedy','posible vía de reparación'), protects:t('right to examine','derecho por examinar'),
+ context:t('context','contexto'), context_for:t('context for','contexto para'),
+ review:t('requests scrutiny of','solicita el examen de'), reviewed_in:t('review requested in','examen solicitado en'),
+ ordered:t('orders action on','ordena actuar sobre'), ordered_by:t('order concerning this material','orden sobre este material'),
+ opposes:t('opposes','se opone a'), opposed_by:t('opposition by','oposición de'),
+ corrects:t('qualifies','matiza'), qualified_by:t('qualified by','matizado por'),
+ supports:t('supports','respalda'), supported_by:t('supported by','respaldado por')
+};
+const edgeLabel=(r,g)=>[rel[r]||t('Unclassified link','Vínculo sin clasificar'),
+ g==='context'&&!r.startsWith('context')?words.context:g==='allegation'?words.allegation:g==='open'?words.open:''].filter(Boolean).join(' · ');
+const historicalBlock={"8497":"F","8498":"F","8499":"F","8500":"F","8501":"F","8502":"F","8503":"F","8504":"F","8505":"F","8506":"F","8507":"F","8508":"F","8509":"F","8510":"F","8511":"F","8512":"F","8513":"F","8514":"F","8515":"F","8516":"F","8517":"F","8518":"F","8519":"F","8520":"F","8521":"F","8522":"F","8523":"F","8524":"F","8525":"F","8526":"F","8527":"F","8528":"F","8529":"F","8530":"F","8531":"F","8532":"F","8533":"F","8534":"F","8535":"F","8536":"F","8537":"8","8538":"8","8539":"8","8540":"8","8541":"8","8542":"8","8543":"8","8544":"8","8545":"8","8546":"8","8547":"8","8548":"7","8549":"7","8550":"7","8551":"7","8552":"7","8553":"7","8554":"7","8555":"7","8556":"7","8557":"7","8558":"7","8559":"7","8560":"7","8561":"7","8562":"7","8563":"7","8564":"6","8565":"6","8566":"6","8567":"6","8568":"6","8569":"6","8570":"6","8571":"6","8572":"6","8573":"6","8574":"6","8575":"6","8576":"6","8577":"6","8578":"6","8579":"6","8580":"9","8581":"9","8582":"9","8583":"9","8584":"9","8585":"9","8586":"9","8587":"9","8588":"9","8589":"9","8590":"9","8591":"9","8592":"9","8593":"9","8594":"5","8595":"5","8596":"5","8597":"5","8598":"5","8599":"5","8600":"5","8601":"5","8602":"5","8603":"5","8604":"5","8605":"5","8606":"5","8607":"5","8608":"4","8609":"4","8610":"4","8611":"4","8612":"4","8613":"4","8614":"4","8615":"4","8616":"3","8617":"3","8618":"3","8619":"3","8620":"3","8621":"3","8622":"3","8623":"3","8624":"3","8625":"3","8626":"3","8627":"3","8628":"3","8629":"3","8630":"2","8631":"2","8632":"2","8633":"2","8634":"2","8635":"2","8636":"2","8637":"2","8638":"2","8639":"2","8640":"1","8641":"1","8642":"1","8643":"1","8644":"1","8645":"1","8646":"1","8647":"1","8648":"1","8649":"1","8650":"1","8651":"1","8652":"1","8653":"C","8654":"C","8655":"8","8656":"8","8657":"8","8658":"8","8659":"8","8660":"8","8661":"8","8662":"8","8663":"8","8664":"8","8665":"8","8666":"8","8667":"7","8668":"7","8669":"7","8670":"7","8671":"7","8672":"7","8673":"7","8674":"7","8675":"7","8676":"7","8677":"7","8678":"7","8679":"7","8680":"7","8681":"7","8682":"7","8683":"6","8684":"6","8685":"6","8686":"6","8687":"6","8688":"6","8689":"6","8690":"6","8691":"6","8692":"6","8693":"6","8694":"6","8695":"6","8696":"6","8697":"6","8698":"6","8699":"5","8700":"5","8701":"5","8702":"5","8703":"5","8704":"5","8705":"5","8706":"5","8707":"5","8708":"5","8709":"5","8710":"5","8711":"5","8712":"5","8713":"4","8714":"4","8715":"4","8716":"4","8717":"4","8718":"4","8719":"4","8720":"4","8721":"3","8722":"3","8723":"3","8724":"3","8725":"3","8726":"3","8727":"3","8728":"3","8729":"3","8730":"3","8731":"3","8732":"3","8733":"3","8734":"3","8735":"2","8736":"2","8737":"2","8738":"2","8739":"2","8740":"2","8741":"2","8742":"2","8743":"2","8744":"2","8745":"1","8746":"1","8747":"1","8748":"1","8749":"1","8750":"1","8751":"1","8752":"1","8753":"1","8754":"1","8755":"1","8756":"1","8757":"1","8758":"1"};
+function blockGroup(c){
+ const b=historicalBlock[folio], title=b==='F'?t('Commercial premises','Local comercial'):b==='C'?t('Pool and solarium','Piscina y solárium'):t('Block ','Bloque ')+b;
+ const peers=D.folios.filter(n=>historicalBlock[n]===b);
+ const group=el('details');group.append(el('summary',title+' · '+peers.length+t(' historical entries',' fichas históricas')));
+ group.append(el('p',t('Historical GESVALT schedule and nine-block plan. This grouping does not certify current ownership, room numbers or exclusive use.','Relación histórica de GESVALT y plano de nueve bloques. Esta agrupación no certifica titularidad actual, habitaciones ni uso exclusivo.')));
+ for(const n of peers){
+  const a=button(String(n),()=>{folio=n;select(n===8584?'SEP-09':'HOTELTITLE',false);panel.querySelector('select').focus()});
+  a.setAttribute('aria-label','Finca '+n);a.setAttribute('aria-pressed',String(n===folio));group.append(a);
+ }
+ c.append(group);
+}
+function compareRoutes(){
+ const box=el('details');box.className='uc-compare';
+ box.append(el('summary',t('What can each proceeding establish?','¿Qué puede acreditar cada procedimiento?')));
+ box.append(el('p',t('These questions compare the records. Each court or authority decides its own case. A shared outcome alone cannot prove coordination.','Estas preguntas permiten contrastar las fichas. Cada órgano decide sobre su propio asunto. Un resultado común por sí solo no acredita coordinación.')));
+ const links=[
+ ['TF-APP-004','PROOF','La Laguna · Santa Cruz','What reached the appellate court? Check the September annex against the outgoing and incoming inventories. Registration leaves the merits open.','¿Qué llegó a la Audiencia? Cotejar el anexo de septiembre con los índices de salida y entrada. El registro deja pendiente el fondo.'],
+ ['TF-CIV-002','ETJ-03','La Laguna','Who sought adjudication of 8584? Separate the creditor’s request, its power to assign, the eventual recipient and any actual transfer.','¿Quién pidió la adjudicación de la finca 8584? Separar la petición del acreedor, la facultad de ceder, el eventual destinatario y la transmisión efectiva.'],
+ ['GC-JUD-001','REC','Las Palmas de Gran Canaria','Which assets belonged to the debtor? Compare the administrator’s powers, sale and deed. The recusal question concerns impartiality in this proceeding.','¿Qué bienes eran de la concursada? Contrastar facultades de la administración concursal, venta y escritura. La recusación aborda la imparcialidad en este procedimiento.'],
+ ['HOTELTITLE','EG30','Arrecife · Lanzarote','Distinguish title, possession, shared facilities and exploitation income. Trace the referral separately to establish which office received what.','Distinguir titularidad, posesión, instalaciones comunes e ingresos de explotación. Seguir la remisión por separado para saber qué recibió cada fiscalía.'],
+ ['NAT-FIS-004','MAD-ICAM-003','Madrid','What could the inspectorate examine? Compare its response with the professional complaint. Keep separate the appeal, supervision of prosecutors and lawyers’ duties.','¿Qué podía examinar la Inspección? Contrastar su respuesta con la queja deontológica. Separar apelación, supervisión fiscal y deberes profesionales.'],
+ ['VAL-CIV-001','LOAN','Valencia','Which lender held which right when income was impaired? Compare the instruments and notices. A credit transfer alone cannot establish possession or operating profit.','¿Qué derecho tenía cada prestamista al afectarse los ingresos? Contrastar instrumentos y avisos. La cesión de crédito por sí sola no acredita posesión ni beneficio de explotación.'],
+ ['UK-SRA','RECOVERY',t('United Kingdom','Reino Unido'),'Identify each client, mandate and direct loss. Check the same income stream against Spanish claims before treating any recovery as additional.','Identificar a cada cliente, su encargo y el daño directo. Contrastar el mismo flujo de ingresos con las reclamaciones españolas antes de añadir una recuperación.']
+ ];
+ for(const [a,b,place,en,es] of links){
+  const row=el('div');row.append(el('strong',place),el('p',t(en,es)));
+  for(const key of [a,b])row.append(jump(key,key));
+  box.append(row);
+ }
+ panel.append(box);
+}
+
 const el=(tag,txt='',cls='')=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt)a.textContent=txt;return a};
 const normal=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const entries=Object.values(N), options=(s,a)=>s.replaceChildren(...a.map(([k,n])=>new Option(n,k)));
@@ -177,18 +233,19 @@ function show(k){let n=N[k], tag=el('span',words[n.classification],'uc-label '+n
  out.replaceChildren(el('small',[D.areas[n.area],words[n.lane],n.date].filter(Boolean).join(' · ')),el('h3',name(k)),tag);
  if(n.state&&words[n.state]!==words[n.classification])out.append(el('span',words[n.state],'uc-tag'));
  out.append(el('p',v(n.text)),el('strong',t('What qualifies this','Qué lo matiza')),el('p',v(n.counter)));
- if(v(n.actor))out.append(el('small',[v(n.actor),v(n.right)].filter(Boolean).join(' · ')));
+ if(v(n.actor))out.append(el('small',[...new Set([v(n.actor),v(n.capacity),v(n.right)])].filter(Boolean).join(' · ')));
  const src=el('div','','uc-meta');src.append(el('small',[k,n.identity,n.source].filter(Boolean).join(' · ')));
  if(/^item/.test(k))src.append(link(t('Read the underlying record','Leer la ficha de origen'),'#'+k));
  if(k==='TF-APP-004'||k==='TF-CRI-003'||n.parent==='TF-CRI-003')src.append(link(t('DP 748 · record','DP 748 · ficha'),'../dp-748-2026/'));
  if(D.registerIds.includes(k))src.append(link(t('Open register','Abrir registro'),t('../master-proceedings-register/','../registro-maestro-procedimientos/')));
- out.append(src);let peers=edges(k);if(peers.length){let more=el('details');more.append(el('summary',t('All connections','Todas las conexiones')+' · '+peers.length));for(let [x,r,g] of peers)more.append(jump(x,rel[r]+' · '+D.areas[N[x].area],g));out.append(more)}
+ out.append(src);let peers=edges(k);if(peers.length){let more=el('details');more.append(el('summary',t('All connections','Todas las conexiones')+' · '+peers.length));for(let [x,r,g] of peers)more.append(jump(x,edgeLabel(r,g)+' · '+D.areas[N[x].area],g));out.append(more)}
 }
 function map(){
- let all=edges(current), ring=[...new Map(all.map(x=>[x[0],x]).reverse()).values()].reverse(), prioritize=ring.filter(([k])=>N[k].area!==N[current].area), take=[...new Set([...ring.slice(0,3),...prioritize.slice(0,3),...ring])].slice(0,7);
+ let all=edges(current), ring=[...new Map(all.map(x=>[x[0],x]).reverse()).values()].reverse(), prioritize=ring.filter(([k])=>N[k].area!==N[current].area), take=[...new Set([...ring.filter(x=>x[2]!=='context').slice(0,4),...prioritize.slice(0,3),...ring])].slice(0,7);
  let graph=el('div','','uc-web');graph.append(jump(current,t('Selected record','Ficha elegida')));let rays=el('div','','uc-rays');
- for(let [k,r,g] of take)rays.append(jump(k,rel[r]+' · '+D.areas[N[k].area],g));
+ for(let [k,r,g] of take)rays.append(jump(k,edgeLabel(r,g)+' · '+D.areas[N[k].area],g));
  graph.append(rays);panel.append(graph,el('small',t('Lines connect records. Dashes mark context or allegations, dots mark gaps. Select any neighbour to follow its evidence.','Las líneas conectan fichas. Los trazos indican contexto o alegaciones y los puntos, lagunas. Selecciona una ficha vecina para seguir su prueba.')));
+ compareRoutes();
 }
 function timeline(rows){
  let sorted=rows.filter(n=>n.date).sort((a,b)=>a.date.localeCompare(b.date)),m=el('div','','uc-timeline');
@@ -199,12 +256,13 @@ function timeline(rows){
 }
 function who(){let a=D.actors.find(x=>x.id===person), s=el('select');s.setAttribute('aria-label',words.who);options(s,D.actors.map(x=>[x.id,v(x.label)]));s.value=person;s.onchange=()=>{person=s.value;current=D.actors.find(x=>x.id===person).acts[0];draw();$('panel').querySelector('select').focus()};
  panel.append(s,el('h3',v(a.capacity)),el('p',v(a.test)),el('small',t('Each link marks a question about this role. It does not transfer knowledge between actors.','Cada vínculo plantea una cuestión sobre esta función. No atribuye el conocimiento de un actor a otro.')));
- for(let k of a.acts)panel.append(jump(k))}
+ for(let k of new Set([...a.acts,...entries.filter(n=>(n.actors||[]).includes(a.id)).map(n=>n.id)]))panel.append(jump(k))}
 function property(){
  let s=el('select');s.setAttribute('aria-label',t('Registered property','Finca registral'));options(s,D.folios.map(n=>[n,'Finca '+n]));s.value=folio;s.onchange=()=>{folio=Number(s.value);current=folio===8584?'SEP-09':'HOTELTITLE';draw();panel.querySelector('select').focus()};
  let pic=el('img');pic.src='../../assets/images/sun-park-nine-block-approved-1408749b09a9.png';pic.alt=t('Approved nine-block plan of Sun Park. The drawing alone does not identify present units.','Plano aprobado de los nueve bloques de Sun Park. El dibujo no identifica por sí solo las unidades actuales.');
  const f=el('div','','uc-building'),c=el('div');c.append(s,el('h3','PD-SP-FINCA-'+folio),el('p',folio===8584?t('The September evidence concerns this title. The eventual recipient remains unverified.','La prueba de septiembre afecta a esta finca. No consta el destinatario final.'):folio===8588?t('Different historical title. Do not infer the same enforcement outcome.','Finca histórica distinta. No presumir el mismo resultado ejecutivo.'):t('Compare the historical deed, any linked facilities, mortgage, current plan and actual receipts. Current ownership and room mapping are not asserted.','Contrastar escritura, instalaciones vinculadas, hipoteca, plano actual y cobros. No se afirma titularidad ni correspondencia actual con una habitación.')));
  if([8541,8712,8718].includes(folio))c.append(el('p',folio===8718?t('Two entries must be reconciled in Annex 2.','Hay dos menciones que conciliar en el anexo 2.'):t('Outside the reconciled Annex 2 schedule.','Fuera de la relación conciliada del anexo 2.')));
+ blockGroup(c);
  c.append(link(t('Compare the 159-property schedule','Comparar la relación de 159 fincas'),'#compare159'));f.append(pic,c);panel.append(f);
  for(let k of (folio===8584?['SEP-09','ETJ-03']:['HOTELTITLE','item18']).concat(['item03','item06','RECOVERY']))panel.append(jump(k))
 }
@@ -219,7 +277,7 @@ function evidence(){
 function money(){let list=el('ol','','uc-account');for(let [k,a,b] of [['HOTELTITLE','Who owned or could use the right?','¿Quién era titular o podía usar el derecho?'],['2018-control','When did possession or access change?','¿Cuándo cambió la posesión o el acceso?'],['item09','Who contracted, collected and kept receipts?','¿Quién contrató, cobró y retuvo ingresos?'],['item10','Exclude financing from operating income.','Separar financiación e ingresos de explotación.'],['item17','Reconcile estate and shareholder claims.','Conciliar reclamaciones de la masa y del socio.'],['RECOVERY','Net loss by claimant, right and period.','Pérdida neta por reclamante, derecho y periodo.']]){let li=el('li');li.append(jump(k,t(a,b)));list.append(li)}panel.append(list,el('p',t('Net difference = supported receipts forgone less costs avoided, actual receipts and overlapping recoveries. No sum is awarded here.','Diferencia neta = ingresos acreditados esperados menos costes evitados, ingresos reales y recuperaciones solapadas. Aquí no se reconoce importe alguno.')))}
 const modes={map,time:timeline,who,folio:property,chain,test:evidence,money};
 for(let id of Object.keys(modes)){let b=button(words[id],()=>{mode=id;draw()});b.dataset.mode=id;$('tabs').append(b)}
-function draw(){let rows=list();panel.replaceChildren();show(current);for(let b of $('tabs').children)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));modes[mode](rows);let twin=document.getElementById('locale');if(twin&&location.hash.startsWith('#uc-'))twin.hash=location.hash}
+function draw(){let rows=list();panel.replaceChildren();show(current);for(let b of $('tabs').children)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));modes[mode](rows);if(location.hash.startsWith('#uc-')&&location.hash!=='#uc-'+current)history.replaceState(null,'','#uc-'+current);let twin=document.getElementById('locale');if(twin&&location.hash.startsWith('#uc-'))twin.hash=location.hash}
 options(area,[['',t('All places','Todos los lugares')],...Object.entries(D.areas).filter(([k])=>entries.some(n=>n.area===k))]);options(lane,[['',t('All tracks','Todas las vías')],...[...new Set(entries.map(n=>n.lane))].map(l=>[l,words[l]])]);
 function restrict(){let rows=list();if(rows.length&&!rows.some(n=>n.id===current))current=rows[0].id;mode='map';draw();if(!rows.length)panel.replaceChildren(el('p',t('No match. Clear a filter. The selected record is preserved.','Sin coincidencias. Quita un filtro. Se conserva la ficha seleccionada.')))}
 filter.oninput=restrict;area.onchange=lane.onchange=restrict;picker.onchange=()=>{if(picker.value)select(picker.value,false)};
