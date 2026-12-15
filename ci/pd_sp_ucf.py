@@ -130,7 +130,9 @@ with sync_playwright() as p:
   row=page.locator('tr[data-master-id="TF-APP-004"]')
   row.wait_for(timeout=30000)
   assert '1126/2026' in row.inner_text() and 'UNVERIFIED' not in row.inner_text()
-  assert row.locator('[data-isolation-master-id="TF-APP-004"]').count()==1
+  assert row.locator('a.pd-detail[href$="#uc-TF-APP-004"]').count()==1
+  assert page.locator('[data-isolation-master-id]').count()==106
+  assert row.locator('[data-isolation-master-id]').count()==0
   page.close()
  b.close()
 srv.shutdown()

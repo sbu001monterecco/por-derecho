@@ -123,6 +123,9 @@
       const update = (await change.json()).effective_register_update;
       if (update.base_sha256 !== payload.canonical_source_sha256 || update.event !== 'AP1126-20261215' ||
           update.updates?.['TF-APP-004']?.[lang]?.Reference !== 'RPL 1126/2026') throw new Error('Register revision mismatch');
+      // The existing Case Prism accepts only the IDs in its own reviewed snapshot.
+      // Later verified IDs have their own directly tested source and counterevidence view.
+      const prismIds = new Set(payload.records.filter(r => r.Is_Proceeding === 'TRUE').map(r => r.Master_ID));
       const rows = payload.records.map(row => {
         const amendment = update.updates[row.Master_ID]?.[lang];
         if (!amendment) return row;
@@ -190,10 +193,10 @@
         }
         body.innerHTML = visible.map((r) => {
           const stateValue = norm(r.Is_Proceeding).toUpperCase() || 'UNVERIFIED';
-          const traceHref = `${mapRoutes[lang]}#trace-proceeding=${encodeURIComponent(r.Master_ID)}`;
+          const traceHref = r.Master_ID === "TF-APP-004" ? detailRoutes[r.Master_ID][lang] : `${mapRoutes[lang]}#trace-proceeding=${encodeURIComponent(r.Master_ID)}`;
           const isExactProceeding = stateValue === 'TRUE';
           const isolationHref = `${mapRoutes[lang]}#isolation-test=${encodeURIComponent(r.Master_ID)}`;
-          const isolationLink = isExactProceeding
+          const isolationLink = isExactProceeding && prismIds.has(r.Master_ID)
             ? `<br><a href="${esc(isolationHref)}" data-isolation-master-id="${esc(r.Master_ID)}">${esc(copy.isolation)}</a>`
             : '';
           const parentMasterId = norm(r.Parent_Master_ID);
