@@ -512,5 +512,73 @@
     "public_copy_state": "RAW_NOTIFICATION_WRAPPER_AND_COVER_WITHHELD_CONFIDENTIALITY_AND_DATA_PROTECTION_BOUNDARY",
     "deadline_control": "No final Article 215.2 expiry is calculated in this public control. Counsel must verify the legal computation from the complete notification record.",
     "limited_proposition": "The native notification bundle proves service transport and byte identity of the served court documents. It does not decide the criminal merits, adjudication/cession status or the legal viability/timeliness of a complement request."
+  },
+  "effective_register_update": {
+    "date": "2026-12-15",
+    "event": "AP1126-20261215",
+    "base_sha256": "bd2f641d0ee9599dd36c2fdbc57d6093c900f2dd84c9b289b67a036e3b863398",
+    "preserves_historical_projection": true,
+    "updates": {
+      "TF-CRI-003": {
+        "en": {
+          "Reference": "DP 748/2026",
+          "Is_Proceeding": "TRUE",
+          "Status": "Provisional dismissal maintained on 16 July. RPL 1126/2026 registered in Section Six of the Provincial Court of Santa Cruz de Tenerife. Decision pending as of 15 December 2026.",
+          "Latest_Known_Event": "Receipt recorded 10 December, direction 14 December, notice 15 December 2026",
+          "Source_Status": "PRIMARY_REGISTRATION_VERIFIED",
+          "Appeal_or_Review": "17 April reform and subsidiary appeal recorded in time and form. Prosecution opposed on 5 December. RPL 1126/2026 registered in Section Six of the Provincial Court of Santa Cruz de Tenerife. Decision pending as of 15 December 2026.",
+          "Current_Custodian": "Plaza nº 4 del Tribunal de Instancia (Sección Instrucción) de San Cristóbal de La Laguna",
+          "Origin_Organ": "Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna",
+          "Object_or_Purpose": "Diligencias Previas; provisional dismissal and appeal/reopening lane",
+          "Open_Reference_Gap": "Check the court file index, service, access to the September annex, substantive examination and subsequent orders."
+        },
+        "es": {
+          "Reference": "DP 748/2026",
+          "Is_Proceeding": "TRUE",
+          "Status": "Sobreseimiento provisional mantenido el 16 de julio. RPL 1126/2026 registrado en la Sección Sexta de la Audiencia Provincial de Santa Cruz de Tenerife. Fondo pendiente.",
+          "Latest_Known_Event": "Recepción el 10, diligencia el 14 y comunicación el 15 de diciembre de 2026.",
+          "Source_Status": "REGISTRO_ACREDITADO",
+          "Appeal_or_Review": "Apelación subsidiaria. Oposición fiscal de 5 de diciembre. Sin resolución de fondo.",
+          "Current_Custodian": "Plaza nº 4 del Tribunal de Instancia (Sección Instrucción) de San Cristóbal de La Laguna",
+          "Origin_Organ": "Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna",
+          "Object_or_Purpose": "Diligencias previas y sobreseimiento provisional recurrido",
+          "Open_Reference_Gap": "Comprobar índice, notificaciones, acceso al anexo de septiembre, examen y resoluciones posteriores."
+        }
+      },
+      "TF-APP-004": {
+        "en": {
+          "Reference": "RPL 1126/2026",
+          "Is_Proceeding": "TRUE",
+          "Status": "RPL 1126/2026 registered in Section Six of the Provincial Court of Santa Cruz de Tenerife. Decision pending as of 15 December 2026.",
+          "Latest_Known_Event": "Receipt recorded 10 December, direction 14 December, notice 15 December 2026",
+          "Source_Status": "PRIMARY_REGISTRATION_VERIFIED",
+          "Appeal_or_Review": "Registration and allocation verified. Appellate outcome pending.",
+          "Current_Custodian": "Audiencia Provincial de Santa Cruz de Tenerife, Sección Sexta",
+          "Origin_Organ": "Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna",
+          "Object_or_Purpose": "Review of provisional discontinuance of DP 748/2026",
+          "Open_Reference_Gap": "Check the court file index, service, access to the September annex, substantive examination and subsequent orders."
+        },
+        "es": {
+          "Reference": "RPL 1126/2026",
+          "Is_Proceeding": "TRUE",
+          "Status": "RPL 1126/2026 registrado en la Sección Sexta de la Audiencia Provincial de Santa Cruz de Tenerife. Fondo pendiente.",
+          "Latest_Known_Event": "Recepción el 10, diligencia el 14 y comunicación el 15 de diciembre de 2026.",
+          "Source_Status": "REGISTRO_ACREDITADO",
+          "Appeal_or_Review": "Apelación subsidiaria. Oposición fiscal de 5 de diciembre. Sin resolución de fondo.",
+          "Current_Custodian": "Audiencia Provincial de Santa Cruz de Tenerife, Sección Sexta",
+          "Origin_Organ": "Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna",
+          "Object_or_Purpose": "Revisión del sobreseimiento provisional de DP 748/2026",
+          "Open_Reference_Gap": "Comprobar índice, notificaciones, acceso al anexo de septiembre, examen y resoluciones posteriores."
+        }
+      },
+      "TF-CIV-002": {
+        "en": {
+          "Open_Reference_Gap": "Confirm adjudication, registration, assignment, possession and independent enforcement protection."
+        },
+        "es": {
+          "Open_Reference_Gap": "Comprobar adjudicación, inscripción, cesión, posesión y protección en la ejecución."
+        }
+      }
+    }
   }
 }

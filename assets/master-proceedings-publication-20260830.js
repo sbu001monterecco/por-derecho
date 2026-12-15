@@ -10,6 +10,7 @@
     es: new URL('es/registro-maestro-procedimientos/', repoBase).href
   };
   const detailRoutes = {
+    'TF-APP-004': {en:new URL('en/sun-park-36/#uc-TF-APP-004',repoBase).href,es:new URL('es/sun-park-36/#uc-TF-APP-004',repoBase).href},
     'LZ-JUD-003': {
       en: new URL('en/arrecife-1103-2018-procedural-lineage/', repoBase).href,
       es: new URL('es/arrecife-1103-2018-cadena-procesal/', repoBase).href
@@ -116,7 +117,17 @@
       if (!payload || !Array.isArray(payload.records)) throw new Error('Invalid public projection');
       const fiscaliaByMasterId = fiscaliaPayload && fiscaliaPayload.by_master_id ? fiscaliaPayload.by_master_id : {};
       const communityAuthorityByMasterId = communityAuthorityPayload && communityAuthorityPayload.by_master_id ? communityAuthorityPayload.by_master_id : {};
-      const rows = payload.records;
+      // Preserve the audited historical denominator, then apply dated evidence to the same IDs.
+      const change = await fetch(new URL('assets/data/dp748-2026-appeal-reopening-control-v1.json', repoBase), {cache:'no-store'});
+      if (!change.ok) throw new Error('Appeal record unavailable');
+      const update = (await change.json()).effective_register_update;
+      if (update.base_sha256 !== payload.canonical_source_sha256 || update.event !== 'AP1126-20261215' ||
+          update.updates?.['TF-APP-004']?.[lang]?.Reference !== 'RPL 1126/2026') throw new Error('Register revision mismatch');
+      const rows = payload.records.map(row => {
+        const amendment = update.updates[row.Master_ID]?.[lang];
+        if (!amendment) return row;
+        return {...row, ...amendment, NIG:''};
+      });
       const excluded = Number(payload.excluded_record_count || 0);
 
       const getSet = (key) => Array.from(new Set(rows.map((r) => norm(r[key])).filter(Boolean))).sort((a, b) => a.localeCompare(b));

@@ -133,8 +133,17 @@ def main() -> int:
     dp_master = master_rows.get("TF-CRI-003", {})
     app_master = master_rows.get("TF-APP-004", {})
     etj_master = master_rows.get("TF-CIV-002", {})
-    require(not dp_master.get("NIG"), "Master DP identifier exposed")
-    require("subsidiary appeal recorded in time and form" in dp_master.get("Appeal_or_Review", ""), "Master DP appeal posture stale")
+    import hashlib
+    delta=control["effective_register_update"]
+    require(delta["base_sha256"]==hashlib.sha256(MASTER.read_bytes()).hexdigest(), "historical register changed")
+    require(delta["event"]=="AP1126-20261215" and delta["date"]=="2026-12-15", "effective date drift")
+    require(app_master["Is_Proceeding"]=="UNVERIFIED", "September status changed without rebasing the amendment")
+    require("subsidiary appeal recorded in time and form" in dp_master["Appeal_or_Review"], "origin appeal missing")
+    for key in ("en","es"):
+        amend=delta["updates"]["TF-APP-004"][key]
+        require(amend["Reference"]=="RPL 1126/2026" and amend["Is_Proceeding"]=="TRUE"
+                and "Sección Sexta" in amend["Current_Custodian"], "effective appellant register mismatch")
+    app_master={**app_master,**delta["updates"]["TF-APP-004"]["en"]}
     require(app_master.get("Is_Proceeding") == "TRUE" and app_master.get("Reference")=="RPL 1126/2026", "appeal reference drift")
     require(app_master.get("Parent_Master_ID") == "TF-CRI-003", "TF-APP-004 parent drift")
     require(etj_master.get("NIG") == "3802342120190009565", "ETJ NIG missing")

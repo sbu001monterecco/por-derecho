@@ -34,11 +34,11 @@ for n in range(37,42):
 
 assert {g['gap_id'] for g in gaps['gaps']} == {'LL-JUD-GAP-001','LL-JUD-GAP-002','LL-JUD-GAP-003'}
 app = next(x for x in control['proceedings'] if x['master_id'] == 'TF-APP-004')
-assert app['verification'] == 'UNVERIFIED_PLACEHOLDER'
+assert app['verification'] == 'RPL_1126_2026_REGISTERED_MERITS_OPEN' and app['reference'] == 'RPL 1126/2026'
 assert app['judges'] == [] and app['lajs'] == []
 assert dp['p0_appeal_control']['subsidiary_appeal_admitted'].startswith('VERIFIED')
-assert dp['p0_appeal_control']['transmission_to_audiencia'] == 'NOT_LOCATED'
-assert dp['p0_appeal_control']['appellate_roll'] == 'NOT_LOCATED'
+assert dp['p0_appeal_control']['transmission_to_audiencia'] == 'ORDERED_07DEC_RECEIPT_RECORDED_10DEC2026'
+assert dp['p0_appeal_control']['appellate_roll'] == 'RPL 1126/2026'
 assert dp['act_specific_professional_lineage'][0]['lawyer_caepr_id'] == 'PD-SP-P-0062'
 
 for rel in ['es/registro-judicial-la-laguna/index.html','en/la-laguna-judicial-register/index.html']:

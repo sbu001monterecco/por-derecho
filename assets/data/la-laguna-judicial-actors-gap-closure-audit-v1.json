@@ -53,11 +53,12 @@
       "verified_minimum": [
         "The 17-Apr-2026 filing expressly contains a subsidiary appeal.",
         "The 20-May-2026 Providencia records the reform and subsidiary appeal as interposed in time and form at the origin court.",
-        "The 16-Jul-2026 order is non-final and records an appeal instruction; its 1-Sep-2026 notification lane is source-controlled."
+        "The 16-Jul-2026 order is non-final and records an appeal instruction; its 1-Sep-2026 notification lane is source-controlled.",
+        "RPL 1126/2026 registered in Section Six of the Provincial Court of Santa Cruz de Tenerife. Decision pending as of 15 December 2026."
       ],
-      "not_proved": "No primary Article 766.4 transfer, remittal/transmission to the Audiencia, appellate roll or equivalent appellate source has been located in the current controlled corpus. No Audiencia organ, panel, judge or LAJ is therefore populated.",
-      "search_state": "ORIGIN_COURT_ADMISSION_VERIFIED_DOWNSTREAM_APPELLATE_PROCESSING_GAP_OPEN",
-      "closure_trigger": "Primary court or Audiencia source identifying transfer/remittal/transmission, appellate roll or equivalent downstream processing and, separately, any named appellate judge/panel/LAJ."
+      "not_proved": "Substantive disposition and complete file contents remain open.",
+      "search_state": "RPL_1126_2026_REGISTERED_MERITS_OPEN",
+      "closure_trigger": "Review certified inventory, any later directions and merits decision."
     }
   ],
   "source_search_boundary": "A finite search pass is not proof that a missing source does not exist. Promotion requires a primary source sufficient to identify the person, organ and exact act/capacity relied upon.",
