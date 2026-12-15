@@ -62,7 +62,7 @@ print('PASS',len(pins['panels']),'public pages',len(g['edges']),'edges',proof,fl
 
 
 if "--source" in sys.argv:sys.exit(0)
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright,expect
 from pathlib import Path
 import json, threading, os, http.server, functools, sys, traceback
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -110,14 +110,14 @@ with sync_playwright() as p:
       if m=='folio':
        assert page.locator('#uc-panel select option').count()==262
        for n in [8584,8588,8718,8541,8712]:page.locator('#uc-panel select').select_option(str(n));assert str(n) in page.locator('#uc-panel h3').inner_text()
-       page.wait_for_function('document.querySelector("#uc-panel img").naturalWidth===1122')
+       expect(page.locator('#uc-panel img')).to_have_js_property('naturalWidth',1122,timeout=14000)
       if m=='chain':
        first=page.locator('#uc-panel .uc-point').first.inner_text()
        page.locator('#uc-panel > button').first.click()
        assert page.locator('#uc-panel .uc-point').first.inner_text()!=first
       if m=='test':assert page.locator('.uc-checks button').count()==6
      page.goto(url+'#uc-GC-CRI-008')
-     page.wait_for_function('document.querySelector("#uc-detail h3").innerText.includes("1901")')
+     expect(page.locator('#uc-detail h3')).to_contain_text('1901')
      assert not errs,errs
      assert all(v<=2 for _,v in over),over
      reports.append([host,lang,width,'pass',over])
