@@ -75,6 +75,59 @@ for path,pin in pins['files'].items():
 print('PASS',len(pins['panels']),'public pages',len(g['edges']),'edges',proof,flush=True)
 
 
+def peer_readback():
+ # QA only for the already published R1 candidate. Never send local content or credentials.
+ root='https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/'
+ art='assets/images/sun-park-nine-block-approved-1408749b09a9.png'
+ checks={data_path:pins['files'][data_path],art:'1408749b09a970e31b638a4de514c521f5889cfeb9558c816e378c16fdf10e93'}
+ routes=pins['panels']
+ assert len(routes)==90 and all(sum(k.startswith(lang+'/') for k in routes)==45 for lang in ['en','es'])
+ assert set(routes)==set(pins['expected_routes']['en']+pins['expected_routes']['es'])
+ assert all(re.fullmatch(r'(?:en|es)/(?:[a-z0-9][a-zA-Z0-9_-]*/)*index\.html',k) for k in routes)
+ class NoRedirect(urllib.request.HTTPRedirectHandler):
+  def redirect_request(self,*args,**kwargs):return None
+ opener=urllib.request.build_opener(NoRedirect())
+ failures=[]
+ for index,(path,expected) in enumerate({**checks,**routes}.items(),1):
+  url=root+path.removesuffix('index.html')
+  delay=.85
+  try:
+   with opener.open(url,timeout=22) as response:
+    if response.url!=url or response.status!=200:raise ValueError('unexpected destination or status')
+    raw=response.read(8388609)
+    if not raw or len(raw)>8388608:raise ValueError('response size')
+   if path in routes:
+    start,end=b'<!--pd-ucf-open-->',b'<!--pd-ucf-close-->'
+    if raw.count(start)!=1 or raw.count(end)!=1:raise ValueError('panel boundaries')
+    raw=raw.split(start,1)[1].split(end,1)[0]
+    screen(raw.decode())
+   if digest(raw)!=expected:raise ValueError('digest mismatch')
+   print('PEER OK',path,flush=True)
+  except urllib.error.HTTPError as err:
+   failures.append(path)
+   print('PEER HTTP',err.code,path,flush=True)
+   if err.code==429:
+    wanted=err.headers.get('Retry-After','60')
+    if not wanted.isdecimal() or int(wanted)>120:raise RuntimeError('Peer asked to defer the check') from None
+    delay=max(1,int(wanted))
+   err.close()
+  except (OSError,ValueError,AssertionError) as err:
+   failures.append(path)
+   print('PEER ERROR',path,type(err).__name__,str(err) if type(err) is ValueError else '',flush=True)
+  time.sleep(delay)
+  if index==5 and len(failures)==5:
+   raise RuntimeError('Peer unavailable on all sampled asset and page requests. Stop early.')
+ if failures:raise RuntimeError('Peer mismatch on '+str(len(failures))+' path(s)')
+ print('PEER PASS',len(routes),'panels, public data and nine-block artwork',flush=True)
+
+import os
+if '--peer' in sys.argv or (
+ pins.get('revision')=='PD-SP-UCF-20261215-001-R1'
+ and pins.get('canonical_candidate')=='61c89669dcabd6f2fbf36e377e67764e0b0f3c29'
+ and (live or ('--source' not in sys.argv and os.environ.get('GITHUB_EVENT_NAME')=='pull_request'))
+):
+ peer_readback()
+
 if "--source" in sys.argv:sys.exit(0)
 from playwright.sync_api import sync_playwright,expect
 from pathlib import Path
