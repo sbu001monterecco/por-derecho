@@ -1,7 +1,7 @@
 {
   "schema": "por-derecho.dp748-2026-appeal-reopening-control.v1",
-  "as_of": "2026-09-18",
-  "status": "P0_SUBSIDIARY_APPEAL_ART7664_PROCESSING_VERIFIED_FISCAL_TRANSFER_ACTIVE_AP_ROLL_UNVERIFIED",
+  "as_of": "2026-12-15",
+  "status": "RPL_1126_2026_REGISTERED_MERITS_OPEN",
   "governance": [
     ".github/governance/CAEPR_CARET_IDENTITY_AND_ALL_IS_VERIFICATION_PROTOCOL_26AUG2026.md",
     "archive/PROCEEDINGS_MASTER_REGISTER_PROTOCOL.md",
@@ -12,11 +12,10 @@
     "caepr_id": "PD-SP-R-0003",
     "reference": "DP 748/2026",
     "procedure": "Diligencias Previas",
-    "nig": "3802343220260002351",
     "court_caepr_id": "PD-SP-I-0037",
     "current_court": "Plaza nº 4 del Tribunal de Instancia (Sección Instrucción) de San Cristóbal de La Laguna",
     "historic_court_alias": "Juzgado de Instrucción nº 4 de San Cristóbal de La Laguna",
-    "identity_boundary": "Current and historic labels are continuity aliases for this source-verified proceeding. No appellate organ is inferred."
+    "identity_boundary": "The origin and appeal retain separate references. The appellate route is TF-APP-004."
   },
   "canonical_parties": [
     {
@@ -182,6 +181,66 @@
       "event": "LAJ joins the new filings and, noting the subsidiary appeal and partly unsuccessful reform, gives Ministerio Fiscal five days to make submissions",
       "verification": "PRIMARY_SIGNED_COURT_ACT",
       "laj_caepr_id": "PD-SP-P-0148"
+    },
+    {
+      "event_id": "DEC-05",
+      "date": "2026-12-05",
+      "event": "The prosecutor asked for dismissal of the appeal and relied on the July reasoning. The text does not expressly discuss 8584, the September submission or its proposed inquiries.",
+      "event_es": "La fiscal pidió desestimar la apelación y se remitió a la motivación de julio. El texto no aborda expresamente la finca 8584, el escrito de septiembre ni sus diligencias propuestas.",
+      "boundary": {
+        "en": "A short opinion can adopt earlier reasons. Silence on an exhibit establishes neither that it was read nor that it was ignored.",
+        "es": "Un informe breve puede asumir razones anteriores. El silencio sobre un anexo no acredita que se leyera ni que se ignorara."
+      },
+      "verification": "PUBLIC_DERIVATIVE_OF_PROCEDURAL_RECORD",
+      "source": "TF-CRI-003 · 2026-12-05"
+    },
+    {
+      "event_id": "DEC-07",
+      "date": "2026-12-07",
+      "event": "The court office ordered the opposition added and the proceedings forwarded to the Provincial Court.",
+      "event_es": "La oficina judicial ordenó unir la impugnación y elevar las actuaciones a la Audiencia.",
+      "boundary": {
+        "en": "The direction gives no itemised transmission index.",
+        "es": "La diligencia no aporta un índice detallado de lo remitido."
+      },
+      "verification": "PUBLIC_DERIVATIVE_OF_PROCEDURAL_RECORD",
+      "source": "TF-CRI-003 · 2026-12-07"
+    },
+    {
+      "event_id": "AP-10",
+      "date": "2026-12-10",
+      "event": "The later direction records electronic receipt of the proceedings on this date.",
+      "event_es": "La diligencia posterior hace constar la recepción electrónica de las actuaciones en esta fecha.",
+      "boundary": {
+        "en": "This establishes arrival of the case, leaving the exact annex inventory open.",
+        "es": "Se acredita la llegada de la causa. Queda abierto el inventario exacto de anexos."
+      },
+      "verification": "PUBLIC_DERIVATIVE_OF_PROCEDURAL_RECORD",
+      "source": "TF-APP-004 · 2026-12-10"
+    },
+    {
+      "event_id": "TF-APP-004",
+      "date": "2026-12-14",
+      "event": "The Sixth Section of the Provincial Court recorded receipt on 10 December. Its direction of 14 December, communicated on 15 December, ordered registration and allocated the appeal against provisional closure.",
+      "event_es": "La Sección Sexta de la Audiencia Provincial hizo constar la recepción el 10 de diciembre. La diligencia del 14, comunicada el 15, ordenó registrar y repartir la apelación contra el sobreseimiento provisional.",
+      "boundary": {
+        "en": "The merits are undecided. Registration establishes neither reopening nor a stay of enforcement. The file index is still needed. Allocation implies nothing adverse about the reporting judge.",
+        "es": "El fondo sigue pendiente. El registro no acredita reapertura ni suspensión de la ejecución. Falta el índice de actuaciones. El reparto no implica reproche a la ponente."
+      },
+      "verification": "PUBLIC_DERIVATIVE_OF_PROCEDURAL_RECORD",
+      "source": "TF-APP-004 · 10 / 14 / 15.12.2026"
+    },
+    {
+      "event_id": "AP1126-20261215",
+      "date": "2026-12-15",
+      "event": "The notice confirms an appellate file and assignment by rota. The review concerns the March order.",
+      "event_es": "La comunicación confirma la formación de rollo y la designación por turno. Se impugna el auto de marzo.",
+      "boundary": {
+        "en": "The case file, a subsequent merits ruling and its service are separate evidence questions.",
+        "es": "El expediente, una eventual resolución de fondo y su notificación exigen prueba separada."
+      },
+      "verification": "PUBLIC_DERIVATIVE_OF_PROCEDURAL_RECORD",
+      "source": "TF-CRI-003 · 2026-12-15"
     }
   ],
   "p0_appeal_control": {
@@ -190,11 +249,14 @@
     "appellant_article_766_4_allegations": "FILED_AD_CAUTELAM_09SEP2026",
     "article_766_4_processing_at_origin": "VERIFIED_16SEP_DIOR_FIVE_DAY_TRANSFER_TO_MINISTERIO_FISCAL",
     "article_766_4_transfer_to_appellant": "NOT_EXPRESSLY_ORDERED_IN_16SEP_DIOR_APPELLANT_HAD_ALREADY_FILED_ALLEGATIONS_09SEP",
-    "transmission_to_audiencia": "NOT_LOCATED",
-    "appellate_roll": "NOT_LOCATED",
-    "tf_app_004": "UNVERIFIED_PLACEHOLDER",
-    "current_action": "Obtain Fiscal submission and subsequent transfer/remittal record; preserve 17-Sep ETJ order as supervening material; do not promote TF-APP-004 until Audiencia source is located.",
-    "calculation_boundary": "The 16-Sep order is primary evidence of origin-court processing. It is not evidence that the file has been remitted to or docketed by the Audiencia Provincial."
+    "transmission_to_audiencia": "ORDERED_07DEC_RECEIPT_RECORDED_10DEC2026",
+    "appellate_roll": "RPL 1126/2026",
+    "tf_app_004": "RPL_1126_2026_REGISTERED_MERITS_OPEN",
+    "current_action": "Check the court file index, service, access to the September annex, substantive examination and subsequent orders.",
+    "calculation_boundary": "No time limit is inferred from the registration. Confirm service and the applicable order.",
+    "merits": "UNDECIDED",
+    "reopening": "NOT_ESTABLISHED",
+    "evidence_review": "NOT_ESTABLISHED"
   },
   "judicial_deficiency_matrix": [
     {
@@ -421,7 +483,7 @@
     },
     {
       "master_id": "TF-APP-004",
-      "relation": "ORIGIN_APPEAL_PROCESSING_VERIFIED_AUDIENCIA_ROLL_UNVERIFIED"
+      "relation": "RPL_1126_2026_REGISTERED_MERITS_OPEN"
     }
   ],
   "publication_boundary": {

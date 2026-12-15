@@ -64,7 +64,7 @@ def main() -> int:
     require(proceeding.get("master_id") == "TF-CRI-003", "DP 748 Master ID drift")
     require(proceeding.get("caepr_id") == "PD-SP-R-0003", "DP 748 CAEPR ID drift")
     require(proceeding.get("court_caepr_id") == "PD-SP-I-0037", "DP 748 court ID drift")
-    require(proceeding.get("nig") == "3802343220260002351", "DP 748 NIG drift")
+    require(not proceeding.get("nig"), "DP 748 identifier exposure")
 
     index = load(INDEX)
     identity_records = {}
@@ -105,11 +105,15 @@ def main() -> int:
     require(p0.get("appellant_article_766_4_allegations") == "FILED_AD_CAUTELAM_09SEP2026", "09-Sep appellant allegations not locked")
     require(p0.get("article_766_4_processing_at_origin") == "VERIFIED_16SEP_DIOR_FIVE_DAY_TRANSFER_TO_MINISTERIO_FISCAL", "16-Sep origin appeal processing not locked")
     require("NOT_EXPRESSLY_ORDERED" in p0.get("article_766_4_transfer_to_appellant", ""), "16-Sep order must not be misdescribed as appellant transfer")
-    require(p0.get("transmission_to_audiencia") == "NOT_LOCATED", "Audiencia transmission was invented")
-    require(p0.get("appellate_roll") == "NOT_LOCATED", "appellate roll was invented")
-    require(p0.get("tf_app_004") == "UNVERIFIED_PLACEHOLDER", "TF-APP-004 was over-promoted")
-    require(p0.get("current_action", "").startswith("Obtain Fiscal submission"), "current post-16-Sep action drift")
+    require(p0.get("transmission_to_audiencia") == "ORDERED_07DEC_RECEIPT_RECORDED_10DEC2026", "Remittal record drift")
+    require(p0.get("appellate_roll") == "RPL 1126/2026", "Appellate roll drift")
+    require(p0.get("tf_app_004") == "RPL_1126_2026_REGISTERED_MERITS_OPEN", "TF-APP-004 qualification changed")
+    require(p0.get("current_action", "").startswith("Check the court file index"), "evidence review drift")
 
+    require(all(p0.get(key)=="NOT_ESTABLISHED" for key in ("reopening","evidence_review"))
+            and p0.get("merits")=="UNDECIDED", "registration promoted to a merits finding")
+    require([row["date"] for row in control["procedural_timeline"][-5:]] ==
+            ["2026-12-05","2026-12-07","2026-12-10","2026-12-14","2026-12-15"], "December chronology drift")
     deficiency = {row.get("deficiency"): row for row in control.get("judicial_deficiency_matrix", [])}
     require(deficiency.get("exact_act", {}).get("record_before_criminal_court") == "PARTIAL", "exact-act assessment drift")
     require(deficiency.get("concrete_property", {}).get("record_before_criminal_court") == "INSUFFICIENT", "property assessment drift")
@@ -129,9 +133,9 @@ def main() -> int:
     dp_master = master_rows.get("TF-CRI-003", {})
     app_master = master_rows.get("TF-APP-004", {})
     etj_master = master_rows.get("TF-CIV-002", {})
-    require(dp_master.get("NIG") == "3802343220260002351", "Master DP NIG missing")
+    require(not dp_master.get("NIG"), "Master DP identifier exposed")
     require("subsidiary appeal recorded in time and form" in dp_master.get("Appeal_or_Review", ""), "Master DP appeal posture stale")
-    require(app_master.get("Is_Proceeding") == "UNVERIFIED", "TF-APP-004 must remain unverified")
+    require(app_master.get("Is_Proceeding") == "TRUE" and app_master.get("Reference")=="RPL 1126/2026", "appeal reference drift")
     require(app_master.get("Parent_Master_ID") == "TF-CRI-003", "TF-APP-004 parent drift")
     require(etj_master.get("NIG") == "3802342120190009565", "ETJ NIG missing")
 
@@ -189,9 +193,9 @@ def finish(errors: list[str]) -> int:
             print(f"ERROR: {error}")
         return 1
     print("DP 748 appeal/reopening control: PASS")
-    print(" - subsidiary appeal preserved; 09-Sep allegations and 16-Sep origin processing verified; Audiencia remittal/roll remain open")
+    print(" - subsidiary appeal preserved; 09-Sep allegations and 16-Sep origin processing verified; RPL 1126/2026 registered")
     print(" - canonical actors, filings, properties, source hashes and Master links reconcile")
-    print(" - TF-APP-004 remains an unverified placeholder")
+    print(" - TF-APP-004 verified for registration only")
     print(" - source-safe public boundary passed")
     return 0
 

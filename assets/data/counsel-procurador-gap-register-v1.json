@@ -1,6 +1,6 @@
 {
   "schema": "por-derecho-counsel-procurador-gap-register-v1",
-  "as_of": "2026-09-01",
+  "as_of": "2026-12-15",
   "status": "active",
   "governance": "archive/COUNSEL_PROCURADOR_FILING_LINEAGE_GOVERNANCE_30AUG2026.md",
   "allowed_statuses": [
@@ -162,11 +162,11 @@
       "professional": "Carlos Llamas Sanz / Adriana Hernández Díaz",
       "proceeding_id": "DP 748/2026",
       "priority": "P0",
-      "what_missing": "The 17-Apr subsidiary appeal and the 20-May court act recording reform and subsidiary appeal as interposed in time and form are verified. No Article 766.4 appellant transfer, transmission to the Audiencia Provincial, assigned roll or later appeal order has been located after the 16-Jul reform decision notified through the located 01-Sep packet.",
-      "why_it_matters": "The admitted subsidiary appeal must be preserved and processed without falsely asserting either that no appeal exists or that a separate appellate roll already exists.",
-      "existence_evidence_ref": "DP748-SRC-REFORMA-APELACION-20260417; DP748-SRC-PROVIDENCIA-20260520; DP748-SRC-AUTO-20260716; DP748-SRC-NOTIFICATION-20260901",
-      "likely_source": "live court/LexNET docket, Article 766.4 transfer, admission/processing order, remittal certificate and Audiencia roll",
-      "search_performed": "Complete located DP procedural lane and Gmail attachment set reconciled; no later Article 766.4, remittal or roll source located.",
+      "what_missing": "Check the court file index, service, access to the September annex, substantive examination and subsequent orders.",
+      "why_it_matters": "Receipt, access and examination have different proof requirements.",
+      "existence_evidence_ref": "AP1126-20261215",
+      "likely_source": "Certified file inventory and service record",
+      "search_performed": "Checked opposition, remittal, receipt, registration and notice.",
       "next_retrieval_route": "File the protective Article 766.4/direct-alternative appeal formulation and request certification of last notifications, appeal status, transmission and any roll.",
       "status": "SOURCE_LOCATED_REVIEW_PENDING"
     },
