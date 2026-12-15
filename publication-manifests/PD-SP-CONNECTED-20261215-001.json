@@ -1,0 +1,775 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-CONNECTED-20261215-001",
+  "control_date": "2026-12-15",
+  "current_state": "PR_OPEN",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "expected_routes": {
+    "en": [
+      "en/sun-park-36/index.html",
+      "en/master-proceedings-register/index.html",
+      "en/insolvency-36-2012-administrator-removal-rpl-3304-2025/index.html",
+      "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+      "en/dp-1901-2026/index.html",
+      "en/public-prosecution-communications-proceedings/index.html",
+      "en/cuatrecasas-icam-ccacm-2026/index.html",
+      "en/icalpa-correspondence-2025-2026/index.html",
+      "en/institutional-records-bar-bodies-2026/index.html",
+      "en/red-sara-age-filings-authority-responses/index.html",
+      "en/google-sun-park-evidence-cooperation/index.html",
+      "en/insolvency-36-2012-mercantile-court-1/index.html",
+      "en/insolvency-36-2012-administrator-removal-fees/index.html",
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/control-24-insolvency-judge-complaint-36-2012/index.html",
+      "en/sun-park-forensic-map-262-properties/index.html",
+      "en/insolvency-36-2012-institutional-accountability/index.html",
+      "en/lender-of-record/index.html",
+      "en/caixabank-valencia-claim/index.html",
+      "en/unitary-criminal-reverse-engineering/index.html",
+      "en/public-authority-unitary-case-reconstruction/index.html",
+      "en/legal-notebook/index.html",
+      "en/public-interest-support/index.html",
+      "en/recovery-restitution-objectives/index.html",
+      "en/r33-truth-machine-visual/index.html",
+      "en/specialisation-without-fragmentation/index.html",
+      "en/insolvency-36-2012-insolvency-administrator/index.html",
+      "en/regional-incentives-gc836-p06/index.html"
+    ],
+    "es": [
+      "es/sun-park-36/index.html",
+      "es/registro-maestro-procedimientos/index.html",
+      "es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/index.html",
+      "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+      "es/dp-1901-2026/index.html",
+      "es/fiscalia-comunicaciones-procedimientos/index.html",
+      "es/cuatrecasas-icam-ccacm-2026/index.html",
+      "es/icalpa-correspondencia-2025-2026/index.html",
+      "es/registros-institucionales-colegios-abogacia-2026/index.html",
+      "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+      "es/google-sun-park-cooperacion-evidencia/index.html",
+      "es/concurso-36-2012-magistrado-juez/index.html",
+      "es/concurso-36-2012-separacion-ac-honorarios/index.html",
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/control-24-denuncia-juez-concurso-36-2012/index.html",
+      "es/mapa-forense-sun-park-262-fincas/index.html",
+      "es/concurso-36-2012-responsabilidad-institucional/index.html",
+      "es/acreedor-de-registro/index.html",
+      "es/reclamacion-caixabank-valencia/index.html",
+      "es/ingenieria-inversa-criminal-unitaria/index.html",
+      "es/reconstruccion-unitaria-autoridades-publicas/index.html",
+      "es/cuaderno-juridico/index.html",
+      "es/apoyo-interes-publico/index.html",
+      "es/objetivos-recuperacion-restitucion/index.html",
+      "es/r33-maquina-verdad-visual/index.html",
+      "es/especializacion-sin-fragmentacion/index.html",
+      "es/concurso-36-2012-administrador-concursal/index.html",
+      "es/incentivos-regionales-gc836-p06/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/sun-park-36/rag.json"
+  ],
+  "scope": "28 English and Spanish pairs. Dated procedural corrections, evidence matrix, four registry histories, six existing records and reciprocal links.",
+  "authority": "Gil Marer expressly authorised publication of PD-SP-CONNECTED-20261215-001 on both Pages hosts on 15 December 2026, including the reviewed bilingual content, visuals, structured data and necessary technical corrections. Native release controls apply.",
+  "review": {
+    "status": "NATIVE_CHECKS_REQUIRED",
+    "legal_review": "Dated public extracts. No private originals.",
+    "verification_method": "57 reversible files matched the public baseline and the reviewed change set. Verify the exact pull request head and the deployed bytes through the existing publication controller."
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "mirror_base": "9f314e5c1d680f7a57e7fdf6900c6bd7feb01774",
+  "canonical_candidate": "01cc20f3d3db0f032e17c0000484c12d63de2631",
+  "files": {
+    "assets/sun-park-36/rag.json": {
+      "before": {
+        "bytes": 107872,
+        "sha256": "65c960bc165c6e543f67dd4b7556521bdebf340d10d918d74aeef06e4842f2f3"
+      },
+      "after": {
+        "bytes": 120083,
+        "sha256": "42727a583b91623073bbe5a457999d752b513b1548753679742b691f927f38db",
+        "git_blob_sha": "05a26a7d788b98a551dc54a4107dc9ba3cee3e53"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/caixabank-valencia-claim/index.html": {
+      "before": {
+        "bytes": 34887,
+        "sha256": "252f9bfa13594bc770f4154e36ecbb5c6aca9c7b6b00f7de59852ef0f72b71d9"
+      },
+      "after": {
+        "bytes": 38716,
+        "sha256": "b76fa0f64c1fb4d56e260cd81e825015da2f0c158d6289522fdc3c5487c0a7d8",
+        "git_blob_sha": "3c06ee05b1d25f58a6c52df055917a05b2a85eca"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/control-24-insolvency-judge-complaint-36-2012/index.html": {
+      "before": {
+        "bytes": 42895,
+        "sha256": "b5a1bcb51a172da8f70dfa47021c533b6bfc31038cdf07ab509a0a20330bc792"
+      },
+      "after": {
+        "bytes": 47322,
+        "sha256": "55a598f2b79ecb47d439355df2cf0cf45fecc6ff5d1b43a8514764afac8a8ace",
+        "git_blob_sha": "802a80232d7919fa60a970e3783d58e73a374ca8"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/cuatrecasas-icam-ccacm-2026/index.html": {
+      "before": {
+        "bytes": 24932,
+        "sha256": "45a2f5d74440c35d33b6abe077bd5d8b965010c21371ec05d361656c997e1751"
+      },
+      "after": {
+        "bytes": 29259,
+        "sha256": "795c37f968cccf5947a9cab8ed9d2a2db3be9019ed7ef7c255b9f34f77b56a92",
+        "git_blob_sha": "4b4534451b917d6762e188894c41ae5b77e9a24a"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/dp-1901-2026/index.html": {
+      "before": {
+        "bytes": 22949,
+        "sha256": "5a99afb2136a1939fdead482df938b4cabdfac230e2d88e9004f42529c981400"
+      },
+      "after": {
+        "bytes": 27539,
+        "sha256": "9307de676a852eb0a99475166fdc55a00fe66394ce05a921d7a7a32f89bcde5b",
+        "git_blob_sha": "ac0749a5f12bd33554cc73b7116ee88de9c596b9"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/google-sun-park-evidence-cooperation/index.html": {
+      "before": {
+        "bytes": 11351,
+        "sha256": "217713919d3f066b4643aca1e3afa719b87675ba2e008c9a8d0e2b631dcd4b7c"
+      },
+      "after": {
+        "bytes": 15901,
+        "sha256": "e72ad85b4d6661a8673a8a517489c3b884b44295ec574396c41e5e984db8d6a1",
+        "git_blob_sha": "6e7ad71525b0cc87f1dcfddc969a04bfb2780ff4"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/icalpa-correspondence-2025-2026/index.html": {
+      "before": {
+        "bytes": 27020,
+        "sha256": "c27b1dfbd41cd54fc8d81183705092a5e985970216d94a9de149aa63d802f7ee"
+      },
+      "after": {
+        "bytes": 31536,
+        "sha256": "4dff4e37ef2ff21c5ef0a05e06514d20cdd949a2c47e40060ad26644acd86dbc",
+        "git_blob_sha": "483422e170c1fc48fce736efd1ac99c24afbb664"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-administrator-removal-fees/index.html": {
+      "before": {
+        "bytes": 37908,
+        "sha256": "9b178fdd47c7c28eff15723c46730f5ecd25852dba1352664c779b96190a6e51"
+      },
+      "after": {
+        "bytes": 42011,
+        "sha256": "13931e169e5b0addfb8a5cd992aa1215db4fb225f75f3fae149ee1ef22410f7d",
+        "git_blob_sha": "4dbfae79ac1149596f5384b43183a4035b324b66"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-administrator-removal-rpl-3304-2025/index.html": {
+      "before": {
+        "bytes": 33401,
+        "sha256": "dc0bb37f611ca6caad4a1f7f3c6576a207667688aaec5786f1e5a44354342d66"
+      },
+      "after": {
+        "bytes": 38614,
+        "sha256": "3feda7c4bf00f13857ed69fe75556288bb9c082b9b1c1edefd4445a8f0d2f840",
+        "git_blob_sha": "5f899a068eb09203639235c1eb0043b4a8160098"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-ap-section-4/index.html": {
+      "before": {
+        "bytes": 26557,
+        "sha256": "f0e9b12aeab1c810584aa03cd40b5aa12b23fcabf6df73e409144615b8003bfd"
+      },
+      "after": {
+        "bytes": 30741,
+        "sha256": "c2b4c8661976c8b95070ab4e75702882afc83dc1fef4c83ce78bde177e26dfca",
+        "git_blob_sha": "f21c06a005d6f34f54a9d7a465d5ca58e3f0eff9"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-insolvency-administrator/index.html": {
+      "before": {
+        "bytes": 18869,
+        "sha256": "25fc5fedeb100fa61653e84a52dc6b6795c086ffbfd5e7ef1251472ae4fb0645"
+      },
+      "after": {
+        "bytes": 22961,
+        "sha256": "6676e29d8d3fbf7e2e99f154678845066399e6264ee40233acf0de71a69b68a0",
+        "git_blob_sha": "981a51c700cb117b083923e976c90d9452797fc2"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-institutional-accountability/index.html": {
+      "before": {
+        "bytes": 7627,
+        "sha256": "97e34308e9306ec6b215875ec1a9acf80dab32dd8de1b25310459058a1e6c2e0"
+      },
+      "after": {
+        "bytes": 11803,
+        "sha256": "38ac9f7b8db0fb33b3c2ac3a3847170b2de28f24daedb349a9dc1fba183d8d09",
+        "git_blob_sha": "69a96e0f4e9d0378d3f5f0477bd6048399d2a265"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-mercantile-court-1/index.html": {
+      "before": {
+        "bytes": 27691,
+        "sha256": "7bcebd7d3827d7627b50e56804e27996952aa9f7aecf633bb38d59011e9c2ccf"
+      },
+      "after": {
+        "bytes": 32613,
+        "sha256": "9ead7b8cdbc683ab21cfcf64049de0662c5cb2c14a6b2ab78d2a0886382c5762",
+        "git_blob_sha": "815b472c0428b38f512e1b4164728acc06e0b978"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-registry-ob-rem-notice/index.html": {
+      "before": {
+        "bytes": 17531,
+        "sha256": "86c625b34f56758871815c5bd67f2bd8ca5dbeac61d8b18a51b1f325b4ffe6ec"
+      },
+      "after": {
+        "bytes": 29740,
+        "sha256": "812dbc336ca05a798c747396d9477dc780ff6019c6f5448d1efad1edbccc9c63",
+        "git_blob_sha": "140e7b3d28aa866aaa0d2fd6c03bbf350a7c2791"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/institutional-records-bar-bodies-2026/index.html": {
+      "before": {
+        "bytes": 10882,
+        "sha256": "79561699b337bacf4a7308cbc68f99f6ac31446d82d823e11e71bd6772be8378"
+      },
+      "after": {
+        "bytes": 15559,
+        "sha256": "303b26b21c276e19b1197b2867c2a410b44681f651d89da2c3f17464a7dad993",
+        "git_blob_sha": "b7fa79a5b5884ade54d984fc75a9e712dfc7f115"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/legal-notebook/index.html": {
+      "before": {
+        "bytes": 25006,
+        "sha256": "337b035d23153428a7e7a5f6d3b6e0dcc250bd3cd370fee56c5c02e256138fc4"
+      },
+      "after": {
+        "bytes": 29133,
+        "sha256": "53ea8fdb0b460a62db40748ef4c0281d1afa0e4edf94fe0748b7e13ef7478c26",
+        "git_blob_sha": "022916dfb9ae15b51da8b384aef88e728423c059"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/lender-of-record/index.html": {
+      "before": {
+        "bytes": 34393,
+        "sha256": "b6d7912c65089fd42d3d0f4e92f38eb1ec54bcb4f7cce521801ac98fc3d8b7b7"
+      },
+      "after": {
+        "bytes": 38626,
+        "sha256": "b0a7ac277aff06146f580c316288d249979a2a7b73b0ff275e7596c1ece8fda4",
+        "git_blob_sha": "751f8f459809d637086c1664f4efbe3db55bd6da"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/master-proceedings-register/index.html": {
+      "before": {
+        "bytes": 8192,
+        "sha256": "4c5ab44c17e7e02aafd556349907d08d339864c3694dcdf0ad64b78d8e73883b"
+      },
+      "after": {
+        "bytes": 30702,
+        "sha256": "666f87a5deaf2f3b50b39d4b45fc106d2f08e51210f5890fc7c21766d7aab7e4",
+        "git_blob_sha": "92b73743b08c6e48a7620c39f67a22a5b836f449"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/public-authority-unitary-case-reconstruction/index.html": {
+      "before": {
+        "bytes": 28465,
+        "sha256": "d9db2137795879208e7b139a5b6962d7f7fbcc0805580695b84bb9dfb064492e"
+      },
+      "after": {
+        "bytes": 32506,
+        "sha256": "7f2154c58683f3310280a87fb3e0de60b5c5ac57623ea4eefa225e29ee35f727",
+        "git_blob_sha": "9cc9cfc4476f8d32bafdbed51af273ca2bc6616f"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/public-interest-support/index.html": {
+      "before": {
+        "bytes": 24740,
+        "sha256": "2cb54bfe248ade96744067f930c9780afc7267aed572fea5898fd140c3c8a737"
+      },
+      "after": {
+        "bytes": 28670,
+        "sha256": "ef5dcead6156dc0e146f45bf85ef56c3706194f02db52e0f8479fa20897cc791",
+        "git_blob_sha": "8526c869a905bfc2e507677e458b1fdf1dd406f2"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/public-prosecution-communications-proceedings/index.html": {
+      "before": {
+        "bytes": 3941,
+        "sha256": "ebf6ae0e063667e4cbcfe170cc2eafcdfe1db0b59fd133319ba7e8f5b744fa1e"
+      },
+      "after": {
+        "bytes": 8978,
+        "sha256": "1004eb4ff58cd83b5252140f9546c1779c14e95931bbaff61d1f49c37a1f5ba4",
+        "git_blob_sha": "f6c991242ad47b5db06b4a0669b77392396bd273"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/r33-truth-machine-visual/index.html": {
+      "before": {
+        "bytes": 10748,
+        "sha256": "ea243060f27cb903e7b3a4972a6804682a7c7d4e933e8badeb1cf5c7000d056b"
+      },
+      "after": {
+        "bytes": 14742,
+        "sha256": "66db149c54751126a2da05510a30ec4ca96ee06d0d0297b3c9d5dc8ceeccd315",
+        "git_blob_sha": "8bf7db231ecfa9c3199f615227e902e53c7e387d"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/recovery-restitution-objectives/index.html": {
+      "before": {
+        "bytes": 19786,
+        "sha256": "d7331099c5cffee3fde6edc1f58bad4671c99d32b6752634cf9332819757abc9"
+      },
+      "after": {
+        "bytes": 23862,
+        "sha256": "45e803068877c5eb4bed38b2aeda2a99e80b41f30797f66b8154791ac7008c2e",
+        "git_blob_sha": "b3fc1bb663f684750b4229f9e065bb89fb954372"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/red-sara-age-filings-authority-responses/index.html": {
+      "before": {
+        "bytes": 7750,
+        "sha256": "2394a73fbd299a232046c9b9171ae098fd3694e7f3cf50bf27c61d505e1f37e8"
+      },
+      "after": {
+        "bytes": 12745,
+        "sha256": "f4725ca60ed5169c59b2b782d950d40c2072d879013501704dd0182a317b6826",
+        "git_blob_sha": "6ed729e08e6fbbed730a52b99bd2a8a221a35a9c"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/regional-incentives-gc836-p06/index.html": {
+      "before": {
+        "bytes": 35642,
+        "sha256": "9771c68d672f8a9ae0fa73234d761347757d9804d7d953dc7e847404500eed57"
+      },
+      "after": {
+        "bytes": 39666,
+        "sha256": "4b4952538247a47fe1be37ca8d13f4e0edcc6b43fadbc9563f5067c92655e212",
+        "git_blob_sha": "b6f168fc1de482cd371b024ae47eb4a7753bea0c"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/specialisation-without-fragmentation/index.html": {
+      "before": {
+        "bytes": 43950,
+        "sha256": "5a629fc535353c564d7982489689f39e4e62a2c66a5d6be561e81660b3bf936d"
+      },
+      "after": {
+        "bytes": 47955,
+        "sha256": "43e92d30b763c3db61b7b8ee6932b5877d046886a519ffb89bca6c34a0f7f9db",
+        "git_blob_sha": "97e5f374e013d14453b55f6275b13f6bd771a546"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/sun-park-36/index.html": {
+      "before": {
+        "bytes": 70629,
+        "sha256": "05503f7055da2f281938635bd17df8999cf764c57ced8df93fe31b529fb3a263"
+      },
+      "after": {
+        "bytes": 99113,
+        "sha256": "40d2d6e4f834bbbd466ec5c16c48354750b4fa570e748fb23c25c0cd3ccfa012",
+        "git_blob_sha": "c12353f4bcebb6d6f973b413af4c676bf21efb3b"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/sun-park-forensic-map-262-properties/index.html": {
+      "before": {
+        "bytes": 19359,
+        "sha256": "f9ffdec9b6f336bccc17fa8850d7761a36db242d9dc82733647de9e9e9526f18"
+      },
+      "after": {
+        "bytes": 23956,
+        "sha256": "dac2db03e528c39ccf0caff8d08651c060f4d6a071493faddb9de84be879538b",
+        "git_blob_sha": "0b26c589ecddc46ff8c95f84a6338502482de851"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/unitary-criminal-reverse-engineering/index.html": {
+      "before": {
+        "bytes": 26979,
+        "sha256": "38d5f8a8a40a25efed7f7e31db9998e8bf96d8407614d57ffd8bf49532c7914d"
+      },
+      "after": {
+        "bytes": 31192,
+        "sha256": "af68b0a5a6965f59ce451907b904c391b89d2baa8eb075506d6db38c63cebec4",
+        "git_blob_sha": "a59866344db4d4f14e0110c01fb6487e237c121e"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/acreedor-de-registro/index.html": {
+      "before": {
+        "bytes": 36762,
+        "sha256": "2ab9e97a7e0052cda1912254dc7a20716458ddd9e1e19f7958ba4f41bc82da63"
+      },
+      "after": {
+        "bytes": 41075,
+        "sha256": "f953e0ec978f5e2c64bb4d939383cab2331a177844ce53e822779b27f1c0ed8e",
+        "git_blob_sha": "fcb563f34695000542fa3c014bb27ae641a9f270"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/apoyo-interes-publico/index.html": {
+      "before": {
+        "bytes": 26291,
+        "sha256": "23a24482e58b5e66d609242350a30d22a7bb515a15441ffc5397a1c8688b8e5e"
+      },
+      "after": {
+        "bytes": 30305,
+        "sha256": "205e4a3dbb3d8d1b4d59d7ce00e4e2356a4836eeb62ef9c2599bf954e8025a98",
+        "git_blob_sha": "f26873d4fef2a9dad5298bdc10f64d575e509403"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-administrador-concursal/index.html": {
+      "before": {
+        "bytes": 22386,
+        "sha256": "9884526e16fbf2341950d7ec61c51e41663ead1810cf9b31b273e2401cdc0227"
+      },
+      "after": {
+        "bytes": 26542,
+        "sha256": "8444ef02d0efd94a137c2e487ce2e2033615fdf5c937dfacedc13a8d534ee064",
+        "git_blob_sha": "a0327959b383eb9f7c4b33389fca5aa80d33f1da"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-ap-seccion-4/index.html": {
+      "before": {
+        "bytes": 27394,
+        "sha256": "423fd2cc6a20adc22466255eabdce2b7efbdbccadcf27f75051bb2dbb8e9913c"
+      },
+      "after": {
+        "bytes": 31665,
+        "sha256": "72321d5c7242c591e0d90a79a1a433bcf040e0c0f402ab337b10dc6eb9ee63d4",
+        "git_blob_sha": "dee8a2829255221378f2c734de9095cc13e5027d"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-aviso-registro-ob-rem/index.html": {
+      "before": {
+        "bytes": 18142,
+        "sha256": "71044dc2d6950da33435cff8436d806d63924660a9a896e1108516f2ecce5710"
+      },
+      "after": {
+        "bytes": 30805,
+        "sha256": "e9b280081918419dd0044c3b5a06beb5f00fa44eae584c37336f352a7f877bb1",
+        "git_blob_sha": "354cf07f55c11761dcd4ab8057ed4a2413f17c00"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-magistrado-juez/index.html": {
+      "before": {
+        "bytes": 28550,
+        "sha256": "26943ac2a88d0b14130a3526404b0161831c43345d561d0e1b81bf4abd8223d4"
+      },
+      "after": {
+        "bytes": 33621,
+        "sha256": "be5499c3dc24291c6cf2c7aa26bd9926f8714767207a9e7ff3c13ad9c2ad1088",
+        "git_blob_sha": "abba9db8e28de30343f7f7f647a5ec6c6a1d5fb7"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-responsabilidad-institucional/index.html": {
+      "before": {
+        "bytes": 7552,
+        "sha256": "033b7710668f20ea92104e1becf816159546144fb3ff1f351b88c7a1c0a0498a"
+      },
+      "after": {
+        "bytes": 11788,
+        "sha256": "f0daa0aa7503fd93f84027154083a1da4ac3eea9b39c539226bba2c6c26d63a2",
+        "git_blob_sha": "581cf18e2143f3c29caa2836a34aa8be8255c3cc"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-separacion-ac-honorarios/index.html": {
+      "before": {
+        "bytes": 40003,
+        "sha256": "498321ad056bbcbfb48b1337a888d805118411002e47e5744ef7c4ee08e254bd"
+      },
+      "after": {
+        "bytes": 44243,
+        "sha256": "19a21b9b7974abbbf4de91a450c4d019188b8a1a543632fbdd2e39f30cf848ac",
+        "git_blob_sha": "a2540413681c81801977865c034dbb24b75b6468"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/index.html": {
+      "before": {
+        "bytes": 46439,
+        "sha256": "a5f569a8467303d165d69eb2b3baa984b93ed77a7b37101fc359449ae96b2f18"
+      },
+      "after": {
+        "bytes": 51734,
+        "sha256": "617669aa981db29041bcaf2e31f0c2dc6439b4645a7a72a81b14809748f0ea39",
+        "git_blob_sha": "2fde2d13a58f5fda1e1c9a40aeeb554deff42844"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/control-24-denuncia-juez-concurso-36-2012/index.html": {
+      "before": {
+        "bytes": 43940,
+        "sha256": "daa660f75d8bd6c94a6c279b702b8cd1ebc51bdcde6619f8fbec106cebbb39cf"
+      },
+      "after": {
+        "bytes": 48411,
+        "sha256": "f09747df8ba4825a87f1f374483e62d490af677e40be6a338938b14725e5cc50",
+        "git_blob_sha": "c3940cf0370450359b959d5bb648c51ec08f5bd6"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/cuaderno-juridico/index.html": {
+      "before": {
+        "bytes": 25962,
+        "sha256": "693a0d1ea4008f0beee8ed5aa9b396b744aa4781a3004ceb4a450057aab653d5"
+      },
+      "after": {
+        "bytes": 30105,
+        "sha256": "bbb11d61e6280e899556bf0fe37934bb59c0fb77b2b67f8184f32dba7dba5f26",
+        "git_blob_sha": "01aa207a85b4fa9a67db351532fb29f775423309"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/cuatrecasas-icam-ccacm-2026/index.html": {
+      "before": {
+        "bytes": 25581,
+        "sha256": "38a428a465a5b03e1c73e47bc3a9094cfeda4fb49320f1e5d24e35e1713da877"
+      },
+      "after": {
+        "bytes": 30068,
+        "sha256": "e5479a46a95fddcc4a16cb8f4e9644af94fd5202793e691d5249a851a7849379",
+        "git_blob_sha": "d9332ea422892affa39d0ac807a4bb2975a14c71"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/dp-1901-2026/index.html": {
+      "before": {
+        "bytes": 31577,
+        "sha256": "4828a974fa8e316ecf5bf8f3898f91cab9d3058a2db1ea788142b1422f84f712"
+      },
+      "after": {
+        "bytes": 36216,
+        "sha256": "32a1ff28f579c8ffa49802879fc8fd552be59b8b4d87d6012f785ec2e2ed4b7e",
+        "git_blob_sha": "81f12a7a11257a70d50e790969eaa17549f06db9"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/especializacion-sin-fragmentacion/index.html": {
+      "before": {
+        "bytes": 45310,
+        "sha256": "6007cc449e125f228f21c1d8c278e080c9e4dd1e248400900fe8b707ddbaa06f"
+      },
+      "after": {
+        "bytes": 49397,
+        "sha256": "8e9bcf1dc3458a39d0d4cce99dc476f6c10a516931a2ec7e008c38f7adb9258e",
+        "git_blob_sha": "77e3c65c8c85bd10021755ae8f0e7dcb1166b5d3"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/fiscalia-comunicaciones-procedimientos/index.html": {
+      "before": {
+        "bytes": 4026,
+        "sha256": "c4005d90607e9bd08e450530f080ec6291c7e14162a073200f63e1c571186a4e"
+      },
+      "after": {
+        "bytes": 9213,
+        "sha256": "ff93a0dc49e005778608ebde6db6247d179898e8808dfbaa62ce19948cf075aa",
+        "git_blob_sha": "6e33b2524a99dda6b8f52e7c4ac26363f4e61ac0"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/google-sun-park-cooperacion-evidencia/index.html": {
+      "before": {
+        "bytes": 11604,
+        "sha256": "f1eca02c8423cc9efee8ab2f3ad863ce3a1cb4517a99fc664c0cbca2d87ae5c3"
+      },
+      "after": {
+        "bytes": 16251,
+        "sha256": "3ef49dc8b5d8f43306dedeb1a08e95ae6fdf1a37424ba6b4e1b255f16cc17803",
+        "git_blob_sha": "41630bbcf4fd73807cca9ce1153e9f723edf17f9"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/icalpa-correspondencia-2025-2026/index.html": {
+      "before": {
+        "bytes": 27334,
+        "sha256": "721cb5ec9656e75ec81b52675857c006300097532e805b74cfd36a7db6c84332"
+      },
+      "after": {
+        "bytes": 31988,
+        "sha256": "cafaba85b9eea65665c278a68584650cf865d0ff50018226b9e1c9c60a8aaf0a",
+        "git_blob_sha": "7d3f6c36e16e403b9e14c8d5a767799569b43ee4"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/incentivos-regionales-gc836-p06/index.html": {
+      "before": {
+        "bytes": 36924,
+        "sha256": "546d59776ab48a7ab4c1ed98f2867503a53ea4620e0c4639ffbbbf1dbb33ea5c"
+      },
+      "after": {
+        "bytes": 41011,
+        "sha256": "7503450ba977b63df42357bab3f6236b1055bac5d9a18036dfe3184da6ce4dac",
+        "git_blob_sha": "f947c66314c04d502723b7ef3a1f10effc958165"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/ingenieria-inversa-criminal-unitaria/index.html": {
+      "before": {
+        "bytes": 27191,
+        "sha256": "dea106b4be4fd113c715567f50c0535223587b8f8479487992a040c3b70ed122"
+      },
+      "after": {
+        "bytes": 31485,
+        "sha256": "f4b28e7284661f73bea3f42437814a762b563a833c5da942027046f60ee6e16f",
+        "git_blob_sha": "d7b03e1b329788deb0a523ee66920caf38191143"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/mapa-forense-sun-park-262-fincas/index.html": {
+      "before": {
+        "bytes": 19696,
+        "sha256": "54e4a044f0b4d8274df3996cba0b6ed162f87003810ad84270a784a5f7d32817"
+      },
+      "after": {
+        "bytes": 24296,
+        "sha256": "e5154dd1308c305d2f6fb493938d75ca04ebc2f97fd93a506a69ae016fcd0fa8",
+        "git_blob_sha": "27e04bd9d6aabc487d232a02dc46c59d02d1ad3a"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/objetivos-recuperacion-restitucion/index.html": {
+      "before": {
+        "bytes": 20420,
+        "sha256": "218ef904ad49b0e9da65a8ff25732e5e870ce342d258971b12232b4aa3791c20"
+      },
+      "after": {
+        "bytes": 24543,
+        "sha256": "88b91fd231b8750bac3884decdc08788ed309026d3beeb9d50a209b2c8bd9ec5",
+        "git_blob_sha": "4d8983d98c8ce79aba3f824c3caf87f60ce1b3ae"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/r33-maquina-verdad-visual/index.html": {
+      "before": {
+        "bytes": 10996,
+        "sha256": "df8c6175b7b7d9ecca2dcacd405c9a717bccf46587fda063bccadce2ac5b3231"
+      },
+      "after": {
+        "bytes": 15017,
+        "sha256": "02e34b0c63a2e2747eafcc7dcf8d35ab3d142653aac404d1b7786e8d18ac849a",
+        "git_blob_sha": "311d908c61e5b18a9b9eb7e809eb5c10b88096ec"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/reclamacion-caixabank-valencia/index.html": {
+      "before": {
+        "bytes": 37201,
+        "sha256": "08126921a3fee935bc4a0f6494f588411779c73f0eaa8fc690305585ce5d4ed0"
+      },
+      "after": {
+        "bytes": 41057,
+        "sha256": "7a2f6114165c698bfbe44a8c477046a994bf0374310808044612eae81bf933e0",
+        "git_blob_sha": "ddbdc84ee7648e81a37717a00874ca2b78da0bdb"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/reconstruccion-unitaria-autoridades-publicas/index.html": {
+      "before": {
+        "bytes": 29445,
+        "sha256": "47045f9f1423579366bf139ea1d0573da76ca42b5f41e86034d696cd9caee9d1"
+      },
+      "after": {
+        "bytes": 33502,
+        "sha256": "66cb26e520fd6a9bcf2c1229269e58e56228586921a7c899ba8f4760671d1efc",
+        "git_blob_sha": "9360575e5114609a0ab09bd567b22b40104680f1"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/registro-maestro-procedimientos/index.html": {
+      "before": {
+        "bytes": 8858,
+        "sha256": "926b24dc7809c53bbec754437f2383df5ca7106a417c3577604570cd74a2ee5c"
+      },
+      "after": {
+        "bytes": 32050,
+        "sha256": "5d7e93a57761171f3d7e96fdfd1660074a408542c7aef6705045e09a05a10c61",
+        "git_blob_sha": "07e0542d0a663476087969a5cd6b97ef5c6c5fd0"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/registros-institucionales-colegios-abogacia-2026/index.html": {
+      "before": {
+        "bytes": 11192,
+        "sha256": "0d1c5e0410bc8559f50d1d3f4ecd7fb3c098cad8bec43bea954d125128521432"
+      },
+      "after": {
+        "bytes": 16035,
+        "sha256": "107b8dfaf9627ffbedcfe2017d7c335060714b52095bf44eb19af7208de02f99",
+        "git_blob_sha": "bd77bc9555b6662da751293dc92f25b5a6d0288a"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/registros-redsara-age-y-respuestas-autoridades/index.html": {
+      "before": {
+        "bytes": 7954,
+        "sha256": "21309f946a5eb363010b25ebffb63dda05094832d89e62ad53ae6d8ff281c202"
+      },
+      "after": {
+        "bytes": 13126,
+        "sha256": "a9d195b07951ac66cc1a393af0237b291fcc1e4cdca9e51d2cf0119b61a5ee99",
+        "git_blob_sha": "85bc579b75f74c451b307e44e0271e6c259c38bc"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/sun-park-36/index.html": {
+      "before": {
+        "bytes": 72877,
+        "sha256": "1c44765e4bceb907a1320eeede6b67bbf56fcad620ff44d8384997f5ac0c2b32"
+      },
+      "after": {
+        "bytes": 102318,
+        "sha256": "cb2139b87b8f21cc96bb347ed3a1c260bc9f3d9672a37af32877e483ba24e73d",
+        "git_blob_sha": "cd62b9825412f869e22842428ae7eb10092f3614"
+      },
+      "verified_reversible_scope": true
+    }
+  },
+  "unproven": [
+    "At proposal stage, native CI, merge, deployment and independent public readback remain pending."
+  ]
+}
