@@ -93,7 +93,22 @@ jobs:
               assert digest(Path(name).read_bytes())==row['after']['sha256'], name
           rag = json.loads(Path(dataset).read_bytes())
           assert rag['release_id']==release and len({r['record_id'] for r in rag['records']})==30
-          live = os.environ['GITHUB_EVENT_NAME']=='push'
+          # A read-only rerun for the already-published release. Match the exact
+          # deployed parent and every local web pin before any production access.
+          event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_bytes())
+          pr = event.get('pull_request') or {}
+          prior = '28f0f3620df2743a5a9d56d54dfdf3ff13345fe2'
+          verify_release = (
+              pr.get('base',{}).get('sha') == prior and
+              pr.get('head',{}).get('repo',{}).get('full_name') == 'sbu001monterecco/por-derecho' and
+              pr.get('head',{}).get('ref') == 'release/pd-connected-examination-20261215' and
+              pr.get('changed_files', 1) == 1
+          )
+          live = os.environ['GITHUB_EVENT_NAME']=='push' or verify_release
+          if verify_release:
+              assert digest(Path('publication-manifests', release+'.json').read_bytes()) == '3074eb9f1d54c32dc15436ed8c6b1e2ecfc6a58b133a22e422424d08ab6ee27c'
+              print('Checking live release', prior, 'from verification revision', sha, flush=True)
+              sha = prior
           out = Path(os.environ['RUNNER_TEMP'])/'pd-connected'
           out.mkdir()
           if live:
@@ -119,13 +134,26 @@ jobs:
               server = http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
               threading.Thread(target=server.serve_forever,daemon=True).start()
               base = 'http://127.0.0.1:%s/por-derecho/' % server.server_port
+          # Two browser contexts share the same origin. Pace all live requests,
+          # including subresources. Preserve normal responses and fail on HTTP errors.
+          request_lock = threading.Lock()
+          next_request = 0.0
+          def same_site(route):
+              global next_request
+              if not route.request.url.startswith(base):
+                  return route.abort()
+              if live:
+                  with request_lock:
+                      time.sleep(max(0.0, next_request - time.monotonic()))
+                      next_request = time.monotonic() + 0.28
+              return route.continue_()
           def exercise(mode):
               report = {'live':live, 'sha':sha, 'release':release, 'mode':mode, 'routes':[], 'errors':[]}
               with sync_playwright() as pw:
                   browser = pw.chromium.launch()
                   viewport = dict(width=1440,height=900) if mode=='desktop' else dict(width=390,height=844)
                   ctx = browser.new_context(viewport=viewport,service_workers='block')
-                  ctx.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
+                  ctx.route('**/*',same_site)
                   for idx, path in enumerate(pages):
                       page = ctx.new_page()
                       page.set_default_timeout(10000)
@@ -136,7 +164,7 @@ jobs:
                       try:
                           url=base+path.removesuffix('index.html')
                           resp=page.goto(url+'?revision='+sha,wait_until='domcontentloaded',timeout=45000)
-                          assert resp.status==200 and resp.url.split('?')[0]==url, 'unexpected route or redirect'
+                          assert resp.status==200 and resp.url.split('?')[0]==url, ('unexpected route or redirect',resp.status,urlsplit(resp.url).path)
                           row.update(http=resp.status,sha256=digest(resp.body()),url=url)
                           assert row['sha256']==pins[path]['after']['sha256'], 'HTML digest differs'
                           sec=page.locator('#pd-response-20261215')
@@ -207,6 +235,8 @@ jobs:
                               page.wait_for_url(url+'?revision='+sha+target)
                               page.locator(target+'[open] > summary').wait_for(state='visible')
                               row['jump']=target
+                          assert not row['http_errors'], ('HTTP failures', row['http_errors'][:3])
+                          assert not row['runtime_errors'], ('runtime failures', row['runtime_errors'][:3])
                           row['passed']=True
                       except Exception as exc:
                           report['errors'].append([path,type(exc).__name__,str(exc)[:155]])
