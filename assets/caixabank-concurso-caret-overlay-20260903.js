@@ -63,7 +63,7 @@
     span.append(document.createTextNode(text));
     const sup = document.createElement('sup');
     sup.textContent = '^';
-    sup.setAttribute('aria-label', ` identidad ${id} confirmada`);
+    sup.setAttribute('aria-label', isEs ? `Identidad ${id} confirmada` : `Identity ${id} confirmed`);
     span.append(sup);
     return span;
   };
