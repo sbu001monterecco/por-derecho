@@ -5,6 +5,14 @@ import public_tracking as policy
 
 
 class TrackingTests(unittest.TestCase):
+    def test_ascii_control_joins(self):
+        for code in [*range(9), 11, 12, *range(14, 32), 127]:
+            masked = "00000" + chr(code) + "00 1 2020 0000000"
+            for obj in (masked, json.loads(json.dumps({"labels": [masked]})), {masked: ""}):
+                with self.subTest(code=code), self.assertRaisesRegex(AssertionError, "tracking"):
+                    policy.check(obj, "synthetic")
+        policy.check("RPL 3304/2025\tDP 748/2026\r\n", "synthetic")
+
     def test_public_data(self):
         policy.audit()
 
