@@ -168,12 +168,18 @@ def main() -> None:
         ranked = sorted(((score(entry, query), entry.identifier) for entry in entries), key=lambda item: (-item[0], item[1]))
         return [identifier for value, identifier in ranked if value > 0]
 
+    # Preserve the three original reference checks against the source. Public
+    # lookup uses the stable docket or master key and cannot index those values.
+    from public_tracking import verify_source
+    require(not search(verify_source("TF-CRI-003", "4672c79d85a9e02b6dfa549eedb86cc6f75f9d855748a3f95a3916d549cdfaf1")), "public index contains tracking terms for TF-CRI-003")
+    require(not search(verify_source("LZ-CIV-045", "33cc9c13b42f62907edac084db3cf363f1c15c7f561800bf4295f0572606ccb9")), "public index contains tracking terms for LZ-CIV-045")
+    require(not search(verify_source("GC-CIV-003", "d2ea96ca7af1ba19982baa5907b57c0c9de2d3f4fad3df9d74173daebe8150e6")), "public index contains tracking terms for GC-CIV-003")
     smoke_tests = {
         "Graciela Pérez-Valencia Díaz": "PD-SP-P-0147", "PD-SP-P-0147": "PD-SP-P-0147", "^P-0147": "PD-SP-P-0147",
-        "DP 748/2026": "PD-SP-R-0003", "TF-CRI-003": "PD-SP-R-0003", "3802343220260002351": "PD-SP-R-0003",
+        "DP 748/2026": "PD-SP-R-0003", "TF-CRI-003": "PD-SP-R-0003", "PD-SP-R-0003": "PD-SP-R-0003",
         "Ricardo de Mosteyrín Sampalo": "PD-SP-P-0058", "Audiencia Provincial de Las Palmas": "PD-SP-I-0044", "^I-0044": "PD-SP-I-0044",
-        "Rollo 1010/2018": "LZ-APP-004", "Procedimiento Ordinario 467/2010": "LZ-CIV-045", "3500441120100004798": "LZ-CIV-045",
-        "Emma Galcerán Solsona": "PD-SP-P-0164", "Diligencias Preliminares 1041/2017": "GC-CIV-003", "3501642120170028407": "GC-CIV-003",
+        "Rollo 1010/2018": "LZ-APP-004", "Procedimiento Ordinario 467/2010": "LZ-CIV-045", "LZ-CIV-045": "LZ-CIV-045",
+        "Emma Galcerán Solsona": "PD-SP-P-0164", "Diligencias Preliminares 1041/2017": "GC-CIV-003", "GC-CIV-003": "GC-CIV-003",
         "Fernando Pérez Polo": "PD-SP-P-0165", "PD-SP-P-0165": "PD-SP-P-0165", "^P-0165": "PD-SP-P-0165",
         "Juzgado de Primera Instancia nº 2 de Las Palmas de Gran Canaria": "PD-SP-I-0048", "^I-0048": "PD-SP-I-0048",
     }

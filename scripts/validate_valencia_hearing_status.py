@@ -14,7 +14,7 @@ DATA_PATH = ROOT / "assets/data/valencia-hearing-status-v1.json"
 EXPECTED = {
     ("proceeding", "court"): "Juzgado de Primera Instancia nº 27 de Valencia",
     ("proceeding", "number"): "1859/2023-9",
-    ("proceeding", "nig"): "46250-42-1-2023-0049579",
+    ("proceeding", "nig"): "",
     ("original_hearing", "date"): "2025-11-06",
     ("original_hearing", "time"): "10:00",
     ("relisted_hearing", "date"): "2027-01-28",
@@ -67,6 +67,9 @@ SKIP_PARTS = {".git"}
 
 
 def main() -> int:
+    from public_tracking import verify_source, audit
+    verify_source("VAL-CIV-001", "f2a37c17ab25b3a9791889c00c5a510b282133d8f18ab3b9cb0db940f6d92b36")
+    audit()
     errors: list[str] = []
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     for path, expected in EXPECTED.items():
@@ -84,8 +87,7 @@ def main() -> int:
             if marker not in text:
                 errors.append(f"{relative}: missing {marker!r}")
 
-    # Keep the exact court reference check in EXPECTED against the source
-    # register above. In the bilingual readers require the docket and
+    # Preserve the exact source check separately. In the readers require the docket and
     # withhold individual tracking numbers, including their formatted forms.
     tracking = re.compile(r"(?<![0-9])\d{5}[ .-]?\d{2}[ .-]?\d[ .-]?(?:19|20)\d{2}[ .-]?\d{7}(?![0-9])")
     for language, claim, master in [

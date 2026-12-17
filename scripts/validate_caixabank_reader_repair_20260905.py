@@ -10,6 +10,12 @@ from PIL import Image
 from bs4 import BeautifulSoup
 ROOT=Path.cwd()
 def source():
+ from public_tracking import audit, NUMBER
+ audit()
+ for reader in ('en/caixabank-valencia-claim','es/reclamacion-caixabank-valencia'):
+  page=(ROOT/reader/'index.html').read_text(encoding='utf-8')
+  assert not NUMBER.search(page), reader+' exposes a tracking reference'
+  assert '1859/2023-9' in page and 'pd-atlas-17' in page, reader+' missing docket or Atlas'
  m=json.loads((ROOT/'data/audits/caixabank-public-derivatives-20260905.json').read_text());tests=0
  for row in m['files']:
   p=ROOT/row['path'];b=p.read_bytes();assert len(b)==row['bytes'];assert hashlib.sha256(b).hexdigest()==row['sha256'];tests+=2
