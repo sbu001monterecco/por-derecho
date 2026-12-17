@@ -21,6 +21,14 @@ class TrackingTests(unittest.TestCase):
                 self.assertEqual(after, policy.public_value("Secondary_Reference", after))
                 policy.check(after, "synthetic")
 
+    def test_download(self):
+        self.assertEqual(len(policy.verify_register()), 131)
+        with self.assertRaises(AssertionError):
+            policy.verify_register("0" * 64)
+        for sep in ("&nbsp;", "&#160;", "&#xa0;", "\u00a0", "\u202f"):
+            with self.assertRaises(AssertionError):
+                policy.check(sep.join(["00000", "00", "1", "2020", "0000000"]), "synthetic")
+
     def test_fail_closed(self):
         for key in ("nig", "IUP", "NIG"):
             with self.assertRaises(AssertionError):

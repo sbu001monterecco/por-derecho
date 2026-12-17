@@ -135,7 +135,8 @@ def main() -> int:
     etj_master = master_rows.get("TF-CIV-002", {})
     import hashlib
     delta=control["effective_register_update"]
-    require(delta["base_sha256"]==hashlib.sha256(MASTER.read_bytes()).hexdigest(), "historical register changed")
+    from public_tracking import verify_register, verify_source
+    verify_register(delta["base_sha256"])
     require(delta["event"]=="AP1126-20261215" and delta["date"]=="2026-12-15", "effective date drift")
     require(app_master["Is_Proceeding"]=="UNVERIFIED", "September status changed without rebasing the amendment")
     require("subsidiary appeal recorded in time and form" in dp_master["Appeal_or_Review"], "origin appeal missing")
@@ -146,7 +147,8 @@ def main() -> int:
     app_master={**app_master,**delta["updates"]["TF-APP-004"]["en"]}
     require(app_master.get("Is_Proceeding") == "TRUE" and app_master.get("Reference")=="RPL 1126/2026", "appeal reference drift")
     require(app_master.get("Parent_Master_ID") == "TF-CRI-003", "TF-APP-004 parent drift")
-    require(etj_master.get("NIG") == "3802342120190009565", "ETJ NIG missing")
+    verify_source("TF-CIV-002", "4e875f58d5257eb2f2acd3b89d9d8d226b2441e5277937ca10edc8c54be1dc3f")
+    require(etj_master.get("NIG") == "", "ETJ public tracking code")
 
     proceeding_by_id = {row.get("id"): row for row in records(PROCEEDINGS)}
     dp_identity = proceeding_by_id.get("PD-SP-R-0003", {})

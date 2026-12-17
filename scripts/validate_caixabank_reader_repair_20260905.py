@@ -10,8 +10,11 @@ from PIL import Image
 from bs4 import BeautifulSoup
 ROOT=Path.cwd()
 def source():
- from public_tracking import audit, NUMBER
+ from public_tracking import audit, NUMBER, verify_register
  audit()
+ register=verify_register()
+ assert register["VAL-CIV-001"]["Reference"]=="ORD 1859/2023-9" and not register["VAL-CIV-001"]["NIG"]
+ assert "Pending and contested" in register["VAL-CIV-001"]["Status"]
  for reader in ('en/caixabank-valencia-claim','es/reclamacion-caixabank-valencia'):
   page=(ROOT/reader/'index.html').read_text(encoding='utf-8')
   assert not NUMBER.search(page), reader+' exposes a tracking reference'

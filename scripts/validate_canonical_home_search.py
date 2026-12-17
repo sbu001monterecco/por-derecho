@@ -170,10 +170,12 @@ def main() -> None:
 
     # Preserve the three original reference checks against the source. Public
     # lookup uses the stable docket or master key and cannot index those values.
-    from public_tracking import verify_source
-    require(not search(verify_source("TF-CRI-003", "4672c79d85a9e02b6dfa549eedb86cc6f75f9d855748a3f95a3916d549cdfaf1")), "public index contains tracking terms for TF-CRI-003")
-    require(not search(verify_source("LZ-CIV-045", "33cc9c13b42f62907edac084db3cf363f1c15c7f561800bf4295f0572606ccb9")), "public index contains tracking terms for LZ-CIV-045")
-    require(not search(verify_source("GC-CIV-003", "d2ea96ca7af1ba19982baa5907b57c0c9de2d3f4fad3df9d74173daebe8150e6")), "public index contains tracking terms for GC-CIV-003")
+    from public_tracking import verify_source, NUMBER
+    require(all(not NUMBER.search(v) for entry in entries
+                for v in (entry.name, entry.haystack, *entry.exact)), "public index contains tracking terms")
+    verify_source("TF-CRI-003", "4672c79d85a9e02b6dfa549eedb86cc6f75f9d855748a3f95a3916d549cdfaf1")
+    verify_source("LZ-CIV-045", "33cc9c13b42f62907edac084db3cf363f1c15c7f561800bf4295f0572606ccb9")
+    verify_source("GC-CIV-003", "d2ea96ca7af1ba19982baa5907b57c0c9de2d3f4fad3df9d74173daebe8150e6")
     smoke_tests = {
         "Graciela Pérez-Valencia Díaz": "PD-SP-P-0147", "PD-SP-P-0147": "PD-SP-P-0147", "^P-0147": "PD-SP-P-0147",
         "DP 748/2026": "PD-SP-R-0003", "TF-CRI-003": "PD-SP-R-0003", "PD-SP-R-0003": "PD-SP-R-0003",
