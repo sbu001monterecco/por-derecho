@@ -27,13 +27,13 @@ REQUIRED = {
     "en/caixabank-valencia-claim/index.html": (
         "6 November 2025 at 10:00",
         "28 January 2027 at 10:00",
-        "46250-42-1-2023-0049579",
+        "N.I.G. <strong>[withheld]</strong>",
         "cancelled flight the evening before",
     ),
     "es/reclamacion-caixabank-valencia/index.html": (
         "6 de noviembre de 2025 a las 10:00",
         "28 de enero de 2027 a las 10:00",
-        "46250-42-1-2023-0049579",
+        "N.I.G. <strong>[reservado]</strong>",
         "cancelación de su vuelo la tarde anterior",
     ),
     "en/lender-of-record/index.html": ("6 November 2025 at 10:00", "28 January 2027 at 10:00"),
@@ -83,6 +83,22 @@ def main() -> int:
         for marker in markers:
             if marker not in text:
                 errors.append(f"{relative}: missing {marker!r}")
+
+    # Keep the exact court reference check in EXPECTED against the source
+    # register above. In the bilingual readers require the docket and
+    # withhold individual tracking numbers, including their formatted forms.
+    tracking = re.compile(r"(?<![0-9])\d{5}[ .-]?\d{2}[ .-]?\d[ .-]?(?:19|20)\d{2}[ .-]?\d{7}(?![0-9])")
+    for language, claim, master in [
+        ("en", "caixabank-valencia-claim", "master-proceedings-register"),
+        ("es", "reclamacion-caixabank-valencia", "registro-maestro-procedimientos"),
+    ]:
+        for route in (claim, master, "dp-1901-2026", "dp-1956-2026"):
+            page = ROOT / language / route / "index.html"
+            reader = page.read_text(encoding="utf-8")
+            if tracking.search(reader) or re.search(r"\bIUP\s+[A-Z]{0,3}\d{7,}", reader, re.I):
+                errors.append(f"{language}/{route}: court tracking reference visible")
+            if route in (claim, master) and data["proceeding"]["number"] not in reader:
+                errors.append(f"{language}/{route}: missing public Valencia docket")
 
     scanned = 0
     for path in ROOT.rglob("*"):
