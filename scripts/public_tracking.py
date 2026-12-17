@@ -119,7 +119,7 @@ def contains_reference(text):
         return ch
     plain = unicodedata.normalize("NFKC", unescape(text))
     # HTML display can drop NUL. Check joined forms in decoded fields too.
-    plain = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", plain)
+    plain = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]", "", plain)
     plain = re.sub(r"[^\x00-\x7f]", fold, plain)
     return NUMBER.search(re.sub(r"\s+", " ", plain))
 
