@@ -39,6 +39,60 @@ try {
     },
   ];
 
+  // Discover the connected edition from the two existing entry points.
+  // Exercise each reader inside its own historical template.
+  const visited = new Set();
+  const queue = new Set(routes.map(r => base + r.path));
+  const links = new Map();
+  const edition = await browser.newContext({ reducedMotion: 'reduce' });
+  const reader = await edition.newPage();
+  const localBase = new URL(base + '/');
+  await reader.route('**/*', route => new URL(route.request().url()).origin === localBase.origin
+    ? route.continue() : route.abort());
+  for (const url of queue) {
+    if (queue.size > 60) fail('Atlas scope changed. Check the release manifest.');
+    if (!url.startsWith(localBase.href)) fail('Unexpected reader URL ' + url);
+    const response = await reader.goto(url + '#pd-atlas-17', { waitUntil: 'domcontentloaded' });
+    if (!response?.ok()) fail('Atlas route unavailable ' + url);
+    const panel = reader.locator('#pd-atlas-17');
+    if (await panel.count() !== 1) fail('Expected exactly one reader at ' + url);
+    const info = await panel.evaluate(el => {
+      const anchors = [...el.querySelectorAll('a[href]')];
+      const urls = anchors.map(a => new URL(a.getAttribute('href'), document.baseURI));
+      return {
+        heading: el.querySelector('h2')?.id, label: el.getAttribute('aria-labelledby'),
+        lang: el.lang, unnamed: anchors.some(a => !a.textContent.trim() &&
+          !a.getAttribute('aria-label') && !a.querySelector('img[alt]:not([alt=""])')),
+        broken: urls.some(u => u.hash.startsWith('#pdtm-') && !document.getElementById(u.hash.slice(1))),
+        routes: urls.filter(u => u.hash === '#pd-atlas-17').map(u => u.href.split('#')[0]),
+      };
+    });
+    if (!info.heading || info.heading !== info.label || info.unnamed || info.broken ||
+        !['en','es'].includes(info.lang) || !url.startsWith(localBase.href + info.lang + '/'))
+      fail('Invalid Atlas label, language or target at ' + url);
+    links.set(url, info.routes);
+    for (const dest of info.routes) queue.add(dest);
+    for (const width of [360, 1440]) {
+      await reader.setViewportSize({ width, height: 980 });
+      const toggle = panel.locator('details > summary');
+      await toggle.focus();
+      await toggle.press('Enter');
+      if (!await panel.locator('details[open] p').first().isVisible()) fail('Closed reader ' + url);
+      const excess = await panel.evaluate(el => Math.max(el.scrollWidth - el.clientWidth,
+        el.getBoundingClientRect().right - innerWidth, -el.getBoundingClientRect().left));
+      if (excess > 2) fail('Atlas exceeds viewport ' + url + ' at ' + width + ' by ' + excess);
+      await toggle.press('Space');
+      if (await panel.locator('details[open]').count()) fail('Open reader ' + url);
+    }
+    visited.add(url);
+  }
+  if (visited.size !== 60) fail('Disconnected Atlas. Reached ' + visited.size);
+  for (const [url, refs] of links) {
+    for (const ref of refs) if (!links.get(ref)?.includes(url)) fail('Missing return link ' + ref + ' to ' + url);
+  }
+  await edition.close();
+  console.log('Atlas reader checks passed on ' + visited.size + ' routes at both widths');
+
   for (const route of routes) {
     for (const width of [1440, 360]) {
       const page = await browser.newPage({ viewport: { width, height: 1000 } });
@@ -79,6 +133,10 @@ try {
         width: document.documentElement.scrollWidth - document.documentElement.clientWidth,
         offenders: Array.from(document.querySelectorAll('body *')).map((node) => {
           const rect = node.getBoundingClientRect();
+          // Ignore scrollable descendants only in diagnostic samples. The
+          // document-level overflow assertion is unchanged.
+          const scroll = node.parentElement?.closest('.pd-ucf-table-wrap,.tablewrap');
+          if (scroll && scroll.scrollWidth > scroll.clientWidth) return { right: 0, left: 0 };
           return { tag: node.tagName, className: node.className, right: Math.round(rect.right), left: Math.round(rect.left) };
         }).filter((item) => item.right > innerWidth + 2 || item.left < -2).slice(0, 12),
       }));
