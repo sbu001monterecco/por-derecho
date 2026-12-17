@@ -136,7 +136,8 @@ def main() -> int:
     import hashlib
     delta=control["effective_register_update"]
     from public_tracking import verify_register, verify_source
-    verify_register(delta["base_sha256"])
+    verify_register(delta["historical_base_sha256"])
+    require(delta["base_sha256"] == hashlib.sha256(MASTER.read_bytes()).hexdigest(), "display register changed")
     require(delta["event"]=="AP1126-20261215" and delta["date"]=="2026-12-15", "effective date drift")
     require(app_master["Is_Proceeding"]=="UNVERIFIED", "September status changed without rebasing the amendment")
     require("subsidiary appeal recorded in time and form" in dp_master["Appeal_or_Review"], "origin appeal missing")

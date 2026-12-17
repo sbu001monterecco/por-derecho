@@ -2,6 +2,8 @@
 import csv
 import hashlib
 import json
+from html import unescape
+import unicodedata
 from pathlib import Path
 import re
 
@@ -106,6 +108,19 @@ def verify_source(master_id, digest):
         raise AssertionError("Canonical reference drift for " + master_id)
 
 
+def contains_reference(text):
+    def fold(match):
+        ch = match[0]
+        category = unicodedata.category(ch)
+        if category in {"Cf", "Mn", "Me"}:
+            return ""
+        if category == "Pd" or ch == "\u2212":
+            return "-"
+        return ch
+    plain = re.sub(r"[^\x00-\x7f]", fold, unicodedata.normalize("NFKC", unescape(text)))
+    return NUMBER.search(re.sub(r"\s+", " ", plain))
+
+
 def check(obj, name):
     if isinstance(obj, dict):
         for k, v in obj.items():
@@ -116,7 +131,7 @@ def check(obj, name):
     elif isinstance(obj, list):
         for v in obj:
             check(v, name)
-    elif isinstance(obj, (str, int)) and NUMBER.search(str(obj)):
+    elif isinstance(obj, (str, int)) and contains_reference(str(obj)):
         raise AssertionError(f"{name} contains a court tracking reference")
 
 
