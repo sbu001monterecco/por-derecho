@@ -109,6 +109,8 @@ def read_source() -> tuple[bytes, list[dict[str, str]], tuple[str, ...]]:
 
 
 def build_projection() -> dict[str, object]:
+    from public_tracking import verify_register
+    verify_register()
     source_bytes, source_rows, _ = read_source()
     known_treatments = set(PUBLIC_TREATMENTS) | set(EXCLUDED_TREATMENTS)
     observed_treatments = {

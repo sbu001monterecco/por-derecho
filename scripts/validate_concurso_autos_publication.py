@@ -423,8 +423,16 @@ else:
     for number, row in enumerate(rows, start=1):
         if len(row) != width:
             errors.append(f"PROCEEDINGS_MASTER_REGISTER.csv:{number}: {len(row)} columns; expected {width}")
+    # Link through the published identity and its docket. The historical
+    # notes column is withheld in the downloadable CSV.
+    entries = json.loads((ROOT / "assets/data/matter-identity-registry-v1.proceedings.json").read_bytes())["records"]
+    identities = [e for e in entries if e["id"] == "PD-SP-R-0016"]
+    registers = [dict(zip(rows[0], r)) for r in rows[1:] if r and r[0] == "GC-CIV-030"]
+    if (len(identities) != 1 or len(registers) != 1 or registers[0]["Reference"] not in identities[0]["aliases"]
+            or registers[0]["Reference"] != "Diligencias Preliminares 459/2024"):
+        errors.append("GC-CIV-030 and PD-SP-R-0016 docket mismatch")
     joined = "\n".join(",".join(row) for row in rows)
-    for marker in ("GC-APP-007", "GC-CIV-027", "GC-CIV-030", "GC-APP-028", "PD-SP-R-0016", "PUBLIC_FULLTEXT_REDACTED_WITH_KEY_PDFS"):
+    for marker in ("GC-APP-007", "GC-CIV-027", "GC-CIV-030", "GC-APP-028", "PUBLIC_FULLTEXT_REDACTED_WITH_KEY_PDFS"):
         if marker not in joined:
             errors.append(f"PROCEEDINGS_MASTER_REGISTER.csv: missing {marker}")
 

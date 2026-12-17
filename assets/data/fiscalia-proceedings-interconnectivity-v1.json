@@ -5,12 +5,12 @@
   "status": "PUBLIC_SAFE_DERIVED_INTERCONNECTIVITY_PROJECTION",
   "canonical_sources": {
     "communications_register": "assets/data/institutional-communications-register-v1.json",
-    "communications_sha256": "6a54601d3664eeacb06fdd9b71978801dfaa35537bc69a1f132ae7676c69bdf7",
+    "communications_sha256": "505f76075499435b2b4d10b7a88b5591c7040f3cbe07ffd0d0164e293cf4585e",
     "proceedings_master": "archive/PROCEEDINGS_MASTER_REGISTER.csv",
-    "proceedings_master_sha256": "bd2f641d0ee9599dd36c2fdbc57d6093c900f2dd84c9b289b67a036e3b863398",
+    "proceedings_master_sha256": "393ff2acd9d39f55f8ea5366560995adecfdff077e4107c67d8b644b2c1a81db",
     "public_proceedings_projection": "assets/data/proceedings-master-public-v1.json",
     "link_assertions": "assets/data/fiscalia-proceedings-link-assertions-v1.json",
-    "link_assertions_sha256": "f9697bf09d28ae1d47359b5a7619739df7dbc69c3b02aa72a22a400d31904fec"
+    "link_assertions_sha256": "9dfca933c884c22be267df1c5c5f866a869d274162be51814414e78cd26c7c42"
   },
   "boundaries": {
     "en": "A link records only the proposition stated by its relationship type and cited sources. Registration is not delivery beyond the receipt, receipt is not examination, chronology is not causation, and institutional possession is not personal knowledge, agreement, intent, wrongdoing or liability.",
@@ -2371,7 +2371,7 @@
       "official_reference": "DIP 2/2026",
       "matter_references": [
         "DIP 2/2026",
-        "NIG 3501670220260000245"
+        "GC-FIS-017"
       ],
       "public_summary": "Archive without res judicata is recorded in the located signed decree.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2404,7 +2404,7 @@
       "official_reference": "DIP 2/2026",
       "matter_references": [
         "DIP 2/2026",
-        "NIG 3501670220260000245"
+        "GC-FIS-017"
       ],
       "public_summary": "Official notice of the 6 March archive decision is located.",
       "proof_level": "OFFICIAL_NOTICE_LOCATED",
@@ -2498,10 +2498,10 @@
       "channel": "JUDICIAL_ORDER",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Juzgado de Instrucción — plaza 6 de Las Palmas",
-      "official_reference": "DP 1901/2026 / NIG 3501643220260016977",
+      "official_reference": "DP 1901/2026 / GC-CRI-008",
       "matter_references": [
         "DP 1901/2026",
-        "NIG 3501643220260016977",
+        "GC-CRI-008",
         "DIP 2/2026"
       ],
       "public_summary": "Located judicial providencia gives Fiscalía five days to report on admission.",
@@ -2679,10 +2679,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 113/2022 / NIG 3501670220220003722",
+      "official_reference": "DI 113/2022 / GC-FIS-014",
       "matter_references": [
         "DI 113/2022",
-        "NIG 3501670220220003722",
+        "GC-FIS-014",
         "DP 668/2021"
       ],
       "public_summary": "Located signed decree archives DI 113/2022 and records its stated reasoning and prior-route recital.",
@@ -2717,7 +2717,7 @@
       "official_reference": "DI 113/2022 / information-copy request",
       "matter_references": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "public_summary": "Located signed decision addresses the later information/copy request in DI 113/2022.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2750,7 +2750,7 @@
       "official_reference": "DI 113/2022 / information-copy request",
       "matter_references": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "public_summary": "Official notice of the 23 February DI 113/2022 decision is located.",
       "proof_level": "OFFICIAL_NOTICE_LOCATED",
@@ -2780,10 +2780,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "Located signed decree opens DI 22/2026 and records its archive/classification disposition.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2813,10 +2813,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A located signed act is individually controlled within the DI 22 joinder, archive-maintenance or certification sequence; no narrower subtype is inferred here.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2846,10 +2846,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A located signed act is individually controlled within the DI 22 joinder, archive-maintenance or certification sequence; no narrower subtype is inferred here.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2879,10 +2879,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A located signed act is individually controlled within the DI 22 joinder, archive-maintenance or certification sequence; no narrower subtype is inferred here.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2912,10 +2912,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A located signed act is individually controlled within the DI 22 joinder, archive-maintenance or certification sequence; no narrower subtype is inferred here.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2945,10 +2945,10 @@
       "channel": "SIGNED_DECREE",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A located signed act is individually controlled within the DI 22 joinder, archive-maintenance or certification sequence; no narrower subtype is inferred here.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -2978,10 +2978,10 @@
       "channel": "OFFICE_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A later office act records further remitted material joined to DI 22 and archived treatment maintained.",
       "proof_level": "OFFICIAL_NOTICE_AND_ACT_LOCATED_SIGNATURE_NORMALISATION_PENDING",
@@ -3011,10 +3011,10 @@
       "channel": "OFFICE_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A later office act records further remitted material joined to DI 22 and archived treatment maintained.",
       "proof_level": "OFFICIAL_NOTICE_AND_ACT_LOCATED_SIGNATURE_NORMALISATION_PENDING",
@@ -3044,10 +3044,10 @@
       "channel": "OFFICE_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "A later office act records further remitted material joined to DI 22 and archived treatment maintained.",
       "proof_level": "OFFICIAL_NOTICE_AND_ACT_LOCATED_SIGNATURE_NORMALISATION_PENDING",
@@ -3077,10 +3077,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "Second distinct 11-February signed decision joins a further filing and maintains the archive disposition.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -3110,10 +3110,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "public_summary": "Second distinct 13-February signed decision joins additional material linked to other prosecutorial routes and maintains archive.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -3143,10 +3143,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía de Área de Arrecife–Puerto del Rosario",
-      "official_reference": "DI 114/2025 / NIG 3501670220250003875",
+      "official_reference": "DI 114/2025 / LZ-FIS-045",
       "matter_references": [
         "DI 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "public_summary": "Three-page scanned archive decision is located; the visible substantive signature is generic and no person is attributed.",
       "proof_level": "OFFICIAL_NOTICE_AND_SCANNED_ACT_LOCATED; NATIVE_SEARCHABLE_SIGNATURE_CONTROL_DESIRABLE",
@@ -3176,10 +3176,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía de Área de Arrecife–Puerto del Rosario",
-      "official_reference": "DI 114/2025 / NIG 3501670220250003875",
+      "official_reference": "DI 114/2025 / LZ-FIS-045",
       "matter_references": [
         "DI 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "public_summary": "Official notice transmitting the DI 114/2025 archive decision is located.",
       "proof_level": "OFFICIAL_NOTICE_LOCATED",
@@ -3209,10 +3209,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Santa Cruz de Tenerife",
-      "official_reference": "DIP 20/2026 / NIG 3803870220260000387",
+      "official_reference": "DIP 20/2026 / TF-FIS-007",
       "matter_references": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "public_summary": "Signed decree opens DIP 20/2026 and orders territorial inhibition/remission to Las Palmas.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -3242,10 +3242,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Santa Cruz de Tenerife",
-      "official_reference": "DIP 20/2026 / NIG 3803870220260000387",
+      "official_reference": "DIP 20/2026 / TF-FIS-007",
       "matter_references": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "public_summary": "Separate signed oficio communicates archive/inhibition and the stated article 773 LECrim judicial route.",
       "proof_level": "SIGNED_ACT_LOCATED",
@@ -3275,10 +3275,10 @@
       "channel": "OFFICIAL_NOTICE_OR_CONTROLLED_ACT",
       "layer": "OFFICIAL_ACT_OR_CORRESPONDENCE",
       "office": "Fiscalía Provincial de Santa Cruz de Tenerife",
-      "official_reference": "DIP 20/2026 / NIG 3803870220260000387",
+      "official_reference": "DIP 20/2026 / TF-FIS-007",
       "matter_references": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "public_summary": "Official email notice transmits the decree and oficio.",
       "proof_level": "OFFICIAL_NOTICE_LOCATED",
@@ -10524,7 +10524,7 @@
       "master_id": "GC-FIS-017",
       "reference_literals": [
         "DIP 2/2026",
-        "NIG 3501670220260000245"
+        "GC-FIS-017"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10539,7 +10539,7 @@
       "master_id": "GC-FIS-017",
       "reference_literals": [
         "DIP 2/2026",
-        "NIG 3501670220260000245"
+        "GC-FIS-017"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10582,7 +10582,7 @@
       "master_id": "GC-CRI-008",
       "reference_literals": [
         "DP 1901/2026",
-        "NIG 3501643220260016977"
+        "GC-CRI-008"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "COURT_REQUESTS_FISCAL_REPORT",
@@ -10751,7 +10751,7 @@
       "master_id": "GC-FIS-014",
       "reference_literals": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10780,7 +10780,7 @@
       "master_id": "GC-FIS-014",
       "reference_literals": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10795,7 +10795,7 @@
       "master_id": "GC-FIS-014",
       "reference_literals": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10810,7 +10810,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10825,7 +10825,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10840,7 +10840,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10855,7 +10855,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10870,7 +10870,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10885,7 +10885,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10900,7 +10900,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10915,7 +10915,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10930,7 +10930,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10945,7 +10945,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10960,7 +10960,7 @@
       "master_id": "GC-FIS-016",
       "reference_literals": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10975,7 +10975,7 @@
       "master_id": "LZ-FIS-045",
       "reference_literals": [
         "DI 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -10990,7 +10990,7 @@
       "master_id": "LZ-FIS-045",
       "reference_literals": [
         "DI 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -11005,7 +11005,7 @@
       "master_id": "TF-FIS-007",
       "reference_literals": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -11020,7 +11020,7 @@
       "master_id": "TF-FIS-007",
       "reference_literals": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
@@ -11035,7 +11035,7 @@
       "master_id": "TF-FIS-007",
       "reference_literals": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "match_method": "EXACT_NORMALISED_REFERENCE_OR_CONTROLLED_OVERRIDE",
       "relationship_type": "ACT_IN_PROCEEDING",
