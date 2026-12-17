@@ -33,7 +33,10 @@ require("Laura Isabel Acosta Matos" not in people["PD-SP-P-0012"].get("aliases",
 require(institutions["PD-SP-I-0024"]["name"] == "Juzgado de Instrucción nº 2 de Arrecife", "first-instance organ drift")
 require(institutions["PD-SP-I-0025"]["name"] == "Audiencia Provincial de Las Palmas — Sección Segunda", "appellate organ drift")
 family = proceedings["PD-SP-R-0023"]
-require(family["nig"] == "3500443220180003508", "NIG drift")
+require(family["nig"] == "", "public tracking reference")
+require(set(family["master_register_ids"]) == {"LZ-JUD-003","LZ-APP-004"}, "source family drift")
+from public_tracking import verify_source
+verify_source("LZ-JUD-003", "cbcc6148a91798cfb1a94582dbbba2e4b47c06eed2bc8f5756e32c50f1551886")
 nodes = {node["master_register_id"]: node for node in family["proceeding_nodes"]}
 require(nodes["LZ-JUD-003"]["child_master_register_id"] == "LZ-APP-004", "first-instance child edge missing")
 require(nodes["LZ-APP-004"]["parent_master_register_id"] == "LZ-JUD-003", "appeal parent edge missing")

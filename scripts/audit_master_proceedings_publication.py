@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+from public_tracking import public_value, audit as audit_tracking
 import csv
 import hashlib
 import json
@@ -194,8 +195,9 @@ def main() -> int:
     if unknown_treatments:
         errors.append("canonical CSV contains unreviewed public treatments")
 
+    audit_tracking()
     expected_public = [
-        {field: row.get(field, "") or "" for field in FIELD_ALLOWLIST}
+        {field: public_value(field, row.get(field, "") or "") for field in FIELD_ALLOWLIST}
         for row in rows
         if (row.get("Public_Treatment") or "").strip() in PUBLIC_TREATMENTS
     ]

@@ -8,6 +8,8 @@ of downloading the canonical source and filtering it client-side.
 
 from __future__ import annotations
 
+from public_tracking import public_value
+
 import argparse
 import csv
 import hashlib
@@ -147,7 +149,7 @@ def build_projection() -> dict[str, object]:
                     raise ProjectionError(
                         f"canonical CSV line {line_number} field {field} contains a forbidden {label}"
                     )
-        records.append(public_record)
+        records.append({k: public_value(k, v) for k, v in public_record.items()})
 
     if len(source_ids) != len(set(source_ids)):
         raise ProjectionError("canonical CSV contains duplicate Master_ID values")
