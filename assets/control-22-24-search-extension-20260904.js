@@ -17,7 +17,7 @@
 
   const c21Terms = ['control 21','ref 21','daily reference 21','referencia diaria 21','25 junio 2026','25 june 2026','private actors complaint','denuncia actores privados','dp1901','dp 1901'];
   const c22Terms = [
-    'control 22','dp 1956','1956 2026','nig 3501643220260016826','iup li2026016921',
+    'control 22','dp 1956','1956 2026','control 22 dp 1956',
     'denuncia administrador concursal','insolvency administrator complaint','borja rodriguez batllori',
     'francisco de borja rodriguez batllori laffitte','administrador concursal denuncia',
     'sobreseimiento provisional administrador concursal','complaint control 22'
