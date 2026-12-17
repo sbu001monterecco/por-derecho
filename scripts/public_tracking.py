@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-SPACE = r"(?:[ \t\u00a0\u2000-\u200a\u202f]|&(?:nbsp|#0*160|#x0*a0);)"
+SPACE = r"(?:[ \t\u00a0\u00ad\u2000-\u2015\u202f\u205f\u2060\u2212\ufeff]|&(?:nbsp|shy|ZeroWidthSpace|ndash|mdash|hyphen|#0*160|#x0*a0);)"
 SEP = r"(?:[.-]|" + SPACE + r"){0,8}"
 NUMBER = re.compile(
     r"(?<!\d)" + SEP.join((r"\d{5}",r"\d{2}",r"\d",r"(?:19|20)\d{2}",r"\d{7}"))
@@ -15,6 +15,8 @@ NUMBER = re.compile(
     re.I,
 )
 FILES = (
+    "institutional-communications-register-v1.json", "fiscalia-proceedings-link-assertions-v1.json",
+    "fiscalia-proceedings-interconnectivity-v1.json",
     "control-21-22-24-continuity-v1.json", "dp1901-direct-action-state-20260920.json",
     "fiscalia-response-correspondence.json", "matter-identity-registry-v1.people.json",
     "matter-identity-registry-v1.proceedings.json", "ministerio-fiscal-adverse-party-full-notice-v1.json",

@@ -25,7 +25,7 @@ class TrackingTests(unittest.TestCase):
         self.assertEqual(len(policy.verify_register()), 131)
         with self.assertRaises(AssertionError):
             policy.verify_register("0" * 64)
-        for sep in ("&nbsp;", "&#160;", "&#xa0;", "\u00a0", "\u202f"):
+        for sep in ("&nbsp;", "&#160;", "&#xa0;", "\u00a0", "\u202f", "\u200b", "\u00ad", "\u2011", "\u2013", "\u2060", "\ufeff", "&shy;", "&ndash;"):
             with self.assertRaises(AssertionError):
                 policy.check(sep.join(["00000", "00", "1", "2020", "0000000"]), "synthetic")
 
