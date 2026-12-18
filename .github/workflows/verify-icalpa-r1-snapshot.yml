@@ -48,6 +48,18 @@ jobs:
               ('es/icalpa-mesa-del-ponente/dip-80-2026/manual-vivo/', 4826, '46a880b585895ddac858406b9e4e8667376fcd3357c100249b4f8da5445c6a8e', True),
               ('es/icalpa-mesa-del-ponente/dip-80-2026/revision-criminal-institucional/', 15788, '65f8450fce1b110695b3ee21b4e601368aad4611b1c9622ab3aef13389e96cea', True),
           ]
+          # Rebuilt from the same GitHub commit by mapping its project and origin links
+          # to the canonical GitLab Pages mount. Compare raw bytes without normalization.
+          gl_rows = {
+              9: (11643, '53bb3733781e0268abd2999e8648595fbee53437b6bde98fe0befda89c91034a'),
+              10: (15789, '8f71ad0435b7a7bff6cf7125d49a7e0665f20c5e20c3cd55025cbfb130e449d1'),
+              11: (4945, '99a9cc46283eed389d1e28fe7370bc36512b79fd8a62eb1959461cabcfb55612'),
+              12: (8721, '6947975e70fff47b1e75322ca1aadc3c0c55d08f85b76d4ba3920d792fcefe3f'),
+              15: (11873, '8cdcb2b954880579b8b0a4d3331aceee798c734708a189d85a74d3160ba570de'),
+              16: (8919, 'c3636b6ce6eb370b0b801f957d9c6e1e94f36d08f02ddd6fdeaf342c9b24a9bd'),
+              17: (5096, 'fe2478f94030f305e46eb680ff5a56add7c25a6b0658b0eaa4392e87546c2668'),
+              18: (16058, '04d7326033ea1371e9d4cc5f87d8dbdcfeeab97cf1ba0212d37a4fbfe4a6d76e'),
+          }
           hosts = {
               "mirror": ("sbu001monterecco.github.io", "/por-derecho/"),
               "canonical": ("por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io", "/"),
@@ -56,6 +68,8 @@ jobs:
           def verify(item):
               origin, n, route, length, expected = item
               host, prefix = hosts[origin]
+              if origin != "mirror":
+                  length, expected = gl_rows[n]
               conn = http.client.HTTPSConnection(host, timeout=16)
               try:
                   conn.request("GET", prefix + route, headers={"User-Agent": "Por-Derecho-Pages-Verification/1.0", "Accept-Encoding": "identity"})
@@ -64,6 +78,11 @@ jobs:
                       return [origin, n, "HTTP", reply.status]
                   body = reply.read(length + 65536)
                   if len(body) != length or sha256(body).hexdigest() != expected:
+                      if n==11 and origin=="canonical":
+                          import re
+                          # Only byte counts and tag indexes, never content
+                          mirror = body.replace(b"https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/por-derecho-setup-or-gitlab-setup/", b"https://sbu001monterecco.github.io/por-derecho/").replace(b"/por-derecho-setup-or-gitlab-setup/", b"/por-derecho/")
+                          print("R1_LAYOUT",len(mirror),[len(x) for x in mirror.split(b"<")], [len(x) for x in re.findall(rb'(?:href|src|data-data)="([^"]+)"',body)])
                       return [origin, n, "digest mismatch", len(body), sha256(body).hexdigest(), body.count(b"[withheld / reservado]")]
                   return [origin, n, "exact"]
               except (OSError, http.client.HTTPException) as error:
