@@ -42,10 +42,10 @@ jobs:
             'gitlab-project':'https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/por-derecho-setup-or-gitlab-setup/'
           };
           const rows = [
-            {"kind": "landing", "lang": "en", "path": "en/icalpa-dip-79-appeal/", "size": 11701, "digest": "92e8d0fbf0eb48d1f0054fbc74cd28f1733216db33f8c6f4810b5fcf1b16bc4a"},
+            {"kind": "landing", "lang": "en", "path": "en/icalpa-dip-79-appeal/", "size": 11522, "digest": "1f67c48804a18b37a9bb6c2d2a9b0e91a9b6034355ddcc4bc70d224d7f348008"},
             {"kind": "band2", "lang": "en", "path": "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-en.svg", "size": 11331, "digest": "9525a21a6e26578368d03bebe10e2d2e246a14a5823bbf16d73909dfad417355"},
             {"kind": "tracks", "lang": "en", "path": "assets/visuals/icalpa-dip80/icalpa-multitrack-ragplus-20261218-en.svg", "size": 5360, "digest": "8d418f7afdf75a849653eb2ca25c07ac8af5fe6248acd20a7f822766841afd91"},
-            {"kind": "landing", "lang": "es", "path": "es/icalpa-dip-79-alzada/", "size": 12151, "digest": "7ecee5b3504f2a8e6b649375a892700b669fcc2b4c55bbffc28a70ee556b3cb2"},
+            {"kind": "landing", "lang": "es", "path": "es/icalpa-dip-79-alzada/", "size": 12001, "digest": "4a65a12de261a10d2ec509ca673597451723ad2320b4243a3ab6c342421b34b5"},
             {"kind": "band2", "lang": "es", "path": "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-es.svg", "size": 11860, "digest": "0261759568030b519926b30e9ce8f8d569fd152ace87ba72091a01cec2841994"},
             {"kind": "tracks", "lang": "es", "path": "assets/visuals/icalpa-dip80/icalpa-multitrack-ragplus-20261218-es.svg", "size": 5411, "digest": "a64ea458905ab0b5fa7487939d844759cc895631100aadbdacba11812c02e789"},
             {"kind": "insert", "lang": "en", "path": "en/icalpa-complaint-roadmap/", "size": 1120, "digest": "819089463e21ad9e452faaef8c3a2de578006cd1488bdd04013c02a8713a54b6"},
