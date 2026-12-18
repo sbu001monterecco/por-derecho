@@ -125,7 +125,20 @@ try {
     const lang = readerRoute.startsWith('/en/') ? 'en' : 'es';
     const redaction = '[withheld / reservado]';
     const markup = await page.content();
-    if (/REGAGE\d+e\d+/i.test(markup)) fail(`${readerRoute}: registration reference exposed`);
+    // Report locations only. Never copy tracking values into the CI log.
+    const exposed = await page.evaluate(() => {
+      const match = /REGAGE\d+e\d+/i;
+      const shape = node => [node.tagName, ...node.classList].filter(x => /^[a-z_-]{1,60}$/i.test(x)).join('.');
+      return Array.from(document.querySelectorAll('*')).flatMap(el => {
+        const attrs = [...el.attributes].filter(a => match.test(a.value)).map(a => a.name);
+        if ([...el.childNodes].some(n => n.nodeType === 3 && match.test(n.textContent))) attrs.push('text');
+        if (!attrs.length) return [];
+        const path = [];
+        for (let node = el; node && path.length < 5; node = node.parentElement) path.push(shape(node));
+        return [path.reverse().join(' > ') + ' ' + attrs.join(',')];
+      });
+    });
+    if (/REGAGE\d+e\d+/i.test(markup)) fail(`${readerRoute}: registration reference exposed in ${exposed.length} elements: ${[...new Set(exposed)].slice(0, 8).join(' | ')}`);
     for (const item of october.items) {
       const target = `communication-${item.event_id}`;
       const card = page.locator(`article#${target}`);
