@@ -80,9 +80,12 @@ jobs:
                   if len(body) != length or sha256(body).hexdigest() != expected:
                       if n==11 and origin=="canonical":
                           import re
-                          # Only byte counts and tag indexes, never content
-                          mirror = body.replace(b"https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/por-derecho-setup-or-gitlab-setup/", b"https://sbu001monterecco.github.io/por-derecho/").replace(b"/por-derecho-setup-or-gitlab-setup/", b"/por-derecho/")
-                          print("R1_LAYOUT",len(mirror),[len(x) for x in mirror.split(b"<")], [len(x) for x in re.findall(rb'(?:href|src|data-data)="([^"]+)"',body)])
+                          # Only the public casebook data path, excluding query, fragment and identifiers.
+                          app = re.search(rb'data-data="(/por-derecho-setup-or-gitlab-setup/[a-z0-9._/-]{1,60}[.]json)"',body)
+                          if app:
+                              print("CASEBOOK_PUBLIC_PATH",app.group(1).decode("ascii"))
+                          else:
+                              print("Casebook path requires review")
                       return [origin, n, "digest mismatch", len(body), sha256(body).hexdigest(), body.count(b"[withheld / reservado]")]
                   return [origin, n, "exact"]
               except (OSError, http.client.HTTPException) as error:
