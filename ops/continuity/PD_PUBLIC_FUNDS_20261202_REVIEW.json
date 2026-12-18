@@ -1,0 +1,157 @@
+{
+  "id": "PD-PUBLIC-FUNDS-INSTITUTIONAL-TRACEABILITY-20261202-001",
+  "status": "DRAFT_REVIEW_ONLY",
+  "protected_merge": "HOLD",
+  "live_deployment": "HOLD",
+  "baselines": {
+    "github": "7fdde40dc85072695deff6e4c851ecf7da16a916",
+    "gitlab": "c2352eb1b5f389cfc3e0b65aaa43621aad64fd1f"
+  },
+  "public_source_review": "PENDING",
+  "browser_render": "PENDING",
+  "ci": "RECHECK_REQUIRED_AFTER_NAMESPACE_CORRECTION",
+  "pages": [
+    "en/institutional-records/index.html",
+    "es/registros-institucionales/index.html",
+    "en/regional-incentives-gc836-p06/index.html",
+    "es/incentivos-regionales-gc836-p06/index.html",
+    "en/ricpe-hnt-gc836-traceability/index.html",
+    "es/ricpe-hnt-gc836-trazabilidad/index.html",
+    "en/institutionalisation-chain-ric-eu-incentives/index.html",
+    "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html",
+    "en/snca-eu-funds-traceability/index.html",
+    "es/snca-fondos-europeos-trazabilidad/index.html",
+    "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+    "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+    "en/cnmv-ricpe-verification/index.html",
+    "es/cnmv-ricpe-verificacion/index.html",
+    "en/canary-islands-external-audit/index.html",
+    "es/audiencia-cuentas-canarias/index.html",
+    "en/intervencion-general-699645-2026/index.html",
+    "es/intervencion-general-699645-2026/index.html",
+    "en/updates/index.html",
+    "es/actualizaciones/index.html",
+    "en/index.html",
+    "es/index.html",
+    "en/mynd-yaiza-european-funds-public-record/index.html",
+    "es/registro-publico-mynd-yaiza-fondos-europeos/index.html",
+    "ctbg-ac2000001007594-gc836.html",
+    "en/search/index.html",
+    "es/buscar/index.html"
+  ],
+  "planned_routes": {
+    "hub": [
+      "institutional-records",
+      "registros-institucionales"
+    ],
+    "grant": [
+      "regional-incentives-gc836-p06",
+      "incentivos-regionales-gc836-p06"
+    ],
+    "trace": [
+      "ricpe-hnt-gc836-traceability",
+      "ricpe-hnt-gc836-trazabilidad"
+    ],
+    "chain": [
+      "institutionalisation-chain-ric-eu-incentives",
+      "cadena-instrumentalizacion-ric-fondos-incentivos"
+    ],
+    "registry": [
+      "insolvency-36-2012-registry-ob-rem-notice",
+      "concurso-36-2012-aviso-registro-ob-rem"
+    ],
+    "snca": [
+      "snca-eu-funds-traceability",
+      "snca-fondos-europeos-trazabilidad"
+    ],
+    "cnmv": [
+      "cnmv-ricpe-verification",
+      "cnmv-ricpe-verificacion"
+    ],
+    "audit": [
+      "canary-islands-external-audit",
+      "audiencia-cuentas-canarias"
+    ],
+    "comptroller": [
+      "intervencion-general-699645-2026",
+      "intervencion-general-699645-2026"
+    ]
+  },
+  "visuals": [
+    "chain",
+    "timeline",
+    "matrix",
+    "money",
+    "property",
+    "access"
+  ],
+  "shared": [
+    "assets/data/public-funds-institutional-events-v1.json",
+    "assets/public-funds-traceability-v1.css",
+    "assets/public-funds-traceability-v1.js",
+    "scripts/validate_public_funds_traceability_20261202.py",
+    "scripts/render_public_funds_review_20261202.py"
+  ],
+  "legacy_reconciliation": {
+    "pages": [
+      "en/mynd-yaiza-european-funds-public-record/index.html",
+      "es/registro-publico-mynd-yaiza-fondos-europeos/index.html",
+      "ctbg-ac2000001007594-gc836.html"
+    ],
+    "github_public_dependencies_restored": 6,
+    "exact_blob_identity": "Verified at blob creation; independent branch readback required."
+  },
+  "search": "Focused institutional register free-text and state filtering plus both search-page gateways; sitewide generated index rebuild and verification remain release gates.",
+  "review_record_namespace": "ops/continuity",
+  "publication_integrity_classification": "REVIEW_ONLY_NOT_RELEASE_MANIFEST",
+  "review_scope": "27 page files; six visuals; 17 events; 6 exact legacy public dependencies; source/redaction/legal and merge/deploy HOLD",
+  "closeout_checkpoint": {
+    "date": "2026-12-15",
+    "predecessor_review_tips": {
+      "github": "b4f584b6e44df3c61bb3c2c4b5d218c9e1f30975",
+      "gitlab": "6211233be33940b88452a20b3e14d93093b252a6"
+    },
+    "previous_source_browser_review": "PASS (GitHub run 46896686633; GitLab job 18571063559)",
+    "failed_existing_ci": "GitHub insolvency canonical-name gate on one inherited public derivative; GitLab legacy gate refused context outside its exact predecessor MR/protected main",
+    "derivative_editorial_correction": {
+      "path": "assets/ctbg-ac1007594/A02_transcripcion_publica.txt",
+      "previous_blob": "9416dd3c00e237e7cfbf4c278561ecd52d0f3971",
+      "previous_sha256": "ef6423134e54c889318df7d57f87f61966bf2fcf0c5bc56ac77d1d9812139ebc",
+      "description": "One spelling normalization to canonical E003, annotated. Original historical derivative retained at pinned commits; not an original-document edit."
+    },
+    "latest_observed_main": {
+      "github": "9f314e5c1d680f7a57e7fdf6900c6bd7feb01774",
+      "gitlab": "5051913f977fbe6f1065416802211c235866acf1"
+    },
+    "release": "HOLD; branch predates subsequent main changes; reconcile overlays, successor releases, redaction and exact reviewed scope, do not blind merge",
+    "full_site_search": "NOT VERIFIED",
+    "live": "NOT DEPLOYED"
+  },
+  "current_reconciliation": {
+    "mode": "DRAFT_ONLY",
+    "host": "github",
+    "main": "284885bfe074666e858517183c88d346fae99973",
+    "draft_parent": "e0aa25cc4fd01bc6ad20701bbb2889f0c9977886",
+    "event_index_sha256": "b2e8ab2dc0dd0d328d378ffa786ce0ce29dee080d2964d95763e733ae1212695",
+    "source_review_pending_ids": [
+      "pdpf-20221114-39dec1745b",
+      "pdpf-20230526-a166e66c7b",
+      "pdpf-20240624-bc88654222",
+      "pdpf-20250520-5c502489ea",
+      "pdpf-20260116-7d9a5c128a",
+      "pdpf-20260126-d305811e0d",
+      "pdpf-20260615-6e20a28f4f",
+      "pdpf-20260730-f65fc651eb",
+      "pdpf-20261027-a6610aa770",
+      "pdpf-20261029-6dbae3744a"
+    ],
+    "production": false,
+    "sitewide_index_verified": false,
+    "legacy_registry_numbers_withheld": [
+      "ctbg-ac2000001007594-gc836.html",
+      "assets/ctbg-ac1007594/A03bis_incidencia_acceso_publica.txt",
+      "assets/ctbg-ac1007594/filing-receipt-public.txt",
+      "assets/data/ctbg-ac1007594-filing-20260910.json"
+    ]
+  }
+}
