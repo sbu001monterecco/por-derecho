@@ -1,24 +1,24 @@
 {
   "schema": "por-derecho.operational-truth.production-status.v2",
   "record_type": "OBSERVED_GITHUB_PAGES_DEPLOYMENT",
-  "observed_at": "2026-09-19T22:01:42Z",
+  "observed_at": "2026-12-18T11:25:28Z",
   "production_repository": "sbu001monterecco/por-derecho",
   "production_branch": "main",
   "public_host": "https://sbu001monterecco.github.io/por-derecho/",
-  "served_sha": "1e96f0d97323ba4c10ad0b7341d28017d6fa26dd",
-  "source_tree_sha": "78384988b8840479dd194ed559e1cc7990a25a3e",
+  "served_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad",
+  "source_tree_sha": "06d5d6abbb7315f122ac42846fa0fcaa0c3e00e6",
   "deployment": {
     "platform": "GitHub Pages",
     "workflow_name": "pages build and deployment",
     "workflow_path": "dynamic/pages/pages-build-deployment",
-    "workflow_run_id": 35469702999,
-    "run_number": 1630,
+    "workflow_run_id": 50284726396,
+    "run_number": 1966,
     "event": "dynamic",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-09-19T21:12:20Z",
-    "completed_at": "2026-09-19T21:13:29Z",
-    "head_sha": "1e96f0d97323ba4c10ad0b7341d28017d6fa26dd"
+    "created_at": "2026-12-18T11:21:15Z",
+    "completed_at": "2026-12-18T11:22:36Z",
+    "head_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad"
   },
   "verification": {
     "state": "DEPLOYED_BUILD_SUCCESS",
@@ -44,7 +44,7 @@
       ],
       "limits": "Publication verification proves only the recorded deployment and public-route markers; it is not proof of the attributed enterprise allegation, any person's guilt, Penal Code articles 570 bis or 570 ter, an original pact, or evidential support from the Phase-A manifest."
     },
-    "meaning": "GitHub recorded a successful Pages build for the served SHA. This refresh does not claim a new exact route-content readback for that SHA; the separately preserved specialist release remains historical evidence only."
+    "meaning": "GitHub Pages deployed the recorded commit. The whole deployment remains at build verification level. Job 155100600831 separately matched the bounded ICALPA R1 static inventory after deployment. The August specialist release is historical."
   },
   "specialist_state_routing": {
     "unitary_case_and_evidence_state": "ops/CURRENT_UNITARY_STATE.json",
