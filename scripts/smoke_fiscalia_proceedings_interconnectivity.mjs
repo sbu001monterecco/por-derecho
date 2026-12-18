@@ -124,6 +124,8 @@ try {
     // The source, canonical and projected reference equality checks still apply.
     const lang = readerRoute.startsWith('/en/') ? 'en' : 'es';
     const redaction = '[withheld / reservado]';
+    const status = await page.locator('.ir-status div:first-child strong').first().innerText();
+    if (!/ICALPA/i.test(status) || !/Fourteen|Catorce/i.test(status)) fail(`${readerRoute}: historic script has replaced the current supplemented register`);
     const markup = await page.content();
     // Report locations only. Never copy tracking values into the CI log.
     const exposed = await page.evaluate(() => {
