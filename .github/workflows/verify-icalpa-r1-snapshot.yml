@@ -81,11 +81,14 @@ jobs:
                       if n==11 and origin=="canonical":
                           import re
                           # Only the public casebook data path, excluding query, fragment and identifiers.
-                          app = re.search(rb'data-data="(/por-derecho-setup-or-gitlab-setup/[a-z0-9._/-]{1,60}[.]json)"',body)
-                          if app:
-                              print("CASEBOOK_PUBLIC_PATH",app.group(1).decode("ascii"))
-                          else:
-                              print("Casebook path requires review")
+                          tag = re.search(rb'<body [^>]+>',body)
+                          if tag:
+                              print("CASEBOOK_ATTRS",re.findall(rb'([a-z-]+)="',tag.group()))
+                              for item in re.findall(rb'="([^"]*)"',tag.group()):
+                                  if b"/assets/" in item and re.fullmatch(rb'[A-Za-z0-9._/-]+[.]json',item):
+                                      print("CASEBOOK_JSON",item.decode("ascii"))
+                                  else:
+                                      print("CASEBOOK_PART",len(item),item.count(b"/por-derecho-setup-or-gitlab-setup/"),item.endswith(b"icalpa-dip-80-2026-casebook.json"),item.count(b"/"))
                       return [origin, n, "digest mismatch", len(body), sha256(body).hexdigest(), body.count(b"[withheld / reservado]")]
                   return [origin, n, "exact"]
               except (OSError, http.client.HTTPException) as error:
