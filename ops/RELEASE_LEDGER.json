@@ -1,11 +1,11 @@
 {
   "schema": "por-derecho.operational-truth.release-ledger.v1",
   "record_type": "APPEND_ONLY_RELEASE_LEDGER",
-  "control_date": "2026-09-19",
+  "control_date": "2026-12-18",
   "append_only": true,
-  "coverage": "Seeded with the controlling rollback anchor and principal observed releases from 24–26 August 2026; appended with the 19 September 2026 current-main observation. Earlier release backfill remains open.",
+  "coverage": "Seeded with the controlling rollback anchor and principal observed releases from 24–26 August 2026; appended with the 19 September 2026 current-main observation. Earlier release backfill remains open. The 18 December entry records the ICALPA verification release.",
   "ordering": "Records are chronological by effective_at. Existing records must not be silently removed or rewritten; corrections are appended below and identify the affected release_id. current_at_observation records that a release was current at its own observation time, so multiple historical entries may retain true; latest_observation_release_id identifies the latest observation.",
-  "latest_observation_release_id": "operational-truth-observation-20260919-main-1e96f0d",
+  "latest_observation_release_id": "operational-truth-observation-20261218-main-823a13d",
   "releases": [
     {
       "release_id": "five-actor-preservation-guard-20260824-pr922",
@@ -175,6 +175,25 @@
       "live_verification_job_id": null,
       "scope": "Observed the 19 September current-main deployment after PR #1668. The release itself includes a public continuity module; this ledger entry is an operational observation, not a new specialist verification.",
       "limits": "GitHub recorded a successful Pages deployment for the stated SHA. No exact route-content readback is recorded in this operational refresh; it is not proof of a public route's byte content, any case allegation, legal status, guilt, or GitLab recovery/parity."
+    },
+    {
+      "release_id": "operational-truth-observation-20261218-main-823a13d",
+      "source_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad",
+      "source_tree_sha": "06d5d6abbb7315f122ac42846fa0fcaa0c3e00e6",
+      "pull_request": 2197,
+      "state": "DEPLOYED_BUILD_SUCCESS",
+      "website_content_changed": false,
+      "current_at_observation": true,
+      "rollback_eligible": false,
+      "effective_at": "2026-12-18T11:22:36Z",
+      "observed_at": "2026-12-18T11:25:28Z",
+      "pages_run_id": 50284726396,
+      "pages_run_number": 1966,
+      "live_verification_run_id": null,
+      "live_verification_run_number": null,
+      "live_verification_job_id": null,
+      "scope": "PR #2197 added the read-only ICALPA verification workflow. The public website sources were unchanged. Job 155100600831 measured the bounded R1 static inventory after the Pages deployment.",
+      "limits": "This entry records deployment. The separate snapshot comparison excludes dynamic casebook parity and does not establish site-wide content equality, cache clearance or a case finding."
     }
   ],
   "corrections": [
