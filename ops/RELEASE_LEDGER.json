@@ -193,7 +193,7 @@
       "live_verification_run_number": null,
       "live_verification_job_id": null,
       "scope": "PR #2197 added the read-only ICALPA verification workflow. The public website sources were unchanged. Job 155100600831 measured the bounded R1 static inventory after the Pages deployment.",
-      "limits": "This entry records deployment. The separate snapshot comparison excludes dynamic casebook parity and does not establish site-wide content equality, cache clearance or a case finding."
+      "limits": "A deployment receipt is not proof of site-wide content equality, cache clearance or a case finding. The separate snapshot comparison excludes dynamic casebook parity."
     }
   ],
   "corrections": [
