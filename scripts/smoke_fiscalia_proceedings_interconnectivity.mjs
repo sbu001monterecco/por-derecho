@@ -169,6 +169,7 @@ try {
         fail(`${readerRoute}: ${target} did not scroll into the visible viewport`);
       }
     }
+    if (/REGAGE\d+e\d+/i.test(await page.content())) fail(`${readerRoute}: registration reference exposed after fragment navigation`);
     await page.close();
   }
 
