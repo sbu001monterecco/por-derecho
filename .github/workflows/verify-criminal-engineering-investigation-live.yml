@@ -13,6 +13,7 @@ on:
       - 'es/implementacion-registral-finca-por-finca/**'
       - 'en/land-registry-implementation-property-by-property/**'
       - 'assets/site.js'
+      - 'assets/site-pre-matkator-8584-20260903.js'
       - 'assets/site-pre-treasury-154-hq-20260828.js'
       - 'assets/site-pre-intervencion-highlight-20260820.js'
       - 'assets/site-pre-intervencion-highlight-before-eg95-20260823.js'
@@ -70,9 +71,16 @@ jobs:
                   'POR DERECHO CENTRAL ALLEGATION', 'The eight phases of the alleged engineering', 'Right of response']),
               'case_module': (f'{base}/assets/case-information-architecture-20260819.js?{query}', [
                   'data-case-context-gateway', 'case-issue-register', 'LIVE_VERIFIED =']),
+              # Check each actual handoff. The Treasury URL in a comment on site.js
+              # is not sufficient evidence that the earlier module is loaded.
               'outer_loader': (f'{base}/assets/site.js?{query}', [
-                  'site-pre-treasury-154-hq-20260828.js?v=20260828a',
-                  'data-pre-treasury-154-site-loader']),
+                  "legacy.src = new URL('site-pre-matkator-8584-20260903.js?v=20260903a', current.src).href",
+                  "legacy.setAttribute('data-pre-matkator-8584-site-loader','20260903a')",
+                  'document.head.appendChild(legacy)']),
+              'matkator_loader': (f'{base}/assets/site-pre-matkator-8584-20260903.js?{query}', [
+                  "prior.src = new URL('site-pre-treasury-154-hq-20260828.js?v=20260828a', current.src).href",
+                  'document.head.appendChild(prior)',
+                  "prior.setAttribute('data-pre-treasury-154-site-loader', '20260828')"]),
               'pre_treasury_loader': (f'{base}/assets/site-pre-treasury-154-hq-20260828.js?{query}', [
                   'site-pre-intervencion-highlight-20260820.js?v=20260824e',
                   'data-pre-intervencion-site-loader']),
