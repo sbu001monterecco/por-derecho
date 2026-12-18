@@ -1,0 +1,87 @@
+name: Verify the ICALPA R1 public release snapshot
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/verify-icalpa-r1-snapshot.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-icalpa-r1-snapshot.yml'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare exact public files on GitHub Pages and both GitLab Pages aliases
+        shell: bash
+        run: |
+          python3 -I -B -S - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from datetime import datetime, timezone
+          from hashlib import sha256
+          import http.client
+          import json
+          
+          # Immutable public snapshot of the 18 changed files in #2195.
+          # Each shared reader must also match both canonical public aliases.
+          rows = [
+              ('CHATGPT_START_HERE.md', 137594, '3a491c04ab066770425d79ad21a6c61486407a5e8122fa9ebb2d25aa5acbb760', False),
+              ('archive/ICALPA_ICATF_CORRESPONDENCE_AND_RAPPORTEUR_INDEPENDENCE_CONTROL_21SEP2026.md', 3550, 'fac96bb2fd7f6b7406298f1abac793d4826d16564d4aa3a70194bca7a4bd8b13', False),
+              ('archive/ICALPA_ICATF_CORRESPONDENCE_INDEPENDENCE_CONTROL_21SEP2026.md', 3560, 'cd2868f26e2eb31c209f5c4cf503fe5b8d3edbc7b3e273292b453c872a0990f3', False),
+              ('assets/data/icalpa-correspondence-register-2025-2026.json', 41416, '98a67dfd296aeafdb441a3d712697b29dd3a993f973aa9b90c2f756bd43b5ef1', False),
+              ('assets/data/icalpa-icatf-correspondence-register-20260921.json', 31833, '308c1d88583454a49efebeb78d98abb1ca487ccb1998cb34fbc5413f842be9d2', False),
+              ('docs/deletion-audits/2026-08-20-icalpa-dip79-dip80-thread.md', 7092, 'be446e4cbadab059d518664c0596111e101136f35504ca7117a82716e795b830', False),
+              ('en/icalpa-correspondence-2025-2026/', 37193, 'd806ea0a494334651bd3c3dc6cac699f9e71ecb0fa4f0ac563a980353f488919', False),
+              ('en/icalpa-icatf-correspondence-2025-2026/', 16966, 'ba475edf6c7e6fa2c6c8be8a62acecdf0fcf14b96d0f09236b30a55ad4d2dfcb', False),
+              ('en/icalpa-rapporteur-workbench/dip-79-2026/communication-sent-20-august-2026/', 11373, 'd5b2eed64b44eecd13d86d329f772bb975f89695baa3b3971a6188de5110618a', True),
+              ('en/icalpa-rapporteur-workbench/dip-80-2026/criminal-institutional-review/', 15519, '6ced8147d8763168bdf692434446d4c8a143aedce72df6d3e4e024036433c932', True),
+              ('en/icalpa-rapporteur-workbench/dip-80-2026/living-casebook/', 4675, 'f76cea5a86a6558584d7ad723a102e228f549bc9f081139897508b9adb8e0aee', True),
+              ('en/icalpa-rapporteur-workbench/dip-80-2026/urgent-communication-20-august-2026/', 8473, '2079805b42bbc97fd4c618a717c422ec6ad520fe277af2de5624d678d3b1e8ac', True),
+              ('es/icalpa-correspondencia-2025-2026/', 38073, '1ddd0b5b3e1ddce82afc76d4e4a73f8e1888b145568b0b8d9901556d4554ac9a', False),
+              ('es/icalpa-icatf-correspondencia-2025-2026/', 17395, 'a06a27d7b450234f7219148d4923c7d8e0baec139c549fc477d6ecaf4d594e21', False),
+              ('es/icalpa-mesa-del-ponente/dip-79-2026/comunicacion-enviada-20-agosto-2026/', 11603, '36e22b3cf90ac3f98ecf16ab44830af2a5d262dfd44f4969ad05c043a245a6cf', True),
+              ('es/icalpa-mesa-del-ponente/dip-80-2026/comunicacion-urgente-20-agosto-2026/', 8671, 'f4833ca4be22a0dbead856505f46079bd2235da956e6c13ea3e0da6174796c97', True),
+              ('es/icalpa-mesa-del-ponente/dip-80-2026/manual-vivo/', 4826, '46a880b585895ddac858406b9e4e8667376fcd3357c100249b4f8da5445c6a8e', True),
+              ('es/icalpa-mesa-del-ponente/dip-80-2026/revision-criminal-institucional/', 15788, '65f8450fce1b110695b3ee21b4e601368aad4611b1c9622ab3aef13389e96cea', True),
+          ]
+          hosts = {
+              "mirror": ("sbu001monterecco.github.io", "/por-derecho/"),
+              "canonical": ("por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io", "/"),
+              "alias": ("por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io", "/por-derecho-setup-or-gitlab-setup/"),
+          }
+          def verify(item):
+              origin, n, route, length, expected = item
+              host, prefix = hosts[origin]
+              conn = http.client.HTTPSConnection(host, timeout=16)
+              try:
+                  conn.request("GET", prefix + route, headers={"Accept-Encoding": "identity", "Cache-Control": "no-cache"})
+                  reply = conn.getresponse()
+                  if reply.status != 200:
+                      return [origin, n, "HTTP", reply.status]
+                  body = reply.read(length + 1)
+                  if len(body) != length or sha256(body).hexdigest() != expected:
+                      return [origin, n, "digest mismatch"]
+                  return [origin, n, "exact"]
+              except (OSError, http.client.HTTPException) as error:
+                  return [origin, n, type(error).__name__]
+              finally:
+                  conn.close()
+          
+          checks = [(origin, n, route, size, wanted)
+                    for n, (route, size, wanted, shared) in enumerate(rows, 1)
+                    for origin in hosts if shared or origin == "mirror"]
+          if len({r[0] for r in rows}) != 18 or len(checks) != 34:
+              raise SystemExit("Incorrect snapshot scope")
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              results = list(pool.map(verify, checks))
+          issues = [v for v in results if v[2] != "exact"]
+          counts = {k: sum(1 for name, _, result, *_ in results if k == name and result == "exact") for k in hosts}
+          print("ICALPA_R1_LIVE", json.dumps({"checked": datetime.now(timezone.utc).isoformat(),
+                "snapshot": "37db71f013a458c3b512b006379c77d5a57cf153", "exact": counts, "issues": issues}))
+          if issues:
+              raise SystemExit("Check active deployment and snapshot before another observation")
+          PY
