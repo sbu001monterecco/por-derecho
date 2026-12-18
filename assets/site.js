@@ -91,14 +91,6 @@
   legacy.src = new URL('site-pre-matkator-8584-20260903.js?v=20260903a', current.src).href;
   legacy.async = false;
   legacy.setAttribute('data-pre-matkator-8584-site-loader','20260903a');
-  legacy.addEventListener('load', () => {
-    const inherited = document.querySelectorAll('script[data-pre-treasury-154-site-loader]');
-    const expected = new URL('site-pre-treasury-154-hq-20260828.js?v=20260828a', current.src).href;
-    if (inherited.length !== 1 || inherited[0].src !== expected ||
-        inherited[0].getAttribute('data-pre-treasury-154-site-loader') !== '20260828') {
-      console.error('Inherited Treasury loader is missing, duplicated or has changed.');
-    }
-  }, {once:true});
   legacy.addEventListener('load', loadMatkator8584Release, {once:true});
   legacy.addEventListener('error', loadMatkator8584Release, {once:true});
   document.head.appendChild(legacy);
