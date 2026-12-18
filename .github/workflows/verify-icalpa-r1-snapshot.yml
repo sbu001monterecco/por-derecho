@@ -27,7 +27,7 @@ jobs:
           import json
           
           # Immutable public snapshot of the 18 changed files in #2195.
-          # Each shared reader must also match both canonical public aliases.
+          # Verify both GitLab aliases independently for each shared reader.
           rows = [
               ('CHATGPT_START_HERE.md', 137594, '3a491c04ab066770425d79ad21a6c61486407a5e8122fa9ebb2d25aa5acbb760', False),
               ('archive/ICALPA_ICATF_CORRESPONDENCE_AND_RAPPORTEUR_INDEPENDENCE_CONTROL_21SEP2026.md', 3550, 'fac96bb2fd7f6b7406298f1abac793d4826d16564d4aa3a70194bca7a4bd8b13', False),
@@ -49,15 +49,19 @@ jobs:
               ('es/icalpa-mesa-del-ponente/dip-80-2026/revision-criminal-institucional/', 15788, '65f8450fce1b110695b3ee21b4e601368aad4611b1c9622ab3aef13389e96cea', True),
           ]
           # Rebuilt from the same GitHub commit by mapping its project and origin links
-          # to the canonical GitLab Pages mount. Compare raw bytes without normalization.
+          # to the canonical GitLab Pages mount. In rows 11 and 17 the GitLab data-data
+          # path is /por-derecho-setup-or-gitlab-setup/source-materials-not-published.html
+          # instead of the GitHub project asset assets/data/icalpa-dip-80-2026-casebook.json.
+          # Preserve that confidentiality boundary. Compare raw bytes without normalization.
+          # A matching static release does not establish parity of dynamic casebook data.
           gl_rows = {
               9: (11643, '53bb3733781e0268abd2999e8648595fbee53437b6bde98fe0befda89c91034a'),
               10: (15789, '8f71ad0435b7a7bff6cf7125d49a7e0665f20c5e20c3cd55025cbfb130e449d1'),
-              11: (4945, '99a9cc46283eed389d1e28fe7370bc36512b79fd8a62eb1959461cabcfb55612'),
+              11: (4936, '96fc0497707daf9903d8af62c8fbf873ca0edc718cbf1b95f0d9c90cabfbe63d'),
               12: (8721, '6947975e70fff47b1e75322ca1aadc3c0c55d08f85b76d4ba3920d792fcefe3f'),
               15: (11873, '8cdcb2b954880579b8b0a4d3331aceee798c734708a189d85a74d3160ba570de'),
               16: (8919, 'c3636b6ce6eb370b0b801f957d9c6e1e94f36d08f02ddd6fdeaf342c9b24a9bd'),
-              17: (5096, 'fe2478f94030f305e46eb680ff5a56add7c25a6b0658b0eaa4392e87546c2668'),
+              17: (5087, '176e157db32a043845f1792c7fbe16c3d3e0ccf91266595663beac903447ae70'),
               18: (16058, '04d7326033ea1371e9d4cc5f87d8dbdcfeeab97cf1ba0212d37a4fbfe4a6d76e'),
           }
           hosts = {
@@ -78,14 +82,6 @@ jobs:
                       return [origin, n, "HTTP", reply.status]
                   body = reply.read(length + 65536)
                   if len(body) != length or sha256(body).hexdigest() != expected:
-                      if n==11 and origin=="canonical":
-                          import re
-                          # Only the public casebook data path, excluding query, fragment and identifiers.
-                          app = re.search(rb'data-data="([^"]+)"',body)
-                          if app:
-                              path = app.group(1).replace(b"/por-derecho-setup-or-gitlab-setup/", b"MOUNT")
-                              # Show only alphabetic route components and placeholders in the static page.
-                              print("CASEBOOK_PUBLIC_PATH",re.sub(rb"[a-zA-Z0-9]{12,}|[0-9]{6,}",b"*",path.split(b"?")[0].split(b"#")[0]))
                       return [origin, n, "digest mismatch", len(body), sha256(body).hexdigest(), body.count(b"[withheld / reservado]")]
                   return [origin, n, "exact"]
               except (OSError, http.client.HTTPException) as error:
@@ -96,14 +92,14 @@ jobs:
           checks = [(origin, n, route, size, wanted)
                     for n, (route, size, wanted, shared) in enumerate(rows, 1)
                     for origin in hosts if shared or origin == "mirror"]
-          if len({r[0] for r in rows}) != 18 or len(checks) != 34:
+          if len({r[0] for r in rows}) != 18 or len(checks) != 34 or set(gl_rows) != {n for n, r in enumerate(rows,1) if r[3]}:
               raise SystemExit("Incorrect snapshot scope")
           with ThreadPoolExecutor(max_workers=3) as pool:
               results = list(pool.map(verify, checks))
           issues = [v for v in results if v[2] != "exact"]
           counts = {k: sum(1 for name, _, result, *_ in results if k == name and result == "exact") for k in hosts}
           print("ICALPA_R1_LIVE", json.dumps({"checked": datetime.now(timezone.utc).isoformat(),
-                "snapshot": "37db71f013a458c3b512b006379c77d5a57cf153", "exact": counts, "issues": issues}))
+                "snapshot": "37db71f013a458c3b512b006379c77d5a57cf153", "exact": counts, "issues": issues, "casebook_data_parity": "excluded"}))
           if issues:
               raise SystemExit("Check active deployment and snapshot before another observation")
           PY
