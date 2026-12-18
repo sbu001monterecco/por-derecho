@@ -58,13 +58,13 @@ jobs:
               host, prefix = hosts[origin]
               conn = http.client.HTTPSConnection(host, timeout=16)
               try:
-                  conn.request("GET", prefix + route, headers={"Accept-Encoding": "identity", "Cache-Control": "no-cache"})
+                  conn.request("GET", prefix + route, headers={"User-Agent": "Por-Derecho-Pages-Verification/1.0", "Accept-Encoding": "identity"})
                   reply = conn.getresponse()
                   if reply.status != 200:
                       return [origin, n, "HTTP", reply.status]
-                  body = reply.read(length + 1)
+                  body = reply.read(length + 65536)
                   if len(body) != length or sha256(body).hexdigest() != expected:
-                      return [origin, n, "digest mismatch"]
+                      return [origin, n, "digest mismatch", len(body), sha256(body).hexdigest(), body.count(b"[withheld / reservado]")]
                   return [origin, n, "exact"]
               except (OSError, http.client.HTTPException) as error:
                   return [origin, n, type(error).__name__]
