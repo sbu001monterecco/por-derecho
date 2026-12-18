@@ -9,7 +9,8 @@ on:
       - '.github/workflows/verify-icalpa-r1-snapshot.yml'
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  contents: none
 
 jobs:
   verify-live:
