@@ -1,0 +1,25 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-BENEFICIARY-20261221-001",
+  "control_date": "2026-12-21",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Four existing bilingual recovery routes. Source-correct attributed question about ultimate distribution of S1427 indemnity, no finding of unlawful benefit or payment, no private sources.",
+  "expected_routes": {
+    "en": [
+      "en/asset-recovery-situation-room/index.html",
+      "en/recovery-command-center/index.html"
+    ],
+    "es": [
+      "es/sala-situacion-recuperacion-activos/index.html",
+      "es/centro-mando-recuperacion/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "marker": "pd-s1427-beneficiary-question-20261221",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
