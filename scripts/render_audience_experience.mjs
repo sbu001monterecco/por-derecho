@@ -144,6 +144,40 @@ try {
       if (metrics.horizontalOverflow > 2) failures.push(`${prefix}: horizontal overflow ${metrics.horizontalOverflow}px`);
 
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-top.png`), fullPage: false });
+      // Test actual keyboard navigation after all scheduled layout passes.
+      const judgment = page.locator('main > .hero:first-child > #pd-s1427-record:first-child');
+      metrics.judgmentColors = await judgment.evaluate(node => [
+        getComputedStyle(node).backgroundColor,
+        getComputedStyle(node.querySelector('h2')).color,
+        getComputedStyle(node.querySelector('h2 + p')).color,
+      ]);
+      if (metrics.judgmentColors.join('/') !== 'rgb(237, 245, 242)/rgb(21, 59, 64)/rgb(22, 50, 57)')
+        failures.push(`${prefix}: unexpected judgment contrast ${metrics.judgmentColors}`);
+      metrics.judgmentStable = await judgment.evaluate(async node => {
+        const hero = node.parentElement;
+        const main = hero.parentElement;
+        if (main.firstElementChild !== hero || hero.firstElementChild !== node) return false;
+        let moved = false;
+        const watch = new MutationObserver(records => {
+          if (main.firstElementChild !== hero || hero.firstElementChild !== node ||
+              records.some(r => [...r.removedNodes].some(el => el === hero || el === node))) moved = true;
+        });
+        watch.observe(main, { childList: true });
+        watch.observe(hero, { childList: true });
+        await new Promise(resolve => setTimeout(resolve, 1200));
+        watch.disconnect();
+        return !moved && node.isConnected && main.firstElementChild === hero && hero.firstElementChild === node;
+      });
+      if (!metrics.judgmentStable) failures.push(`${prefix}: judgment did not remain first in the opening hero`);
+      const skip = page.locator('a.skip-link');
+      await skip.focus();
+      await page.keyboard.press('Enter');
+      await page.waitForURL(url => url.hash === (item.lang === 'en' ? '#content' : '#contenido'));
+      await page.keyboard.press('Tab');
+      metrics.judgmentFocus = await judgment.evaluate(node => document.activeElement === node.querySelector('a[href]'));
+      if (!metrics.judgmentFocus) failures.push(`${prefix}: skip link missed first judgment link`);
+      await page.waitForTimeout(450);
+      await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-skip.png`), fullPage: false });
       await page.locator('section[data-pd-five-ac]').scrollIntoViewIfNeeded();
       await page.waitForTimeout(250);
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-five-actors-ac-judge.png`), fullPage: false });
