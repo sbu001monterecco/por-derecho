@@ -41,13 +41,14 @@ jobs:
           import hashlib
           import json
           import time
+          import re
           import urllib.parse
           import urllib.request
 
           BASE = 'https://sbu001monterecco.github.io/por-derecho/'
           CHECKS = [
-              ('proceedings_en', 'en/institutional-records/', ['Fourteen core records', 'Q26/574', 'REGAGE26e00073341191']),
-              ('proceedings_es', 'es/registros-institucionales/', ['Catorce registros base', 'Q26/574', 'REGAGE26e00073341191']),
+              ('proceedings_en', 'en/institutional-records/', ['Fourteen core records', 'Q26/574', 'id="laj-supervision"']),
+              ('proceedings_es', 'es/registros-institucionales/', ['Catorce registros base', 'Q26/574', 'id="laj-supervision"']),
               ('pink496_en', 'en/pink-canary-aeat-496-2026/', ['PO 0000496/2026', 'Order 00426/2026', 'does not resolve the legality']),
               ('pink496_es', 'es/pink-canary-aeat-496-2026/', ['PO 0000496/2026', 'Auto 00426/2026', 'No decide la legalidad']),
               ('cuatrecasas_en', 'en/cuatrecasas-icam-ccacm-2026/', ["The appeal's procedural boundary", '434/26', '193/2026']),
@@ -57,6 +58,28 @@ jobs:
               ('actors_en', 'en/actors-parties-lawyers-representatives/', ['private-actors-pep-influence-aforamiento-related-persons', 'Francisco Mario Matos Matas']),
               ('actors_es', 'es/actores-partes-abogados-representantes/', ['actores-privados-pep-influencia-aforamiento-personas-relacionadas', 'Francisco Mario Matos Matas']),
           ]
+          # GC-LAJ-021 is a single coordinated filing. The approved institutional
+          # readers mask all three receipt identifiers. Pin both complete articles
+          # to the pre-Band 2 baseline at c719f118156ec0f86702a92444854af6bda161c3.
+          LAJ_ARTICLES = {
+              'proceedings_en': '0e51c6a1ca0002e87480e86f99d01bd944c1739b75d532a9cf979406c8cd34df',
+              'proceedings_es': 'dfe217609c90a827edf490b22969a7be1f4ba1262147a7c0696f1a6b3b4ad560',
+          }
+          FIRST_RECEIPT = '24e88dac0d3957cc262e519c968e48354ae4ea872972846f3a1ae47892f3a3c6'
+          def check_laj_record(body, kind):
+              start = b'<article class="ir-record" id="laj-supervision">'
+              closing = b'</article>'
+              if body.count(start) != 1 or body.count(b'id="laj-supervision"') != 1:
+                  return False
+              _, _, suffix = body.partition(start)
+              article, end, _ = suffix.partition(closing)
+              if not end or article.count(b'[withheld / reservado]') != 3:
+                  return False
+              if hashlib.sha256(start + article + end).hexdigest() != LAJ_ARTICLES[kind]:
+                  return False
+              receipts = re.findall(rb'REGAGE[0-9]{2}e[0-9]{11}', body)
+              return all(hashlib.sha256(r).hexdigest() != FIRST_RECEIPT for r in receipts)
+
           def now():
               return dt.datetime.now(dt.timezone.utc).isoformat().replace('+00:00','Z')
           final = []
@@ -80,6 +103,10 @@ jobs:
                           missing = [m for m in markers if m not in text]
                           row.update({'status': response.status, 'bytes': len(body), 'sha256': hashlib.sha256(body).hexdigest(), 'missing_markers': missing})
                           row['ok'] = response.status == 200 and len(body) > 700 and not missing
+                          if kind in LAJ_ARTICLES:
+                              row['laj_record_sha256'] = LAJ_ARTICLES[kind]
+                              row['laj_record_and_redactions_verified'] = check_laj_record(body, kind)
+                              row['ok'] = row['ok'] and row['laj_record_and_redactions_verified']
                   except Exception as exc:
                       row.update({'ok': False, 'error': f'{type(exc).__name__}: {exc}'})
                   all_ok = all_ok and row['ok']
