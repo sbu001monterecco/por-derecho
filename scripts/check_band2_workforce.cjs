@@ -183,6 +183,19 @@ async function navigate(page,url){
    await delay(12000);
   }
  }
+ // A Pages run may start before the new loader is served. Wait for the
+ // published landing fix before caching the first static response.
+ if(host==='github'){
+  for(let i=0;i<28;i++){
+   const url=uri('assets/site.js');
+   const res=await paced(url,()=>check.request.get(url,{maxRedirects:0}));
+   const ready=res.status()===200&&sha(await res.body())===sha(fs.readFileSync('assets/site.js'));
+   await res.dispose();
+   if(ready)break;
+   if(i===27)throw Error('Band 2 fragment loader is not live');
+   await delay(12000);
+  }
+ }
  for(const [asset,pin] of Object.entries(m.assets)){
   const r=host==='local'?null:await paced(uri(asset),()=>check.request.get(uri(asset),{maxRedirects:0}));
   if(r){
@@ -246,6 +259,18 @@ async function navigate(page,url){
       await page.screenshot({path:dir+p.slice(0,2)+'-home-'+width+'.png'});report.pages.push(rec);continue;
      }
      const h=card.locator('h2');assert.equal(await h.count(),1);assert(await h.isVisible());
+     // Inspect the natural landing before any test-driven scroll.
+     const capital=/institutional-capital|capital-institucional/.test(p);
+     if(capital){
+      await page.waitForLoadState('load');
+      await page.evaluate(()=>document.fonts.ready);
+      await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
+      rec.landing=await h.evaluate(el=>{
+       const {top,bottom}=el.getBoundingClientRect();
+       return {top,bottom,height:innerHeight,visible:top>=Math.min(72,innerHeight/4)&&bottom<=innerHeight};
+      });
+      if(host!=='gitlab')assert(rec.landing.visible,'Capital heading out of view before test scroll '+JSON.stringify(rec.landing));
+     }
      await card.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
      const {ids,refs,left,right,scroll,client}=await card.evaluate(el=>({ids:[...document.querySelectorAll('[id]')].map(n=>n.id),refs:[...el.querySelectorAll('a')].map(a=>a.href),left:el.getBoundingClientRect().left,right:el.getBoundingClientRect().right,scroll:el.scrollWidth,client:el.clientWidth}));
      targetsByURL.set(url,new Set(ids));
@@ -293,6 +318,10 @@ async function navigate(page,url){
        assert.equal(await notices.locator('a').count(),3);
        assert((await notices.innerText()).includes('2023–24'));
        await notices.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+      }
+      if(capital){
+       await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
+       assert(await h.evaluate(el=>{const r=el.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;}),'Capital heading out of view at capture');
       }
       if(/open-letter-workers|carta-abierta-trabajadores|institutional-capital|capital-institucional/.test(p))await page.screenshot({path:dir+p.split('/')[1]+width+'.png'});
      }
