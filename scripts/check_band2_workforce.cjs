@@ -101,6 +101,12 @@ const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
       await card.locator('#b2w-jobs').evaluate(el=>el.scrollIntoView({behavior:'instant'}));await shot('evidence');
      }else{
       assert(refs.some(a=>a.startsWith(uri(hubs.find(s=>s.startsWith(p.slice(0,3)))).replace(/index\.html$/,'')+'#b2w-')));
+      if(/open-letter-workers|carta-abierta-trabajadores/.test(p)){
+       const notices=card.locator('#b2w-recruit');
+       assert.equal(await notices.locator('a').count(),3);
+       assert((await notices.innerText()).includes('2023–24'));
+       await notices.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+      }
       if(/open-letter-workers|carta-abierta-trabajadores|institutional-capital|capital-institucional/.test(p))await page.screenshot({path:dir+p.split('/')[1]+width+'.png'});
      }
      report.pages.push(rec);

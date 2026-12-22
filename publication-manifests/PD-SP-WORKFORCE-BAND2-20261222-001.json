@@ -113,19 +113,19 @@
   "routes": {
     "en/regional-incentives-gc836-p06/index.html": {
       "previous_blob": "dace55e742093e9248ba359148a779455b3df353",
-      "blob": "a25d5645aece99fdda06d7fee091554d447bbef9",
+      "blob": "600be74631cccb0634ebacc9ad8703d9cf1cdb84",
       "previous_sha256": "644b30439b46441560a4cd569ba03abe487269362852d030960d1aeb4aa0da51",
-      "sha256": "36f2bf4c34fe2c32095d4f566bb9ebe2700e5e8bd07376cd2524a1458d9da006",
-      "panel_sha256": "95a2b42806b40023bbd2f0b421cb1880a495c24c0f5ec0c5598bccca2ada33a8",
-      "panel_bytes": 28012
+      "sha256": "fb3dfb5bec1c07d22271e7c7b7b273e943d8a759c265fd8537fc02a0a1b8eb13",
+      "panel_sha256": "3166ab297f186f05dfa0f5a45baa06aecba29c27ebddaf2d74d397f2e4a62410",
+      "panel_bytes": 28054
     },
     "en/open-letter-workers-mynd-yaiza/index.html": {
       "previous_blob": "fbc9fde60c436489a73fafe16ad429d871d5743a",
-      "blob": "8c1e79364d61dab40c2af8aa6a90f5ada925c9e3",
+      "blob": "4e43a3f40ee5d951d098812498e7b738a93ecb29",
       "previous_sha256": "2419cf290810ff67377fe2b0fcbc98c002476b61d211a3c7e0f9dd4206d84932",
-      "sha256": "5dbb77927c1d372b658b7eb50e9193ab32bfe87b3b5eeb9a6ea13a815fa1e798",
-      "panel_sha256": "ade87bd5e63a0f67ff4f9fab702993af0c267c5d2f530fbfd4ad5b7e3c97d8f6",
-      "panel_bytes": 1229
+      "sha256": "fc2d1a7f6189e5512011d6c4ede974579afc4a45c95254867a46c90ede227e99",
+      "panel_sha256": "645cf94cde4587afe017af7494229387d309f0b798c996ca52ad26f4ad6b5e85",
+      "panel_bytes": 2892
     },
     "en/sun-park-material-control-chronology/index.html": {
       "previous_blob": "28242b9c20009c50757d6c9f4b557babb4dda34e",
@@ -417,19 +417,19 @@
     },
     "es/incentivos-regionales-gc836-p06/index.html": {
       "previous_blob": "34c6a7a907f451df95b5ec171769b597029fd030",
-      "blob": "de9537ad1549234754d86bd519976d2a93ee6836",
+      "blob": "be0661aec03207f1cb2899efb18ecbf9a68f9055",
       "previous_sha256": "1bebba9758fd961b88ceecd6774857c143fcf0a8d3761c5fbe4a450d3bb5be4f",
-      "sha256": "ce17c1699ee9f9b3e4861e2f748f7954993e6c072e0d58d318a8a6fe347b5e93",
-      "panel_sha256": "448b43e4cbf23bf7185f394c8b51aad73f1e8b10bb69c2c20afd2de7b0928bb5",
-      "panel_bytes": 28788
+      "sha256": "98cb823f2a479444fcd24b88834c6298861d8d83a3d9978c42f57e159d0776cf",
+      "panel_sha256": "99a0e58f4696d1d51b1ee303659c16730a3d63446484a2a76a9e8ace891d35db",
+      "panel_bytes": 28828
     },
     "es/carta-abierta-trabajadores-mynd-yaiza/index.html": {
       "previous_blob": "20583babb7fe1d7a2fcf28121b73b25a6da02770",
-      "blob": "dd5643d982ee17a0ac87977a753409adbe52b1fd",
+      "blob": "9dcb8a478e3c2d3d6085b1427fd50f337dc2c313",
       "previous_sha256": "79d6ef8662060ac802c33c80bb8baf0d2672aec98bb1b61df151f5a4f302e456",
-      "sha256": "e423073f5b807475c586825a61629095e9107e5efd4dfef0161fd900f90e4dfc",
-      "panel_sha256": "7f72332b93a1db16c94af1793dbf4c9848b027b6dbdb4bd27b19ed5a7dba35fa",
-      "panel_bytes": 1242
+      "sha256": "def830cb8ca66c2ff91680b70895bab7eb6aef68057e4ab41e071921e2fd6fed",
+      "panel_sha256": "c91f4eb219dc64f8c383c7c7d35a1093210b7c58a77c77e61bf39eac59193963",
+      "panel_bytes": 2959
     },
     "es/cronologia-control-material-sun-park/index.html": {
       "previous_blob": "bc171715384fe1cba9ecd2ffc1db33745ba6e158",
