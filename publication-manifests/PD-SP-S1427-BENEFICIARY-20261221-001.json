@@ -2,10 +2,10 @@
   "schema": "por-derecho.publication-state.v1",
   "schema_version": "1.0.0",
   "publication_id": "PD-SP-S1427-BENEFICIARY-20261221-001",
-  "control_date": "2026-12-21",
+  "control_date": "2026-12-22",
   "owner": "Por Derecho / AWESWELL LIMITED",
   "current_state": "PR_OPEN",
-  "scope": "Four existing bilingual recovery routes. Preserve the attributed beneficiary question and add the dated AC report, R33 and judgments. No private locators or unverified criminal findings. Production state remains subject to checks.",
+  "scope": "Four existing recovery routes. Trace the estate order, conditional destinations, separate rent enforcement, contrary evidence and documentary limits. No conclusion of payment or ultimate benefit.",
   "expected_routes": {
     "en": [
       "en/asset-recovery-situation-room/index.html",
@@ -21,5 +21,48 @@
   "production": {
     "merged_to_main": false,
     "live_browser_verified": false
+  },
+  "base_main": "866fa4b4415fafea54ac805ccb6db8e82b5f5a84",
+  "route_pins": {
+    "en/asset-recovery-situation-room/index.html": {
+      "before": {
+        "sha256": "d16c3c2e5a0122dee57829e1b9daef32e9a0cf9bd145ecac88ed0a5cb5aab103",
+        "bytes": 7461
+      },
+      "after": {
+        "sha256": "2c33b8cea8efda81311b2ff7c6c3d75383c1c3c4127db8a085567dbff76da870",
+        "bytes": 14670
+      }
+    },
+    "en/recovery-command-center/index.html": {
+      "before": {
+        "sha256": "594717f9195753eb209c1c86b91356e4c30fc6233afb47a1563d25780a26714a",
+        "bytes": 12051
+      },
+      "after": {
+        "sha256": "bc6dbdbfe2a94f92262647b48678be3508ed4726bce32644668c57febb275e2b",
+        "bytes": 19250
+      }
+    },
+    "es/centro-mando-recuperacion/index.html": {
+      "before": {
+        "sha256": "4149aac971ee62695c382768a73295d202e426688bec3fdbf1c5ae35bc125e1f",
+        "bytes": 12728
+      },
+      "after": {
+        "sha256": "463b2381433670fb39383efc7e2cc35a96092b6f036e5e8dece60dad3b00354b",
+        "bytes": 20268
+      }
+    },
+    "es/sala-situacion-recuperacion-activos/index.html": {
+      "before": {
+        "sha256": "e106098aa0fe4b2ecc03e5752a3168f2ef912a0e4fa745d2715aa56fa7022e7c",
+        "bytes": 7803
+      },
+      "after": {
+        "sha256": "32173324841d8b0391f5cfd51ef5154377a98acd9002d34be6cae7152f64af3f",
+        "bytes": 15349
+      }
+    }
   }
 }
