@@ -68,6 +68,9 @@
     const portfolioScope = main.querySelector("#economic-scope-20260925");
     // Extend, rather than replace, the protected source contract.
     const coreSections = [hero, controlling, detailed, criminalMisuse, priority, prosecution, summary, audiences, perimeters];
+    // Keep the judgment inside the skip target and outside the collapsed archive.
+    const judgment = main.querySelector(':scope > #pd-s1427-record');
+    if (judgment) coreSections.push(judgment);
     if (portfolioScope) coreSections.push(portfolioScope);
     // Move the existing live search node; retain its form, events and source data.
     const homeSearch = portfolioScope ? document.querySelector('[data-canonical-home-search="20260902"]') : null;
