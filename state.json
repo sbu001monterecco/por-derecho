@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 92,
   "owner": "2216:cbfd38e61208d4f094e69c653907e4fffccb4ef3",
-  "phase": "ACCEPTED",
+  "phase": "ABORTED_BEFORE_MERGE",
   "pr": 2216,
   "base_sha": "cb2aebca467f0c44923a2e25eb3b87ed6d8562e2",
   "candidate_sha": "cbfd38e61208d4f094e69c653907e4fffccb4ef3",
@@ -5063,7 +5063,14 @@
           }
         ]
       }
+    },
+    {
+      "phase": "ABORTED_BEFORE_MERGE",
+      "at": "2026-12-22T15:50:47.020378Z",
+      "evidence": {
+        "pr_unmerged": true
+      }
     }
   ],
-  "updated_at": "2026-12-22T15:50:03.741921Z"
+  "updated_at": "2026-12-22T15:50:47.020378Z"
 }
