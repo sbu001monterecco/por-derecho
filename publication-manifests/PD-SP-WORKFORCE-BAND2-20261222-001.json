@@ -8,7 +8,7 @@
   "scope": "Add an interactive bilingual reading of the nine unchanged Band 2 milestones to GC/836/P06 and contextual links to existing pages. Distinguish allegations, adverse outcomes, loans, grants, jobs, remedies and an illustrative scenario. No new evidence files or personal employment records.",
   "revision": "02",
   "predecessor": "c719f118156ec0f86702a92444854af6bda161c3",
-  "base": "cef39a6ad2f8709454ad861868e75c3076121ed1",
+  "base": "4202e7c341488b91b4e72b9e4cb712b136e47ce1",
   "marker": "band2-work-20261222",
   "expected_routes": {
     "es": [
@@ -113,11 +113,11 @@
   "routes": {
     "en/regional-incentives-gc836-p06/index.html": {
       "previous_blob": "dace55e742093e9248ba359148a779455b3df353",
-      "blob": "600be74631cccb0634ebacc9ad8703d9cf1cdb84",
+      "blob": "f06df73a8865c25bbc9125ca0729e11d16ed2f9f",
       "previous_sha256": "644b30439b46441560a4cd569ba03abe487269362852d030960d1aeb4aa0da51",
-      "sha256": "fb3dfb5bec1c07d22271e7c7b7b273e943d8a759c265fd8537fc02a0a1b8eb13",
-      "panel_sha256": "3166ab297f186f05dfa0f5a45baa06aecba29c27ebddaf2d74d397f2e4a62410",
-      "panel_bytes": 28054
+      "sha256": "0ad88b981d12b83c35c7915ec478bc4a7bfdfbd5def8ec25c92b2bf3ec73aac1",
+      "panel_sha256": "ee0c80dfe7701631940ad6d3f2dd811753874d8d61ba18c65c52d3fb331ef62e",
+      "panel_bytes": 28618
     },
     "en/open-letter-workers-mynd-yaiza/index.html": {
       "previous_blob": "fbc9fde60c436489a73fafe16ad429d871d5743a",
@@ -417,11 +417,11 @@
     },
     "es/incentivos-regionales-gc836-p06/index.html": {
       "previous_blob": "34c6a7a907f451df95b5ec171769b597029fd030",
-      "blob": "be0661aec03207f1cb2899efb18ecbf9a68f9055",
+      "blob": "51a3cec2647c4550286012c5acfea012ac252731",
       "previous_sha256": "1bebba9758fd961b88ceecd6774857c143fcf0a8d3761c5fbe4a450d3bb5be4f",
-      "sha256": "98cb823f2a479444fcd24b88834c6298861d8d83a3d9978c42f57e159d0776cf",
-      "panel_sha256": "99a0e58f4696d1d51b1ee303659c16730a3d63446484a2a76a9e8ace891d35db",
-      "panel_bytes": 28828
+      "sha256": "5e56a0f93b3c29b81415547de4edc9ce455425327c536395190884712dc622e3",
+      "panel_sha256": "c38a9546c3dea4b8e07a84fd71806b79c6c5582043a03406604a0479638d49da",
+      "panel_bytes": 29502
     },
     "es/carta-abierta-trabajadores-mynd-yaiza/index.html": {
       "previous_blob": "20583babb7fe1d7a2fcf28121b73b25a6da02770",
