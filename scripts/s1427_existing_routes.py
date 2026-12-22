@@ -181,6 +181,8 @@ def section(key, lang):
        '<h2 id="'+MARK+'-title" style="margin:0;color:#153b40;font:600 clamp(1.3rem,2.5vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-0.01em;max-width:none">'+escape(title)+'</h2>'+body+'</section>')
 
 def insertion(key,text):
+    if key=='home':
+        return text.index('<main')
     if key=='oversight':
         return text.index('</main>')
     if key=='judgment':
