@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 93,
   "owner": "2216:6af61cf28436eaa492de544d9db936d592cb5fb2",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2216,
   "base_sha": "cb2aebca467f0c44923a2e25eb3b87ed6d8562e2",
   "candidate_sha": "6af61cf28436eaa492de544d9db936d592cb5fb2",
@@ -5043,6 +5043,62 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2216,
+      "candidate_sha": "6af61cf28436eaa492de544d9db936d592cb5fb2",
+      "at": "2026-12-22T15:58:49.369365Z",
+      "merge_sha": "2aca2de7977ae6ae8ac09546216e9c1633dc4dbd",
+      "pages_run_id": 51102267218,
+      "exact_matches": [
+        {
+          "path": "en/capital-relationships/index.html",
+          "sha256": "5c175af8d8523f3e82da302843d4b56d538a01f04a75e81272e1b7d991f5beff",
+          "bytes": 24274
+        },
+        {
+          "path": "en/capital/index.html",
+          "sha256": "e91a4f79d9a547b7dc6b9958768549127e684882d131cd4c686beae537f238cc",
+          "bytes": 29083
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "2a007e221dd93a9c2328493fbf52db0ac53a896a4be49bc4926fa11b5923fcf8",
+          "bytes": 237885
+        },
+        {
+          "path": "en/institutional-capital/index.html",
+          "sha256": "811af8ac0d07d4b37dffe301aece3d1600ec0dfb0529dd6b329a96695ccca244",
+          "bytes": 34081
+        },
+        {
+          "path": "en/strategic-financial-relationship/index.html",
+          "sha256": "19181c02d33134ca6e22434fd8591c78bda64e37b9ae582e42a70fe70569f05c",
+          "bytes": 23381
+        },
+        {
+          "path": "es/capital-institucional/index.html",
+          "sha256": "11466a109e2bfccdadd8ef33aede342f64e9ff198b9c06ece234a253890d2cb8",
+          "bytes": 35240
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "8454df2163aa02c178bce803fb09814e462b9978c534adaa41c9cc4779b3aadb",
+          "bytes": 247706
+        },
+        {
+          "path": "es/relacion-financiera-estrategica/index.html",
+          "sha256": "e179256e821d884da2d11ec2fd581efeeaf27f5b57f11891b798358f4846ed79",
+          "bytes": 24761
+        },
+        {
+          "path": "es/relaciones-de-capital/index.html",
+          "sha256": "69f75be0ed9232888837b9242eaa42e06495a8bf3f543aa61b1dc5b3901ad1dd",
+          "bytes": 25875
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -5085,7 +5141,64 @@
         "pages_run_id": 51102267218,
         "merge_sha": "2aca2de7977ae6ae8ac09546216e9c1633dc4dbd"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-22T15:58:49.369263Z",
+      "evidence": {
+        "merge_sha": "2aca2de7977ae6ae8ac09546216e9c1633dc4dbd",
+        "pages_run_id": 51102267218,
+        "exact_matches": [
+          {
+            "path": "en/capital-relationships/index.html",
+            "sha256": "5c175af8d8523f3e82da302843d4b56d538a01f04a75e81272e1b7d991f5beff",
+            "bytes": 24274
+          },
+          {
+            "path": "en/capital/index.html",
+            "sha256": "e91a4f79d9a547b7dc6b9958768549127e684882d131cd4c686beae537f238cc",
+            "bytes": 29083
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "2a007e221dd93a9c2328493fbf52db0ac53a896a4be49bc4926fa11b5923fcf8",
+            "bytes": 237885
+          },
+          {
+            "path": "en/institutional-capital/index.html",
+            "sha256": "811af8ac0d07d4b37dffe301aece3d1600ec0dfb0529dd6b329a96695ccca244",
+            "bytes": 34081
+          },
+          {
+            "path": "en/strategic-financial-relationship/index.html",
+            "sha256": "19181c02d33134ca6e22434fd8591c78bda64e37b9ae582e42a70fe70569f05c",
+            "bytes": 23381
+          },
+          {
+            "path": "es/capital-institucional/index.html",
+            "sha256": "11466a109e2bfccdadd8ef33aede342f64e9ff198b9c06ece234a253890d2cb8",
+            "bytes": 35240
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "8454df2163aa02c178bce803fb09814e462b9978c534adaa41c9cc4779b3aadb",
+            "bytes": 247706
+          },
+          {
+            "path": "es/relacion-financiera-estrategica/index.html",
+            "sha256": "e179256e821d884da2d11ec2fd581efeeaf27f5b57f11891b798358f4846ed79",
+            "bytes": 24761
+          },
+          {
+            "path": "es/relaciones-de-capital/index.html",
+            "sha256": "69f75be0ed9232888837b9242eaa42e06495a8bf3f543aa61b1dc5b3901ad1dd",
+            "bytes": 25875
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-22T15:58:44.015242Z"
+  "updated_at": "2026-12-22T15:58:49.369263Z"
 }
