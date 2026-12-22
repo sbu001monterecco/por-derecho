@@ -39,7 +39,48 @@ async function paced(url,get){
   await delay(wait);
  }
 }
-// A first-hop redirect is never a successful asset. Keep its status without
+// Three first-hop rules already in the published GitLab _redirects file.
+// Only the literal source, destination, anonymous status, type and bytes below
+// are admissible. Never forward a session, dynamic Location or a second hop.
+const originGL='https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/';
+const originGH='https://sbu001monterecco.github.io/por-derecho/';
+const publishedRules=[
+ ['assets/optimum-reader-journey-20260818.css','?v=20260823b',6479,'3cf5d285cd7901f77ffab17f0573c3884d06e890ca96255bc6e5906a218920b5'],
+ ['assets/r33-procedural-utility-map.css','',4666,'356bb8a0765c30a3d54a2598993e6f3d31ffde3f42aeac6d8e5fce5bf6a7ac5f'],
+ ['assets/r33-procedural-utility-map.js','',10570,'504f525bea8ea5e37036cae441191fc7da144e2c514116fbb9c3e839f89268f8']
+];
+function ruleFor(u){
+ if(host!=='gitlab'||base!==originGL)return;
+ return publishedRules.find(([p,v])=>u===base+p||u===base+p+v);
+}
+async function verifyPublishedRule(get,u,res,item,rule){
+ const [p,v,size,digest]=rule;
+ assert(res.status()===302,'Published redirect changed status');
+ const raw=res.headers().location;
+ const target=originGH+p;
+ const retain=v!==''&&u===base+p+v&&raw===target+v;
+ assert(raw===target||retain,'Unexpected published asset destination');
+ const exact=retain?target+v:target;
+ // get() has maxRedirects:0. It receives only a reconstructed pinned URL.
+ const reply=await get(exact);
+ assert(reply.status()===200,'Published asset needs a direct 200');
+ assert(reply.url()===exact,'Published URL differs from approved target');
+ const type=(reply.headers()['content-type']||'').split(';')[0].trim().toLowerCase();
+ const kind=p.endsWith('.css')?['text/css']:['text/javascript','application/javascript'];
+ assert(kind.includes(type),'Unexpected asset media type');
+ const body=await reply.body();
+ assert(body.length===size&&sha(body)===digest,'Published asset bytes changed');
+ item.verifiedTarget={path:p,status:200,mediaType:type,bytes:size,sha256:digest,versionRetained:retain};
+ return reply;
+}
+function checkRuleSources(){
+ assert(publishedRules.length===3&&new Set(publishedRules.map(r=>r[0])).size===3);
+ for(const [p,,size,digest] of publishedRules){
+  const b=fs.readFileSync(p);
+  assert(b.length===size&&sha(b)===digest,'Cross-site source pin changed: '+p);
+ }
+}
+// Keep the original status of each first hop without
 // storing its location, a query string, a response body, or a session value.
 function classify(u,response) {
  const asset=new URL(u), code=response.status();
@@ -62,11 +103,16 @@ async function measure(ctx,u){
  const get=v=>paced(v,()=>ctx.request.get(v,{maxRedirects:0,timeout:25000}));
  const res=await get(u), item=classify(u,res);
  report.staticChecks.push(item);
+ const rule=ruleFor(u);
+ if(rule){
+  try{return await verifyPublishedRule(get,u,res,item,rule)}
+  catch(e){problem(item.path,new Error('Published asset verification failed'));save();throw new Error('Published asset verification failed');}
+ }
  if(res.status()===200){item.sha256=sha(await res.body());return res;}
  problem(item.path,new Error('Static dependency returned '+item.status+' '+(item.redirect||'')));
  save();
  // Only compare a public versioned JS/CSS redirect with its original unversioned
- // path. Do not follow, substitute, or execute any redirect or diagnostic body.
+ // path. Never use diagnostic responses or unapproved redirect bodies.
  if(item.status===302&&host==='gitlab'&&/^\?v=\d{8}[a-z]?$/.test(new URL(u).search)&&
     /^\/(?:por-derecho-setup-or-gitlab-setup\/)?assets\/[a-z0-9._-]+\.(?:js|css)$/.test(item.path)){
   const bare=new URL(item.path,base).href;
@@ -124,6 +170,7 @@ async function navigate(page,url){
  }
 }
 (async()=>{
+ checkRuleSources();
  const browser=await chromium.launch({headless:true,executablePath:process.env.PSR_BROWSER_PATH});
  try{
  const check=await browser.newContext({serviceWorkers:'block'});
@@ -147,6 +194,18 @@ async function navigate(page,url){
   console.log('VECTOR',asset,pin.sha256);
  }
 
+ // Verify all three versioned or plain paths plus the unversioned stylesheet
+ // even if a page stopped including a resource. Each result is recorded once.
+ if(host==='gitlab'){
+  for(const [p,q] of publishedRules){
+   for(const u of new Set([base+p+q,base+p])){
+    const read=measure(check,u);
+    cache.set(u,read);
+    try{await read;}catch{problem(p,new Error('Required cross-site route failed'));}
+   }
+  }
+  save();
+ }
  for(const width of [390,1440]){
   const ctx=await browser.newContext({viewport:{width,height:width===390?844:1000},serviceWorkers:'block'});
   const targetsByURL=new Map(),links=[];
