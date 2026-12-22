@@ -17,7 +17,7 @@ const problem=(where,e)=>{const message=String(e.message).slice(0,300);console.e
 const save=()=>fs.writeFileSync(dir+'verification.json',JSON.stringify(report,null,2));
 const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
 const live=host!=='local';
-report.backoff=[];report.navigationRetries=[];report.renderPolicy=live?'serial documents, cached static resources':'local';
+report.staticChecks=[];report.backoff=[];report.navigationRetries=[];report.renderPolicy=live?'serial documents, cached static resources':'local';
 const cache=new Map();
 let next=0;
 async function paced(url,get){
@@ -39,6 +39,45 @@ async function paced(url,get){
   await delay(wait);
  }
 }
+// A first-hop redirect is never a successful asset. Keep its status without
+// storing its location, a query string, a response body, or a session value.
+function classify(u,response) {
+ const asset=new URL(u), code=response.status();
+ const record={path:asset.pathname,versioned:!!asset.search,status:code};
+ if(code>=300&&code<400){
+  const raw=response.headers().location;
+  if(!raw)return {...record,redirect:'no-location'};
+  try{
+   const dest=new URL(raw,u);
+   if(!['http:','https:'].includes(dest.protocol))return {...record,redirect:'non-web'};
+   if([asset.origin,'https://projects.gitlab.io','https://gitlab.com'].includes(dest.origin)
+      &&['/auth','/oauth/authorize','/users/sign_in'].includes(dest.pathname))return {...record,redirect:'access'};
+   if(dest.origin!==asset.origin)return {...record,redirect:'other-origin'};
+   return {...record,redirect:dest.pathname===asset.pathname?'same-path':'other-path'};
+  }catch{return {...record,redirect:'invalid'};}
+ }
+ return record;
+}
+async function measure(ctx,u){
+ const get=v=>paced(v,()=>ctx.request.get(v,{maxRedirects:0,timeout:25000}));
+ const res=await get(u), item=classify(u,res);
+ report.staticChecks.push(item);
+ if(res.status()===200){item.sha256=sha(await res.body());return res;}
+ problem(item.path,new Error('Static dependency returned '+item.status+' '+(item.redirect||'')));
+ save();
+ // Only compare a public versioned JS/CSS redirect with its original unversioned
+ // path. Do not follow, substitute, or execute any redirect or diagnostic body.
+ if(item.status===302&&host==='gitlab'&&/^\?v=\d{8}[a-z]?$/.test(new URL(u).search)&&
+    /^\/(?:por-derecho-setup-or-gitlab-setup\/)?assets\/[a-z0-9._-]+\.(?:js|css)$/.test(item.path)){
+  const bare=new URL(item.path,base).href;
+  const reply=await get(bare);
+  item.unversioned=classify(bare,reply);
+  if(reply.status()===200)item.unversioned.sha256=sha(await reply.body());
+  await reply.dispose();
+ }
+ save();
+ return res;
+}
 async function serve(route,ctx,page){
  const req=route.request(),u=req.url(),type=req.resourceType();
  const allowed=u.startsWith(base)&&(['document','stylesheet','script','font'].includes(type)||u.includes('pwc-band2-connected-economic-perimeter-'));
@@ -48,9 +87,11 @@ async function serve(route,ctx,page){
   // Keep the original live response for static subresources across both widths.
   // Each HTML document is read independently on each viewport.
   if(type==='document')return route.continue();
-  if(!cache.has(u))cache.set(u,paced(u,()=>ctx.request.get(u,{maxRedirects:0,timeout:25000})));
+  // Both positive and rejected responses are immutable for this run. One
+  // rejected request still fails the run and all its consumers are blocked.
+  if(!cache.has(u))cache.set(u,measure(ctx,u));
   const res=await cache.get(u);
-  if(res.status()!==200){cache.delete(u);problem(type+' '+u,new Error('HTTP '+res.status()));return route.abort();}
+  if(res.status()!==200)return route.abort();
   return await route.fulfill({response:res});
  }catch(e){cache.delete(u);problem(u,e);return route.abort();}
 }
@@ -121,6 +162,7 @@ async function navigate(page,url){
      assert.equal(page.url().split('#')[0],url);
      if(host==='local'&&!home)assert.equal(sha(fs.readFileSync(p)),m.routes[p].sha256);
      const card=page.locator(home?'body':id);
+     if(live&&!home)assert.equal(await card.count(),1,'Expected one release section in the loaded document');
      await card.waitFor({state:'visible'});
      const rec={p,url,width,status:r?.status(),home};
      if(live&&report.pages.length%10===0){
