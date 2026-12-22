@@ -9,6 +9,21 @@ import fitz
 from PIL import Image
 from bs4 import BeautifulSoup
 ROOT=Path.cwd()
+def verify_classification_links(reader, page):
+ # The judgment and the Valencia claim have distinct dockets and reciprocal links.
+ lang, slug = reader.split('/')
+ judgment = {'en': 'calificacion-rpl-2523-judgment-1427-2026',
+             'es': 'calificacion-rpl-2523-sentencia-1427-2026'}[lang]
+ target = (ROOT/lang/judgment/'index.html').read_text(encoding='utf-8')
+ marker = 'pd-s1427-record'
+ for source, html, destination in ((reader, page, judgment), (judgment, target, slug)):
+  sections = BeautifulSoup(html, 'html.parser').find_all(id=marker)
+  assert len(sections) == 1, source+' missing or duplicate judgment anchor'
+  href = f'../{destination}/#{marker}'
+  assert len(sections[0].find_all('a', href=href)) == 1, source+' missing or duplicate link to '+href
+  assert 'RPL 2523/2025' in sections[0].get_text(' ', strip=True), source+' missing appeal reference'
+ assert 'ORD 1859/2023' in BeautifulSoup(page, 'html.parser').find(id=marker).get_text(' ', strip=True), reader+' missing Valencia reference'
+
 def source():
  from public_tracking import audit, NUMBER, verify_register
  audit()
@@ -17,6 +32,7 @@ def source():
  assert "Pending and contested" in register["VAL-CIV-001"]["Status"]
  for reader in ('en/caixabank-valencia-claim','es/reclamacion-caixabank-valencia'):
   page=(ROOT/reader/'index.html').read_text(encoding='utf-8')
+  verify_classification_links(reader, page)
   assert not NUMBER.search(page), reader+' exposes a tracking reference'
   assert '1859/2023-9' in page and 'pd-atlas-17' in page, reader+' missing docket or Atlas'
  m=json.loads((ROOT/'data/audits/caixabank-public-derivatives-20260905.json').read_text());tests=0
