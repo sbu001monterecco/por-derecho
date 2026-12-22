@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 92,
-  "owner": "2216:cbfd38e61208d4f094e69c653907e4fffccb4ef3",
-  "phase": "ABORTED_BEFORE_MERGE",
+  "fence": 93,
+  "owner": "2216:6af61cf28436eaa492de544d9db936d592cb5fb2",
+  "phase": "CLAIMED",
   "pr": 2216,
   "base_sha": "cb2aebca467f0c44923a2e25eb3b87ed6d8562e2",
-  "candidate_sha": "cbfd38e61208d4f094e69c653907e4fffccb4ef3",
-  "run_id": 51100840467,
-  "claimed_at": "2026-12-22T15:50:02.169465Z",
+  "candidate_sha": "6af61cf28436eaa492de544d9db936d592cb5fb2",
+  "run_id": 51102110103,
+  "claimed_at": "2026-12-22T15:55:37.618471Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5045,32 +5045,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-22T15:50:03.741921Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "publication-integrity",
-            "id": 157793326832,
-            "conclusion": "success"
-          },
-          {
-            "name": "PD release acceptance",
-            "id": 157793325818,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "ABORTED_BEFORE_MERGE",
-      "at": "2026-12-22T15:50:47.020378Z",
-      "evidence": {
-        "pr_unmerged": true
-      }
-    }
-  ],
-  "updated_at": "2026-12-22T15:50:47.020378Z"
+  "checkpoints": []
 }
