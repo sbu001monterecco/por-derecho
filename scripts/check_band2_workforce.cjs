@@ -17,7 +17,7 @@ const problem=(where,e)=>{const message=String(e.message).slice(0,300);console.e
 const save=()=>fs.writeFileSync(dir+'verification.json',JSON.stringify(report,null,2));
 const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
 const live=host!=='local';
-report.backoff=[];report.renderPolicy=live?'serial documents, cached static resources':'local';
+report.backoff=[];report.navigationRetries=[];report.renderPolicy=live?'serial documents, cached static resources':'local';
 const cache=new Map();
 let next=0;
 async function paced(url,get){
@@ -57,7 +57,20 @@ async function serve(route,ctx,page){
 async function navigate(page,url){
  for(let i=0;i<3;i++){
   if(live)await delay(Math.max(1200,next-Date.now()));
-  const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:90000});
+  let response;
+  try{
+   response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:90000});
+   if(live&&response.status()===200)await page.waitForLoadState('load',{timeout:90000});
+  }catch(e){
+   if(!live||e.name!=='TimeoutError'||i===2)throw e;
+   // Discard the incomplete navigation. Read the same URL again, including
+   // the same fragment. The successful attempt still has to pass every check.
+   report.navigationRetries.push({url,attempt:i+1,reason:e.name,at:new Date().toISOString()});
+   console.log('Retrying timed-out navigation',url,i+1);save();
+   await page.goto('about:blank',{waitUntil:'load'});
+   await delay(5000);
+   continue;
+  }
   if(!live||response.status()!==429||i===2)return response;
   const raw=response.headers()['retry-after'];
   const suggested=raw&&/^\d+$/.test(raw)?Number(raw)*1000:(Date.parse(raw)-Date.now()||0);
@@ -74,16 +87,20 @@ async function navigate(page,url){
  try{
  const check=await browser.newContext({serviceWorkers:'block'});
  if(host!=='local'){
-  for(let i=0;i<65;i++){
+  const attempts=host==='gitlab'?110:65;
+  for(let i=0;i<attempts;i++){
    const r=await paced(uri(hubs[0]),()=>check.request.get(uri(hubs[0]),{maxRedirects:0}));
    if(r.status()===200&&(await r.text()).includes('id="'+m.marker+'"'))break;
-   console.log('Awaiting release',host,i,r.status());if(i===64) throw Error('Release marker unavailable');
+   console.log('Awaiting release',host,i,r.status());if(i===attempts-1) throw Error('Release marker unavailable');
    await delay(12000);
   }
  }
  for(const [asset,pin] of Object.entries(m.assets)){
   const r=host==='local'?null:await paced(uri(asset),()=>check.request.get(uri(asset),{maxRedirects:0}));
-  if(r)assert.equal(r.status(),200);
+  if(r){
+   assert.equal(r.status(),200);
+   cache.set(uri(asset),Promise.resolve(r));
+  }
   const b=r?await r.body():fs.readFileSync(asset);
   report.assets[asset]={bytes:b.length,sha256:sha(b),status:r?.status()};assert.equal(b.length,pin.bytes);assert.equal(sha(b),pin.sha256);
   console.log('VECTOR',asset,pin.sha256);
@@ -105,8 +122,11 @@ async function navigate(page,url){
      if(host==='local'&&!home)assert.equal(sha(fs.readFileSync(p)),m.routes[p].sha256);
      const card=page.locator(home?'body':id);
      await card.waitFor({state:'visible'});
-     if(live)await page.waitForLoadState('load');
      const rec={p,url,width,status:r?.status(),home};
+     if(live&&report.pages.length%10===0){
+      console.log('LIVE VIEW',host,width,report.pages.length,p);
+      save();
+     }
      if(live){
       const bytes=await r.body();
       rec.html_sha256=sha(bytes);
@@ -128,6 +148,8 @@ async function navigate(page,url){
      await card.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
      const {ids,refs,left,right,scroll,client}=await card.evaluate(el=>({ids:[...document.querySelectorAll('[id]')].map(n=>n.id),refs:[...el.querySelectorAll('a')].map(a=>a.href),left:el.getBoundingClientRect().left,right:el.getBoundingClientRect().right,scroll:el.scrollWidth,client:el.clientWidth}));
      targetsByURL.set(url,new Set(ids));
+     rec.sectionTargets=refs.filter(link=>link.startsWith(base)).map(link=>link.slice(base.length));
+     rec.anchors=ids.filter(item=>item===m.marker||item.startsWith('b2w-'));
      for(const a of refs)links.push([p,a]);
      assert(left>=-1&&right<=width+1&&scroll<=client+2,'Panel outside viewport '+JSON.stringify({left,right,width,scroll,client}));
      Object.assign(rec,{left,right,scroll,client,links:refs.length,title:await h.innerText()});
