@@ -1,0 +1,52 @@
+name: Band 2 workforce readers and public hosts
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/check-band2-workforce.yml'
+      - 'scripts/check_band2_workforce.cjs'
+      - 'publication-manifests/PD-SP-WORKFORCE-BAND2-20261222-001.json'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-band2-workforce.yml'
+      - 'scripts/check_band2_workforce.cjs'
+      - 'publication-manifests/PD-SP-WORKFORCE-BAND2-20261222-001.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        host: ${{ fromJSON(github.event_name == 'pull_request' && '["local"]' || '["github","gitlab"]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check publication and preservation
+        if: matrix.host == 'local'
+        env:
+          GITHUB_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          GITHUB_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 scripts/validate_repository_preservation.py
+          python3 scripts/validate_publication_integrity.py
+          python3 scripts/validate_audience_experience.py
+      - name: Prepare browser
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.50.1
+          echo "PSR_BROWSER_PATH=$(command -v google-chrome-stable || command -v google-chrome || command -v chromium)" >> "$GITHUB_ENV"
+      - name: Exercise both languages, both widths and the unchanged vectors
+        run: node scripts/check_band2_workforce.cjs "${{ matrix.host }}"
+      - name: Save public readback
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: band2-workforce-${{ matrix.host }}
+          path: artifacts/band2-${{ matrix.host }}/
+          retention-days: 30
+          if-no-files-found: warn
