@@ -181,8 +181,6 @@ def section(key, lang):
        '<h2 id="'+MARK+'-title" style="margin:0;color:#153b40;font:600 clamp(1.3rem,2.5vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-0.01em;max-width:none">'+escape(title)+'</h2>'+body+'</section>')
 
 def insertion(key,text):
-    if key=='home':
-        return text.index('<main')
     if key=='oversight':
         return text.index('</main>')
     if key=='judgment':
@@ -195,12 +193,26 @@ def run(apply=False):
             p=ROOT/path
             s=p.read_bytes().decode()
             block=section(k,i)
+            if k=='home' and apply:
+                # Move only the complete legacy insertion, with its two newlines.
+                legacy='\n'+block+'\n'
+                opening=('<main id="content">','<main id="contenido">')[i]
+                if s.count(legacy+opening)==1 and s.count(block)==1:
+                    s=s.replace(legacy+opening,opening+legacy)
+                    p.write_bytes(s.encode())
             if 'id="'+MARK+'"' not in s and apply:
                 a=insertion(k,s)
                 s=s[:a]+'\n'+block+'\n'+s[a:]
                 p.write_bytes(s.encode())
             if s.count(block)!=1 or s.count('id="'+MARK+'"')!=1:
                 raise ValueError('Missing or changed S1427 section in '+path)
+            if k=='home':
+                target=('content','contenido')[i]
+                opening='<main id="'+target+'">'
+                if (s.count(opening)!=1 or s.count('id="'+target+'"')!=1 or
+                        not s.startswith('\n'+block+'\n', insertion(k,s)) or
+                        '<a class="skip-link" href="#'+target+'">' not in s):
+                    raise ValueError('S1427 must open the skip target in '+path)
     print('S1427 verified',len(ROUTES)*2,'existing routes')
 if __name__=='__main__':
     args=argparse.ArgumentParser()
