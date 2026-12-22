@@ -122,8 +122,6 @@
     const before = [];
     for (const child of [...main.children]) {
       if (child === hero) break;
-      // Keep the judgment at the homepage skip target through both layout passes.
-      if (child.id === 'pd-s1427-record' && /^\/(?:por-derecho\/)?(?:en|es)\/(?:index\.html)?$/.test(path)) continue;
       before.push(child);
     }
     if (!before.length) return;

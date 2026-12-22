@@ -70,7 +70,19 @@
     const coreSections = [hero, controlling, detailed, criminalMisuse, priority, prosecution, summary, audiences, perimeters];
     // Keep the judgment inside the skip target and outside the collapsed archive.
     const judgment = main.querySelector(':scope > #pd-s1427-record');
-    if (judgment) coreSections.push(judgment);
+    if (judgment) {
+      // The journey enhancer moves all prefaces after the hero. Start the
+      // existing hero with this same node so the skip link still reaches it.
+      if (hero) {
+        // Keep the light card above the hero overlay. Its body text must
+        // inherit the card's ink instead of the hero's white paragraph rule.
+        judgment.style.position = 'relative';
+        for (const p of judgment.querySelectorAll('p')) {
+          if (!p.style.color) p.style.color = 'inherit';
+        }
+        hero.prepend(judgment);
+      } else coreSections.push(judgment);
+    }
     if (portfolioScope) coreSections.push(portfolioScope);
     // Move the existing live search node; retain its form, events and source data.
     const homeSearch = portfolioScope ? document.querySelector('[data-canonical-home-search="20260902"]') : null;

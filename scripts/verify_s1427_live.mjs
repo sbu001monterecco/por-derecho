@@ -18,7 +18,12 @@ const landing = host==='github' ? await manifest('INTEGRATION-20261222-001-R2') 
 const preview = process.env.GITHUB_EVENT_NAME === 'pull_request';
 const all = Object.values(cases.expected_routes).flat();
 const readers = Object.values(v5.expected_routes).flat().filter(p=>p.includes('1427-2026'));
-const routes = host === 'github' ? all : readers;
+// Only these two exact, public GitLab reader responses identify the
+// old V5-only deployment in a PR. Main always checks all 46 routes.
+const previousReaders = {
+  en: 'f1b1a0452250f2b5f2d8ba393e4ccba943fddaf2f4bb76c9d14aff157d8de2df',
+  es: 'd30f5a7d91db575e0e8e670936f3958fbf226cab06140e3fe15394a324236e22',
+};
 assert.equal(new Set(all).size,46);
 assert.equal(new Set(readers).size,2);
 const url = path => {
@@ -41,28 +46,29 @@ const fail = (target,e) => {
   report.failures.push({target,reason});
   console.error('FAIL',target,reason);
 };
-// Push checks can start before Pages deploys. Only the expected previous
-// landing page may be polled. A wrong response or elapsed window fails.
-async function awaitLanding(ctx, path) {
-  const pin=landing.route_pins[path];
-  const current=sha(await readFile(path));
+// The release changes only this homepage module. Pages may still be
+// serving its exact R2 predecessor while building the current push.
+const orderPath='assets/audience-experience-order-20260823.js';
+const orderURL=base+orderPath+'?v=20260824b';
+const orderHash=host==='github' ? sha(await readFile(orderPath)) : null;
+const priorOrder=landing?.source_pins[orderPath].after.sha256;
+async function awaitLanding(ctx) {
   const limit=Date.now()+240000;
   for (;;) {
-    const res=await ctx.request.get(url(path),{
+    const res=await ctx.request.get(orderURL,{
       headers:{'Cache-Control':'no-cache'},maxRedirects:0,timeout:30000});
     assert.equal(res.status(),200);
     const actual=sha(await res.body());
     await res.dispose();
-    if(actual===current) return;
-    assert(actual===pin.before.sha256 && current===pin.after.sha256,
-           'Unexpected homepage bytes while waiting for deployment');
-    assert(Date.now()<limit,'Updated homepage did not deploy before the deadline');
-    console.log('Awaiting deployment of the updated landing page',path);
+    if(actual===orderHash) return;
+    assert(actual===priorOrder,'Unknown homepage module during deployment');
+    assert(Date.now()<limit,'Updated homepage module did not deploy before the deadline');
+    console.log('Awaiting deployment of the homepage module',actual);
     await new Promise(resolve=>setTimeout(resolve,10000));
   }
 }
 
-async function checkLanding(page, path, local, row) {
+async function checkLanding(page, path, local, row, moduleResponse) {
   const id=path==='en/index.html' ? 'content' : 'contenido';
   const exact=await page.evaluate(({html,id})=>{
     const d=new DOMParser().parseFromString(html,'text/html');
@@ -71,31 +77,44 @@ async function checkLanding(page, path, local, row) {
       main?.matches('main') && main.firstElementChild?.id==='pd-s1427-record';
   },{html:local,id});
   assert(exact,'Candidate homepage must open the skip target with the judgment');
-  const pin=landing.route_pins[path];
-  const before=preview && row.sha256===pin.before.sha256 && sha(local)===pin.after.sha256;
   const anchor=page.locator('a.skip-link');
   assert.equal(await anchor.getAttribute('href'),'#'+id);
-  // Wait through the final scheduled homepage reconciliation, including
-  // the pass which moves secondary sections into the collapsed archive.
-  await page.waitForTimeout(6500);
-  const inside=await page.locator('main#'+id+' > #pd-s1427-record').count();
-  if(before){
-    assert.equal(inside,0,'Expected the exact published predecessor');
-    row.landmark='checked candidate, published predecessor still live';
-  } else {
-    assert.equal(inside,1,'Live judgment outside the skip target');
-    await anchor.focus();
-    await page.keyboard.press('Enter');
-    await page.waitForURL(url(path)+'#'+id);
-    await page.keyboard.press('Tab');
-    assert(await page.evaluate(()=>document.getElementById('pd-s1427-record')
-      .contains(document.activeElement)),'Keyboard focus missed the judgment');
-    row.landmark='live skip link and keyboard focus verified';
-    await page.waitForTimeout(450);
-    await page.screenshot({path:out+row.name+'-'+path.slice(0,2)+'-skip.png'});
+  // Wait beyond both audience reconciliation and the final 7.2s preface pass.
+  await page.waitForTimeout(7900);
+  const main=page.locator('main#'+id);
+  assert.equal(await main.locator('#pd-s1427-record').count(),1);
+  let prior=false;
+  if(host==='github') {
+    const response=moduleResponse();
+    assert(response && response.status()===200,'Missing homepage ordering module');
+    row.orderSha256=sha(await response.body());
+    prior=preview && row.orderSha256===priorOrder &&
+      row.sha256===landing.route_pins[path].after.sha256 && orderHash!==priorOrder;
+    if(!prior) assert.equal(row.orderSha256,orderHash,'Unexpected ordering module');
   }
-  console.log('Landing verification',row.name,path,row.landmark,row.sha256);
-  return before;
+  await anchor.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForURL(url(path)+'#'+id);
+  await page.keyboard.press('Tab');
+  row.focus=await page.evaluate(()=>document.activeElement?.getAttribute('href'));
+  if(prior){
+    // Retain the observed R2 regression as evidence, never deployed success.
+    assert.equal(await main.locator(':scope > #pd-s1427-record').count(),1);
+    assert.match(row.focus,/^#psr-reader-intent$/);
+    row.landmark='R2 still live, known keyboard failure reproduced';
+  } else {
+    // The GitLab shell has its own ordering rules. Both sites must reach
+    // the same section and first link through the real skip destination.
+    const first=main.locator(host==='github'
+      ? ':scope > .hero:first-child > #pd-s1427-record:first-child' : '#pd-s1427-record');
+    assert.equal(await first.count(),1,'Unexpected judgment placement');
+    assert(await first.evaluate(el=>el.querySelector('a[href]')===document.activeElement),
+      'Keyboard focus missed the first judgment link');
+    row.landmark='live skip link and keyboard focus verified';
+  }
+  await page.waitForTimeout(450);
+  await page.screenshot({path:out+row.name+'-'+path.slice(0,2)+'-skip.png'});
+  console.log('Landing verification',row.name,path,row.landmark,row.sha256,row.orderSha256);
 }
 
 const browser = await chromium.launch({executablePath:process.env.PSR_BROWSER_PATH,headless:true});
@@ -113,8 +132,23 @@ try {
     console.log('Verified PDF',bytes.length,digest);
   } catch(e) {fail('PDF',e);}
   if(host==='github' && !preview){
-    for (const path of ['en/index.html','es/index.html']) await awaitLanding(probe,path);
+    await awaitLanding(probe);
   }
+  let priorReaders=false;
+  if(host==='gitlab' && preview){
+    const matches=[];
+    for(const path of readers){
+      const res=await probe.request.get(url(path),{maxRedirects:0,headers:{'Cache-Control':'no-cache'}});
+      assert.equal(res.status(),200);
+      matches.push(sha(await res.body())===previousReaders[path.slice(0,2)]);
+      await res.dispose();
+    }
+    assert(matches[0]===matches[1],'Mixed GitLab reader releases');
+    priorReaders=matches.every(Boolean);
+  }
+  const routes=priorReaders ? readers : all;
+  report.scope=priorReaders ? 'Published GitLab V5 only, integration not deployed' : '46 routes';
+  console.log(report.scope);
   await probe.close();
 
   for (const [name,width,height] of [['mobile',390,844],['desktop',1440,1000]]) {
@@ -123,7 +157,10 @@ try {
     let downloads=0, flows=0, records=0;
     const page=await ctx.newPage();
     page.setDefaultTimeout(12000);
+    let orderResponse;
+    page.on('response',r=>{if(r.url()===orderURL) orderResponse=r;});
     for (const path of routes) {
+      orderResponse=undefined;
       const address=url(path);
       const row={name,path};
       report.checks.push(row);
@@ -138,10 +175,12 @@ try {
         const local=await readFile(path,'utf8');
         const live=bytes.toString('utf8');
         await page.waitForTimeout(300);
-        if (host==='github') {
-          const predecessor=(path==='en/index.html'||path==='es/index.html')
-            && await checkLanding(page,path,local,row);
-          if(!predecessor) assert.equal(row.sha256,sha(local),'Published page differs from checkout');
+        if(priorReaders) {
+          assert.equal(row.sha256,previousReaders[path.slice(0,2)],'GitLab reader changed during checks');
+        } else {
+          if(host==='github') assert.equal(row.sha256,sha(local),'Published page differs from checkout');
+          if(path==='en/index.html'||path==='es/index.html')
+            await checkLanding(page,path,host==='github' ? local : live,row,()=>orderResponse);
           const entry=local.match(/<section id="pd-s1427-record"[^]*?<\/section>/)?.[0];
           assert(entry && live.includes(entry),'Published case section differs from checkout');
           const region=page.locator('#pd-s1427-record');
@@ -225,13 +264,13 @@ try {
           downloads++;
           console.log('Reader, language switch and download verified',name,address);
           await page.locator('#document').screenshot({path:out+name+'-'+path.slice(0,2)+'-reader.png'});
-          if (host==='github') await page.locator('#pd-s1427-record').screenshot({path:out+name+'-'+path.slice(0,2)+'-record.png'});
+          if (!priorReaders) await page.locator('#pd-s1427-record').screenshot({path:out+name+'-'+path.slice(0,2)+'-record.png'});
         }
       } catch(e) {fail(name+' '+path,e);}
     }
     try {
       assert.equal(downloads,2);
-      if(host==='github'){
+      if(!priorReaders){
         assert.equal(records,46);
         assert.equal(flows,4);
         assert.equal(links.length,278);
