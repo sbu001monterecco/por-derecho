@@ -1,0 +1,730 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-WORKFORCE-BAND2-20261222-001",
+  "control_date": "2026-12-22",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Add an interactive bilingual reading of the nine unchanged Band 2 milestones to GC/836/P06 and contextual links to existing pages. Distinguish allegations, adverse outcomes, loans, grants, jobs, remedies and an illustrative scenario. No new evidence files or personal employment records.",
+  "revision": "02",
+  "predecessor": "c719f118156ec0f86702a92444854af6bda161c3",
+  "base": "cef39a6ad2f8709454ad861868e75c3076121ed1",
+  "marker": "band2-work-20261222",
+  "expected_routes": {
+    "es": [
+      "es/incentivos-regionales-gc836-p06/index.html",
+      "es/carta-abierta-trabajadores-mynd-yaiza/index.html",
+      "es/cronologia-control-material-sun-park/index.html",
+      "es/sun-park-mynd-yaiza/index.html",
+      "es/toma-control-sun-park-7-junio-2018/index.html",
+      "es/acosta-matos-familia/index.html",
+      "es/acosta-matos-perimetro/index.html",
+      "es/acosta-matos-plataforma-hotelera/index.html",
+      "es/francisco-mario-matos-matas/index.html",
+      "es/francisco-de-borja-rodriguez-batllori-laffitte/index.html",
+      "es/concurso-36-2012-administrador-concursal/index.html",
+      "es/concurso-36-2012-magistrado-juez/index.html",
+      "es/concurso-36-2012-laj/index.html",
+      "es/concurso-36-2012-autos-resoluciones/index.html",
+      "es/fiscalia-comunicaciones-procedimientos/index.html",
+      "es/concurso-36-2012-responsabilidad-institucional/index.html",
+      "es/ricpe-hnt-gc836-trazabilidad/index.html",
+      "es/ricpe-idoneidad-series-f-g/index.html",
+      "es/ric-private-equity-sun-park/index.html",
+      "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html",
+      "es/snca-fondos-europeos-trazabilidad/index.html",
+      "es/objetivos-recuperacion-restitucion/index.html",
+      "es/maquina-verdad/index.html",
+      "es/r33-maquina-verdad-visual/index.html",
+      "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "es/mismo-hotel-multiples-vidas-financieras/index.html",
+      "es/acosta-ricpe-people-network/index.html",
+      "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+      "es/fiscalia-inspeccion-exp-gub-745-2026/index.html",
+      "es/futuro/index.html",
+      "es/capital-institucional/index.html",
+      "es/actores-partes-abogados-representantes/index.html",
+      "es/perimetro-forense-r33/index.html",
+      "es/concurso-36-2012-oposicion-ac-apelacion-lpb-septiembre-2026/index.html",
+      "es/solicitud-seguridad-administracion-concursal-sun-park-27-febrero-2018/index.html",
+      "es/ricardo-de-mosteyrin-sampalo/index.html"
+    ],
+    "en": [
+      "en/regional-incentives-gc836-p06/index.html",
+      "en/open-letter-workers-mynd-yaiza/index.html",
+      "en/sun-park-material-control-chronology/index.html",
+      "en/sun-park-mynd-yaiza/index.html",
+      "en/sun-park-takeover-7-june-2018/index.html",
+      "en/acosta-matos-family/index.html",
+      "en/acosta-matos-perimeter/index.html",
+      "en/acosta-matos-hotel-platform/index.html",
+      "en/francisco-mario-matos-matas/index.html",
+      "en/francisco-de-borja-rodriguez-batllori-laffitte/index.html",
+      "en/insolvency-36-2012-insolvency-administrator/index.html",
+      "en/insolvency-36-2012-mercantile-court-1/index.html",
+      "en/insolvency-36-2012-laj/index.html",
+      "en/insolvency-36-2012-orders-decisions/index.html",
+      "en/public-prosecution-communications-proceedings/index.html",
+      "en/insolvency-36-2012-institutional-accountability/index.html",
+      "en/ricpe-hnt-gc836-traceability/index.html",
+      "en/ricpe-idoneidad-series-f-g/index.html",
+      "en/ric-private-equity-sun-park/index.html",
+      "en/institutionalisation-chain-ric-eu-incentives/index.html",
+      "en/snca-eu-funds-traceability/index.html",
+      "en/recovery-restitution-objectives/index.html",
+      "en/truth-machine/index.html",
+      "en/r33-truth-machine-visual/index.html",
+      "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "en/same-hotel-multiple-financial-lives/index.html",
+      "en/acosta-ricpe-people-network/index.html",
+      "en/red-sara-age-filings-authority-responses/index.html",
+      "en/public-prosecution-inspection-exp-gub-745-2026/index.html",
+      "en/future/index.html",
+      "en/institutional-capital/index.html",
+      "en/actors-parties-lawyers-representatives/index.html",
+      "en/r33-forensic-perimeter/index.html",
+      "en/insolvency-36-2012-ac-opposition-lpb-appeal-september-2026/index.html",
+      "en/insolvency-administrator-security-request-sun-park-27-february-2018/index.html",
+      "en/ricardo-de-mosteyrin-sampalo/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "scripts/check_band2_workforce.cjs",
+    ".github/workflows/check-band2-workforce.yml"
+  ],
+  "assets": {
+    "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-en.svg": {
+      "bytes": 11331,
+      "sha256": "9525a21a6e26578368d03bebe10e2d2e246a14a5823bbf16d73909dfad417355",
+      "git_blob": "e997b9ea4edddf31ba20a334b35ff38b150c3a0c"
+    },
+    "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-es.svg": {
+      "bytes": 11860,
+      "sha256": "0261759568030b519926b30e9ce8f8d569fd152ace87ba72091a01cec2841994",
+      "git_blob": "552dbb728f915c38c0815247ff357c7e385ad464"
+    }
+  },
+  "source_control": "PD-PWC-BAND2-ECONOMIC-PERIMETER-20261018-02",
+  "correction": "The earlier count of 22 calculation rows is superseded. 21 rows are present. A separate 22nd calculation remains unverified. The 2011 headcount is unchanged.",
+  "routes": {
+    "en/regional-incentives-gc836-p06/index.html": {
+      "previous_blob": "dace55e742093e9248ba359148a779455b3df353",
+      "blob": "ba971943b36faa93a4f987109dcf8120289978a3",
+      "previous_sha256": "644b30439b46441560a4cd569ba03abe487269362852d030960d1aeb4aa0da51",
+      "sha256": "f2470f2ffa61c686eda0226f38512c31f1017c7d1709bbb5067b216ebfaa3fb6",
+      "panel_sha256": "95a2b42806b40023bbd2f0b421cb1880a495c24c0f5ec0c5598bccca2ada33a8",
+      "panel_bytes": 28012
+    },
+    "en/open-letter-workers-mynd-yaiza/index.html": {
+      "previous_blob": "fbc9fde60c436489a73fafe16ad429d871d5743a",
+      "blob": "8c1e79364d61dab40c2af8aa6a90f5ada925c9e3",
+      "previous_sha256": "2419cf290810ff67377fe2b0fcbc98c002476b61d211a3c7e0f9dd4206d84932",
+      "sha256": "5dbb77927c1d372b658b7eb50e9193ab32bfe87b3b5eeb9a6ea13a815fa1e798",
+      "panel_sha256": "ade87bd5e63a0f67ff4f9fab702993af0c267c5d2f530fbfd4ad5b7e3c97d8f6",
+      "panel_bytes": 1229
+    },
+    "en/sun-park-material-control-chronology/index.html": {
+      "previous_blob": "28242b9c20009c50757d6c9f4b557babb4dda34e",
+      "blob": "095ccb3456ab6981094e8070a49814b06e15e435",
+      "previous_sha256": "a4fae4986e6201db180e96d0966583fffcb884c4e0b79557dc2a04dcc1ef3560",
+      "sha256": "fa8e4e172c67361646df9cd794d05e9848f1afcc07f8b6252187012729753302",
+      "panel_sha256": "61bea2b71ed99d80209f0a9933739f45fd08ac7c8572e3a11b0c2f9e6290538c",
+      "panel_bytes": 1205
+    },
+    "en/sun-park-mynd-yaiza/index.html": {
+      "previous_blob": "bc970c1b95f4d77dacaa46fc74e31ffaab5f5531",
+      "blob": "60a19fa6c6e8f34d821be4943570c10138dbcbb5",
+      "previous_sha256": "6ba16013e5bcbcd0d8f0f042f37facb8c9eb73d4d160a73a641384be4a8c6d01",
+      "sha256": "595eb906b7a07f65da1e6c27584520656b0cfbf8ab56426ba8a0662db001db02",
+      "panel_sha256": "f5b6cfd28ceaf52adfe3cd6945a8b4f577f22aa1b8aaa4929bd989b229f81a71",
+      "panel_bytes": 1210
+    },
+    "en/sun-park-takeover-7-june-2018/index.html": {
+      "previous_blob": "0d129838ba6bbe545ba3afa39a0f676d1d595fc0",
+      "blob": "1af4ec982e5c1e8f988b4eb1e03debea4e3d8cfc",
+      "previous_sha256": "a95f13417c292d66e53569d1a6815e0563b870396a12a9b9e6daf321b29e863b",
+      "sha256": "d249e78ff5504f9d4170ac35584af2828810a89a2c87ca9cece121e9b3ba7293",
+      "panel_sha256": "9455d37eb9288b0f4ac48e161804d97a17392b754b5e87b644afa84a85609548",
+      "panel_bytes": 1213
+    },
+    "en/acosta-matos-family/index.html": {
+      "previous_blob": "c3fd04d4f04432d2a0b26575a0317cbc31a32138",
+      "blob": "545d387fb063b283fdba18886caffe05e623cccc",
+      "previous_sha256": "a9950360de3446f354cf5e69b5e2d8b9cc766bf276b98ab60c55f7d8d5159908",
+      "sha256": "4cece7da1ee254ebd9d320dff96e86c33fe69e8e212c25593c363b07f8227cc6",
+      "panel_sha256": "f3f90038e12b7d0501feb2a728c97f3ed7dac8834eddd3c2dbc38cfffe7af899",
+      "panel_bytes": 1202
+    },
+    "en/acosta-matos-perimeter/index.html": {
+      "previous_blob": "952401912836fb23aca40570d153820b35480971",
+      "blob": "f4b07ed495f7b4b60f2eee0e7e6983e13806b460",
+      "previous_sha256": "93d61d624c1bc40dc331004e9cce0eb5995bbe086bc350001008c3e372caa170",
+      "sha256": "6669a4bdb3e9fc70bb5c9e0c04f3d76bb30e118a60c74edc484056672c0a7e55",
+      "panel_sha256": "cb5f1ba19e75cdf56f824acfb9abcdc82814aaecdc078532087cdc34ba225a8f",
+      "panel_bytes": 1181
+    },
+    "en/acosta-matos-hotel-platform/index.html": {
+      "previous_blob": "a22d235dc37d6cde68239183812fc37bef076bc3",
+      "blob": "d41038a638b331f73065dccad57bf59cc62beb0f",
+      "previous_sha256": "6c9a3f9548f96007bf227f352720d5f3cc6cdcfbc3a076598b3c056d099da22a",
+      "sha256": "dd1df00aec91b48d0151bef9c992b3e3bcbf18f60de7a72e262e9603ee5ad743",
+      "panel_sha256": "9f4e6d25f5a57fa9e2b8f704239c474f7fddd85677bd7040e35cf01274e2f401",
+      "panel_bytes": 1184
+    },
+    "en/francisco-mario-matos-matas/index.html": {
+      "previous_blob": "7cdb34fce65488d4871d5d5065ad4249391b67d8",
+      "blob": "ff662e449ac622c5b4aca549344a0c1be2402813",
+      "previous_sha256": "8a3dc1abaed980a748240ce7290d4d9bbe91014acfe15074b300d08bc589ee69",
+      "sha256": "bdcfcb38b692dcd2e5b33367cd3125a8aeffe1b280b761f37a505acfd41a72f0",
+      "panel_sha256": "8396ddeda5d58fcfd907fda1ea46cc2a2ced9130e5da21723cff7ba5c0188c76",
+      "panel_bytes": 1198
+    },
+    "en/francisco-de-borja-rodriguez-batllori-laffitte/index.html": {
+      "previous_blob": "da10aba76ecd1441c3177a8e6982c89356e099ad",
+      "blob": "137827b8afb4563005f5505ba9f94f235b1795a7",
+      "previous_sha256": "1af98e08cc002824c8277303d91edbbc0a4ed3b98f3b181698ff556d657b9b84",
+      "sha256": "0c871b0f0ac1d4c6d7ff56e90e1264ff112b2784cd35d4c43e58cc5eba5ed262",
+      "panel_sha256": "d2852018c6a8e0c0f6aa826b93b87772be6b1e47dd06f5f5d863cbb47bba76a0",
+      "panel_bytes": 1209
+    },
+    "en/insolvency-36-2012-insolvency-administrator/index.html": {
+      "previous_blob": "09f52a3ecd41622f66d79a7df4e50a744ec4091a",
+      "blob": "7e122e5a56d2f942a59e5b464fdd3757673b3ad3",
+      "previous_sha256": "0aee0bf7e23e695a53e5547bdba9f21b685e4c7556f3f6bc9566155382ac5bbc",
+      "sha256": "640eb53068126a750cd3bd1ba5a86102497bbef3cbc712be84c901aa923c958e",
+      "panel_sha256": "6c8be82552759310c3497eb5385fe6720fcc64b3d493dc16ee3ff00fdc38121e",
+      "panel_bytes": 1228
+    },
+    "en/insolvency-36-2012-mercantile-court-1/index.html": {
+      "previous_blob": "97a169dea4dac4e0c6d25540c710c9f18be611d1",
+      "blob": "a5b6c7b4d6e9ed822041209cdbe0248da96c24be",
+      "previous_sha256": "201e5b416aa5608b2dc7daa21bc95a0382fa97fbf2c815168cef639044795066",
+      "sha256": "68602bbb63e2ee636b0c8119ce33f6c955e13c9ce8a94986dcbb64d30b59a125",
+      "panel_sha256": "c35e4bfeefdc2da11ec891cfc22c7d91df588fd0298acd4af722a4434ae2312f",
+      "panel_bytes": 1211
+    },
+    "en/insolvency-36-2012-laj/index.html": {
+      "previous_blob": "cd5a397c30582bd3c919ab3b9fcda1f4299a110b",
+      "blob": "7324e9a6c9922c944bff0c3bfb2ad6e0d3afc212",
+      "previous_sha256": "e7caaeaa5d1db19ed0b5b93f5c16b7aa6c4492ab3ef2d362a739cdeb6ba7f9ed",
+      "sha256": "93e5e40fec5cba021ea0085f527af581630fd453084354110a256a088521899c",
+      "panel_sha256": "c51cbd979c05768ae2b2146c3db9b108a384b9b57ac8a2dd4311dac14cbd95df",
+      "panel_bytes": 1168
+    },
+    "en/insolvency-36-2012-orders-decisions/index.html": {
+      "previous_blob": "e9b817771b9d19efc8d358e4d64fe63fba858fd3",
+      "blob": "a606ee790291c7016c6c4ecbe311c66460c87fb6",
+      "previous_sha256": "47a9ad65b8f7b3cb0d23051d26ec47bce886e76e635032dbb9a3fe508946f7c1",
+      "sha256": "44ffa9dacde105b16f602388cbf47612d9c5fa6e37630f60ceae10255765cd62",
+      "panel_sha256": "4d50e0dcc118d3c9500c0fabe2d8b31f43a5c12c3467bb0b4599249840451380",
+      "panel_bytes": 1234
+    },
+    "en/public-prosecution-communications-proceedings/index.html": {
+      "previous_blob": "95dd7d66addaf52c65840e859f5e074f0a09d32f",
+      "blob": "ca1f8046e4444f5e15ea9541577f81b519d56c7d",
+      "previous_sha256": "b13df44d8c821ba8ba7d1f11f4c847a6a6e8016d5cfce782bfdde94ea6c15873",
+      "sha256": "a80276d7b6068d6743176e68dd17a94258290232adbd047be3d2db2ef9ac5481",
+      "panel_sha256": "e9aa9af130b505cd011555483117430d7a7f6a1baba552fd37bcd1bb1311c22d",
+      "panel_bytes": 1199
+    },
+    "en/insolvency-36-2012-institutional-accountability/index.html": {
+      "previous_blob": "9455b460915198d24e0d376e579acbb9baac32e3",
+      "blob": "476d532d8f20d5576c4f986f508e77207af1296e",
+      "previous_sha256": "ed9c1726c88135af3d28ed67a1852868d55b4cd3339c350870770f7638b7d0d1",
+      "sha256": "279a216b28d529e014a7985c3443c5edadffb0d119aec599ed827f5be3b5e709",
+      "panel_sha256": "0039bd6fe242edb9ccb4390f9eeaf25c3f914a43ca0954d830a96e6ad5a49480",
+      "panel_bytes": 1193
+    },
+    "en/ricpe-hnt-gc836-traceability/index.html": {
+      "previous_blob": "11e04dfad5c18ba4c8931549f5fafef07704f4b5",
+      "blob": "97757926a8aa2c8ef37a3b6e358f5e910094b4d6",
+      "previous_sha256": "c159bd2845635c8f82207ddee066f68720e9e79e6a93c5d17f2cb0b8b16b68cb",
+      "sha256": "909d046ac7b49dbe45cae19c00a9818fdedea28c16ada2e59978a6190bd4daa9",
+      "panel_sha256": "8eb1eb6c9c2f17b0196848f5f7d3099c614b552f6122de052d949b6f077aaa6a",
+      "panel_bytes": 1189
+    },
+    "en/ricpe-idoneidad-series-f-g/index.html": {
+      "previous_blob": "88df85f4ae9c8b56dfdf2e30b68fcc7147ff592e",
+      "blob": "1a7bb327d37b5954354882b10835dd6772850802",
+      "previous_sha256": "8ec43d090707b7de81192fd6cf8c61094e434b0a2e18e778de51ab4c5545bbe6",
+      "sha256": "f5bd70a706b1f48601937e99bade4add9d56e3289d7a3eae4037d69ad13f006b",
+      "panel_sha256": "11519c9834832fd2231f4815a894b7496b96534f7c3ada95e93a0b7b27034ee2",
+      "panel_bytes": 1165
+    },
+    "en/ric-private-equity-sun-park/index.html": {
+      "previous_blob": "f8d0842e9048a04fdd3453ccd5004c67e8cc5dc9",
+      "blob": "9aaff6e44e883d8fef5c5d51334b0c35198e53b4",
+      "previous_sha256": "8fee072f7294eb51130562e7ceddbc4ef83bacc6a3ad13df07a0b48f1ba68fa7",
+      "sha256": "1b681c0d80a550c532d1efd22439825e3e98c08046ca002f7932e0de1db475eb",
+      "panel_sha256": "4a476aa6596195a5d007ea7496a845890808045781411a0aa6900ba1a2c705c6",
+      "panel_bytes": 1194
+    },
+    "en/institutionalisation-chain-ric-eu-incentives/index.html": {
+      "previous_blob": "241c058aac9860bde382bf94e6ddbcd57ed6aa59",
+      "blob": "ce8d24ddc5f6ae7d7ee4fafeee681b5a059c9535",
+      "previous_sha256": "ad36fb1618122c96c3216d33c5f4e1b577367aec74a96aba064914cb36c07c57",
+      "sha256": "4b56eac255c19f5b80cc147402664c36ab551d310dd363604a09779e9e42a267",
+      "panel_sha256": "c42cdeab5209eebbf15cf80d1849ef8069c9c896e1189f9f278080495fba29b7",
+      "panel_bytes": 1225
+    },
+    "en/snca-eu-funds-traceability/index.html": {
+      "previous_blob": "49073c9d91d697908ecd6cc2b095b8155f932713",
+      "blob": "2a6ec3f8b89c99f6cb160ba4e7d54b25493dec1d",
+      "previous_sha256": "d471fd3f216110b7ea26eaa6b929343afebc6d9fe90d1be29062a5813e23c9b6",
+      "sha256": "c9e5aa2ea9b41a707a7757f57fdf00e5326e5f83519f1aff49cb5ad91752779f",
+      "panel_sha256": "0a26938660c0f859b29a6480a42b81bcc9e69c0368868b0cec4111e72ec7a0c0",
+      "panel_bytes": 1207
+    },
+    "en/recovery-restitution-objectives/index.html": {
+      "previous_blob": "012e19f3dd1d1c23d783f9d28ee0f86cd6da74e8",
+      "blob": "4dfe26d2ad44a221fb57c5a3ffe91acbc7cf6fe0",
+      "previous_sha256": "f9b6a2cecfa71ef9e0c6de8bdcea9f3e053e94cb32149060074803bb21379881",
+      "sha256": "6b20e526d717cd11e0e01ed1cc9e5911d854f749a659186efe613a76d80643ef",
+      "panel_sha256": "cb6fb5622bd44be46983641589c5e66d0cb426b223742353983e2571f79d2b0e",
+      "panel_bytes": 1203
+    },
+    "en/truth-machine/index.html": {
+      "previous_blob": "19932ae5b4237b6a91055f2d07aaf0af794dceee",
+      "blob": "a5a823d3a120aebfdb18b4f1f670399b90aa2ac7",
+      "previous_sha256": "20d6ac53dc3580ef3e7033e1e80153392545051f6d3c484d41550b352a3abc9b",
+      "sha256": "da91b533bb0d95ae371589bd6497d4acab47306e812f54addf7972167969559b",
+      "panel_sha256": "990aab55f22bfd685c49de9a8bf26a8756563fe19e1c1c86f9a42e0a3064d105",
+      "panel_bytes": 1185
+    },
+    "en/r33-truth-machine-visual/index.html": {
+      "previous_blob": "e514a0b114655c2da24c4005e016fcaa1c03dd75",
+      "blob": "43e273b576d07acc93e2d572fbfa134e5807be37",
+      "previous_sha256": "a36b37031143d7aca7c058f25f35087b3ca7fe699bc8bccd0a5b8ff6b77814b1",
+      "sha256": "9da3df12775bb9e9b2dc378ae882c79ca4e22b57de74b7d6deecf2a162d3d2ce",
+      "panel_sha256": "eb9bd31547f82da3ba264a6b30b86ebb7e6b2c28c4fae717d587c55df2e88c60",
+      "panel_bytes": 1194
+    },
+    "en/calificacion-rpl-2523-judgment-1427-2026/index.html": {
+      "previous_blob": "68b87a5fa97737ec5ab67e5eaa3ae413aeae84b4",
+      "blob": "f510e6408ba539bc88c2642ec16bc1531e4883bb",
+      "previous_sha256": "cfb6342daacbd323ff9a0f09299cea4da11686bc3d38d4a688c5fd0587c37833",
+      "sha256": "bf3b1c7e11707c84f5d268ec7bf672d20cffbaedd50ad5b7be5f28ce793f32b8",
+      "panel_sha256": "6f9efc549941672e1c35413e8300564d0a1f68448a3e596bac3292c73bd85c14",
+      "panel_bytes": 1230
+    },
+    "en/calificacion-rpl-2523-evidence-map/index.html": {
+      "previous_blob": "a125864bcf986f703c412fd684280051926032ee",
+      "blob": "c01a9aa473e1c349aa64fb0fc1ef6e281947d69b",
+      "previous_sha256": "fc207b08551ea0b26d9a93a30e0e4abccb0fe012a72426c692ad1041ea310cbd",
+      "sha256": "815b2516e049bb5494dbfa7cc47b307d466fda3acdca87a11039a62557ac637a",
+      "panel_sha256": "4d1c23d80a8436f3ec20ff5c0583df99bc2f5ce155cce8ca8e5fc9393ca8dd97",
+      "panel_bytes": 1201
+    },
+    "en/pwc-canarias-carlos-saavedra-sun-park/index.html": {
+      "previous_blob": "f31c0099e6a789728a65b143c3fe2088216e120d",
+      "blob": "767863f4e3e13c63dfecd54d00c1e2decc3c420b",
+      "previous_sha256": "046db4eb1ee9ec64ef64700a27001d8d24c9ce66ef1689508019696b079cbc75",
+      "sha256": "0aa0eb291ab091f60f6914d4258207985827a0b3a2d8658416f7b01870ebd103",
+      "panel_sha256": "89a7505d6a22e53ffecf8f837592e3650b92fcfb5f7607a40cd0860df3e29b54",
+      "panel_bytes": 1212
+    },
+    "en/same-hotel-multiple-financial-lives/index.html": {
+      "previous_blob": "3fcde0a68efcc90f968737d23e0a0d8d21ce80a6",
+      "blob": "9c457a5ee55a203ec593d4f4a5e865bec5a00bfe",
+      "previous_sha256": "15827d7a6ed375e813d011bed1c430e9c8308af8c941d0f2d6f34cb5f4a1049f",
+      "sha256": "9e7d98fe9028804ef5f7125ec40be5aa17194a9aa6a9de574db6b801026abf33",
+      "panel_sha256": "08fafd18c8d06debb15dc780977d233a39f1a572fa550042f304566e1e7cee66",
+      "panel_bytes": 1222
+    },
+    "en/acosta-ricpe-people-network/index.html": {
+      "previous_blob": "2ef9ec3c57c0952424a6438e7e956396be583fad",
+      "blob": "2d0f335919ee22426ac2d016dd339a3b51c8f44b",
+      "previous_sha256": "1c0ca6f7ae7d36eac050c63655aa31c06307383a78a3d62a49855b9f6d404ff4",
+      "sha256": "63cfef2c02bf313ca873408299c37357fe6042bfc0fed93bd54ccbdb97aadab9",
+      "panel_sha256": "b955c097c602944d660319183a34ca66543946b3fbd5c0bad773e4fcad820dbf",
+      "panel_bytes": 1179
+    },
+    "en/red-sara-age-filings-authority-responses/index.html": {
+      "previous_blob": "555c51b321c7ad732e89318fdc91d3dfa4f5107d",
+      "blob": "e16d3e47f02afcc12ec247addb57a5b8076f2bd5",
+      "previous_sha256": "2c4200f542aace2254f6f6863776c6f4c3483001023368269310d869db90eb38",
+      "sha256": "ebf7e18aad84beada05a39dc0328a07f93fc3bddfe9d232016477834282e86cc",
+      "panel_sha256": "504504f4a2c1da6bb20016e8bc459aa6a864083bf4558dbc4dd58e39b0541f4f",
+      "panel_bytes": 1210
+    },
+    "en/public-prosecution-inspection-exp-gub-745-2026/index.html": {
+      "previous_blob": "e45cc902674d2019b983d76048eb470130ba28dc",
+      "blob": "44ee81a9af3406d71a0fe13271ea34479d69b75b",
+      "previous_sha256": "98d1447965529022394b61e6c5d48ea6ff4c7a12760a01f757e361d114b9e630",
+      "sha256": "102ba55b271dad3f054fb2821a4e0dfee52defc003e586d7e7280b5549313dee",
+      "panel_sha256": "0d63770bbd6c1ac3a3d9d489d120260ddddf200f1a23eb12a9f8829eed81178e",
+      "panel_bytes": 1176
+    },
+    "en/future/index.html": {
+      "previous_blob": "4a438644bebd49da8eef9da393f7fe59fb53a21a",
+      "blob": "b7b2f623643e6afda1b8a50cc014bfa89dbcbe4f",
+      "previous_sha256": "9a90a9f3663a878b095fa5b26c97f4c0241d87c765b4dd879061496d790a7d31",
+      "sha256": "33260baa3bdf042e6b653142cf70f6e1c8778043937e88bb75b6f421808a8055",
+      "panel_sha256": "d83f93f814c2bc49f599030263968bedd02e80232b61e250732d304cba74ad2f",
+      "panel_bytes": 1204
+    },
+    "en/institutional-capital/index.html": {
+      "previous_blob": "939839d22fb17361fe698ebf69ac55870dc83061",
+      "blob": "d30548dec8e8380e2703080949162a8a16d023a2",
+      "previous_sha256": "811af8ac0d07d4b37dffe301aece3d1600ec0dfb0529dd6b329a96695ccca244",
+      "sha256": "e693891271ae9d5b444b6fb0f3e16e632cfdd196495ee3a3430a568f25131952",
+      "panel_sha256": "0a0934d710a7f8c4f63c103827adae5b6cfd4e4214fc4c4ff45cadf5a2e165e3",
+      "panel_bytes": 1205
+    },
+    "en/actors-parties-lawyers-representatives/index.html": {
+      "previous_blob": "cda3928445bcaf1d895f92e871dd32fe600b1fac",
+      "blob": "85a712498f09364b3a2f2e07d83f6f592fdb8185",
+      "previous_sha256": "3ce527fbd44c31d402cbaa629efc1e55146657157a2b5c13762473df09d20656",
+      "sha256": "fb4182fa8111361136998d50711a34c481f86be3edc2e0e5f5b0cc1e9d91062f",
+      "panel_sha256": "57300e32e16d178be6955c2cdbbde9f4e24d60f06c7a042fe957362e6d239e9b",
+      "panel_bytes": 1190
+    },
+    "en/r33-forensic-perimeter/index.html": {
+      "previous_blob": "6672e594d729414e7c9238a51f8f96e8a9a938bc",
+      "blob": "8ff7db265e385ee023dca0531607947dab37a281",
+      "previous_sha256": "a8971607abd755d5c895bd90643e4c231318f435b4dd563fdf24369365acf186",
+      "sha256": "d45722a4155319c442957f4a8f4fc2d5108b6831d1fd11b085087f0eda91ea87",
+      "panel_sha256": "a7577245c19d3d9a0d150c9518806a27194908538ef17b5cddd10a1c0e58d160",
+      "panel_bytes": 1205
+    },
+    "en/insolvency-36-2012-ac-opposition-lpb-appeal-september-2026/index.html": {
+      "previous_blob": "8b4744be9c9148e106e50bfd6f655057d25bd7c6",
+      "blob": "df47278bb783d84da3c06a1b3724abf9bd21c232",
+      "previous_sha256": "669e9d82f4d31319ad5f5946153c9d9ef89fffc59b4e496852505a78afff1299",
+      "sha256": "5abec5b5f3fd014e1b79c5022e3f6e494542d5b40b50cc30e5794ccc000298e2",
+      "panel_sha256": "8937dba131c38393000dc567bba41c5b3239f7e7cb73ced3987b5f042b474ebf",
+      "panel_bytes": 1223
+    },
+    "en/insolvency-administrator-security-request-sun-park-27-february-2018/index.html": {
+      "previous_blob": "5de4492312a4741bacfaf93369ea511c7e0eca7d",
+      "blob": "8f216f221fba887ed00f79d9f1dc0bac80ea822f",
+      "previous_sha256": "1131761d477b1520be06a30d3b2623b4d081af70dc0beae893bcccd6ffd5e1de",
+      "sha256": "42260f8d5d88456960204a59991d8475436dbce041a4422e9e5f6d5f044c79fd",
+      "panel_sha256": "92febdee303f2aedf64ae985d66344973a307ba4b05ea952c1b025260f9f0000",
+      "panel_bytes": 1261
+    },
+    "en/ricardo-de-mosteyrin-sampalo/index.html": {
+      "previous_blob": "0b0e2fc4aa95a890b4319b277c1c7412d1a76f15",
+      "blob": "f4164762348c38faeabe9676a2a47878a0bd31e6",
+      "previous_sha256": "73725c0c5f5607a7d0f4904c531f305ce135e064d79da366d66d4bdfcf5e45df",
+      "sha256": "97ad92f0110d02967f61d74b526e3324a0b33aa1dd0dea76b1b4d3e9ca3934ca",
+      "panel_sha256": "83566e1ceb37033b4e5b0ab38c014f5578c284acd409cd1747f48476c75eaf09",
+      "panel_bytes": 1181
+    },
+    "es/incentivos-regionales-gc836-p06/index.html": {
+      "previous_blob": "34c6a7a907f451df95b5ec171769b597029fd030",
+      "blob": "816270b613c96fe118fba5051a0cccfc601bca52",
+      "previous_sha256": "1bebba9758fd961b88ceecd6774857c143fcf0a8d3761c5fbe4a450d3bb5be4f",
+      "sha256": "a8c1e046ffd3ade0ab297f850f61b55c1accea67963c46455b11b5560c575f29",
+      "panel_sha256": "448b43e4cbf23bf7185f394c8b51aad73f1e8b10bb69c2c20afd2de7b0928bb5",
+      "panel_bytes": 28788
+    },
+    "es/carta-abierta-trabajadores-mynd-yaiza/index.html": {
+      "previous_blob": "20583babb7fe1d7a2fcf28121b73b25a6da02770",
+      "blob": "dd5643d982ee17a0ac87977a753409adbe52b1fd",
+      "previous_sha256": "79d6ef8662060ac802c33c80bb8baf0d2672aec98bb1b61df151f5a4f302e456",
+      "sha256": "e423073f5b807475c586825a61629095e9107e5efd4dfef0161fd900f90e4dfc",
+      "panel_sha256": "7f72332b93a1db16c94af1793dbf4c9848b027b6dbdb4bd27b19ed5a7dba35fa",
+      "panel_bytes": 1242
+    },
+    "es/cronologia-control-material-sun-park/index.html": {
+      "previous_blob": "bc171715384fe1cba9ecd2ffc1db33745ba6e158",
+      "blob": "8572abbd78e917b3229bd135313694914d15e1e2",
+      "previous_sha256": "1f464e5d669adaea5b07ce235b7517c9b9ff920ae3171eb90604dc7588272bd2",
+      "sha256": "20438430d791eca0460a37829420218f8f45b375cefdd1261e3ee3d8ffcf7751",
+      "panel_sha256": "a9a429ae1fcdee27c8b6310b0bcd02a32fddbc79a10274acaca049e89e40ad9a",
+      "panel_bytes": 1212
+    },
+    "es/sun-park-mynd-yaiza/index.html": {
+      "previous_blob": "c50886fed10186c0c00b0e3ecf248b88ff806acb",
+      "blob": "2d00d817af06ece5ed2675e966b151bc69f9b68e",
+      "previous_sha256": "78b0220f60312842360e4d1a8e6c4ad0fd4f522d9bd99c7b8cc15bce088e3cf3",
+      "sha256": "f5bce0e19796ba2c40157ca77e79221b57aec79cbcb94a8be3efa80069c49726",
+      "panel_sha256": "0d92adaf20776206cd29a30e25a07f5df57b93f2cf078e34b1fc72112916c1c5",
+      "panel_bytes": 1221
+    },
+    "es/toma-control-sun-park-7-junio-2018/index.html": {
+      "previous_blob": "be8c2e1440d104fa376de0693b224bc065b1664a",
+      "blob": "4c4ca229ff48c5477741da0bd61632791c15fa44",
+      "previous_sha256": "18b5d99edcd23f2f4135a88817b50e76e3fa670080e25beb36e49558d1ff6a06",
+      "sha256": "db3302e9834f4041ea568ff95079600a302b37a061f1670b46bdf478c2b2018b",
+      "panel_sha256": "9a78ae854f1c8f0e0b3609024039c3fd547d484864e203b89c9d7dff00399d46",
+      "panel_bytes": 1226
+    },
+    "es/acosta-matos-familia/index.html": {
+      "previous_blob": "8b235137e98093abffc64af3b79b4abcf051716f",
+      "blob": "1690ff9e550a8ecd9414b510f6bee517eb45479b",
+      "previous_sha256": "b3b78846341db96c0853c66eb03f4e7d639059ecef1b2a6a6ad7d237712a6efe",
+      "sha256": "0dfde53688a1c261568a89c5ab41b7b25c79de3c7128c4f13f11b29adf174e31",
+      "panel_sha256": "80967986e0cfe8177fa2f3322f283cf9e67c0287ecc0e74d8984fc4d74102099",
+      "panel_bytes": 1211
+    },
+    "es/acosta-matos-perimetro/index.html": {
+      "previous_blob": "5dc07b28dae385d80200cea3fcbdfeba2751279a",
+      "blob": "1d7a9e9e38c88c177161258515955380fb01043d",
+      "previous_sha256": "d6bf753ef53d7f7a048c565ee16836aa94f7e767c790fb087cfea300415ae65e",
+      "sha256": "c4fa9a77551c26a07975e17c43da1751c0acc95af76cb928824bd82a0cfbeecf",
+      "panel_sha256": "b0e8259a3fb56d9d4ae9346a3cb619c5a7c1b77600610a6b36b84dc13e4a57bf",
+      "panel_bytes": 1205
+    },
+    "es/acosta-matos-plataforma-hotelera/index.html": {
+      "previous_blob": "1ddd216979a790edc10ec01e6fd5fe3c3088bfe9",
+      "blob": "b2c3a907385c6aaa62fb3444afe99ff23c015a7d",
+      "previous_sha256": "4ac545e599162d151f2454d0d5dea7b720536106643ed507ebe836b017fff9e5",
+      "sha256": "c893e4aa49f0f806aca20cd916f827de981a6af9d9a7fbfeb5eed4d9cddde2b1",
+      "panel_sha256": "aaea0cbb607bc5961d0e3a985816eee2363cbdffd0a933d753809164be89920c",
+      "panel_bytes": 1193
+    },
+    "es/francisco-mario-matos-matas/index.html": {
+      "previous_blob": "b0400d85a13fc6ebb3767eefb5d5df5555781ca7",
+      "blob": "6658719eb67ffe826538f7de03cdcdc5a008ea89",
+      "previous_sha256": "c402b0766f99282e5c765fda68a9cff1a2c267e1687c0e00b1411d9d33d09839",
+      "sha256": "5a060b58e288a45e91afbe2b45c0adee29fc284e234d0d42c0f5633c94e58a9e",
+      "panel_sha256": "d1ed1be5f957f24b6a79c44c2b3bd4df45c80e2b44d3d26fa834d8a975366c8f",
+      "panel_bytes": 1216
+    },
+    "es/francisco-de-borja-rodriguez-batllori-laffitte/index.html": {
+      "previous_blob": "48ea0b669901d0e4b99a5348e9ac59c03de38e25",
+      "blob": "70a28a36ae948aa242ca74517da22ceccdc84205",
+      "previous_sha256": "968adaefedac88d5f593cdacebbfe2c529d8727c6efeb9f9ea0c47d47eda995f",
+      "sha256": "3b2905225788e3c2b01597900c355442f314716f40ccdab1bc56991c08c033b5",
+      "panel_sha256": "71b1210e0c9af0636cf3bd7430cb61bbf49d454b1df0f6652c158bf7b30d540d",
+      "panel_bytes": 1237
+    },
+    "es/concurso-36-2012-administrador-concursal/index.html": {
+      "previous_blob": "0ac58048375a1c9a88dff24c5fdc165bf46a6318",
+      "blob": "1068fcfe27a1422e6768d43819aac0cb9a640553",
+      "previous_sha256": "9942c38ae3af91f54a9ca044c826b1de6702447e0b3588a862c0394e4e9cb2ae",
+      "sha256": "452a773f753983255a18c7179fd8deccd20f93dd37d2aab0197298e8f711b5d5",
+      "panel_sha256": "000600b6cbb16e480bfa0933546c7aa8c015db36583542411d2925293ca0b330",
+      "panel_bytes": 1273
+    },
+    "es/concurso-36-2012-magistrado-juez/index.html": {
+      "previous_blob": "186f0e0231a6f4a194fc0489a25dbc5194f30c97",
+      "blob": "8672a8f99c8ef2ff0af7b62d2b495c30bdba3968",
+      "previous_sha256": "271000c453fb8b1d2efcdc9feacad9f305313a02150139a0f09634133a0eeeaa",
+      "sha256": "c1dd59596613815f04df16060d11af5a4ddf9ed4dc86dadf199a12bf038f49c9",
+      "panel_sha256": "a4204661ed792f2ac9dad06a04a0ec4a6b21749e0fcb280cfe937ea2dd39f7e7",
+      "panel_bytes": 1227
+    },
+    "es/concurso-36-2012-laj/index.html": {
+      "previous_blob": "074c14b5b806835f9b0a5c158a4363b8e8babc2c",
+      "blob": "3f6900817b01b9668e1f7c474be6c69b01ad4df2",
+      "previous_sha256": "be280281db37e96a3140c11af0d3f32ec384e4f5403f4cab8f8845b7adcf0438",
+      "sha256": "0a5bb761ac8ee7c92a68064a1e2fd152b5ca972fa3b5f3cd491d470ffb910829",
+      "panel_sha256": "1eb1420b628c0b90f66e7e17c579d88e61b645763c42c787d242e2fa9bc1878f",
+      "panel_bytes": 1206
+    },
+    "es/concurso-36-2012-autos-resoluciones/index.html": {
+      "previous_blob": "bb47c9d844f56adf5de416db1a471b1ffe45a825",
+      "blob": "0d3892f2b5b3c53866ecbc754e224bcf7ec793da",
+      "previous_sha256": "5b5507ddf60bb82a38e13bec5d0d4353b81cdad824ad3b05613340d7e20ec330",
+      "sha256": "9d76f24217990896085eb14a34a9ad9ca6de972c3906eb373a3eb42d83aaa34c",
+      "panel_sha256": "c8541b8e894cdf73adf1d4534d3e03daa95627f0907ba57a486f88fa0351d536",
+      "panel_bytes": 1223
+    },
+    "es/fiscalia-comunicaciones-procedimientos/index.html": {
+      "previous_blob": "3773862cfd778268cb4f5290e106216b28c916a7",
+      "blob": "1f89d4f18b24e1e6074638bc7aee03a963163477",
+      "previous_sha256": "26e77720e8f485991dd69df1c9290b47d538ca2d520b7be4920e149f23fbef13",
+      "sha256": "6933dd5939ebd6d64787c062e5b18c3af41c7d1ed5c3f81cb7ccb9d713765dac",
+      "panel_sha256": "6892719d9ed102a26e0444855c43a0aea9b274023f3ae0ba6a0979538628bfb9",
+      "panel_bytes": 1228
+    },
+    "es/concurso-36-2012-responsabilidad-institucional/index.html": {
+      "previous_blob": "e6373e16e839089c5dc6e3b21d4f8f417635d7fb",
+      "blob": "8fb613fdf893acc83c46ebb374d73aad8f919466",
+      "previous_sha256": "ec718bd98a9cfe8e30307f7011a41d0c5a536c0d1740d9ae66b6dbf902c9cd54",
+      "sha256": "7a7254d557e4f60f2159004ba82eaf27b62ea2f661754157ca98dce856061cc9",
+      "panel_sha256": "205edb128b926709fbd5bf02071004ef7914f090e6cb68570380e690e69c881f",
+      "panel_bytes": 1188
+    },
+    "es/ricpe-hnt-gc836-trazabilidad/index.html": {
+      "previous_blob": "5c83d51f0bc03498e89514b6da9e828a834efbb6",
+      "blob": "5b969578b281787585f677ddb4095d85c2986e3b",
+      "previous_sha256": "270f32a54b399703a854961fdfc53706bb5d37560f2c40851fd1850224c63b20",
+      "sha256": "be4db95a95be8beab0caf8ad9bccb03ed9da0e12776210360d03f3a45f3f4c3a",
+      "panel_sha256": "959009849cd4aeabdfe209d66eb38658e48413be70623adc18f3ef4a5223cc33",
+      "panel_bytes": 1197
+    },
+    "es/ricpe-idoneidad-series-f-g/index.html": {
+      "previous_blob": "3640bdaf0cd1d0e1c088da85ba7d009d0a24d12f",
+      "blob": "08a4ffef571d0445ce1154721d35f1389a1eb3cf",
+      "previous_sha256": "2cb5888213aa835ee3f691d7a70c5255e19d885f90ca0b3065243b87ebd64394",
+      "sha256": "c7d1f4bc229b4e3e8184481f92647f8f5ec3760bd7415441026622f471950468",
+      "panel_sha256": "9365c2003e5cbe599b062c6a6da2c48c0ca4adcdfce870ffdbaf249cdda3a4d0",
+      "panel_bytes": 1175
+    },
+    "es/ric-private-equity-sun-park/index.html": {
+      "previous_blob": "0bb77f87fd8edd785b8b5132976d9c2bbca953f5",
+      "blob": "f4068d530a37f11aff13a99d2dc69439c1bcbb64",
+      "previous_sha256": "23fafbad11f13ff7e7fa0ede5a57f70d47e67aa62db6856d52354f023b7cb2cf",
+      "sha256": "40ddcf58e032b55668fe8f2ef2afb898de39e1a9f197b96d94453423e459685b",
+      "panel_sha256": "660426c378995a1eb393d5a12837c1be721a34d979c24010e79ef9e79d4329d3",
+      "panel_bytes": 1209
+    },
+    "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html": {
+      "previous_blob": "6679fd16cbfbb75cf33e7cae8da5877a1aad3d53",
+      "blob": "12ecb1286135b18c82fe9457bd86e04c29159f0a",
+      "previous_sha256": "5babdf4f099ca33d631f10aa9992b8736148f96bfa5d0ff28aa3e5672fd1f41e",
+      "sha256": "920d2a6a42721d55ad484f07eb2bd4b91944d49cad282aa3002c7ffbc2e64936",
+      "panel_sha256": "2432727657f46c9f029d9aba5ea6e80ebe1203ef9f5b5033901657a96e3311ae",
+      "panel_bytes": 1248
+    },
+    "es/snca-fondos-europeos-trazabilidad/index.html": {
+      "previous_blob": "0dab1a5d725e3321933be1503d1ebc5b6dd9c0d1",
+      "blob": "28f14f555026d1fe68b261f3551660f363259f8d",
+      "previous_sha256": "68e560f060bf7f023cdb853cb02784dc2dc0be6348218219e81688deb5089bd8",
+      "sha256": "7f4cf3915d13a727a33aafa02dcc7e0e45113776b647480e55c09da27f567216",
+      "panel_sha256": "db83530157fda175f0ae513755ff445c0b23efded93cef704519a19203a2d66e",
+      "panel_bytes": 1193
+    },
+    "es/objetivos-recuperacion-restitucion/index.html": {
+      "previous_blob": "450d06a2bf39d074f54fee49d6bb7d6e84ee70e9",
+      "blob": "9cc3f2e9e889a5f9a6861498e259762c808f7413",
+      "previous_sha256": "ae428ffc990897f546018d4e97b74ebcf7cf004523792ebd9e3d1bb5db96d441",
+      "sha256": "e8cc963b2ddbded2b0537aee2540594d1258abd9e2288dd0707a2b6476b38def",
+      "panel_sha256": "4511bbd33cb3ec044ba87f8c29b64b04d871327350b7c6b84ea8233908a38c96",
+      "panel_bytes": 1202
+    },
+    "es/maquina-verdad/index.html": {
+      "previous_blob": "4b0dd68f7831930e14e1c31e0c138018a6531554",
+      "blob": "b373b7d07c3d74af2e750c6547ce45a004ca788d",
+      "previous_sha256": "ec0a14195a0d72aafdc27ad02ddbf9124905b6bd3fe267f2f0ac0e9e1f4c36ba",
+      "sha256": "17fc4e005a114f625432e27fbccee7dbfe4ed238169b54c2d4d0518f92c86739",
+      "panel_sha256": "d5d9d87e300ed25ceba02337f25c1115966463b51c1bb986ac74f2c7770f2326",
+      "panel_bytes": 1186
+    },
+    "es/r33-maquina-verdad-visual/index.html": {
+      "previous_blob": "e8fa07557d71658c7af31c56da2701aaa545bb46",
+      "blob": "829ab72865365525bad489ec38920d2062473804",
+      "previous_sha256": "08389ca9d715f679720c71a7461aed5fc01fa7813484ccff37f5804d36f3dbcc",
+      "sha256": "62566048508d8fc194f9f98de269d1fdbf7e096f88c3a37541c5b5e819ef5152",
+      "panel_sha256": "92190c48f44da86fba53ff9616b8b3dce3c6084621fd7de24c8e0dc1cc769f2c",
+      "panel_bytes": 1203
+    },
+    "es/calificacion-rpl-2523-sentencia-1427-2026/index.html": {
+      "previous_blob": "f60b68c4765535f50a627920122bc3f065be8ece",
+      "blob": "4c54c2a6dd8a109bebb62d361a7549ed2ba0c156",
+      "previous_sha256": "592d8ebf7be724bfe29b8064daf9ac23dcbdfee82af1f8974c530929d82ea989",
+      "sha256": "e6849bb4c0854817ca525482c94b87b8875ab9fe3ee31116844099c5b99a12df",
+      "panel_sha256": "a3fdb809d136ad7c892e1d0c59d1de414a3e7ebf6494eadc3d33ecacbf6e8064",
+      "panel_bytes": 1210
+    },
+    "es/calificacion-rpl-2523-mapa-prueba/index.html": {
+      "previous_blob": "599cd2a9b889b38a7f71ffc459638fc71c57aba4",
+      "blob": "5415aa87ff292e5efd1723141fabdcab9394d577",
+      "previous_sha256": "233ca3a96a00c5101f4534834a1f6571ee1420c3a721c6f018b46ceeef36d921",
+      "sha256": "04b96dd9a8d9b6d2c1af5f180f460c285b5079c8f19f3e1209a3a4665e8f71ac",
+      "panel_sha256": "2dbc4456007195e6d2a6d9ced27fc459eed2a58bb22d07b95822f43497786ec6",
+      "panel_bytes": 1228
+    },
+    "es/pwc-canarias-carlos-saavedra-sun-park/index.html": {
+      "previous_blob": "d9301c39ccc2b23b448643e6ddd58fd70cd25bcd",
+      "blob": "d8ac288865a60de087a1b51cd118936590b1aafb",
+      "previous_sha256": "191aaddef0faafd61cb7e1d4c44144d68eaeaea7969e77af7120685a58229579",
+      "sha256": "3795ff2f59d195c9ec964dc7d343d000138f6f18d88cba805a5163cc2ad9ed2b",
+      "panel_sha256": "79606400cec6d14bee9daaa6e02fc058e37ee44888de5ec00cf0f01624f7aacc",
+      "panel_bytes": 1214
+    },
+    "es/mismo-hotel-multiples-vidas-financieras/index.html": {
+      "previous_blob": "e56bd80d254532b157a0e032b6ca320432accf45",
+      "blob": "0425ab90d84d864527a361c0c62986ab60f16870",
+      "previous_sha256": "061f8ed28485bf58882895f984d2c30d9169a2caac9f0ac0c0b1a538df1bd732",
+      "sha256": "d75b61a9ed4a0fd4637f288fc256b4d9102a8640e78371a7d2b81e7322346e3c",
+      "panel_sha256": "230c6aec729a06ed56b989026c1bcb9fd9db89014afc76baa8286c7cf0db8e20",
+      "panel_bytes": 1209
+    },
+    "es/acosta-ricpe-people-network/index.html": {
+      "previous_blob": "747b5351c8cd253e2e179724e7ef00310c51990d",
+      "blob": "abd522f93dfeec47656880c26d898a191c8627fd",
+      "previous_sha256": "058f0e7bcd9d9bf015f14fa2fc07ff6477783d0dde4d37137aa3e4e8790ffe54",
+      "sha256": "abef7a30b862c62ade17ef1c8825bb594f6cd34012ebe9a661ff1fc8bc4f64b7",
+      "panel_sha256": "8708d01be321fad41f5e0bce3bf6d63fb236964e68bb475309c0c780e88a3cae",
+      "panel_bytes": 1199
+    },
+    "es/registros-redsara-age-y-respuestas-autoridades/index.html": {
+      "previous_blob": "1b0f4d910a6b9201cae3e8752782f32ae9bb15ee",
+      "blob": "e94e01712ed152f31e557c9db23daddde8ea09d7",
+      "previous_sha256": "5c0a097ff796daf2e4bec3c3f5b5def1499ea355f6af8a61858d2846eb83210c",
+      "sha256": "9d045e9f7d7e8d2562aef4ad1942f6b8bbf2b35d8cb3b622645b8e5c1ec391fd",
+      "panel_sha256": "dbc9d8eb503b4ffecbaa0301546e26dc51984d07e2385a4e9249fba054a5904c",
+      "panel_bytes": 1227
+    },
+    "es/fiscalia-inspeccion-exp-gub-745-2026/index.html": {
+      "previous_blob": "6f2605dd48c82c7e19f21d5c78253690f3e4be9a",
+      "blob": "8bd293334ed38d971394ee87942ffe9b060ea2b6",
+      "previous_sha256": "1d61bf449bd7029e8670dfc5748145dcdb6a6d6ac772ae187406394c3548b901",
+      "sha256": "79ddaa4b9f34762d418d6ca9217bde489c60aa51b27ddd5fabda3a888296d43b",
+      "panel_sha256": "a3835d16e9a26ce3affc01118e07bc7870fc5acb7ad4d5041e8da1a3a049e8b9",
+      "panel_bytes": 1204
+    },
+    "es/futuro/index.html": {
+      "previous_blob": "53334ad141ec13a2587e5cf42f8c9aec6e0bd3ea",
+      "blob": "526cf33a66e34cbd8b13bec888248442f50c8cf9",
+      "previous_sha256": "1370991b80f63e01263c080973f75db572ae1d6991b9210a337c370f73f030ea",
+      "sha256": "f0a5c907caac69b19b6ac675bc2e0c77212beb62446a651ab7b88c664321e15e",
+      "panel_sha256": "b9debfac233ab861cb0d1c6c839e31421b97b712bb8d88d62a0f16ff88066b09",
+      "panel_bytes": 1225
+    },
+    "es/capital-institucional/index.html": {
+      "previous_blob": "c79a5c78ef2a75db34843c432c29bb8baea2c443",
+      "blob": "c2c0de6a0339ab5680ed9bad7741c4c5ac585625",
+      "previous_sha256": "11466a109e2bfccdadd8ef33aede342f64e9ff198b9c06ece234a253890d2cb8",
+      "sha256": "61945f97cae8302638d4e8cd9e0aeea4b5ab5fd12efb24bd47f5743f7d25e47e",
+      "panel_sha256": "887d11bb33aaea59f8929c624c5ca9c2742043cece599441be97ab34bb1b1f36",
+      "panel_bytes": 1250
+    },
+    "es/actores-partes-abogados-representantes/index.html": {
+      "previous_blob": "03d2376fae3edcb2f4f365b12e4e3811503a4a26",
+      "blob": "5c71ce2f1b6b67c35d107019dbf3479788469cc0",
+      "previous_sha256": "2d727f767d24952720021256e8e988ec7dbf9dfeef2d78cf15318f17bc3941aa",
+      "sha256": "5f19c5546d84bfb954dfc80b487d647966e2d7f87bd97bf1e0bf7d4064024d0f",
+      "panel_sha256": "f56cde3cb2034876ccdb08187e72d8531cb971b3295e5a7838b4d790d5c60d23",
+      "panel_bytes": 1184
+    },
+    "es/perimetro-forense-r33/index.html": {
+      "previous_blob": "a8e5ad3a9ab9e377104913dbbc1fb6df653a50e3",
+      "blob": "cbe7c9b93f0553a712cffd57f691fc972edc55c4",
+      "previous_sha256": "959ee5cc35117b0217dc110e9963193a43bbb2a83510521dea720858cd81b0ed",
+      "sha256": "dfd6be814f8f15bbbfccff63187658fba6b74257171e7726b01b688c584a9f23",
+      "panel_sha256": "45742e786064fd1ec477c36ddbdf8dddef77912f30b0de86d672b5522f831e9a",
+      "panel_bytes": 1230
+    },
+    "es/concurso-36-2012-oposicion-ac-apelacion-lpb-septiembre-2026/index.html": {
+      "previous_blob": "952799b596f9741b9df60775560f20ec5a369908",
+      "blob": "d09308c82c4c639d8840e04d10a67e563c2d1055",
+      "previous_sha256": "e7b3726f3c684bdf17822934276a0a3cbb928f372f97db2f43b1f7f72501b70b",
+      "sha256": "5bab0102eb6daf97fc4b2b6df68b93c5febac175852aa0b5004a2a721d3ecf5b",
+      "panel_sha256": "00541627edbb10415db2e70edb1c4c85fcc1c563dcf26ce4cb17e00ab3ef1e9b",
+      "panel_bytes": 1218
+    },
+    "es/solicitud-seguridad-administracion-concursal-sun-park-27-febrero-2018/index.html": {
+      "previous_blob": "4e687772df1f660197a675f82701be1ba9545372",
+      "blob": "c0b6e895bf74efc9057946bfadc03f9714d263b3",
+      "previous_sha256": "6c837771155d845869ebd89089b5bd6db5873b2e0c53ec8d255d152d8251dc05",
+      "sha256": "6d250664d8a9d22d8f40893bfc517cb48106e0fd2536063d127990de66a02a61",
+      "panel_sha256": "7c130b8f3d15db8f9d9a29fddd948dc99fea7b8f1916a59dbbb661427f252e75",
+      "panel_bytes": 1256
+    },
+    "es/ricardo-de-mosteyrin-sampalo/index.html": {
+      "previous_blob": "2e2984929e453d1c80b0446fe8d6934fd1256f50",
+      "blob": "80f2f57bdd148ffbe337b7c0155c0cd14553beb6",
+      "previous_sha256": "af85314a1aaf32bdc292dc7eedf801eb002c9990d12d70a8a3b8a9b80c751cae",
+      "sha256": "d82f274159f96686f32082fd63fe480ae58a6db37bcfaca340b4c4dfd9d016d5",
+      "panel_sha256": "aeb8957e47318ac7d60d7e5b79a639e688b3231d822d02fcbc36fefd0c66e331",
+      "panel_bytes": 1202
+    }
+  },
+  "limits": [
+    "No identity of cohorts assumed",
+    "No verified transfer of employment or aid",
+    "No inference of joint liability or tax benefit",
+    "Prospectus and accounts remain distinct",
+    "Revert only the reviewed additions to restore the previous reading."
+  ]
+}
