@@ -1,11 +1,11 @@
 {
   "schema": "por-derecho.operational-truth.release-ledger.v1",
   "record_type": "APPEND_ONLY_RELEASE_LEDGER",
-  "control_date": "2026-12-18",
+  "control_date": "2026-12-22",
   "append_only": true,
   "coverage": "Seeded with the controlling rollback anchor and principal observed releases from 24–26 August 2026; appended with the 19 September 2026 current-main observation. Earlier release backfill remains open. The 18 December entry records the ICALPA verification release.",
   "ordering": "Records are chronological by effective_at. Existing records must not be silently removed or rewritten; corrections are appended below and identify the affected release_id. current_at_observation records that a release was current at its own observation time, so multiple historical entries may retain true; latest_observation_release_id identifies the latest observation.",
-  "latest_observation_release_id": "operational-truth-observation-20261218-main-823a13d",
+  "latest_observation_release_id": "operational-truth-observation-20261222-main-8d3f898",
   "releases": [
     {
       "release_id": "five-actor-preservation-guard-20260824-pr922",
@@ -194,6 +194,25 @@
       "live_verification_job_id": null,
       "scope": "PR #2197 added the read-only ICALPA verification workflow. The public website sources were unchanged. Job 155100600831 measured the bounded R1 static inventory after the Pages deployment.",
       "limits": "A deployment receipt is not proof of site-wide content equality, cache clearance or a case finding. The separate snapshot comparison excludes dynamic casebook parity."
+    },
+    {
+      "release_id": "operational-truth-observation-20261222-main-8d3f898",
+      "source_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e",
+      "source_tree_sha": "88d61115a64ed2727a4389454a05f34f50016add",
+      "pull_request": 2212,
+      "state": "LIVE_VERIFIED",
+      "website_content_changed": true,
+      "current_at_observation": true,
+      "rollback_eligible": false,
+      "effective_at": "2026-12-22T15:34:49Z",
+      "observed_at": "2026-12-22T15:38:57Z",
+      "pages_run_id": 51096957695,
+      "pages_run_number": 1979,
+      "live_verification_run_id": 51096974928,
+      "live_verification_run_number": 855,
+      "live_verification_job_id": 157781622905,
+      "scope": "PR #2212 added the bilingual institutional capital section on seven existing routes. Controller fence 90 matched deployed bytes on the seven pages and both language entry points.",
+      "limits": "Verification covers these nine resources only. It is not proof of whole-site equality, access to a protected application, cross-host parity or any transaction."
     }
   ],
   "corrections": [

@@ -1,28 +1,28 @@
 {
   "schema": "por-derecho.operational-truth.production-status.v2",
   "record_type": "OBSERVED_GITHUB_PAGES_DEPLOYMENT",
-  "observed_at": "2026-12-18T11:25:28Z",
+  "observed_at": "2026-12-22T15:38:57Z",
   "production_repository": "sbu001monterecco/por-derecho",
   "production_branch": "main",
   "public_host": "https://sbu001monterecco.github.io/por-derecho/",
-  "served_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad",
-  "source_tree_sha": "06d5d6abbb7315f122ac42846fa0fcaa0c3e00e6",
+  "served_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e",
+  "source_tree_sha": "88d61115a64ed2727a4389454a05f34f50016add",
   "deployment": {
     "platform": "GitHub Pages",
     "workflow_name": "pages build and deployment",
     "workflow_path": "dynamic/pages/pages-build-deployment",
-    "workflow_run_id": 50284726396,
-    "run_number": 1966,
+    "workflow_run_id": 51096957695,
+    "run_number": 1979,
     "event": "dynamic",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-18T11:21:15Z",
-    "completed_at": "2026-12-18T11:22:36Z",
-    "head_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad"
+    "created_at": "2026-12-22T15:32:30Z",
+    "completed_at": "2026-12-22T15:34:34Z",
+    "head_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e"
   },
   "verification": {
-    "state": "DEPLOYED_BUILD_SUCCESS",
-    "current_exact_route_content_verification": "NOT_RECORDED_FOR_SERVED_SHA",
+    "state": "LIVE_VERIFIED",
+    "current_exact_route_content_verification": "LIVE_VERIFIED_FOR_SERVED_SHA",
     "latest_live_verified_specialist_release": {
       "state": "LIVE_VERIFIED",
       "control_id": "PD-UNITARY-STATE-20260826-01",
@@ -44,7 +44,23 @@
       ],
       "limits": "Publication verification proves only the recorded deployment and public-route markers; it is not proof of the attributed enterprise allegation, any person's guilt, Penal Code articles 570 bis or 570 ter, an original pact, or evidential support from the Phase-A manifest."
     },
-    "meaning": "GitHub Pages deployed the recorded commit. The whole deployment remains at build verification level. Job 155100600831 separately matched the bounded ICALPA R1 static inventory after deployment. The August specialist release is historical."
+    "meaning": "PR #2212 added the bilingual institutional capital section on seven existing routes. Controller fence 90 matched deployed bytes on the seven pages and both language entry points. Verification covers these nine resources only. It is not proof of whole-site equality, access to a protected application, cross-host parity or any transaction.",
+    "scope_readback": {
+      "workflow_run_id": 51096974928,
+      "job_id": 157781622905,
+      "verified_at": "2026-12-22T15:34:49Z",
+      "paths": [
+        "en/capital-relationships/index.html",
+        "en/capital/index.html",
+        "en/index.html",
+        "en/institutional-capital/index.html",
+        "en/strategic-financial-relationship/index.html",
+        "es/capital-institucional/index.html",
+        "es/index.html",
+        "es/relacion-financiera-estrategica/index.html",
+        "es/relaciones-de-capital/index.html"
+      ]
+    }
   },
   "specialist_state_routing": {
     "unitary_case_and_evidence_state": "ops/CURRENT_UNITARY_STATE.json",

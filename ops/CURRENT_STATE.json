@@ -1,7 +1,7 @@
 {
   "schema": "por-derecho.operational-truth.current-state.v2",
   "record_type": "CURRENT_STATE_CONTRACT_WITH_LAST_OBSERVATION",
-  "control_date": "2026-12-18",
+  "control_date": "2026-12-22",
   "purpose": "Authoritative routing for repository, deployment and rollback state. Specialist case, evidence, procedural and reader-facing facts remain authoritative in their own controlled state files.",
   "authority": {
     "current_repository_truth": "Resolve refs/heads/main dynamically through GitHub or local git at execution time.",
@@ -29,10 +29,10 @@
   "repository_observation": {
     "repository": "sbu001monterecco/por-derecho",
     "ref": "refs/heads/main",
-    "sha": "823a13daa7bb19badb81e1386d7bf119a16675ad",
-    "tree_sha": "06d5d6abbb7315f122ac42846fa0fcaa0c3e00e6",
-    "commit_time": "2026-12-18T11:21:09Z",
-    "observed_at": "2026-12-18T11:25:28Z",
+    "sha": "8d3f89810e408a4ef11be5809175a0dab99e267e",
+    "tree_sha": "88d61115a64ed2727a4389454a05f34f50016add",
+    "commit_time": "2026-12-22T15:32:28Z",
+    "observed_at": "2026-12-22T15:38:57Z",
     "status": "POST_MERGE_MAIN_AND_DEPLOYMENT_OBSERVED",
     "observation_phase": "POST_MERGE_MAIN_AND_DEPLOYMENT_OBSERVED",
     "legacy_status_compatibility": "The checked-in values are a dated, source-backed observation; dynamically resolved GitHub state remains current repository truth.",
@@ -40,19 +40,19 @@
   },
   "deployment_observation": {
     "status_file": "ops/PRODUCTION_STATUS.json",
-    "last_observed_served_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad",
-    "last_observed_pages_run_id": 50284726396,
-    "last_observed_at": "2026-12-18T11:25:28Z",
-    "verification_level": "DEPLOYED_BUILD_SUCCESS_NO_EXACT_ROUTE_READBACK",
-    "last_exact_route_verification_run_id": null,
-    "last_exact_route_verification_run_number": null,
-    "last_exact_route_verification_job_id": null,
-    "last_exact_route_verified_at": null
+    "last_observed_served_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e",
+    "last_observed_pages_run_id": 51096957695,
+    "last_observed_at": "2026-12-22T15:38:57Z",
+    "verification_level": "LIVE_VERIFIED_FOR_SERVED_SHA",
+    "last_exact_route_verification_run_id": 51096974928,
+    "last_exact_route_verification_run_number": 855,
+    "last_exact_route_verification_job_id": 157781622905,
+    "last_exact_route_verified_at": "2026-12-22T15:34:49Z"
   },
   "repository_inventory_observation": {
-    "open_pull_requests": 182,
-    "observed_at": "2026-12-18T11:25:28Z",
-    "source": "GitHub search API: repo:sbu001monterecco/por-derecho is:pr is:open",
+    "open_pull_requests": 184,
+    "observed_at": "2026-12-22T15:38:57Z",
+    "source": "GitHub REST pulls API, state=open, 100 per page, two pages, 184 distinct pull requests.",
     "meaning": "Observation only; dynamically re-query before triage, merge or release decisions."
   },
   "corpus": {

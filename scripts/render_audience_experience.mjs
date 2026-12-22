@@ -170,10 +170,21 @@ try {
     for (const route of Object.values(publication.expected_routes).flat()) {
       if (!/^(en|es)\/(?:[a-z0-9-]+\/)?index\.html$/.test(route)) throw Error('Unexpected public path');
       const url = site + route.replace(/index\.html$/, '');
+      console.log('S1427 validating',viewport.name,route);
       const res = await page.goto(url, {waitUntil:'domcontentloaded',timeout:30000});
       if (res?.status() !== 200) throw Error(route+' HTTP '+res?.status());
       const region = page.locator('#pd-s1427-record');
-      await region.waitFor({state:'visible', timeout:7000});
+      await region.waitFor({state:'attached', timeout:7000});
+      await page.waitForTimeout(300);
+      if (!await region.isVisible()) {
+        const scope=await region.evaluate(el=>{
+          const chain=[];
+          for (let n=el;n;n=n.parentElement) chain.push([n.tagName,n.id,n.className,getComputedStyle(n).display,n.hidden]);
+          return chain;
+        });
+        failures.push(route+' hidden '+JSON.stringify(scope));
+        console.error(route+' hidden '+JSON.stringify(scope));
+      }
       const data = await region.evaluate(el => {
         const rect = el.getBoundingClientRect();
         const flow = document.getElementById('pd-s1427-flow');
@@ -187,9 +198,10 @@ try {
       if (!data.title || data.height < 50 || data.overflow > 2 || data.left < -1 ||
           data.right > viewport.width+1 || data.hidden || data.flowOverflow>2)
         failures.push(JSON.stringify({route,viewport,data}));
+      if (data.flowOverflow!==null && !await page.locator('#pd-s1427-flow').isVisible()) failures.push(route+' hidden flow');
       data.ids.forEach(id=>seen.add(url+'#'+id));
       data.links.forEach(href=>targets.set(href,route));
-      if (route.includes('1427-2026')) {
+      if (route.includes('1427-2026') && data.height) {
         const pdf = await page.locator('#document a[download]').getAttribute('href');
         const frame = page.locator('#document iframe[title]');
         if (!pdf || !(await frame.getAttribute('src'))?.startsWith(pdf+'#') || !await frame.isVisible())
@@ -199,7 +211,7 @@ try {
         if (response.status()!==200 || createHash('sha256').update(await response.body()).digest('hex')!=='2ee8bb311b16748cd6f8bf5a64f7abe9ed703410188bdc8b98bb9c17fdfbce5d') failures.push(route+' V5 changed');
         await region.screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-s1427.png')});
       }
-      if (data.flowOverflow!==null && /situaci|situation/.test(route))
+      if (data.flowOverflow!==null && /situaci|situation/.test(route) && await page.locator("#pd-s1427-flow").isVisible())
         await page.locator('#pd-s1427-flow').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-destinations.png')});
       checks.push({route,...data});
     }

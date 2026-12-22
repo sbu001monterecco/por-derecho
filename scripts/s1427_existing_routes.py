@@ -176,7 +176,7 @@ def section(key, lang):
             body+=nav([link(key,tr('Trace the award','Seguir la indemnización')),link('judgment')]+[link(k) for k in targets.split()]+[switch])
         else:
             body+=nav([link('judgment')]+[link(k) for k in targets.split()]+[switch])
-    return ('<section id="'+MARK+'" aria-labelledby="'+MARK+'-title" style="box-sizing:border-box;grid-column:1/-1;width:calc(100% - 28px);max-width:1120px;min-width:0;margin:20px auto;padding:clamp(14px,2.4vw,27px);border-left:5px solid #12675f;background:#edf5f2;color:#163239;overflow-wrap:anywhere;scroll-margin-top:94px;text-align:left">'
+    return ('<section id="'+MARK+'" aria-labelledby="'+MARK+'-title" style="display:block;box-sizing:border-box;grid-column:1/-1;width:calc(100% - 28px);max-width:1120px;min-width:0;margin:20px auto;padding:clamp(14px,2.4vw,27px);border-left:5px solid #12675f;background:#edf5f2;color:#163239;overflow-wrap:anywhere;scroll-margin-top:94px;text-align:left">'
        '<p style="margin:0 0 6px;color:#145c53;font:700 0.82rem/1.45 system-ui,sans-serif;letter-spacing:0.04em">S1427/2026 · RPL 2523/2025 · GC-APP-004</p>'
        '<h2 id="'+MARK+'-title" style="margin:0;color:#153b40;font:600 clamp(1.3rem,2.5vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-0.01em;max-width:none">'+escape(title)+'</h2>'+body+'</section>')
 
