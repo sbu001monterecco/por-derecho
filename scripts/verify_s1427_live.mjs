@@ -14,6 +14,8 @@ const base = bases.get(host);
 const manifest = async id => JSON.parse(await readFile('publication-manifests/PD-SP-S1427-'+id+'.json','utf8'));
 const cases = await manifest('INTEGRATION-20261222-001');
 const v5 = await manifest('JUDGMENT-V5-20261222-001');
+const landing = host==='github' ? await manifest('INTEGRATION-20261222-001-R2') : null;
+const preview = process.env.GITHUB_EVENT_NAME === 'pull_request';
 const all = Object.values(cases.expected_routes).flat();
 const readers = Object.values(v5.expected_routes).flat().filter(p=>p.includes('1427-2026'));
 const routes = host === 'github' ? all : readers;
@@ -39,6 +41,63 @@ const fail = (target,e) => {
   report.failures.push({target,reason});
   console.error('FAIL',target,reason);
 };
+// Push checks can start before Pages deploys. Only the expected previous
+// landing page may be polled. A wrong response or elapsed window fails.
+async function awaitLanding(ctx, path) {
+  const pin=landing.route_pins[path];
+  const current=sha(await readFile(path));
+  const limit=Date.now()+240000;
+  for (;;) {
+    const res=await ctx.request.get(url(path),{
+      headers:{'Cache-Control':'no-cache'},maxRedirects:0,timeout:30000});
+    assert.equal(res.status(),200);
+    const actual=sha(await res.body());
+    await res.dispose();
+    if(actual===current) return;
+    assert(actual===pin.before.sha256 && current===pin.after.sha256,
+           'Unexpected homepage bytes while waiting for deployment');
+    assert(Date.now()<limit,'Updated homepage did not deploy before the deadline');
+    console.log('Awaiting deployment of the updated landing page',path);
+    await new Promise(resolve=>setTimeout(resolve,10000));
+  }
+}
+
+async function checkLanding(page, path, local, row) {
+  const id=path==='en/index.html' ? 'content' : 'contenido';
+  const exact=await page.evaluate(({html,id})=>{
+    const d=new DOMParser().parseFromString(html,'text/html');
+    const main=d.getElementById(id);
+    return d.querySelector('a.skip-link')?.getAttribute('href')==='#'+id &&
+      main?.matches('main') && main.firstElementChild?.id==='pd-s1427-record';
+  },{html:local,id});
+  assert(exact,'Candidate homepage must open the skip target with the judgment');
+  const pin=landing.route_pins[path];
+  const before=preview && row.sha256===pin.before.sha256 && sha(local)===pin.after.sha256;
+  const anchor=page.locator('a.skip-link');
+  assert.equal(await anchor.getAttribute('href'),'#'+id);
+  // Wait through the final scheduled homepage reconciliation, including
+  // the pass which moves secondary sections into the collapsed archive.
+  await page.waitForTimeout(6500);
+  const inside=await page.locator('main#'+id+' > #pd-s1427-record').count();
+  if(before){
+    assert.equal(inside,0,'Expected the exact published predecessor');
+    row.landmark='checked candidate, published predecessor still live';
+  } else {
+    assert.equal(inside,1,'Live judgment outside the skip target');
+    await anchor.focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(url(path)+'#'+id);
+    await page.keyboard.press('Tab');
+    assert(await page.evaluate(()=>document.getElementById('pd-s1427-record')
+      .contains(document.activeElement)),'Keyboard focus missed the judgment');
+    row.landmark='live skip link and keyboard focus verified';
+    await page.waitForTimeout(450);
+    await page.screenshot({path:out+row.name+'-'+path.slice(0,2)+'-skip.png'});
+  }
+  console.log('Landing verification',row.name,path,row.landmark,row.sha256);
+  return before;
+}
+
 const browser = await chromium.launch({executablePath:process.env.PSR_BROWSER_PATH,headless:true});
 try {
   const probe = await browser.newContext();
@@ -53,6 +112,9 @@ try {
     Object.assign(report.pdf,{size:bytes.length,sha256:digest});
     console.log('Verified PDF',bytes.length,digest);
   } catch(e) {fail('PDF',e);}
+  if(host==='github' && !preview){
+    for (const path of ['en/index.html','es/index.html']) await awaitLanding(probe,path);
+  }
   await probe.close();
 
   for (const [name,width,height] of [['mobile',390,844],['desktop',1440,1000]]) {
@@ -77,6 +139,9 @@ try {
         const live=bytes.toString('utf8');
         await page.waitForTimeout(300);
         if (host==='github') {
+          const predecessor=(path==='en/index.html'||path==='es/index.html')
+            && await checkLanding(page,path,local,row);
+          if(!predecessor) assert.equal(row.sha256,sha(local),'Published page differs from checkout');
           const entry=local.match(/<section id="pd-s1427-record"[^]*?<\/section>/)?.[0];
           assert(entry && live.includes(entry),'Published case section differs from checkout');
           const region=page.locator('#pd-s1427-record');
