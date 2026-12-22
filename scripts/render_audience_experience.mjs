@@ -144,6 +144,42 @@ try {
       if (metrics.horizontalOverflow > 2) failures.push(`${prefix}: horizontal overflow ${metrics.horizontalOverflow}px`);
 
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-top.png`), fullPage: false });
+      // The public warning must be visible before expanding the evidence.
+      const statement = page.locator('section#pd-accountability-1427');
+      const notice = statement.locator('#pd-accountability-1427-notice');
+      const warning = statement.locator('a[href="#pd-accountability-1427-notice"]');
+      const proof = statement.locator('#pd-accountability-1427-money');
+      metrics.accountability = await statement.evaluate(el => ({
+        beforeMain: Boolean(el.compareDocumentPosition(document.querySelector('main')) & Node.DOCUMENT_POSITION_FOLLOWING),
+        warningTop: el.querySelector('a[href="#pd-accountability-1427-notice"]').getBoundingClientRect().top,
+        overflow: el.scrollWidth - el.clientWidth,
+        anchors: [...el.querySelectorAll('a[href^="#"]')].every(a => document.getElementById(a.hash.slice(1))),
+        title: el.querySelector('h2').innerText
+      }));
+      if (!metrics.accountability.beforeMain || metrics.accountability.warningTop >= viewport.height ||
+          metrics.accountability.overflow > 2 || !metrics.accountability.anchors ||
+          !(await warning.isVisible()) || !(await notice.isVisible()) || !(await proof.isVisible()))
+        failures.push(prefix + ': missing opening warning, money trail or local targets');
+      const noticeText = await notice.innerText();
+      if (!noticeText.includes(item.lang === 'es' ? 'directos e indirectos' : 'direct and indirect'))
+        failures.push(prefix + ': incomplete damages warning');
+      await notice.screenshot({path: path.join(outputDir, item.lang + '-' + viewport.name + '-notice.png')});
+      await proof.screenshot({path: path.join(outputDir, item.lang + '-' + viewport.name + '-account.png')});
+      const summaries = statement.locator('details > summary');
+      if (await summaries.count() !== 3) failures.push(prefix + ': missing accountability panels');
+      for (const summary of await summaries.all()) {
+        await summary.focus();
+        await page.keyboard.press('Enter');
+        if (!await summary.evaluate(n => n.parentElement.open && n.parentElement.scrollWidth <= n.parentElement.clientWidth + 2))
+          failures.push(prefix + ': accountability panel inaccessible or overflowing');
+      }
+      if (!await statement.locator('a[href]').evaluateAll(links =>
+          links.length >= 40 && links.every(a => a.innerText.trim() && a.getClientRects().length)))
+        failures.push(prefix + ': evidence links are missing or hidden');
+      for (const summary of await summaries.all()) {
+        await summary.focus();
+        await page.keyboard.press('Enter');
+      }
       // Test actual keyboard navigation after all scheduled layout passes.
       const judgment = page.locator('main > .hero:first-child > #pd-s1427-record:first-child');
       metrics.judgmentColors = await judgment.evaluate(node => [
