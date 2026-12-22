@@ -144,6 +144,30 @@ try {
       if (metrics.horizontalOverflow > 2) failures.push(`${prefix}: horizontal overflow ${metrics.horizontalOverflow}px`);
 
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-top.png`), fullPage: false });
+      // Test actual keyboard navigation after all scheduled layout passes.
+      const judgment = page.locator('main > #pd-s1427-record');
+      metrics.judgmentStable = await judgment.evaluate(async node => {
+        const main = node.parentElement;
+        if (main.firstElementChild !== node) return false;
+        let moved = false;
+        const watch = new MutationObserver(records => {
+          if (main.firstElementChild !== node || records.some(r => [...r.removedNodes].includes(node))) moved = true;
+        });
+        watch.observe(main, { childList: true });
+        await new Promise(resolve => setTimeout(resolve, 1200));
+        watch.disconnect();
+        return !moved && node.isConnected && main.firstElementChild === node;
+      });
+      if (!metrics.judgmentStable) failures.push(`${prefix}: judgment did not remain first inside main`);
+      const skip = page.locator('a.skip-link');
+      await skip.focus();
+      await page.keyboard.press('Enter');
+      await page.waitForURL(url => url.hash === (item.lang === 'en' ? '#content' : '#contenido'));
+      await page.keyboard.press('Tab');
+      metrics.judgmentFocus = await judgment.evaluate(node => document.activeElement === node.querySelector('a[href]'));
+      if (!metrics.judgmentFocus) failures.push(`${prefix}: skip link missed first judgment link`);
+      await page.waitForTimeout(450);
+      await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-skip.png`), fullPage: false });
       await page.locator('section[data-pd-five-ac]').scrollIntoViewIfNeeded();
       await page.waitForTimeout(250);
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-five-actors-ac-judge.png`), fullPage: false });

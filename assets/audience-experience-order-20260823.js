@@ -154,8 +154,15 @@
       const details = target?.closest('[data-audience-full-record] details');
       if (details) details.open = true;
     });
-    reconcile();
-    [500, 1700, 3500, 6000].forEach((delay) => setTimeout(reconcile, delay));
+    // Late homepage modules can put the hero before the judgment. Restore
+    // source order only on these bounded passes, never from the observer.
+    const settleLanding = () => {
+      reconcile();
+      const judgment = main.querySelector(':scope > #pd-s1427-record');
+      if (judgment && main.firstElementChild !== judgment) main.prepend(judgment);
+    };
+    settleLanding();
+    [500, 1700, 3500, 6000].forEach((delay) => setTimeout(settleLanding, delay));
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
