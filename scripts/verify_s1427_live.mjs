@@ -108,6 +108,35 @@ try {
             });
             assert.equal(row.dashed,7);
             await box.screenshot({path:out+name+'-'+path.replaceAll('/','-')+'-flow.png'});
+            // Tall mobile screenshots can include the fixed header. Check each
+            // text group after real scrolling without changing page styles.
+            const jump=region.locator('a[href="#pd-s1427-flow"]');
+            await jump.click();
+            assert.equal(new URL(page.url()).hash,'#pd-s1427-flow');
+            row.readable=await box.evaluate(async el=>{
+              const parts=[el.querySelector('h3'),el.querySelector('div'),el.querySelector('p'),
+                ...[...el.querySelectorAll('div')].filter(n=>getComputedStyle(n).borderTopStyle==='dashed')];
+              let ok=0;
+              for(const part of parts){
+                part.scrollIntoView({block:'center',behavior:'instant'});
+                await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+                const r=part.getBoundingClientRect();
+                if(r.top>=0 && r.bottom<=innerHeight && [0.15,0.5,0.85].every(h=>
+                  [0.15,0.5,0.85].every(w=>part.contains(document.elementFromPoint(
+                    r.left+r.width*w,r.top+r.height*h))))) ok++;
+              }
+              return ok;
+            });
+            assert.equal(row.readable,10,'A flow text group was obscured after scrolling');
+            console.log('Flow link and all ten groups readable on scroll',name,path);
+            if (name==='mobile') {
+              for(const [id,index] of [['order',0],['payments',2],['destination',6]]) {
+                const piece=box.locator('h3, div[style*="dashed"]').nth(index);
+                await piece.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+                await page.waitForTimeout(100);
+                await page.screenshot({path:out+name+'-'+path.replaceAll('/','-')+'-'+id+'.png'});
+              }
+            }
             flows++;
           }
         }
