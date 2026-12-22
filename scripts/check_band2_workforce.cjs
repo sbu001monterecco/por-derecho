@@ -73,6 +73,10 @@ const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
       assert.equal(await card.locator('.bw-part').count(),8);
       const body=await card.innerText();assert(body.includes('21')&&body.includes('60')&&body.includes('200'));
       const shot=label=>page.screenshot({path:dir+p.slice(0,2)+'-'+label+'-'+width+'.png'});
+      await page.waitForLoadState('load');
+      await page.evaluate(()=>document.fonts.ready);
+      await card.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+      await page.waitForFunction(s=>{const y=document.querySelector(s+' h2').getBoundingClientRect().top; return y>=0&&y<innerHeight;},id);
       await shot('guide');
       for(const k of fragments){
        const a=card.locator('a[href="#'+k+'"]').first();

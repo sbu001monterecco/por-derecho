@@ -67,23 +67,25 @@ def validate(root: Path) -> dict:
         ).stdout
     old_register=json.loads(historic('data/digital-media-asset-register-v1.json'))
     assert old_register['control_date']=='2026-10-01'
-    assert digital['control_date']=='2026-11-23'
+    assert digital['control_date']=='2026-12-22'
     files=digital['files'];old_files=old_register['files']
     page_rows=[f for f in files if f.get('logical_asset')=='PD-DMA-0005' and
                f.get('role')=='DISCLOSED_EDITORIAL_PUBLICATION_SURFACE']
-    assert len(page_rows)==4, 'expected two current and two historic page carets'
+    assert len(page_rows)==6, 'expected two current and four historic page carets'
     asset=next(a for a in digital['logical_assets'] if a['reference']=='PD-DMA-0005')
     for lang,path in [('ES','es/acosta-matos-familia/index.html'),
                       ('EN','en/acosta-matos-family/index.html')]:
         old_ref=f'PD-DMA-0005-{lang}-PAGE^'
         new_ref=f'PD-DMA-0005-{lang}-PAGE-20261123^'
         prior=[f for f in page_rows if f['reference']==old_ref]
-        current=[f for f in page_rows if f['reference']==new_ref and
+        live_ref=f'PD-DMA-0005-{lang}-PAGE-20261222^'
+        lineage=[f for f in page_rows if f['reference']==new_ref]
+        current=[f for f in page_rows if f['reference']==live_ref and
                  f.get('publication_status')=='PUBLIC' and f.get('repository_mirror') is True]
-        assert len(prior)==len(current)==1, (lang,'ambiguous page carets')
+        assert len(prior)==len(lineage)==len(current)==1, (lang,'ambiguous page carets')
         assert sum(f.get('publication_status')=='PUBLIC' and f.get('repository_path')==path
                    for f in page_rows)==1, (lang,'multiple current pages')
-        old,new=prior[0],current[0]
+        old,new,live=prior[0],lineage[0],current[0]
         base=next(f for f in old_files if f['reference']==old_ref)
         assert old['bytes']==base['bytes'] and old['sha256']==base['sha256']
         assert old['prior_surface_versions']==base['prior_surface_versions']
@@ -94,12 +96,32 @@ def validate(root: Path) -> dict:
         assert old['repository_mirror'] is False
         assert old['superseded_by']==new_ref and new['supersedes']==old_ref
         assert old['correction_date']==new['control_date']=='2026-11-23'
-        before=historic(path);after=(root/path).read_bytes()
+        november_head='cef39a6ad2f8709454ad861868e75c3076121ed1'
+        def november_bytes(object_path):
+            return subprocess.run(['git','show',f'{november_head}:{object_path}'],
+                                  cwd=root,check=True,stdout=subprocess.PIPE).stdout
+        november=json.loads(november_bytes('data/digital-media-asset-register-v1.json'))
+        assert november['control_date']=='2026-11-23'
+        record=next(f for f in november['files'] if f['reference']==new_ref)
+        assert record['publication_status']=='PUBLIC' and record['repository_mirror'] is True
+        assert all(new[k]==record[k] for k in record if k not in ('publication_status','repository_mirror'))
+        assert new['publication_status']=='SUPERSEDED_PUBLIC_URL_SERVES_REPLACEMENT'
+        assert new['repository_mirror'] is False and new['source_head']==november_head
+        assert new['source_path']==live['repository_path']==path and live['public_url']==new['public_url']
+        assert new['superseded_by']==live_ref and live['supersedes']==new_ref
+        assert new['correction_date']==live['control_date']=='2026-12-22'
+        before=historic(path);after=november_bytes(path);present=(root/path).read_bytes()
         assert len(before)==old['bytes'] and hashlib.sha256(before).hexdigest()==old['sha256'],old_ref
         assert len(after)==new['bytes'] and hashlib.sha256(after).hexdigest()==new['sha256'],new_ref
-        result['surface_carets'].append({'current':new_ref,'supersedes':old_ref,
-                                         'source_head':source_head})
-        assert asset['web_file' if lang=='ES' else 'web_file_en']==new_ref
+        assert len(present)==live['bytes'] and hashlib.sha256(present).hexdigest()==live['sha256'],live_ref
+        start=b'\n<section id="band2-work-20261222"'
+        assert present.count(start)==1
+        prefix,panel=present.split(start)
+        addition,suffix=panel.split(b'</section>\n',1)
+        assert b'#b2w-actors' in addition and prefix+suffix==after
+        result['surface_carets'].append({'current':live_ref,'supersedes':new_ref,
+                                         'source_head':november_head,'historic':old_ref})
+        assert asset['web_file' if lang=='ES' else 'web_file_en']==live_ref
     # Keep the unchanged image-byte checks, including the original photograph.
     for f in files:
         if f.get('logical_asset') in {'PD-DMA-0005','PD-DMA-0006'} and \
