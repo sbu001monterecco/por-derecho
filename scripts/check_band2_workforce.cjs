@@ -16,46 +16,110 @@ const fragments=['jobs','dates','actors','office','stages','finance','future','r
 const problem=(where,e)=>{const message=String(e.message).slice(0,300);console.error(where,message);report.failures.push({where,message});};
 const save=()=>fs.writeFileSync(dir+'verification.json',JSON.stringify(report,null,2));
 const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
+const live=host!=='local';
+report.backoff=[];report.renderPolicy=live?'serial documents, cached static resources':'local';
+const cache=new Map();
+let next=0;
+async function paced(url,get){
+ // Respect host throttling. Do not alter the requested URL or add bypass headers.
+ for(let attempt=0;attempt<3;attempt++){
+  const at=Math.max(Date.now(),next);
+  next=at+900;
+  if(at>Date.now())await delay(at-Date.now());
+  const response=await get();
+  if(response.status()!==429||attempt===2)return response;
+  const raw=response.headers()['retry-after'];
+  const suggested=raw&&/^\d+$/.test(raw)?Number(raw)*1000:(Date.parse(raw)-Date.now()||0);
+  const wait=Math.max(suggested,60000*(attempt+1));
+  if(wait>180000)throw Error('Retry-After exceeds this run window');
+  next=Math.max(next,Date.now()+wait);
+  report.backoff.push({url,status:429,wait,attempt,at:new Date().toISOString()});
+  console.log('Respecting Retry-After',wait,url);
+  await response.dispose();
+  await delay(wait);
+ }
+}
+async function serve(route,ctx,page){
+ const req=route.request(),u=req.url(),type=req.resourceType();
+ const allowed=u.startsWith(base)&&(['document','stylesheet','script','font'].includes(type)||u.includes('pwc-band2-connected-economic-perimeter-'));
+ if(!allowed||req.method()!=='GET'||(type==='document'&&req.frame()!==page.mainFrame()))return route.abort();
+ if(!live)return route.continue();
+ try{
+  // Keep the original live response for static subresources across both widths.
+  // Each HTML document is read independently on each viewport.
+  if(type==='document')return route.continue();
+  if(!cache.has(u))cache.set(u,paced(u,()=>ctx.request.get(u,{maxRedirects:0,timeout:25000})));
+  const res=await cache.get(u);
+  if(res.status()!==200){cache.delete(u);problem(type+' '+u,new Error('HTTP '+res.status()));return route.abort();}
+  return await route.fulfill({response:res});
+ }catch(e){cache.delete(u);problem(u,e);return route.abort();}
+}
+async function navigate(page,url){
+ for(let i=0;i<3;i++){
+  if(live)await delay(Math.max(1200,next-Date.now()));
+  const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:90000});
+  if(!live||response.status()!==429||i===2)return response;
+  const raw=response.headers()['retry-after'];
+  const suggested=raw&&/^\d+$/.test(raw)?Number(raw)*1000:(Date.parse(raw)-Date.now()||0);
+  const wait=Math.max(suggested,60000*(i+1));
+  if(wait>180000)throw Error('Retry-After exceeds this run window');
+  next=Math.max(next,Date.now()+wait);
+  report.backoff.push({url,status:429,wait,attempt:i,at:new Date().toISOString()});
+  console.log('Respecting Retry-After',wait,url);
+  await delay(wait);
+ }
+}
 (async()=>{
  const browser=await chromium.launch({headless:true,executablePath:process.env.PSR_BROWSER_PATH});
  try{
  const check=await browser.newContext({serviceWorkers:'block'});
  if(host!=='local'){
-  for(let i=0;i<35;i++){
-   const r=await check.request.get(uri(hubs[0]),{maxRedirects:0,headers:{'Cache-Control':'no-cache'}});
+  for(let i=0;i<65;i++){
+   const r=await paced(uri(hubs[0]),()=>check.request.get(uri(hubs[0]),{maxRedirects:0}));
    if(r.status()===200&&(await r.text()).includes('id="'+m.marker+'"'))break;
-   console.log('Awaiting release',host,i,r.status());if(i===34) throw Error('Release marker unavailable');
+   console.log('Awaiting release',host,i,r.status());if(i===64) throw Error('Release marker unavailable');
    await delay(12000);
   }
  }
  for(const [asset,pin] of Object.entries(m.assets)){
-  const r=host==='local'?null:await check.request.get(uri(asset),{maxRedirects:0});
+  const r=host==='local'?null:await paced(uri(asset),()=>check.request.get(uri(asset),{maxRedirects:0}));
   if(r)assert.equal(r.status(),200);
   const b=r?await r.body():fs.readFileSync(asset);
   report.assets[asset]={bytes:b.length,sha256:sha(b),status:r?.status()};assert.equal(b.length,pin.bytes);assert.equal(sha(b),pin.sha256);
   console.log('VECTOR',asset,pin.sha256);
  }
- await check.close();
+
  for(const width of [390,1440]){
   const ctx=await browser.newContext({viewport:{width,height:width===390?844:1000},serviceWorkers:'block'});
   const targetsByURL=new Map(),links=[];
   const queue=[...hubs,...targets.filter(p=>!hubs.includes(p)),'en/index.html','es/index.html'];
   async function worker(){
-   const page=await ctx.newPage();page.setDefaultTimeout(6000);
-   await page.route('**/*',route=>{
-    const u=route.request().url(),type=route.request().resourceType();
-    return (u.startsWith(base)&&(['document','stylesheet','script','font'].includes(type)||u.includes('pwc-band2-connected-economic-perimeter-'))&&!(type==='document'&&route.request().frame()!==page.mainFrame()))?route.continue():route.abort();
-   });
+   const page=await ctx.newPage();page.setDefaultTimeout(live?90000:6000);
+   await page.route('**/*',route=>serve(route,check,page));
    while(queue.length){
     const p=queue.shift(),url=uri(p),home=!m.routes[p],hub=hubs.includes(p);
     try{
-     const r=await page.goto(url+(home?'':id),{waitUntil:'domcontentloaded',timeout:30000});
+     const r=await navigate(page,url+(home?'':id));
      if(host!=='local')assert.equal(r.status(),200);
      assert.equal(page.url().split('#')[0],url);
      if(host==='local'&&!home)assert.equal(sha(fs.readFileSync(p)),m.routes[p].sha256);
      const card=page.locator(home?'body':id);
      await card.waitFor({state:'visible'});
+     if(live)await page.waitForLoadState('load');
      const rec={p,url,width,status:r?.status(),home};
+     if(live){
+      const bytes=await r.body();
+      rec.html_sha256=sha(bytes);
+      rec.route_match=home?null:rec.html_sha256===m.routes[p].sha256;
+      if(!home){
+       assert(bytes.toString('utf8').includes('id="'+m.marker+'"'));
+       const re=/<section id="band2-work-20261222"[\s\S]*?<\/section>/g;
+       const matches=bytes.toString('utf8').match(re)||[];
+       assert.equal(matches.length,1);
+       rec.panel_sha256=sha(Buffer.from(matches[0]));
+       if(host==='github')assert.equal(rec.panel_sha256,m.routes[p].panel_sha256);
+      }
+     }
      if(home){
       assert(await page.locator('h1').first().isVisible());
       await page.screenshot({path:dir+p.slice(0,2)+'-home-'+width+'.png'});report.pages.push(rec);continue;
@@ -114,7 +178,7 @@ const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
    }
    await page.close();
   }
-  await Promise.all(Array.from({length:3},worker));
+  await Promise.all(Array.from({length:live?1:3},worker));
   const normalize=u=>host==='local'?u.replace(/\/$/,'/index.html'):u;
   for(const [p,ref] of links){
    const [u,frag]=ref.split('#');
@@ -125,6 +189,7 @@ const delay=t=>new Promise(resolve=>setTimeout(resolve,t));
   console.log('RENDER',host,width,targetsByURL.size,'routes',links.length,'links',report.failures.length,'failures');
   save();await ctx.close();
  }
+ await check.close();
  }catch(e){problem(host,e);}finally{await browser.close();report.finished=new Date().toISOString();save();}
  assert.equal(report.failures.length,0);assert.equal(report.pages.length,(targets.length+2)*2);console.log('VERIFIED',host,report.pages.length,'views',report.finished);
 })().catch(e=>{console.error(e);process.exitCode=1;});
