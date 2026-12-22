@@ -160,6 +160,55 @@ try {
       results.push({ route: item.route, viewport: viewport.name, ...metrics });
       await page.close();
     }
+    // Cover every S1427 route in the same real browser and viewport as the home page.
+    const publication = JSON.parse(await fs.readFile('publication-manifests/PD-SP-S1427-INTEGRATION-20261222-001.json', 'utf8'));
+    const checks = [];
+    const site = baseURL.replace(/\/$/, '') + '/';
+    const targets = new Map();
+    const seen = new Set();
+    const page = await context.newPage();
+    for (const route of Object.values(publication.expected_routes).flat()) {
+      if (!/^(en|es)\/(?:[a-z0-9-]+\/)?index\.html$/.test(route)) throw Error('Unexpected public path');
+      const url = site + route.replace(/index\.html$/, '');
+      const res = await page.goto(url, {waitUntil:'domcontentloaded',timeout:30000});
+      if (res?.status() !== 200) throw Error(route+' HTTP '+res?.status());
+      const region = page.locator('#pd-s1427-record');
+      await region.waitFor({state:'visible', timeout:7000});
+      const data = await region.evaluate(el => {
+        const rect = el.getBoundingClientRect();
+        const flow = document.getElementById('pd-s1427-flow');
+        const anchors = [...el.querySelectorAll('a')];
+        return {left: Math.floor(rect.left),right:Math.ceil(rect.right),height: Math.floor(rect.height),
+          overflow: el.scrollWidth-el.clientWidth, flowOverflow: flow ? flow.scrollWidth-flow.clientWidth : null,
+          title: document.getElementById(el.getAttribute('aria-labelledby'))?.innerText,
+          links: anchors.map(a=>a.href),hidden:anchors.some(a=>!a.textContent.trim() || !a.getClientRects().length),
+          ids: ['pd-s1427-record','pd-s1427-flow','document'].filter(id=>document.querySelectorAll('#'+id).length===1)};
+      });
+      if (!data.title || data.height < 50 || data.overflow > 2 || data.left < -1 ||
+          data.right > viewport.width+1 || data.hidden || data.flowOverflow>2)
+        failures.push(JSON.stringify({route,viewport,data}));
+      data.ids.forEach(id=>seen.add(url+'#'+id));
+      data.links.forEach(href=>targets.set(href,route));
+      if (route.includes('1427-2026')) {
+        const pdf = await page.locator('#document a[download]').getAttribute('href');
+        const frame = page.locator('#document iframe[title]');
+        if (!pdf || !(await frame.getAttribute('src'))?.startsWith(pdf+'#') || !await frame.isVisible())
+          failures.push(route+' reader or direct download missing');
+        const response = await page.request.get(new URL(pdf,url).href);
+        const {createHash}=await import('node:crypto');
+        if (response.status()!==200 || createHash('sha256').update(await response.body()).digest('hex')!=='2ee8bb311b16748cd6f8bf5a64f7abe9ed703410188bdc8b98bb9c17fdfbce5d') failures.push(route+' V5 changed');
+        await region.screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-s1427.png')});
+      }
+      if (data.flowOverflow!==null && /situaci|situation/.test(route))
+        await page.locator('#pd-s1427-flow').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-destinations.png')});
+      checks.push({route,...data});
+    }
+    await page.close();
+    for (const [url,route] of targets) if (!seen.has(url)) failures.push(route+' unresolved '+url);
+    if (checks.length!==46 || checks.filter(c=>c.ids.includes('document')).length<2 ||
+        checks.filter(c=>c.flowOverflow!==null).length!==4) failures.push('Incomplete S1427 inventory');
+    await fs.writeFile(path.join(outputDir,'s1427-'+viewport.name+'.json'),JSON.stringify(checks,null,2));
+    console.log('S1427 '+viewport.name+' checked '+checks.length+' pages, '+checks.flatMap(c=>c.links).length+' links, 2 V5 copies and 4 distribution paths');
     await context.close();
   }
 } finally {

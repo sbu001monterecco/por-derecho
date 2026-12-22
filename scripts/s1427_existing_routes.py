@@ -55,8 +55,8 @@ TOPICS = {
 "The court upheld the finding about missing accounting books. The separate allegation about annual accounts had failed. For cooperation, the disputed gap concerned records supporting specific receivables after liquidation began. The court did not find that no accounts were ever delivered. See pp. 13–16 and 19–21.",
 "La Sala confirmó la falta de libros contables. La imputación distinta sobre cuentas anuales había sido desestimada. En colaboración, faltaban justificantes de créditos concretos tras abrirse la liquidación. La Sala no afirmó que nunca se hubiera entregado contabilidad. Véanse las pp. 13–16 y 19–21.","court r33 truth prof"),
 "r33": ("Which statements entered the judgment?","¿Qué afirmaciones llegaron a la sentencia?",
-"R33 is the administrator’s September 2026 opposition in RPL 3304/2025. It postdates S163/2023. Its account of the pending classification appeal is historical. Compare its January 2018 correspondence with the narrower omission discussed on pp. 19–21 of S1427. A common document does not establish adoption of R33.",
-"R33 es la oposición de la administración concursal de septiembre de 2026 en el RPL 3304/2025. Es posterior a S163/2023. Su referencia al recurso pendiente es histórica. Compárense los correos de enero de 2018 con la omisión concreta de las pp. 19–21 de S1427. Citar un documento común no supone asumir R33.","removal truth map ac"),
+"R33 is the administrator’s September 2026 opposition in RPL 3304/2025. It postdates S163/2023. Its account of the pending classification appeal is historical. R33 (pp. 8–9) reproduces the 3 January 2018 accounting request and items 1–3 of the reply. S1427 (pp. 19–21) cites a separate 18 January request about receivables. The repeated wording in the 30 January reply does not establish adoption of R33.",
+"R33 es la oposición de la administración concursal de septiembre de 2026 en el RPL 3304/2025. Es posterior a S163/2023. Su referencia al recurso pendiente es histórica. R33 (pp. 8–9) reproduce el requerimiento contable de 3 de enero de 2018 y los puntos 1–3 de la respuesta. S1427 (pp. 19–21) cita otro requerimiento de 18 de enero sobre créditos. La frase repetida en la respuesta de 30 de enero no prueba la adopción de R33.","removal truth map ac"),
 "truth": ("Test a claim against both judgments","Contrastar una afirmación con ambas sentencias",
 "Take the allegation that records were withheld. Compare the original request, the reply and the missing attachments with the administrator’s position, the prosecutor’s opinion, both judgments and the grounds of appeal. A recorded reply rules out total silence. It cannot prove delivery of every document.",
 "Ante la alegación de falta de entrega, compárense requerimiento, respuesta y anexos pendientes con la posición de la administración concursal, el dictamen fiscal, las dos sentencias y los motivos de apelación. Una respuesta documentada descarta el silencio total. No acredita la entrega de todos los documentos.","r33 map fiscal atlas"),
@@ -181,6 +181,8 @@ def section(key, lang):
        '<h2 id="'+MARK+'-title" style="margin:0;color:#153b40;font:600 clamp(1.3rem,2.5vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-0.01em;max-width:none">'+escape(title)+'</h2>'+body+'</section>')
 
 def insertion(key,text):
+    if key=='oversight':
+        return text.index('</main>')
     if key=='judgment':
         return text.index('<section id="document">')
     return re.search(r'<main(?: [^>]*)?>',text).end()

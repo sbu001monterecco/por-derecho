@@ -59,7 +59,8 @@
     ]
   },
   "expected_source_files": [
-    "scripts/s1427_existing_routes.py"
+    "scripts/s1427_existing_routes.py",
+    "scripts/render_audience_experience.mjs"
   ],
   "marker": "pd-s1427-record",
   "production": {
@@ -164,7 +165,7 @@
         "bytes": 13964
       },
       "after": {
-        "sha256": "38f65af3110ca38fb767906df9f0c85d8b0eb8acf4880f39c347b83bdec34e7e",
+        "sha256": "48e8ecc3d21a7b73bb232624c114966957db009ca81f44f6b96c0ecab44c4c6c",
         "bytes": 16408
       }
     },
@@ -254,8 +255,8 @@
         "bytes": 24287
       },
       "after": {
-        "sha256": "2cc78f93177489c9d04d1235b51c897fb5132f115db8a88ad34e82f5049ef493",
-        "bytes": 26963
+        "sha256": "b4a11a42fd88f7fcc9ec6e8a3ebbbbbeb63b47cbe42f5ba6b7329e5b2f32f18e",
+        "bytes": 27058
       }
     },
     "en/recovery-command-center/index.html": {
@@ -394,7 +395,7 @@
         "bytes": 14000
       },
       "after": {
-        "sha256": "9a486516f7b16b6eadb1f80ae406da3c35c190f8486d0768e9a3e539bae6fa3b",
+        "sha256": "5aed948ecd5843d1e445902297b3cec40ae5389cdbc73dadf40757273b38490d",
         "bytes": 16470
       }
     },
@@ -494,8 +495,8 @@
         "bytes": 24718
       },
       "after": {
-        "sha256": "e08fd3ca0acfe84ead3602157f1e60348751a0e928035132836c1319e455bb52",
-        "bytes": 27416
+        "sha256": "47f89bcc92ce9606cfb7cc07cc028749f42ba794dc41ab8020840abb97dc0200",
+        "bytes": 27539
       }
     },
     "es/reclamacion-caixabank-valencia/index.html": {
@@ -529,8 +530,18 @@
       }
     }
   },
+  "render_check": {
+    "before": {
+      "sha256": "d3bfeb69c7d0c4c48de9061c946ce41676d309c1fe6424a1d49d9e1440371448",
+      "bytes": 15116
+    },
+    "after": {
+      "sha256": "fc01c767f1db7f9a5078dfd1a581bfffca6a9c62c6f25c85364ac2cbfd9f4021",
+      "bytes": 18788
+    }
+  },
   "generator_pin": {
-    "sha256": "3db6f689dc72a4ef731c7b93a186914a4b2926c337abfc3b1eaf3b56ebeb34b4",
-    "bytes": 29986
+    "sha256": "e677f90d9a481a9f6b7e4ed608420c0738b34b630f8a92d621eddd716dc1bc52",
+    "bytes": 30266
   }
 }
