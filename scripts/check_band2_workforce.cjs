@@ -10,6 +10,38 @@ const dir='artifacts/band2-'+host+'/';fs.mkdirSync(dir,{recursive:true});
 const id='#'+m.marker;
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const report={host,base,started:new Date().toISOString(),commit:process.env.GITHUB_SHA,assets:{},pages:[],failures:[]};
+// Exact successors retained alongside the original publication manifest.
+// The S1427 publication changed twenty enclosing pages. Band 2 section
+// digests are unchanged. The two capital pages load only the fragment fix.
+const successors={
+  "en/calificacion-rpl-2523-evidence-map/index.html": "f87c7af8ef47a36b0fb9812121754ccfd5bc451610b932a3db76fdb7fda925e9",
+  "en/calificacion-rpl-2523-judgment-1427-2026/index.html": "5859af69cf5f37053d22bca68d73463279d9ebab190d92f4f133d95a704eaa64",
+  "en/insolvency-36-2012-insolvency-administrator/index.html": "6ee0738c840db09c8130eb1308cef6753b309636f1d701c0fd835ae7ea846666",
+  "en/r33-truth-machine-visual/index.html": "0dc9cc07cff8a0bc64e59071cf631582c0f8f6faee7395f06e13ea9baca6a4fa",
+  "en/truth-machine/index.html": "dbde8a6d4986b350d41b32862b4d971a725ca32c02c7e19214a85ca40adc6a8c",
+  "en/insolvency-36-2012-institutional-accountability/index.html": "a358e9be51b56241d2f5bf5a6b83ac08d96719cdfa1bba7b93f128d88417daa4",
+  "en/pwc-canarias-carlos-saavedra-sun-park/index.html": "5f990e32dfd176c7806a402779659d50b8e23a5bda1a56a08a42d156b7dd7e7b",
+  "en/sun-park-material-control-chronology/index.html": "40e90c6c73800b87074f30509e736aca3e5dab96d283cfca4c8a49db2e4a28f0",
+  "en/public-prosecution-communications-proceedings/index.html": "55aff3036dfb325581d11ec94bffa840cad0ce820e08aa5a2b1b36dd262ae5fc",
+  "en/insolvency-36-2012-laj/index.html": "ca5e56bdd96112b11c1e45a26dd45e43575be557667d74c9317d8feb1eb09350",
+  "es/calificacion-rpl-2523-mapa-prueba/index.html": "00fc4fffa7ca9f111414b7f2c86ea8a636fac79b95ce5090ea758cdad5b43c8f",
+  "es/calificacion-rpl-2523-sentencia-1427-2026/index.html": "34936b7511b3d62fb4392eeba6865239f7c80c28b6b3bd269c4561810387b8ee",
+  "es/concurso-36-2012-administrador-concursal/index.html": "b0a27a6a9ff7551df92bb7d8b7c798fc9c5b057be897eb07fa9265d0d20f3213",
+  "es/r33-maquina-verdad-visual/index.html": "27381bfda9c4ec121ccdcce7e4fabb147bb6aa94a77665920ad65c4f98622f1f",
+  "es/maquina-verdad/index.html": "e0654d7e8c85c11a345ed446c811d53c46c7d9cd7188ec795fa3c70e772f667c",
+  "es/concurso-36-2012-responsabilidad-institucional/index.html": "799aa77f6e6498877def995767f497e86d31f8daca398f8cf5c6914f2bb790a4",
+  "es/pwc-canarias-carlos-saavedra-sun-park/index.html": "561f0745f11750953cc8dba643c59f5ec52b02437b89055021460a0e17f5fd3a",
+  "es/cronologia-control-material-sun-park/index.html": "50b9b5477c1ef123f216224643fca4b4405b7df6066aa8b8975cdc23acffcecc",
+  "es/fiscalia-comunicaciones-procedimientos/index.html": "5996f94a4d81dcdae6930258725689dbc87e4647c12a4128627dfa050f3e8709",
+  "es/concurso-36-2012-laj/index.html": "affe9670c05578a30a47edf387dc3ce81f67a1cac1e01a9dfa0e2c363c61c5a0",
+  "en/institutional-capital/index.html": "5fa7f367d9fdd9212eecf59f11817c05dcbbc14cd35ab674c167bee37c60d5ea",
+  "es/capital-institucional/index.html": "27339a1bc367123b0eef385ac9a9af3f193f41021911654291cd29dccb26d993"
+};
+const landingAsset='assets/band2-capital-landing-20261222.js';
+const landingDigest='d2d5b6998ae309369b20a7b89c477536bc75ec79e9ade16f5f0998616ae81354';
+const expectedPage=p=>successors[p]||m.routes[p].sha256;
+assert.equal(sha(fs.readFileSync(landingAsset)),landingDigest);
+for(const p in successors)assert(Object.hasOwn(m.routes,p));
 const hubs=Object.values(m.expected_routes).map(v=>v[0]);
 const targets=Object.keys(m.routes).filter(p=>!(host==='gitlab'&&/forensic-perimeter|perimetro-forense|seguridad-administracion|administrator-security/.test(p)));
 const fragments=['jobs','dates','actors','office','stages','finance','future','review'].map(k=>'b2w-'+k);
@@ -183,17 +215,19 @@ async function navigate(page,url){
    await delay(12000);
   }
  }
- // A Pages run may start before the new loader is served. Wait for the
- // published landing fix before caching the first static response.
+ // Readiness requires the two actual documents, then the exact loader.
  if(host==='github'){
-  for(let i=0;i<28;i++){
-   const url=uri('assets/site.js');
-   const res=await paced(url,()=>check.request.get(url,{maxRedirects:0}));
-   const ready=res.status()===200&&sha(await res.body())===sha(fs.readFileSync('assets/site.js'));
-   await res.dispose();
-   if(ready)break;
-   if(i===27)throw Error('Band 2 fragment loader is not live');
-   await delay(12000);
+  for(const p of ['en/institutional-capital/index.html','es/capital-institucional/index.html',landingAsset]){
+   const url=uri(p);
+   const expected=p===landingAsset?landingDigest:expectedPage(p);
+   for(let i=0;i<28;i++){
+    const res=await paced(url,()=>check.request.get(url,{maxRedirects:0}));
+    const ready=res.status()===200&&sha(await res.body())===expected;
+    await res.dispose();
+    if(ready)break;
+    if(i===27)throw Error('Capital release not available at '+url);
+    await delay(12000);
+   }
   }
  }
  for(const [asset,pin] of Object.entries(m.assets)){
@@ -232,7 +266,13 @@ async function navigate(page,url){
      const r=await navigate(page,url+(home?'':id));
      if(host!=='local')assert.equal(r.status(),200);
      assert.equal(page.url().split('#')[0],url);
-     if(host==='local'&&!home)assert.equal(sha(fs.readFileSync(p)),m.routes[p].sha256);
+     if(host==='local'&&!home){
+      const bytes=fs.readFileSync(p);
+      assert.equal(sha(bytes),expectedPage(p),p);
+      const panel=bytes.toString('utf8').match(/<section id="band2-work-20261222"[\s\S]*?<\/section>/g)||[];
+      assert.equal(panel.length,1,p);
+      assert.equal(sha(Buffer.from(panel[0])),m.routes[p].panel_sha256,p);
+     }
      const card=page.locator(home?'body':id);
      if(live&&!home)assert.equal(await card.count(),1,'Expected one release section in the loaded document');
      await card.waitFor({state:'visible'});
@@ -244,7 +284,7 @@ async function navigate(page,url){
      if(live){
       const bytes=await r.body();
       rec.html_sha256=sha(bytes);
-      rec.route_match=home?null:rec.html_sha256===m.routes[p].sha256;
+      rec.route_match=home?null:rec.html_sha256===expectedPage(p);
       if(!home){
        assert(bytes.toString('utf8').includes('id="'+m.marker+'"'));
        const re=/<section id="band2-work-20261222"[\s\S]*?<\/section>/g;
@@ -262,6 +302,10 @@ async function navigate(page,url){
      // Inspect the natural landing before any test-driven scroll.
      const capital=/institutional-capital|capital-institucional/.test(p);
      if(capital){
+      if(host==='github'){
+       assert(rec.route_match,'Published capital page changed');
+       assert(report.staticChecks.some(x=>x.path===new URL(uri(landingAsset)).pathname&&x.status===200&&x.sha256===landingDigest),'Capital fragment script was not loaded');
+      }
       await page.waitForLoadState('load');
       await page.evaluate(()=>document.fonts.ready);
       await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));

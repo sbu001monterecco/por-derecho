@@ -243,6 +243,31 @@ try {
       console.log('S1427 validating',viewport.name,route);
       const res = await page.goto(url, {waitUntil:'domcontentloaded',timeout:30000});
       if (res?.status() !== 200) throw Error(route+' HTTP '+res?.status());
+      if (/calificacion-rpl-2523-(evidence-map|mapa-prueba)\//.test(route)) {
+        const story=page.locator('#pd-s1427-story');
+        const summary=await story.evaluate(n=>({
+          counts:['evstage','evfile','evground','evwitness','evfiling'].map(k=>n.querySelectorAll('.'+k).length),
+          overflow:n.scrollWidth-n.clientWidth,
+          ids:[...n.querySelectorAll('[id]')].every(x=>document.querySelectorAll('#'+x.id).length===1),
+          links:[...n.querySelectorAll('a[href^="#"]')].every(x=>document.getElementById(x.hash.slice(1)) && x.getClientRects().length)
+        }));
+        if (!await story.isVisible() || summary.counts.join()!=='8,3,6,8,21' || summary.overflow>2 || !summary.ids || !summary.links)
+          failures.push(route+' incomplete classification story '+JSON.stringify(summary));
+        for (const target of ['appeals','witnesses','public-record']) {
+          const a=story.locator('.evintro a[href="#pd-s1427-story-'+target+'"]');
+          await a.focus();
+          await page.keyboard.press('Enter');
+          if (!page.url().endsWith('#pd-s1427-story-'+target)) failures.push(route+' cannot jump to '+target);
+        }
+        await story.locator('.evintro').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-story.png')});
+        await story.locator('#pd-s1427-story-appeals').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-appeals.png')});
+        console.log('Classification evidence map',route,viewport.name,summary);
+      }
+      if (/^(en|es)\/index.html$/.test(route)) {
+        const jump=page.locator('#pd-s1427-story-link a');
+        if (!await jump.isVisible() || !(await jump.getAttribute('href')).endsWith('/#pd-s1427-story'))
+          failures.push(route+' missing classification link');
+      }
       const region = page.locator('#pd-s1427-record');
       await region.waitFor({state:'attached', timeout:7000});
       await page.waitForTimeout(300);
