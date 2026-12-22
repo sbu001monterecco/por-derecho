@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 90,
-  "owner": "2212:de773043590c0af2887575d5413190326f7a8a56",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2212,
-  "base_sha": "e6d42f6af2043494dc632ddea3dd956f9bfa6c0f",
-  "candidate_sha": "de773043590c0af2887575d5413190326f7a8a56",
-  "run_id": 51096974928,
-  "claimed_at": "2026-12-22T15:32:00.120355Z",
+  "fence": 91,
+  "owner": "2213:474fe87a550ee017a893ac78da398f3fa09c8c9e",
+  "phase": "CLAIMED",
+  "pr": 2213,
+  "base_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e",
+  "candidate_sha": "474fe87a550ee017a893ac78da398f3fa09c8c9e",
+  "run_id": 51099224592,
+  "claimed_at": "2026-12-22T15:42:55.525892Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5009,104 +5009,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-22T15:32:01.779865Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "publication-integrity",
-            "id": 157778833963,
-            "conclusion": "success"
-          },
-          {
-            "name": "PD release acceptance",
-            "id": 157778833042,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-22T15:32:59.740136Z",
-      "evidence": {
-        "pr": 2212
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-22T15:33:01.441794Z",
-      "evidence": {
-        "merge_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-22T15:34:41.549624Z",
-      "evidence": {
-        "pages_run_id": 51096957695,
-        "merge_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-22T15:34:49.451331Z",
-      "evidence": {
-        "merge_sha": "8d3f89810e408a4ef11be5809175a0dab99e267e",
-        "pages_run_id": 51096957695,
-        "exact_matches": [
-          {
-            "path": "en/capital-relationships/index.html",
-            "sha256": "3d8d6bd50b05905e4988668344a49368364a4e5d3f6356148b5b934cc98b09ca",
-            "bytes": 24080
-          },
-          {
-            "path": "en/capital/index.html",
-            "sha256": "3074e11d80d6cc2e1224ca30e4ac823bbb8f87a278406766dd67fffea1f6a6dd",
-            "bytes": 28889
-          },
-          {
-            "path": "en/index.html",
-            "sha256": "2a007e221dd93a9c2328493fbf52db0ac53a896a4be49bc4926fa11b5923fcf8",
-            "bytes": 237885
-          },
-          {
-            "path": "en/institutional-capital/index.html",
-            "sha256": "c105b393d4a64dfca3c347dfaddca87583c5cd8b7ae4583cb6f8496f91004c49",
-            "bytes": 33887
-          },
-          {
-            "path": "en/strategic-financial-relationship/index.html",
-            "sha256": "0fa9f71d148476319b8896c7bd713e1b9d462768fefd5abae62e377dae42efa4",
-            "bytes": 23187
-          },
-          {
-            "path": "es/capital-institucional/index.html",
-            "sha256": "d0de5bb8d352a551f2aee06414e3b87502b45c85a4a93b6b2ab9db1f2d71a51f",
-            "bytes": 34963
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "8454df2163aa02c178bce803fb09814e462b9978c534adaa41c9cc4779b3aadb",
-            "bytes": 247706
-          },
-          {
-            "path": "es/relacion-financiera-estrategica/index.html",
-            "sha256": "4f249a0376929e78ebbd82dca16713c643d3cadba4e9fe0c0d89abb1d509fbe5",
-            "bytes": 24484
-          },
-          {
-            "path": "es/relaciones-de-capital/index.html",
-            "sha256": "7746fdc85676aba58fc0671ba09b2889b00ccc0597a6088405fc0ff93e20773a",
-            "bytes": 25598
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-22T15:34:49.451331Z"
+  "checkpoints": []
 }
