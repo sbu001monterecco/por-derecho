@@ -1,0 +1,164 @@
+// Anonymous readback of the public releases. Each origin has an independent CI job.
+import { chromium } from 'playwright';
+import { createHash } from 'node:crypto';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+
+const host = process.argv[2];
+const bases = new Map([
+  ['github', 'https://sbu001monterecco.github.io/por-derecho/'],
+  ['gitlab', 'https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/'],
+]);
+assert(bases.has(host), 'Choose github or gitlab');
+const base = bases.get(host);
+const manifest = async id => JSON.parse(await readFile('publication-manifests/PD-SP-S1427-'+id+'.json','utf8'));
+const cases = await manifest('INTEGRATION-20261222-001');
+const v5 = await manifest('JUDGMENT-V5-20261222-001');
+const all = Object.values(cases.expected_routes).flat();
+const readers = Object.values(v5.expected_routes).flat().filter(p=>p.includes('1427-2026'));
+const routes = host === 'github' ? all : readers;
+assert.equal(new Set(all).size,46);
+assert.equal(new Set(readers).size,2);
+const url = path => {
+  assert(/^(en|es)\/(?:[a-z0-9-]+\/)?index\.html$/.test(path));
+  return base + path.replace(/index\.html$/,'');
+};
+const sha = body => createHash('sha256').update(body).digest('hex');
+const pdf = base + 'assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf';
+const digest = '2ee8bb311b16748cd6f8bf5a64f7abe9ed703410188bdc8b98bb9c17fdfbce5d';
+assert.equal(v5.document.sha256,digest);
+function checkPDF(bytes) {
+  assert.equal(bytes.length,349077);
+  assert.equal(sha(bytes),digest);
+}
+const out = 'artifacts/s1427-live/';
+await mkdir(out,{recursive:true});
+const report = {host, at:new Date().toISOString(), checks:[], failures:[]};
+const fail = (target,e) => {
+  const reason = String(e.message).split('\n')[0].slice(0,200);
+  report.failures.push({target,reason});
+  console.error('FAIL',target,reason);
+};
+const browser = await chromium.launch({executablePath:process.env.PSR_BROWSER_PATH,headless:true});
+try {
+  const probe = await browser.newContext();
+  try {
+    const r = await probe.request.get(pdf,{maxRedirects:0,headers:{'Cache-Control':'no-cache'}});
+    report.pdf = {url:pdf,status:r.status(),type:r.headers()['content-type']};
+    console.log('PDF HTTP',r.status(),pdf);
+    assert.equal(r.status(),200);
+    assert.match(report.pdf.type,/application\/pdf/i);
+    const bytes=await r.body();
+    checkPDF(bytes);
+    Object.assign(report.pdf,{size:bytes.length,sha256:digest});
+    console.log('Verified PDF',bytes.length,digest);
+  } catch(e) {fail('PDF',e);}
+  await probe.close();
+
+  for (const [name,width,height] of [['mobile',390,844],['desktop',1440,1000]]) {
+    const ctx=await browser.newContext({viewport:{width,height},acceptDownloads:true,serviceWorkers:'block'});
+    const seen=new Set(), links=[], graph=new Map();
+    let downloads=0, flows=0, records=0;
+    const page=await ctx.newPage();
+    page.setDefaultTimeout(12000);
+    for (const path of routes) {
+      const address=url(path);
+      const row={name,path};
+      report.checks.push(row);
+      try {
+        const res=await page.goto(address,{waitUntil:'domcontentloaded',timeout:30000});
+        row.http=res?.status();
+        console.log('HTML HTTP',row.http,name,address);
+        assert.equal(row.http,200);
+        assert.equal(res.url(),address);
+        const bytes=await res.body();
+        row.sha256=sha(bytes);
+        const local=await readFile(path,'utf8');
+        const live=bytes.toString('utf8');
+        await page.waitForTimeout(300);
+        if (host==='github') {
+          const entry=local.match(/<section id="pd-s1427-record"[^]*?<\/section>/)?.[0];
+          assert(entry && live.includes(entry),'Published case section differs from checkout');
+          const region=page.locator('#pd-s1427-record');
+          assert(await region.isVisible(),'Case section hidden');
+          const data=await region.evaluate(el=>{
+            const rect=el.getBoundingClientRect();
+            const links=[...el.querySelectorAll('a')];
+            const visible=a=>!!a.innerText.trim() && a.getClientRects().length && getComputedStyle(a).visibility==='visible';
+            return {title:document.getElementById(el.getAttribute('aria-labelledby'))?.innerText,
+              left:rect.left,right:rect.right,height:rect.height,overflow:el.scrollWidth-el.clientWidth,
+              links:links.map(a=>a.href),operable:links.every(visible),
+              ids:['pd-s1427-record','pd-s1427-flow','document'].filter(id=>document.querySelectorAll('#'+id).length===1)};
+          });
+          row.region=data;
+          assert(data.title && data.height>=50 && data.overflow<=2 && data.left>=-1 &&
+                 data.right<=width+1 && data.operable,'Case section layout or link visibility');
+          data.ids.forEach(id=>seen.add(address+'#'+id));
+          data.links.forEach(href=>links.push([address,href]));
+          graph.set(address,data.links.map(h=>h.split('#')[0]));
+          records++;
+          const flow=local.match(/<section id="pd-s1427-beneficiary-question-20261221"[^]*?<\/section>/)?.[0];
+          if (flow) {
+            assert(live.includes(flow),'Published distribution section differs from checkout');
+            const box=page.locator('#pd-s1427-flow');
+            assert(await box.isVisible(),'Distribution flow hidden');
+            row.dashed=await box.evaluate(el=>{
+              if (el.scrollWidth-el.clientWidth>2) return -1;
+              return [...el.querySelectorAll('div')].filter(n=>getComputedStyle(n).borderTopStyle==='dashed' && n.getClientRects().length).length;
+            });
+            assert.equal(row.dashed,7);
+            await box.screenshot({path:out+name+'-'+path.replaceAll('/','-')+'-flow.png'});
+            flows++;
+          }
+        }
+        if (readers.includes(path)) {
+          const section=local.match(/<section id="document">[^]*?<\/section>/)?.[0];
+          assert(section && live.includes(section),'Unexpected document section');
+          const frame=page.locator('#document iframe[title]');
+          const anchor=page.locator('#document a[download]');
+          const open=page.locator('#document a[target="_blank"]');
+          assert(await frame.isVisible() && await anchor.isVisible() && await open.isVisible(),'Reader hidden');
+          assert.equal(new URL(await frame.getAttribute('src'),address).href,pdf+'#view=FitH');
+          for(const a of [anchor,open]) assert.equal(await a.evaluate(el=>el.href),pdf);
+          const peer=url(readers.find(p=>p!==path));
+          assert(await page.locator('nav a').evaluateAll((as,p)=>as.some(a=>a.href===p && a.getClientRects().length>0),peer),'Reader language link missing');
+          await frame.scrollIntoViewIfNeeded();
+          const [download]=await Promise.all([page.waitForEvent('download'),anchor.click()]);
+          assert.equal(download.url(),pdf);
+          checkPDF(await readFile(await download.path()));
+          await download.delete();
+          row.download=digest;
+          downloads++;
+          console.log('Reader, language switch and download verified',name,address);
+          await page.locator('#document').screenshot({path:out+name+'-'+path.slice(0,2)+'-reader.png'});
+          if (host==='github') await page.locator('#pd-s1427-record').screenshot({path:out+name+'-'+path.slice(0,2)+'-record.png'});
+        }
+      } catch(e) {fail(name+' '+path,e);}
+    }
+    try {
+      assert.equal(downloads,2);
+      if(host==='github'){
+        assert.equal(records,46);
+        assert.equal(flows,4);
+        assert.equal(links.length,278);
+        for (const [source,target] of links) assert(seen.has(target),source+' unresolved '+target);
+        // Each route must be reachable from the reader and have a route back.
+        const start=url(readers[0]);
+        for (const reverse of [false,true]) {
+          const reachable=new Set([start]);
+          for (const at of reachable) {
+            for (const [from,tos] of graph) for (const to of tos)
+              if (at===(reverse?to:from)) reachable.add(reverse?from:to);
+          }
+          assert.equal(reachable.size,46,'Incomplete return navigation');
+        }
+      }
+      console.log('PASS',host,name,'routes',routes.length,'links',links.length,'distribution flows',flows,'actual V5 downloads',downloads);
+    } catch(e) {fail(name+' coverage',e);}
+    await ctx.close();
+  }
+} finally {
+  await browser.close();
+  await writeFile(out+'report.json',JSON.stringify(report,null,2));
+}
+assert.equal(report.failures.length,0,'Live checks failed. Inspect report.json for the affected routes.');
