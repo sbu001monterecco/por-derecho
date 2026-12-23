@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 95,
   "owner": "2202:31bf86889cfa6d40120053038982b7f42415cbb4",
-  "phase": "CLAIMED",
+  "phase": "ACCEPTED",
   "pr": 2202,
   "base_sha": "de91dd0fdd0f90f5d78d66bfb613b62790a339d1",
   "candidate_sha": "31bf86889cfa6d40120053038982b7f42415cbb4",
@@ -5357,5 +5357,25 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": []
+  "checkpoints": [
+    {
+      "phase": "ACCEPTED",
+      "at": "2026-12-23T20:35:06.640487Z",
+      "evidence": {
+        "checks": [
+          {
+            "name": "PD release acceptance",
+            "id": 158921131046,
+            "conclusion": "success"
+          },
+          {
+            "name": "publication-integrity",
+            "id": 158921129624,
+            "conclusion": "success"
+          }
+        ]
+      }
+    }
+  ],
+  "updated_at": "2026-12-23T20:35:06.640487Z"
 }
