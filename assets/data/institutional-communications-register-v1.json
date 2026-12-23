@@ -3580,7 +3580,7 @@
       "linked_transport_event_ids": [],
       "matter_references": [
         "DIP 2/2026",
-        "NIG 3501670220260000245"
+        "GC-FIS-017"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
       "official_reference": "DIP 2/2026",
@@ -3624,7 +3624,7 @@
       "linked_transport_event_ids": [],
       "matter_references": [
         "DIP 2/2026",
-        "NIG 3501670220260000245"
+        "GC-FIS-017"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
       "official_reference": "DIP 2/2026",
@@ -3760,11 +3760,11 @@
       "linked_transport_event_ids": [],
       "matter_references": [
         "DP 1901/2026",
-        "NIG 3501643220260016977",
+        "GC-CRI-008",
         "DIP 2/2026"
       ],
       "office": "Juzgado de Instrucción — plaza 6 de Las Palmas",
-      "official_reference": "DP 1901/2026 / NIG 3501643220260016977",
+      "official_reference": "DP 1901/2026 / GC-CRI-008",
       "proof_level": "SOURCE_PROVED_PUBLIC_SAFE_DERIVATIVE",
       "proves": [
         "A court-to-Fiscalía report request is controlled."
@@ -3991,11 +3991,11 @@
       ],
       "matter_references": [
         "DI 113/2022",
-        "NIG 3501670220220003722",
+        "GC-FIS-014",
         "DP 668/2021"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 113/2022 / NIG 3501670220220003722",
+      "official_reference": "DI 113/2022 / GC-FIS-014",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The archive act, date, signatory and stated reasons are source-controlled."
@@ -4038,7 +4038,7 @@
       ],
       "matter_references": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
       "official_reference": "DI 113/2022 / information-copy request",
@@ -4084,7 +4084,7 @@
       ],
       "matter_references": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
       "official_reference": "DI 113/2022 / information-copy request",
@@ -4130,10 +4130,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The opening/archive act, date, signatory and stated classification are source-controlled."
@@ -4178,10 +4178,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The dated act and source-proved signatory are controlled."
@@ -4224,10 +4224,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The dated act and source-proved signatory are controlled."
@@ -4270,10 +4270,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The dated act and source-proved signatory are controlled."
@@ -4316,10 +4316,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The dated act and source-proved signatory are controlled."
@@ -4362,10 +4362,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The dated act and source-proved signatory are controlled."
@@ -4408,10 +4408,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "OFFICIAL_NOTICE_AND_ACT_LOCATED_SIGNATURE_NORMALISATION_PENDING",
       "proves": [
         "The office act, date and stated procedural treatment are controlled."
@@ -4452,10 +4452,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "OFFICIAL_NOTICE_AND_ACT_LOCATED_SIGNATURE_NORMALISATION_PENDING",
       "proves": [
         "The office act, date and stated procedural treatment are controlled."
@@ -4496,10 +4496,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "OFFICIAL_NOTICE_AND_ACT_LOCATED_SIGNATURE_NORMALISATION_PENDING",
       "proves": [
         "The office act, date and stated procedural treatment are controlled."
@@ -4542,10 +4542,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."
@@ -4590,10 +4590,10 @@
       ],
       "matter_references": [
         "DI 22/2026",
-        "NIG 3501670220260000369"
+        "GC-FIS-016"
       ],
       "office": "Fiscalía Provincial de Las Palmas",
-      "official_reference": "DI 22/2026 / NIG 3501670220260000369",
+      "official_reference": "DI 22/2026 / GC-FIS-016",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."
@@ -4636,10 +4636,10 @@
       ],
       "matter_references": [
         "DI 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "office": "Fiscalía de Área de Arrecife–Puerto del Rosario",
-      "official_reference": "DI 114/2025 / NIG 3501670220250003875",
+      "official_reference": "DI 114/2025 / LZ-FIS-045",
       "proof_level": "OFFICIAL_NOTICE_AND_SCANNED_ACT_LOCATED; NATIVE_SEARCHABLE_SIGNATURE_CONTROL_DESIRABLE",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."
@@ -4680,10 +4680,10 @@
       ],
       "matter_references": [
         "DI 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "office": "Fiscalía de Área de Arrecife–Puerto del Rosario",
-      "official_reference": "DI 114/2025 / NIG 3501670220250003875",
+      "official_reference": "DI 114/2025 / LZ-FIS-045",
       "proof_level": "OFFICIAL_NOTICE_LOCATED",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."
@@ -4727,10 +4727,10 @@
       ],
       "matter_references": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "office": "Fiscalía Provincial de Santa Cruz de Tenerife",
-      "official_reference": "DIP 20/2026 / NIG 3803870220260000387",
+      "official_reference": "DIP 20/2026 / TF-FIS-007",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."
@@ -4774,10 +4774,10 @@
       ],
       "matter_references": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "office": "Fiscalía Provincial de Santa Cruz de Tenerife",
-      "official_reference": "DIP 20/2026 / NIG 3803870220260000387",
+      "official_reference": "DIP 20/2026 / TF-FIS-007",
       "proof_level": "SIGNED_ACT_LOCATED",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."
@@ -4820,10 +4820,10 @@
       ],
       "matter_references": [
         "DIP 20/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "office": "Fiscalía Provincial de Santa Cruz de Tenerife",
-      "official_reference": "DIP 20/2026 / NIG 3803870220260000387",
+      "official_reference": "DIP 20/2026 / TF-FIS-007",
       "proof_level": "OFFICIAL_NOTICE_LOCATED",
       "proves": [
         "The discrete event, date, office/reference relationship and stated procedural character are controlled at the published proof level."

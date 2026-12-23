@@ -63,7 +63,9 @@ jobs:
           mkdir -p "$MIRRORS" "$ARCHIVES" "$SITE" "$INVENTORY" "$CHECKSUMS" "$API_EXPORT" "$ACCOUNT_EXPORT" "$UPLOAD"
 
           echo "Creating full mirror..."
-          git clone --mirror "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$MIRRORS/${REPOSITORY_NAME}.git"
+          MIRROR="$MIRRORS/${REPOSITORY_NAME}.git"
+          PUBLIC_ORIGIN="https://github.com/${GITHUB_REPOSITORY}.git"
+          GIT_TERMINAL_PROMPT=0 git clone --mirror "$PUBLIC_ORIGIN" "$MIRROR"
           git -C "$MIRRORS/${REPOSITORY_NAME}.git" fsck --full | tee "$INVENTORY/git-fsck.txt"
           git -C "$MIRRORS/${REPOSITORY_NAME}.git" show-ref > "$INVENTORY/git-refs.txt"
           git -C "$MIRRORS/${REPOSITORY_NAME}.git" count-objects -vH > "$INVENTORY/git-object-count.txt"
@@ -80,6 +82,13 @@ jobs:
             else
               LFS_STATUS="git-lfs available; fetch returned a warning/error"
             fi
+          fi
+
+          # Only archive the anonymous public remote. Never log configuration values.
+          if [ "$(git -C "$MIRROR" config --local --get-all remote.origin.url)" != "$PUBLIC_ORIGIN" ] ||
+             git -C "$MIRROR" config --local --name-only --list | grep -Ei '(^credential\.|\.extraheader$|\.pushurl$)' >/dev/null; then
+            echo "Unsafe mirror configuration. Archive withheld." >&2
+            exit 1
           fi
 
           tar -czf "$ARCHIVES/${REPOSITORY_NAME}.git.tar.gz" -C "$MIRRORS" "${REPOSITORY_NAME}.git"
@@ -99,6 +108,19 @@ jobs:
             fi
           else
             SITE_STATUS="no site files captured; wget exit ${WGET_EXIT}"
+          fi
+          # Preserve any partial capture but never report it as a complete restore.
+          SITE_COMPLETE=false
+          if [ "$WGET_EXIT" -eq 0 ] && [ -s "$SITE/raw/sbu001monterecco.github.io/por-derecho/en/index.html" ] &&
+             [ -s "$SITE/raw/sbu001monterecco.github.io/por-derecho/es/index.html" ]; then
+            SITE_COMPLETE=true
+          fi
+          echo "site_complete=$SITE_COMPLETE" >> "$GITHUB_OUTPUT"
+          if [ "$SITE_COMPLETE" = true ]; then
+            echo "upload_name=${{ steps.target.outputs.artifact_name }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "upload_name=partial-site-${MAIN_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+            echo "Incomplete crawl. Exit $WGET_EXIT, file count $SITE_FILE_COUNT. Repository preserved separately from site acceptance."
           fi
           rm -rf "$SITE/raw"
 
@@ -124,7 +146,7 @@ jobs:
           CSV
 
           cat > "$INVENTORY/BACKUP-RUN.txt" <<TXT
-          POR DERECHO / PROJECT SUN ROCK - OFF-GITHUB PRESERVATION RUN
+          POR DERECHO / PROJECT SUN ROCK - GITHUB PRESERVATION STAGING
           ==========================================================
           UTC timestamp: ${TS}
           GitHub owner: ${OWNER}
@@ -135,6 +157,8 @@ jobs:
           GitHub Actions commit SHA: ${GITHUB_SHA}
           Public site: ${PUBLIC_SITE_URL}
           Site snapshot status: ${SITE_STATUS}
+          Crawl and bilingual entry checks: ${SITE_COMPLETE}
+          External custody and independent restoration require separate receipts.
           Git LFS status: ${LFS_STATUS}
 
           CONTENTS
@@ -182,8 +206,23 @@ jobs:
         if: steps.target.outputs.create == 'true'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: ${{ steps.target.outputs.artifact_name }}
+          name: ${{ steps.build.outputs.upload_name }}
           path: ${{ steps.build.outputs.package_dir }}
           if-no-files-found: error
           retention-days: 90
           compression-level: 0
+
+      - name: Record capture and custody boundaries
+        if: steps.target.outputs.create == 'true'
+        env:
+          SITE_COMPLETE: ${{ steps.build.outputs.site_complete }}
+        run: |
+          {
+            echo 'Repository archive uploaded to GitHub.'
+            echo "Crawl and bilingual entry checks passed: $SITE_COMPLETE"
+            echo 'Off-provider transfer and independent restore require separate verification.'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$SITE_COMPLETE" != true ]; then
+            echo '::error::Incomplete site capture retained for diagnosis. Restoration is unverified.'
+            exit 1
+          fi

@@ -8,7 +8,7 @@
 
 - ICALPA / Las Palmas: **62 message events**.
 - ICATF / Tenerife: **7 message events**.
-- The ICALPA denominator includes the 23-Dec-2025 institutional enquiry sent to the earlier general route `informacion@icalpa.com`; that route is historical and is not presented as the current formal-submission mailbox.
+- The ICALPA denominator includes the 23-Dec-2025 institutional enquiry sent to the earlier general route `[withheld / reservado]`; that route is historical and is not presented as the current formal-submission mailbox.
 - Duplicates, registration receipts, automatic replies and superseded drafts remain separate events.
 - Raw Gmail IDs, provider metadata and unrelated private material are not published.
 
@@ -21,33 +21,33 @@ Public routes:
 
 ## 2. Routing lock
 
-ICALPA's 3-Sep-2026 routing response states that official submissions should be sent to:
+The historical response of 3-Sep-2026 identified one formal submission route. The addresses below are withheld.
 
-- `registro@icalpa.org` — formal entry registration and internal transfer.
+- `[withheld / reservado]` — formal entry registration and internal transfer.
 
 Other located/current ICALPA lanes:
-- `deontologia@icalpa.org`
-- `notificaciones_secretaria@icalpa.com`
-- `servicios@redabogacia.org`
+- `[withheld / reservado]`
+- `[withheld / reservado]`
+- `[withheld / reservado]`
 
-These copy/service lanes do not replace `registro@icalpa.org`.
+These copy and service routes do not replace formal registration.
 
 ICATF lanes used in the located correspondence:
-- `registro@icatf.es`
-- `secretaria@icatf.es`
-- `informa@icatf.es`
-- `info@icatf.es`
-- `delegacionnorte@icatf.es`
+- `[withheld / reservado]`
+- `[withheld / reservado]`
+- `[withheld / reservado]`
+- `[withheld / reservado]`
+- `[withheld / reservado]`
 
 ## 3. Prior independence language already sent
 
 DIP 80, 20-Aug-2026:
-> “No se pretende ejercer presión impropia sobre el ponente ni exigir una sanción.”
+The sender sought independent review without pressure or a predetermined sanction.
 
 The same communication requested a human, competent, traceable and reasoned route and framed diligence, independence, impartiality, loyalty, integrity, prudence, transparency and traceability as professional-control questions.
 
 DIP 79, 20-Aug-2026:
-> “La mejor protección para la independencia de la Abogacía y para el derecho de defensa es precisamente que exista una regla clara antes de que esa situación se produzca.”
+The sender sought advance safeguards for professional independence and the right of defence.
 
 The 21-Aug-2026 Tenerife communication separately preserves an allegation that the threat of using a Bar complaint may have been used as pressure against counsel in 2018. That history supports caution; it does not prove future pressure.
 

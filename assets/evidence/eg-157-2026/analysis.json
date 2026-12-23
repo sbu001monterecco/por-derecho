@@ -4,7 +4,7 @@
   "method": "Manual source-linked initial review; no finding of crime or guilt.",
   "pages": 4,
   "review_units": 30,
-  "publication_pdf_sha256": "c3cac101e4894521c92cf88d53477c10512dc85b479c1fdcb2b06d5d8031ed8f",
+  "publication_pdf_sha256": "e9c4a92a548c88ac7767ef657b83a41fef27cafc42fc56950667cd38339f0445",
   "records": [
     {
       "id": "EG157-P01-01",
@@ -15,7 +15,12 @@
       "analysis_es": "El decreto reconoce la recepción por GEISER el 7 de diciembre. Es prueba de conocimiento institucional de la presentación, no de lectura individual de cada anexo.",
       "test_es": "Cotejar el asiento y los cinco PDF con sus referencias y huellas; distinguir entrada, reparto y examen.",
       "summary_en": "GEISER intake is acknowledged; individual reading or attachment review is not established.",
-      "state": "HECHO DOCUMENTADO"
+      "state": "HECHO DOCUMENTADO",
+      "title_en": "Receipt and registration",
+      "analysis_en": "The decree acknowledges receipt through GEISER on 7 December. This shows institutional notice of the submission. It cannot establish who read each attachment.",
+      "test_en": "Match the entry and five PDFs to their references and hashes. Distinguish receipt, assignment and examination.",
+      "state_en": "Documented fact",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-02",
@@ -26,7 +31,12 @@
       "analysis_es": "La cita identifica un interés personal en una transmisión concreta, no una petición indiscriminada de acceso a procesos judiciales.",
       "test_es": "La entrega puede estar legalmente limitada; identificar objeto, titularidad, custodio y régimen de acceso de cada registro.",
       "summary_en": "The request concerns a specific transmission of the applicant’s own document, not general case access.",
-      "state": "ALCANCE"
+      "state": "ALCANCE",
+      "title_en": "Specific records sought",
+      "analysis_en": "The quotation identifies a personal interest in one particular transfer. It describes a narrower request than general access to court files.",
+      "test_en": "Access may be restricted. Establish the subject, holder, custodian and applicable access rules for each record.",
+      "state_en": "Scope",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-03",
@@ -37,7 +47,12 @@
       "analysis_es": "El decreto transcribe el acontecimiento cuya identificación se solicita. La resolución provincial D.I. 22/2026, notificada el 18 de noviembre, confirma la referencia a un nuevo escrito remitido desde Fiscalía de Canarias.",
       "test_es": "La fecha citada no prueba la autoría temporal ni la recepción efectiva. Obtener original, oficio, registro y anexos.",
       "summary_en": "The provincial decree independently identifies the forwarding event; its exact content remains open.",
-      "state": "TRAZABILIDAD"
+      "state": "TRAZABILIDAD",
+      "title_en": "The 16 November referral",
+      "analysis_en": "The decree quotes the event the applicant seeks to identify. The provincial decision in D.I. 22/2026, notified on 18 November, also refers to a new submission forwarded by the Canary Islands prosecution service.",
+      "test_en": "The date cited cannot establish when someone wrote or received the document. Obtain the original, covering letter, entry and attachments.",
+      "state_en": "Traceability",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-04",
@@ -48,7 +63,12 @@
       "analysis_es": "La solicitud diferencia fecha del escrito, envío y recepción. No identifica el documento por conjetura.",
       "test_es": "Verificar los tres acontecimientos mediante registros de origen y destino.",
       "summary_en": "The submission explicitly avoids conflating drafting, dispatch and receipt.",
-      "state": "CONTEXTO"
+      "state": "CONTEXTO",
+      "title_en": "Three different dates",
+      "analysis_en": "The request distinguishes the document date, dispatch and receipt. It leaves the document’s identity open for verification.",
+      "test_en": "Check all three events against the sending and receiving offices’ records.",
+      "state_en": "Context",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-05",
@@ -59,7 +79,12 @@
       "analysis_es": "La falta de una copia no es una acusación de ocultación. El decreto reconoce esta reserva al reproducirla; la respuesta debe examinar la identificación solicitada.",
       "test_es": "Un registro ausente puede tener una explicación lícita; no presumir destrucción, dolo ni responsabilidad.",
       "summary_en": "A missing copy is expressly not proof of concealment.",
-      "state": "CONTEXTO"
+      "state": "CONTEXTO",
+      "title_en": "Express reservation",
+      "analysis_en": "The applicant explains that lacking a copy does not amount to accusing anyone of concealment. The decree reproduces this qualification. The identification request still needs examination.",
+      "test_en": "A missing entry may have a lawful explanation. Do not infer destruction, intent or liability from absence alone.",
+      "state_en": "Context",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-06",
@@ -67,10 +92,15 @@
       "section": "PRIMERO",
       "anchor": "no formula un recurso contra él ni una denuncia idéntica",
       "title": "Objeto distinto de D.I. 22",
-      "analysis_es": "El archivo anterior es un antecedente, no el objeto de un recurso encubierto. El acceso documental es distinguible de la denuncia penal accesoria.",
+      "analysis_es": "El comunicante sostiene que el archivo anterior es un antecedente y niega que se trate de un recurso encubierto. Distingue el acceso documental de la denuncia penal accesoria. El decreto aprecia identidad de hechos, cuestión que se contrasta en la ficha 25.",
       "test_es": "Comparar ambos escritos completos y determinar si las peticiones coinciden realmente.",
-      "summary_en": "The prior archive is background, not necessarily the same procedural object.",
-      "state": "ALCANCE"
+      "summary_en": "The applicant distinguishes the request from an appeal. The decree identifies factual overlap. See unit 25.",
+      "state": "ALCANCE",
+      "title_en": "Relationship to D.I. 22",
+      "analysis_en": "The applicant says the earlier closure provides background and denies making a disguised appeal. The applicant distinguishes access to records from the accompanying criminal report. The decree takes a different view of factual overlap in unit 25.",
+      "test_en": "Compare both full submissions and determine whether the requests actually coincide.",
+      "state_en": "Scope",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-07",
@@ -81,7 +111,12 @@
       "analysis_es": "Se invoca protección de informante y un daño actual al perímetro inversor español y británico. El texto no acredita por sí solo protección estatutaria ni daño cuantificado.",
       "test_es": "Separar persona, sociedades, condición invocada y requisitos de Ley 2/2023; prueba de daño y causalidad.",
       "summary_en": "Protected status and harm are claimed, not automatically established.",
-      "state": "HIPÓTESIS"
+      "state": "HIPÓTESIS",
+      "title_en": "Whistleblower status and harm",
+      "analysis_en": "The applicant invokes whistleblower protection and alleges continuing harm to Spanish and British investment interests. The text alone establishes neither statutory protection nor the amount of any loss.",
+      "test_en": "Separate individuals from companies, check the claimed status against Law 2/2023 and test harm and causation.",
+      "state_en": "Hypothesis",
+      "section_en": "First"
     },
     {
       "id": "EG157-P01-08",
@@ -92,7 +127,12 @@
       "analysis_es": "El interesado plantea posible protección de intereses privados y obstrucción. La continuación de la cita exige examen individual de cada conducta. No es una declaración judicial de culpabilidad.",
       "test_es": "Exigir actos, deberes, información contemporánea, intención cuando proceda, nexo causal y prueba contraria.",
       "summary_en": "Possible institutional instrumentalisation is the complainant’s hypothesis, not a criminal finding.",
-      "state": "HIPÓTESIS"
+      "state": "HIPÓTESIS",
+      "title_en": "Alleged misuse of public functions",
+      "analysis_en": "The applicant raises possible protection of private interests and obstruction. The continuation of the quotation calls for individual examination of conduct. No court determination of guilt follows from it.",
+      "test_en": "Identify acts, duties, information available at the time, intent where relevant, causation and contrary evidence.",
+      "state_en": "Hypothesis",
+      "section_en": "First"
     },
     {
       "id": "EG157-P02-09",
@@ -103,7 +143,12 @@
       "analysis_es": "El texto pide coordinación de vías y prioridad penal cuando corresponda, no un expediente universal. Art. 124 CE: unidad de actuación y legalidad; ello no suprime competencias ni decisiones firmes.",
       "test_es": "Distinguir especialización legítima de pérdida material de conexiones; comprobar identidad de hechos y fuentes.",
       "summary_en": "Unitary analysis does not require merging every proceeding; lawful allocation must preserve material links.",
-      "state": "CONTEXTO"
+      "state": "CONTEXTO",
+      "title_en": "Coordinated examination",
+      "analysis_en": "The text asks for coordination and criminal priority where appropriate while keeping proceedings distinct. It invokes unity of action and legality under Article 124 of the Constitution. Competence and final decisions still matter.",
+      "test_en": "Distinguish legitimate specialisation from losing material connections. Compare the events and sources.",
+      "state_en": "Context",
+      "section_en": "First"
     },
     {
       "id": "EG157-P02-10",
@@ -114,7 +159,12 @@
       "analysis_es": "La propia cita distingue mecanismos financieros y niega que una publicación o financiación acredite por sí sola fraude, pago o causalidad.",
       "test_es": "Trazar título, contrato, concesión, desembolso, destino, control y beneficiario; no sumar categorías heterogéneas.",
       "summary_en": "The request differentiates private and public financing and does not equate an award with fraud or payment.",
-      "state": "CONTEXTO"
+      "state": "CONTEXTO",
+      "title_en": "Distinct financial instruments",
+      "analysis_en": "The quoted passage separates the financial mechanisms and recognises that publication or funding alone does not establish fraud, payment or causation.",
+      "test_en": "Trace title, contract, award, payment, destination, control and beneficiary. Keep different financial categories separate.",
+      "state_en": "Context",
+      "section_en": "First"
     },
     {
       "id": "EG157-P02-11",
@@ -125,7 +175,12 @@
       "analysis_es": "Se preservan decisiones adversas y plazos; se identifican cinco PDF y se delimita la salida de una remisión. El decreto no lista qué archivos concretos cotejó.",
       "test_es": "Solicitar inventario y control de versiones; no inferir que la omisión de una lista significa que no fueron leídos.",
       "summary_en": "The request recognises adverse decisions and procedural limits; exact review inventory remains unknown.",
-      "state": "TRAZABILIDAD"
+      "state": "TRAZABILIDAD",
+      "title_en": "Limits and five PDF files",
+      "analysis_en": "The request preserves adverse decisions and deadlines, identifies five PDFs and limits the scope of any referral. The decree does not list the files checked.",
+      "test_en": "Request a file inventory and version history. An omitted list cannot establish that the files went unread.",
+      "state_en": "Traceability",
+      "section_en": "First"
     },
     {
       "id": "EG157-P02-12",
@@ -136,7 +191,12 @@
       "analysis_es": "El número E.G. 157/2026 consta, pero no se individualizan el asiento de entrada, los cinco adjuntos ni la capacidad documental reconocida.",
       "test_es": "Verificar si el recibo previo ya aporta parte de la información; identificar qué resta.",
       "summary_en": "File number is supplied, but the individual attachment and capacity check is not shown.",
-      "state": "PARCIAL"
+      "state": "PARCIAL",
+      "title_en": "Request 1 — Entry and capacity",
+      "analysis_en": "The decree identifies E.G. 157/2026 without specifying the incoming entry, the five attachments or the capacity in which it recognised the applicant for access purposes.",
+      "test_en": "Check which details the earlier receipt already supplies and identify the remaining gaps.",
+      "state_en": "Partial",
+      "section_en": "First · 1"
     },
     {
       "id": "EG157-P02-13",
@@ -147,7 +207,12 @@
       "analysis_es": "No se identifica inequívocamente el escrito concreto de noviembre, fecha original, asiento o referencia.",
       "test_es": "Buscar por expediente, remisión y destinatario; si fueron varios, individualizarlos.",
       "summary_en": "The originating document is not identified in the decree.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "Request 2 — Original document",
+      "analysis_en": "The exact November submission, original date, entry or reference remains unclear.",
+      "test_en": "Search by proceeding, referral and recipient. Identify each document separately if there were several.",
+      "state_en": "Pending",
+      "section_en": "First · 2"
     },
     {
       "id": "EG157-P02-14",
@@ -158,7 +223,12 @@
       "analysis_es": "No se facilitan oficio, número de salida, canal, hora o acuse de destino. La remisión a un juzgado no identifica estos registros fiscales.",
       "test_es": "Determinar existencia, custodio y cualquier limitación legal; indicar referencia de entrega anterior si existe.",
       "summary_en": "No forwarding letter or dispatch/receipt identifiers are supplied in the decree.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "Request 3 — Covering letter and receipt",
+      "analysis_en": "The decree supplies no covering letter, outgoing number, channel, time or destination receipt. Directing the applicant to a court leaves these prosecution records unidentified.",
+      "test_en": "Establish existence, custodian and any access limits. Identify any previous delivery by reference.",
+      "state_en": "Pending",
+      "section_en": "First · 3"
     },
     {
       "id": "EG157-P02-15",
@@ -169,7 +239,12 @@
       "analysis_es": "Se pide el documento en la versión transmitida y el inventario de anexos, incluso información parcial comunicable. No se individualizan en la resolución.",
       "test_es": "Cotejo de versiones y anexos; motivar restricciones pieza por pieza cuando sea aplicable.",
       "summary_en": "The transmitted version and annex list remain unidentified.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "Request 4 — Version and attachments",
+      "analysis_en": "The applicant seeks the version actually sent and an attachment list, including any disclosable part. The decision does not identify them individually.",
+      "test_en": "Compare versions and annexes. Where applicable, give reasons for each restriction.",
+      "state_en": "Pending",
+      "section_en": "First · 4"
     },
     {
       "id": "EG157-P02-16",
@@ -180,7 +255,12 @@
       "analysis_es": "Conocer resoluciones previas no demuestra qué comunicaciones se asociaron a esta remisión concreta.",
       "test_es": "Identificar cada antecedente y su referencia de vinculación o constatar que no existe.",
       "summary_en": "Prior notifications do not identify the records attached to this particular forwarding event.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "Request 5 — Linked records",
+      "analysis_en": "Knowing earlier decisions cannot establish which communications accompanied this referral.",
+      "test_en": "Identify each prior record and the reference linking it to this referral, or record that none exists.",
+      "state_en": "Pending",
+      "section_en": "First · 5"
     },
     {
       "id": "EG157-P02-17",
@@ -191,7 +271,12 @@
       "analysis_es": "No se identifica el custodio preciso de la remisión ni un cotejo de errores objetivos.",
       "test_es": "Si no hay error, documentar el resultado de la comprobación; si lo hay, conservar rastro de rectificación.",
       "summary_en": "Custody and objective reconciliation are not documented in the response.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "Request 6 — Custody and correction",
+      "analysis_en": "The decision identifies neither the exact custodian of the referral nor a check for objective errors.",
+      "test_en": "Document the result of the check. Preserve a trace of any correction.",
+      "state_en": "Pending",
+      "section_en": "First · 6"
     },
     {
       "id": "EG157-P02-18",
@@ -202,7 +287,12 @@
       "analysis_es": "La solicitud pide preservar registros existentes y citar entrega anterior o custodio si procede. No exige crear datos inexistentes.",
       "test_es": "Confirmar medidas disponibles y restricciones; una respuesta no necesita siete decretos distintos, sí una explicación que permita verificar el objeto.",
       "summary_en": "Record preservation and item-level response are distinct from opening criminal proceedings.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "Request 7 — Preservation and response",
+      "analysis_en": "The applicant asks the office to preserve existing records and identify any earlier delivery or custodian, where appropriate. The request does not seek creation of missing data.",
+      "test_en": "Confirm available measures and restrictions. One reasoned response may cover all seven requests if it allows verification of what was examined.",
+      "state_en": "Pending",
+      "section_en": "First · 7"
     },
     {
       "id": "EG157-P02-19",
@@ -213,7 +303,12 @@
       "analysis_es": "El propio texto separa la petición documental de la posible noticia de delito. La referencia al art. 262 LECrim es condicional y reconoce excepciones; el mero recibo no acredita complicidad.",
       "test_es": "Determinar si existió denuncia penal material, su contenido, jurisdicción y umbral; no confundir con mera petición administrativa.",
       "summary_en": "The criminal referral request is expressly separate and conditional.",
-      "state": "ALCANCE"
+      "state": "ALCANCE",
+      "title_en": "Conditional report of possible crime",
+      "analysis_en": "The text separates the documentary request from possible criminal information. It invokes Article 262 LECrim conditionally and recognises exceptions. Receipt alone does not prove complicity.",
+      "test_en": "Determine whether the submission contained a substantive criminal complaint. Check its contents, jurisdiction and threshold separately from the administrative request.",
+      "state_en": "Scope",
+      "section_en": "First"
     },
     {
       "id": "EG157-P03-20",
@@ -224,7 +319,12 @@
       "analysis_es": "El texto cita la resolución anterior y pide diferenciar hechos, elementos nuevos, inhibiciones y competencia especializada. No pide duplicación automática.",
       "test_es": "Obtener decreto anterior, índice de piezas y recepción efectiva; distinguir competencia territorial, especial y europea.",
       "summary_en": "The applicant recognises an earlier referral and asks for a scoped comparison, not duplicate investigations.",
-      "state": "CONTEXTO"
+      "state": "CONTEXTO",
+      "title_en": "Coordination and E.G. 49/2026",
+      "analysis_en": "The text cites the earlier decision and asks the office to distinguish existing facts, new material, transfers of competence and specialist jurisdiction. It does not seek automatic duplication.",
+      "test_en": "Obtain the earlier decree, index and evidence of receipt. Distinguish territorial, specialist and European competence.",
+      "state_en": "Context",
+      "section_en": "First"
     },
     {
       "id": "EG157-P03-21",
@@ -235,7 +335,12 @@
       "analysis_es": "La extensión y pluralidad de asuntos pueden dificultar la lectura. Sin embargo, la misma resolución reproduce siete peticiones numeradas. Hay una tensión verificable entre la valoración global y ese objeto documental concreto.",
       "test_es": "No concluir que todo el escrito era claro; comprobar si cada petición podía tramitarse o requería aclaración.",
       "summary_en": "The decree reproduces seven specific requests while asserting overall lack of precision.",
-      "state": "TENSIÓN"
+      "state": "TENSIÓN",
+      "title_en": "Complexity and specificity",
+      "analysis_en": "The length and range of issues can make the submission hard to read. The decision itself reproduces seven numbered requests. Their specific wording can be compared with the overall assessment.",
+      "test_en": "Examine whether each request could be processed or needed clarification. Avoid assuming that the whole submission was clear.",
+      "state_en": "Tension",
+      "section_en": "Second · 1"
     },
     {
       "id": "EG157-P03-22",
@@ -246,7 +351,12 @@
       "analysis_es": "La crítica general a comunicaciones anteriores no sustituye un contraste de la petición actual. El decreto reconoce que el ciudadano tiene derecho a una contestación congruente.",
       "test_es": "Contrastar el esfuerzo real y la posible necesidad legítima de aclaración; evitar atribuir motivación personal por el tono.",
       "summary_en": "Earlier difficulties and tone do not settle the current identifiable requests.",
-      "state": "TENSIÓN"
+      "state": "TENSIÓN",
+      "title_en": "Form and substance",
+      "analysis_en": "General criticism of earlier correspondence leaves the present request to be examined on its own terms. The decree recognises the right to an answer that addresses the request.",
+      "test_en": "Consider the work undertaken and any genuine need for clarification. Tone alone cannot establish personal motive.",
+      "state_en": "Tension",
+      "section_en": "Second · 2"
     },
     {
       "id": "EG157-P03-23",
@@ -257,7 +367,12 @@
       "analysis_es": "D.I. 22/2026 trata el informe de 29 de julio y otra comunicación. Afirma que Fiscalía Provincial no dispone del informe y remite al juzgado. Eso no acredita el oficio o los anexos de la transmisión de noviembre.",
       "test_es": "Art. 234 LOPJ regula acceso a actuaciones procesales; puede ser apropiado para documentos en autos. Verificar por separado los registros de la oficina fiscal y las restricciones.",
       "summary_en": "Judicial access may be appropriate for a court report, but does not identify the regional office’s own forwarding records.",
-      "state": "ALCANCE"
+      "state": "ALCANCE",
+      "title_en": "Court access and prosecution records",
+      "analysis_en": "D.I. 22/2026 discusses the 29 July report and another communication. It says the provincial prosecution office lacks the report and directs the applicant to the court. That does not establish the covering letter or annexes for the November transfer.",
+      "test_en": "Article 234 LOPJ concerns access to court proceedings and may apply to material on file. Check prosecution office records and restrictions separately.",
+      "state_en": "Scope",
+      "section_en": "Third · 1"
     },
     {
       "id": "EG157-P04-24",
@@ -268,7 +383,12 @@
       "analysis_es": "La conclusión universal se apoya en la tramitación y notificación de resoluciones. Saber que se notificó una resolución no demuestra por sí solo qué documento y anexos se remitieron.",
       "test_es": "La Fiscalía podría poseer comprobaciones no reproducidas; solicitar el cotejo. La conclusión no está demostrada en el texto, pero tampoco se acredita ocultación.",
       "summary_en": "Notification of resolutions is not proof of complete transmission metadata. The missing evidential bridge is observable.",
-      "state": "TENSIÓN"
+      "state": "TENSIÓN",
+      "title_en": "Notice and traceability",
+      "analysis_en": "The general conclusion relies on processing and notification of decisions. Proof of notification alone cannot identify the documents and attachments sent.",
+      "test_en": "The prosecution service may have checks it did not describe. Seek a comparison. The text alone proves neither complete traceability nor concealment.",
+      "state_en": "Tension",
+      "section_en": "Third · 2"
     },
     {
       "id": "EG157-P04-25",
@@ -279,7 +399,12 @@
       "analysis_es": "Una inhibición territorial anterior puede ser correcta. La afirmación de identidad requiere delimitar qué actos, bienes, fechas y fuentes quedaron incluidos.",
       "test_es": "Solicitar decreto, expediente destinatario y alcance; conservar las resoluciones judiciales aplicables y evitar duplicaciones.",
       "summary_en": "Territorial referral can be lawful; establish factual identity before using it to close another matter.",
-      "state": "ALCANCE"
+      "state": "ALCANCE",
+      "title_en": "Factual identity and competence",
+      "analysis_en": "The earlier territorial referral may have been appropriate. To assess the decree’s assertion that the facts coincide, specify the conduct, properties, dates and sources covered.",
+      "test_en": "Request the decree, receiving file and scope. Preserve relevant court decisions and avoid duplication.",
+      "state_en": "Scope",
+      "section_en": "Fourth · 1"
     },
     {
       "id": "EG157-P04-26",
@@ -290,7 +415,12 @@
       "analysis_es": "La afirmación de inexistencia de novedad no se acompaña de una comparación identificable de hechos, fuentes y alcance. No se prueba que todo elemento fuera ya examinado.",
       "test_es": "Comparar corpus anterior con presentación del 7 de diciembre; distinguir lo obtenido después, como nuevas certificaciones registrales recibidas el 11 de diciembre. No exigir que el decreto conociera pruebas posteriores.",
       "summary_en": "No source-by-source comparison is visible; later documents cannot be attributed to the earlier decision-maker’s knowledge.",
-      "state": "PENDIENTE"
+      "state": "PENDIENTE",
+      "title_en": "New material and earlier review",
+      "analysis_en": "The statement that there is nothing new comes without an identifiable comparison of facts, sources and scope. The text leaves open whether every item had already been examined.",
+      "test_en": "Compare the earlier record with the 7 December submission. Separate later material, including registry certificates received on 11 December. The earlier decree could not assess subsequent evidence.",
+      "state_en": "Pending",
+      "section_en": "Fourth · 2"
     },
     {
       "id": "EG157-P04-27",
@@ -301,7 +431,12 @@
       "analysis_es": "El decreto admite que nueva información relevante puede presentarse a Fiscalía Provincial. Es un límite importante contra una lectura de cierre universal.",
       "test_es": "Utilizar el cauce competente cuando corresponda; analizar si cada elemento es nuevo o distinto y si existe causa judicial sobre los mismos hechos.",
       "summary_en": "The decree itself leaves a route for new relevant evidence. Preserve this adverse qualification.",
-      "state": "MATIZ"
+      "state": "MATIZ",
+      "title_en": "Provincial route remains open",
+      "analysis_en": "The decree expressly permits submission of relevant new information to the provincial prosecution service. This qualifies any reading that treats the closure as comprehensive.",
+      "test_en": "Use the competent route where appropriate. Check whether each item is new or distinct and whether courts are already considering the same facts.",
+      "state_en": "Qualification",
+      "section_en": "Fourth · 3"
     },
     {
       "id": "EG157-P04-28",
@@ -312,7 +447,12 @@
       "analysis_es": "El decreto abre E.G. y rechaza diligencias por ausencia de apariencia delictiva. Circular FGE 2/2022 §4.7.2 prevé incoación y archivo de plano motivado para una noticia criminal atípica o manifiestamente inverosímil. La elección de cauce merece examen específico.",
       "test_es": "Si la presentación era principalmente gubernativa y la noticia penal sólo condicional o repetida, pueden existir razones legítimas. Contrastar la naturaleza real, identidad previa, competencia y motivación. No es un pronunciamiento civil ni una absolución judicial.",
       "summary_en": "A real criminal report normally requires the prescribed procedural framework even for summary archive; classification and scope need review.",
-      "state": "CUESTIÓN JURÍDICA"
+      "state": "CUESTIÓN JURÍDICA",
+      "title_en": "Administrative classification and indications of crime",
+      "analysis_en": "The decree opens an administrative file and declines investigative proceedings for lack of apparent criminal conduct. The analysis cites section 4.7.2 of Circular 2/2022 concerning opening and immediate reasoned closure for conduct outside criminal law or manifestly implausible reports. The choice of procedure merits examination.",
+      "test_en": "A primarily administrative request with conditional or repeated criminal information may justify the approach. Check substance, previous overlap, competence and reasons. The decree is neither a civil ruling nor a judicial acquittal.",
+      "state_en": "Legal question",
+      "section_en": "Operative part · 1"
     },
     {
       "id": "EG157-P04-29",
@@ -323,7 +463,12 @@
       "analysis_es": "El archivo es de E.G. 157/2026. La parte dispositiva salta de 1.º a 5.º. Se conserva tal cual; no se deduce supresión de páginas ni resolución de todas las controversias.",
       "test_es": "Confirmar integridad de notificación y posibles vías de revisión. Distinguir E.G., D.I. y decisiones judiciales firmes.",
       "summary_en": "The operative decision archives this gubernative file; unusual numbering does not establish missing pages.",
-      "state": "HECHO DOCUMENTADO"
+      "state": "HECHO DOCUMENTADO",
+      "title_en": "Effect and numbering",
+      "analysis_en": "The closure concerns E.G. 157/2026. The operative text moves from item 1 to item 5. The reproduction preserves that sequence. It does not establish missing pages or resolution of every dispute.",
+      "test_en": "Confirm completeness of the notification and possible review routes. Distinguish administrative files, investigative proceedings and final court decisions.",
+      "state_en": "Documented fact",
+      "section_en": "Operative part · 5"
     },
     {
       "id": "EG157-P04-30",
@@ -334,7 +479,12 @@
       "analysis_es": "Consta el cargo y apariencia de firma electrónica del 9 de diciembre. El binario nativo se preserva aparte; esta reproducción elimina certificado y DNI.",
       "test_es": "La firma autentica la autoría/integridad dentro de los límites técnicos, no la corrección material de cada afirmación.",
       "summary_en": "Signature evidence establishes document origin/integrity, not truth of each proposition.",
-      "state": "HECHO DOCUMENTADO"
+      "state": "HECHO DOCUMENTADO",
+      "title_en": "Authorship and evidential limits",
+      "analysis_en": "The document displays the office and an electronic signature dated 9 December. The original is held separately. The public reproduction removes the certificate and national identification number.",
+      "test_en": "Signature verification can support authorship and integrity within technical limits. It cannot prove the accuracy of each statement.",
+      "state_en": "Documented fact",
+      "section_en": "Signature"
     }
   ]
 }

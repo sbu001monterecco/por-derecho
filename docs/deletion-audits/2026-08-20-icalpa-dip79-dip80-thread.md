@@ -18,9 +18,9 @@ The repository source can be confirmed immediately after merge. GitHub Pages dep
 
 | Item | Durable location | Verified state |
 |---|---|---|
-| DIP 80 principal communication | Gmail message `1a01e8809b015d56`, thread `1a01e7bc514411fe` | `SENT`; two Spanish PNG exhibits attached |
-| DIP 80 audiovisual correction | Gmail message `1a01e8d832c4ecc7`, same thread | `SENT`; timestamped and complete video sources repeated |
-| DIP 79 reinforced communication | Gmail message `1a01f0b82a4dd6aa`, thread `1a01efd22fd9bf52` | `SENT`; four primary PDFs and two Spanish PNG exhibits attached |
+| DIP 80 principal communication | Gmail message `[withheld / reservado]`, thread `[withheld / reservado]` | `SENT`; two Spanish PNG exhibits attached |
+| DIP 80 audiovisual correction | Gmail message `[withheld / reservado]`, same thread | `SENT`; timestamped and complete video sources repeated |
+| DIP 79 reinforced communication | Gmail message `[withheld / reservado]`, thread `[withheld / reservado]` | `SENT`; four primary PDFs and two Spanish PNG exhibits attached |
 | DIP 79 opening notice | File Library, multiple copies titled `dip_79-26_denunciante.pdf` | Persistent source copies located |
 | Original DIP 79 complaint/registration | File Library record including `1771585404102_RE_002494_26 (1).pdf` | Complaint filename and registration chain preserved |
 | July 2021 CAM/RICPE filing and Guerra certificate | Gmail sent attachment set and File Library/registry-receipt records | Preserved independently of the chat |

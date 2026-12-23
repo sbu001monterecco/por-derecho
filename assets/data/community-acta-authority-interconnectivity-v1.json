@@ -15,7 +15,7 @@
     },
     {
       "path": "assets/data/proceedings-master-public-v1.json",
-      "sha256": "76be9279b7e5e73e1774a1fa58735a7c971bb0e9f9ee9adee7dd4a861a1ec09b"
+      "sha256": "fdf768f6860327ba4736361e72523e502c25ebe04cb94f66c6a88c15c2f433a4"
     },
     {
       "path": "assets/data/proceedings-case-prism-v1.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "assets/data/institutional-communications-register-v1.json",
-      "sha256": "6a54601d3664eeacb06fdd9b71978801dfaa35537bc69a1f132ae7676c69bdf7"
+      "sha256": "505f76075499435b2b4d10b7a88b5591c7040f3cbe07ffd0d0164e293cf4585e"
     },
     {
       "path": "ops/PUBLIC_AUTHORITY_COMMUNICATIONS_SCAN_CHECKPOINT_20260901.json",

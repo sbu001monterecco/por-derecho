@@ -1,0 +1,33 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-OUTCOME-20261221-001-ES-DATES",
+  "control_date": "2026-12-21",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "GC-APP-004. Correct two Spanish date expressions in the five existing outcome notices from #2205. The paired English routes remain unchanged. Preserve all factual statements, attribution, notification and finality safeguards, and evidence links. No documentary payload.",
+  "expected_routes": {
+    "en": [
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/prosecutorial-professional-evidence-pwc-grant-thornton-rsm/index.html",
+      "en/recovery-command-center/index.html",
+      "en/asset-recovery-situation-room/index.html"
+    ],
+    "es": [
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/fiscalia-evidencia-profesional-pwc-grant-thornton-rsm/index.html",
+      "es/centro-mando-recuperacion/index.html",
+      "es/sala-situacion-recuperacion-activos/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "base_main": "ab21c4c6b0a1d59aefcf305646d9a8017b1fa787",
+  "marker": "pd-s1427-outcome-20261221",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "predecessor_publication_id": "PD-SP-S1427-OUTCOME-20261221-001"
+}

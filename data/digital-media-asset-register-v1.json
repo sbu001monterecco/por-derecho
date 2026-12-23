@@ -1,7 +1,7 @@
 {
   "schema": "por-derecho.digital-media-asset-register.v1",
   "register_id": "PD-DMA-REG-0001",
-  "control_date": "2026-11-23",
+  "control_date": "2026-12-22",
   "status": "ACTIVE_CANONICAL_REGISTER",
   "caret_semantics": "A terminal caret identifies one exact byte object whose SHA-256, byte length, MIME/format and dimensions where applicable are recorded. It does not validate factual content, publication status, ownership, endorsement, knowledge, intent or legal responsibility.",
   "namespace_separation": "PD-DMA caret references identify digital/media files. They are separate from CAEPR person/entity identity carets and must not be conflated.",
@@ -180,7 +180,7 @@
       "edition": "USER_APPROVED_NAMED_PERSON_CATALOGUE",
       "publication_status": "PUBLIC_PRIMARY_SPANISH",
       "satire_compliance_id": "PD-SAT-AMHP-0001",
-      "web_file": "PD-DMA-0003-PAGE^",
+      "web_file": "PD-DMA-0003-PAGE-20261222^",
       "outreach_png": "PD-DMA-0003-WEB-EMAIL-PNG^",
       "social_png": "PD-DMA-0003-LINKEDIN-PNG^",
       "superseded_outreach_png": "PD-DMA-0003-PNG^",
@@ -217,8 +217,8 @@
       "edition": "APPROVED_ORIGINAL_RECOVERED",
       "publication_status": "PUBLIC",
       "satire_compliance_id": "PD-SAT-MASTER-MYND-0001",
-      "web_file": "PD-DMA-0005-ES-PAGE-20261123^",
-      "web_file_en": "PD-DMA-0005-EN-PAGE-20261123^",
+      "web_file": "PD-DMA-0005-ES-PAGE-20261222^",
+      "web_file_en": "PD-DMA-0005-EN-PAGE-20261222^",
       "image_file": "PD-DMA-0005^",
       "sources": [
         "SRC-MASTER-MYND-APPROVED-DRAFT-20260905"
@@ -498,8 +498,33 @@
       "mime": "text/html",
       "bytes": 16654,
       "sha256": "84cfc205e53ce15e6d54b1fecc2c02e0c0bbcc7d043c7e2fb6d4a6fe979a2f4b",
+      "repository_mirror": false,
+      "publication_status": "SUPERSEDED_PUBLIC_URL_SERVES_REPLACEMENT",
+      "superseded_by": "PD-DMA-0003-PAGE-20261222^",
+      "correction_date": "2026-12-22"
+    },
+    {
+      "reference": "PD-DMA-0003-PAGE-20261222^",
+      "logical_asset": "PD-DMA-0003",
+      "role": "PUBLIC_WEB_PRESENTATION",
+      "repository_path": "es/acosta-matos-plataforma-hotelera/index.html",
+      "public_url": "/es/acosta-matos-plataforma-hotelera/",
+      "mime": "text/html",
+      "bytes": 24402,
+      "sha256": "c893e4aa49f0f806aca20cd916f827de981a6af9d9a7fbfeb5eed4d9cddde2b1",
       "repository_mirror": true,
-      "publication_status": "PUBLIC_PRIMARY_SPANISH"
+      "publication_status": "PUBLIC_PRIMARY_SPANISH",
+      "control_date": "2026-12-22",
+      "correction_reason": "Band 2 reader link and language counterpart only",
+      "supersedes": "PD-DMA-0003-PAGE^",
+      "prior_surface_versions": [
+        {
+          "sha256": "4ac545e599162d151f2454d0d5dea7b720536106643ed507ebe836b017fff9e5",
+          "bytes": 23207,
+          "source_head": "cef39a6ad2f8709454ad861868e75c3076121ed1",
+          "state": "PRE_BAND2_PUBLIC_SURFACE"
+        }
+      ]
     },
     {
       "reference": "PD-DMA-0003-WEB-EMAIL-PNG^",
@@ -656,11 +681,30 @@
       "mime": "text/html",
       "bytes": 36404,
       "sha256": "b3b78846341db96c0853c66eb03f4e7d639059ecef1b2a6a6ad7d237712a6efe",
-      "repository_mirror": true,
-      "publication_status": "PUBLIC",
+      "repository_mirror": false,
+      "publication_status": "SUPERSEDED_PUBLIC_URL_SERVES_REPLACEMENT",
       "supersedes": "PD-DMA-0005-ES-PAGE^",
       "control_date": "2026-11-23",
-      "correction_reason": "Source-qualified bilingual people-graph interlink repair"
+      "correction_reason": "Source-qualified bilingual people-graph interlink repair",
+      "source_head": "cef39a6ad2f8709454ad861868e75c3076121ed1",
+      "source_path": "es/acosta-matos-familia/index.html",
+      "superseded_by": "PD-DMA-0005-ES-PAGE-20261222^",
+      "correction_date": "2026-12-22"
+    },
+    {
+      "reference": "PD-DMA-0005-ES-PAGE-20261222^",
+      "logical_asset": "PD-DMA-0005",
+      "role": "DISCLOSED_EDITORIAL_PUBLICATION_SURFACE",
+      "repository_path": "es/acosta-matos-familia/index.html",
+      "public_url": "/es/acosta-matos-familia/index.html",
+      "mime": "text/html",
+      "bytes": 37617,
+      "sha256": "0dfde53688a1c261568a89c5ab41b7b25c79de3c7128c4f13f11b29adf174e31",
+      "repository_mirror": true,
+      "publication_status": "PUBLIC",
+      "supersedes": "PD-DMA-0005-ES-PAGE-20261123^",
+      "control_date": "2026-12-22",
+      "correction_reason": "Band 2 reader link and language counterpart only"
     },
     {
       "reference": "PD-DMA-0005-EN-PAGE^",
@@ -702,11 +746,30 @@
       "mime": "text/html",
       "bytes": 50667,
       "sha256": "a9950360de3446f354cf5e69b5e2d8b9cc766bf276b98ab60c55f7d8d5159908",
-      "repository_mirror": true,
-      "publication_status": "PUBLIC",
+      "repository_mirror": false,
+      "publication_status": "SUPERSEDED_PUBLIC_URL_SERVES_REPLACEMENT",
       "supersedes": "PD-DMA-0005-EN-PAGE^",
       "control_date": "2026-11-23",
-      "correction_reason": "Source-qualified bilingual people-graph interlink repair"
+      "correction_reason": "Source-qualified bilingual people-graph interlink repair",
+      "source_head": "cef39a6ad2f8709454ad861868e75c3076121ed1",
+      "source_path": "en/acosta-matos-family/index.html",
+      "superseded_by": "PD-DMA-0005-EN-PAGE-20261222^",
+      "correction_date": "2026-12-22"
+    },
+    {
+      "reference": "PD-DMA-0005-EN-PAGE-20261222^",
+      "logical_asset": "PD-DMA-0005",
+      "role": "DISCLOSED_EDITORIAL_PUBLICATION_SURFACE",
+      "repository_path": "en/acosta-matos-family/index.html",
+      "public_url": "/en/acosta-matos-family/",
+      "mime": "text/html",
+      "bytes": 51871,
+      "sha256": "4cece7da1ee254ebd9d320dff96e86c33fe69e8e212c25593c363b07f8227cc6",
+      "repository_mirror": true,
+      "publication_status": "PUBLIC",
+      "supersedes": "PD-DMA-0005-EN-PAGE-20261123^",
+      "control_date": "2026-12-22",
+      "correction_reason": "Band 2 reader link and language counterpart only"
     },
     {
       "reference": "PD-DMA-0007^",

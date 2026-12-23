@@ -1,0 +1,250 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-COUNSEL-20261214-003",
+  "control_date": "2026-12-14",
+  "current_state": "PR_OPEN",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "expected_routes": {
+    "es": [
+      "es/mesa-juridica/index.html"
+    ],
+    "en": [
+      "en/counsel-desk/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/counsel/desk.js",
+    "assets/counsel/es/legitimacion.txt",
+    "assets/counsel/es/documentos.txt",
+    "assets/counsel/es/recusacion.txt",
+    "assets/counsel/es/archivos.txt",
+    "assets/counsel/es/finca-8562.txt",
+    "assets/counsel/es/deuda.txt",
+    "assets/counsel/es/titularidad.txt",
+    "assets/counsel/es/financiacion.txt",
+    "assets/counsel/es/solicitud.txt",
+    "assets/counsel/es/comunidad.txt",
+    "assets/counsel/en/standing.txt",
+    "assets/counsel/en/documents.txt",
+    "assets/counsel/en/recusal.txt",
+    "assets/counsel/en/closures.txt",
+    "assets/counsel/en/property-8562.txt",
+    "assets/counsel/en/debt.txt",
+    "assets/counsel/en/ownership.txt",
+    "assets/counsel/en/funding.txt",
+    "assets/counsel/en/request.txt",
+    "assets/counsel/en/community.txt"
+  ],
+  "scope": "Ten paired public text links for use with a single question. Reuse the same screened record text, limitations and source identifiers. Both desks link to each example without requiring script. Adjust singular result labels in both languages. No new evidence, findings, private documents or changes to procedural status.",
+  "authority": "Owner instruction of 14 December 2026 to improve the two public sites for counsel preparation with public links and AI.",
+  "review": {
+    "status": "NATIVE_CHECKS_REQUIRED",
+    "legal_review": "No professional sign-off claimed. Summaries and links only.",
+    "verification_method": "Source and advisory review, public resource hashes, reference checks, native publication controller, anonymous browser tests."
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "mirror_base": "d764bd2b5f984fb6b25939ee2d4071a7a8413259",
+  "canonical_candidate": "d3c6aea4a9afc51c363ff47c150093a7ddcda1da",
+  "files": {
+    "assets/counsel/desk.js": {
+      "before": {
+        "sha256": "f66fcd0e6528b51fc7b0ace4fd685614fb9a6aa8210cbdf4b6dc739f3783e766",
+        "bytes": 6127,
+        "git_blob_sha": "d17767a44d9d5a7d2f2cceb5b04a7caf09ce90ef"
+      },
+      "after": {
+        "sha256": "e34c78d7e48f04ef774d68e5d7bcacdb81e5b45aa5bc737a4eb650ca80b1335c",
+        "bytes": 6246,
+        "git_blob_sha": "c0d0217dc8133f9ddc622561d5334ef0b69e80ba"
+      }
+    },
+    "assets/counsel/es/legitimacion.txt": {
+      "before": null,
+      "after": {
+        "sha256": "1f3d000f22842c88e8e1a8b64da25e77dfcc1adbba2a4cab266f617cdd60c4e4",
+        "bytes": 6610,
+        "git_blob_sha": "d1d290dd56f6fe4ec1d7a4d2c57c1578bd53f032"
+      }
+    },
+    "assets/counsel/es/documentos.txt": {
+      "before": null,
+      "after": {
+        "sha256": "9368b68d8961f6c66e0d3f15ca023ff0e4be1cbdbadaff8fc31438302179a8fb",
+        "bytes": 6552,
+        "git_blob_sha": "c6e0dd05385fdbb83981c1a47a05de88854b83b7"
+      }
+    },
+    "assets/counsel/es/recusacion.txt": {
+      "before": null,
+      "after": {
+        "sha256": "5872681e7e46dbdb8c25a28043f3db6ee2c884cf67d3aba3643dd7833e7999b8",
+        "bytes": 6504,
+        "git_blob_sha": "033348a4960a042cb0c12f9018915a7db67057f3"
+      }
+    },
+    "assets/counsel/es/archivos.txt": {
+      "before": null,
+      "after": {
+        "sha256": "6f338553f76d00ccd1b8a18a51020d50163d818bd4bcc7d2925e954bb6932a5e",
+        "bytes": 6075,
+        "git_blob_sha": "d25af4e1ede451d07b560c52ed648f4c35cf4440"
+      }
+    },
+    "assets/counsel/es/finca-8562.txt": {
+      "before": null,
+      "after": {
+        "sha256": "08ba383c021f8bfb1f48681042c521f64b3373535e8b5235e6f769ad8f0775dd",
+        "bytes": 8595,
+        "git_blob_sha": "e5d1ef6cb513bf2501bc4b7b78b35112e3b0d234"
+      }
+    },
+    "assets/counsel/es/deuda.txt": {
+      "before": null,
+      "after": {
+        "sha256": "68ad9529135ef2566a7381516782921403c80e0adf3d9a3cc3b9616459dc7187",
+        "bytes": 7660,
+        "git_blob_sha": "cb1654c71aba8826511f34a21c2ca45e5d197fa4"
+      }
+    },
+    "assets/counsel/es/titularidad.txt": {
+      "before": null,
+      "after": {
+        "sha256": "53d66de41dc71818deb6d8b364b16db76bbc8dbbcb92bc0ab9d2a42b4126613d",
+        "bytes": 5967,
+        "git_blob_sha": "d8728184638436ba952027533c90f96f0afeb75d"
+      }
+    },
+    "assets/counsel/es/financiacion.txt": {
+      "before": null,
+      "after": {
+        "sha256": "7eb76448d71477448428b9437ecaa9e066871ef5baeb1c14c9e7512298e4af6d",
+        "bytes": 6901,
+        "git_blob_sha": "79368824ca316ea30a8b8aff63e0736a7d033aef"
+      }
+    },
+    "assets/counsel/es/solicitud.txt": {
+      "before": null,
+      "after": {
+        "sha256": "5282c1a89d02156343dd5f1388bffa3786778b145cff359acd290669ebbd634e",
+        "bytes": 9277,
+        "git_blob_sha": "f657b2570c1e3e3417c88d2d36a82613d30708b3"
+      }
+    },
+    "assets/counsel/es/comunidad.txt": {
+      "before": null,
+      "after": {
+        "sha256": "c899836bda3c10063b144b29bb5db258c56887626e21340a894e72d980972fff",
+        "bytes": 6011,
+        "git_blob_sha": "a69ab8cb8cee2413dfdd6af0e7b126ccb4875adb"
+      }
+    },
+    "es/mesa-juridica/index.html": {
+      "before": {
+        "sha256": "125a5831d9d241a40dd018f05ff1b03f3610a4ad6846d888ddeaa5807188e3f2",
+        "bytes": 119476,
+        "git_blob_sha": "c5f510e24087af9d65b39a4565239f8c5102b57c"
+      },
+      "after": {
+        "sha256": "32f0c3b380f81252702cbbbcf3146294c22f77c2fe8f0685e9a03c1c91082d18",
+        "bytes": 121473,
+        "git_blob_sha": "d4e8216667958c1ef0c0e7af6afcec192974c0a0"
+      }
+    },
+    "assets/counsel/en/standing.txt": {
+      "before": null,
+      "after": {
+        "sha256": "7b9cdddf619bb53e5a4644973ffde59aa74001b3113b2e417b42392b2c610f5f",
+        "bytes": 6213,
+        "git_blob_sha": "562eae6a4024ca7faf5dc21ed3151f8b71d0ec76"
+      }
+    },
+    "assets/counsel/en/documents.txt": {
+      "before": null,
+      "after": {
+        "sha256": "f6aa9acdb90acc4da50c0351a9fff88fef271b546805b55ce5a02bee6140a5c4",
+        "bytes": 5995,
+        "git_blob_sha": "004d6646ec6fc9d832c4c15962dc3a8fd5a8d8fe"
+      }
+    },
+    "assets/counsel/en/recusal.txt": {
+      "before": null,
+      "after": {
+        "sha256": "eba2f5a3272edaa050093870997df611fa0461d2fa302913d058dde243c499ca",
+        "bytes": 5989,
+        "git_blob_sha": "9e1d992e45572f13304595f5a3588f31b6b4af46"
+      }
+    },
+    "assets/counsel/en/closures.txt": {
+      "before": null,
+      "after": {
+        "sha256": "ee668fa32845260a3cfad1679fc614b40cbcb724ff10efa6a87a9f0808257252",
+        "bytes": 5903,
+        "git_blob_sha": "37789221c45341a04c884f5642e437f938d5d606"
+      }
+    },
+    "assets/counsel/en/property-8562.txt": {
+      "before": null,
+      "after": {
+        "sha256": "34da34143a25611ea2d12ad2b1c1d30eab6ce2be7c2c7f2af331c21c17a0aa11",
+        "bytes": 8210,
+        "git_blob_sha": "f0facbcad2cda2d9b2f989d7f1f98df82dbd5a9c"
+      }
+    },
+    "assets/counsel/en/debt.txt": {
+      "before": null,
+      "after": {
+        "sha256": "dc417efe71aafd144964b08964737d992799793fd0514c81cfc5e57f8d1f0a5e",
+        "bytes": 7314,
+        "git_blob_sha": "4581f72f23994c86352d4d740d07aefcd72be32e"
+      }
+    },
+    "assets/counsel/en/ownership.txt": {
+      "before": null,
+      "after": {
+        "sha256": "1f833f346803f5fc7ba2f61a252eec1d8da4a3c93254621f6b27a285f149188e",
+        "bytes": 5669,
+        "git_blob_sha": "e26a0c601ea5dd8548f73cdf2e5ee4adeec06b9c"
+      }
+    },
+    "assets/counsel/en/funding.txt": {
+      "before": null,
+      "after": {
+        "sha256": "034c22735af9993fbe057e3a543fa46d1f30799967c80c80627facd7826bd884",
+        "bytes": 6543,
+        "git_blob_sha": "be825c141a63e5bcfcb8b71d3957a2459122bc91"
+      }
+    },
+    "assets/counsel/en/request.txt": {
+      "before": null,
+      "after": {
+        "sha256": "0ed4b16494fb0e2bb7ecf9c380b9848d2c2a3ebf0dc627c827b68f73a0e9b166",
+        "bytes": 8928,
+        "git_blob_sha": "8ad4540837d994af8a0a2903fa7d66fceceac2ec"
+      }
+    },
+    "assets/counsel/en/community.txt": {
+      "before": null,
+      "after": {
+        "sha256": "686e69555937f8b5a4a589d753ca85f38dad58e373c4654c3f4311f9f9488aa6",
+        "bytes": 5747,
+        "git_blob_sha": "848047360e90bb9abf25c01b2c200ff655a199f2"
+      }
+    },
+    "en/counsel-desk/index.html": {
+      "before": {
+        "sha256": "90a7b85dfeb6cbb87591d41946964a312dd9fee99464305474074ac295c1289f",
+        "bytes": 116214,
+        "git_blob_sha": "81698e3768a9590bc5f2fb9030284c3a6fc0e468"
+      },
+      "after": {
+        "sha256": "1ab52a51f1fd528c1a3a4d7e78d380c988f73dff8eb9cc8687661747f2ba13d4",
+        "bytes": 118180,
+        "git_blob_sha": "894991ba23adc8268efd569ab4b1011a5e32f925"
+      }
+    }
+  }
+}

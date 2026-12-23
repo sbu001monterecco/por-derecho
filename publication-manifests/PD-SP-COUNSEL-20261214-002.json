@@ -1,0 +1,70 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-COUNSEL-20261214-002",
+  "control_date": "2026-12-14",
+  "current_state": "PR_OPEN",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "expected_routes": {
+    "es": [
+      "es/mesa-juridica/index.html"
+    ],
+    "en": [
+      "en/counsel-desk/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/counsel/desk.js"
+  ],
+  "scope": "Improve full identifier lookup and clarify the difference between filtering and copying in both language editions of the counsel desk from #2173. Clarify the preview label for both copy choices. Public records, source links, statuses and questions are unchanged.",
+  "authority": "Owner instruction of 14 December 2026 to improve the two public sites for counsel preparation with public links and AI.",
+  "review": {
+    "status": "NATIVE_CHECKS_REQUIRED",
+    "legal_review": "No professional sign-off claimed. Summaries and links only.",
+    "verification_method": "Source and advisory review, public resource hashes, reference checks, native publication controller, anonymous browser tests."
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "mirror_base": "7164aff536f64ba4c085df8a56547795058f476e",
+  "canonical_candidate": "d3c6aea4a9afc51c363ff47c150093a7ddcda1da",
+  "files": {
+    "assets/counsel/desk.js": {
+      "before": {
+        "sha256": "1e88660bb19d383c0cc575d92e42ad610948982fdbc0a21a7cb797fc5e97b113",
+        "bytes": 5849,
+        "git_blob_sha": "f527337b75418b532ff6c8822d865c450962116a"
+      },
+      "after": {
+        "sha256": "f66fcd0e6528b51fc7b0ace4fd685614fb9a6aa8210cbdf4b6dc739f3783e766",
+        "bytes": 6127,
+        "git_blob_sha": "d17767a44d9d5a7d2f2cceb5b04a7caf09ce90ef"
+      }
+    },
+    "es/mesa-juridica/index.html": {
+      "before": {
+        "sha256": "44d5200adb478dc4baee17c5a153158054c1e4addbcdbc50754b4cc00cd43394",
+        "bytes": 119263,
+        "git_blob_sha": "c23fb744fd1439cca551b6e92e2be71cf390f4a7"
+      },
+      "after": {
+        "sha256": "125a5831d9d241a40dd018f05ff1b03f3610a4ad6846d888ddeaa5807188e3f2",
+        "bytes": 119476,
+        "git_blob_sha": "c5f510e24087af9d65b39a4565239f8c5102b57c"
+      }
+    },
+    "en/counsel-desk/index.html": {
+      "before": {
+        "sha256": "e17d74c8e97af5adcdebfa931784d896b5829fbcfe9160e1851e0e9d97e4bb1a",
+        "bytes": 116032,
+        "git_blob_sha": "652192df26e97eac38f297adeb5850087b78187d"
+      },
+      "after": {
+        "sha256": "90a7b85dfeb6cbb87591d41946964a312dd9fee99464305474074ac295c1289f",
+        "bytes": 116214,
+        "git_blob_sha": "81698e3768a9590bc5f2fb9030284c3a6fc0e468"
+      }
+    }
+  }
+}

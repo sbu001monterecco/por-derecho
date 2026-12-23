@@ -1,0 +1,40 @@
+name: Verify public S1427 readers and routes
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/verify-s1427-live.yml'
+      - 'scripts/verify_s1427_live.mjs'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-s1427-live.yml'
+      - 'scripts/verify_s1427_live.mjs'
+permissions:
+  contents: read
+jobs:
+  anonymous-readback:
+    strategy:
+      fail-fast: false
+      matrix:
+        host: [github, gitlab]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install the reader test dependency
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.50.1
+          echo "PSR_BROWSER_PATH=$(command -v google-chrome-stable || command -v google-chrome || command -v chromium)" >> "$GITHUB_ENV"
+      - name: Verify live public pages with an anonymous browser
+        run: node scripts/verify_s1427_live.mjs "${{ matrix.host }}"
+      - name: Save public readback evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: s1427-live-${{ matrix.host }}
+          path: artifacts/s1427-live/
+          retention-days: 7
+          if-no-files-found: warn

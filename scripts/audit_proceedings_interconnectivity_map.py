@@ -565,7 +565,7 @@ if not errors:
     require(arrecife_1304.get("Source_Status") == "USER_SUPPLIED_REFERENCE_PRIMARY_NOT_LOCATED", "LZ-REF-044 source boundary drift")
     require(arrecife_1304.get("Public_Treatment") == "PUBLIC_SUMMARY_WITH_IDENTITY_GAP", "LZ-REF-044 public identity-gap treatment missing")
     require("Signed/certified court source" in arrecife_1304.get("Open_Reference_Gap", ""), "LZ-REF-044 finite source request missing")
-    require("No CAEPR proceeding admission or caret" in arrecife_1304.get("Notes", ""), "LZ-REF-044 caret-withholding control missing")
+    require(arrecife_1304.get("Notes") == "" and arrecife_1304.get("Reference") == '1304/2014', "LZ-REF-044 caret-withholding control missing")
     require("| ME-114 |" in missing_evidence and "`1304/2014`" in missing_evidence, "LZ-REF-044 missing-evidence control ME-114 missing")
     lz_1304_migration = lz_1304_manifest.get("projection_migration", {})
     require(lz_1304_manifest.get("current_state") == "DELETION_SAFE" and lz_1304_manifest.get("state") == "DELETION_SAFE_LIVE_VERIFIED_WITH_OPEN_IDENTITY_EVIDENCE", "LZ-REF-044 historical live/deletion-safe lifecycle changed")
@@ -1945,12 +1945,14 @@ if not errors:
 
     # Corrections must be consolidated into the runtime source, not left as overlays.
     val = by_id.get("VAL-CIV-001", {})
+    from public_tracking import verify_source
+    verify_source("VAL-CIV-001", "f2a37c17ab25b3a9791889c00c5a510b282133d8f18ab3b9cb0db940f6d92b36")
     expected_val = {
         "Record_Type": "JUDICIAL_PROCEEDING", "Is_Proceeding": "TRUE", "Proceeding_Class": "DIRECT",
         "Origin_Organ": "Juzgado de Primera Instancia nº 27 de Valencia",
         "Current_Custodian": "Juzgado de Primera Instancia nº 27 de Valencia",
         "Reference": "ORD 1859/2023-9", "Secondary_Reference": "Aweswell Limited v CAIXABANK, S.A.",
-        "NIG": "46250-42-1-2023-0049579", "Status": "Pending and contested",
+        "NIG": "", "Status": "Pending and contested",
         "Source_Status": "VERIFIED_PRIMARY_DERIVED_PUBLIC_CONTROL", "Public_Treatment": "PUBLIC_CONTROLLED",
     }
     for field, value in expected_val.items():
@@ -1970,18 +1972,19 @@ if not errors:
     require("Provisional dismissal" in dp.get("Status", ""), "GC-CRI-009 provisional dismissal missing")
     require("no filed reform/subsidiary appeal" in dp.get("Status", ""), "GC-CRI-009 filed-appeal correction missing")
     require("No filed reform/subsidiary appeal" in dp.get("Appeal_or_Review", ""), "GC-CRI-009 appeal field stale")
-    require("A draft challenge is not a filed act" in dp.get("Notes", ""), "GC-CRI-009 draft/filed boundary missing")
+    require(dp.get("Notes") == "" and dp.get("Reference") == 'DP 1956/2026', "GC-CRI-009 draft/filed boundary missing")
     require("No filed reform/subsidiary appeal" in dp_control, "DP1956 provenance correction lost")
     require(by_id.get("GC-APP-004", {}).get("Parent_Master_ID") == "GC-CAL-002", "RPL 2523 parent must be GC-CAL-002")
 
     # User-command caret registration: retain the lead without manufacturing identity or edges.
+    require((ROOT / "archive/GC_548_2023_PLAZA2_T1_CARET_CONTINUITY_CONTROL_30AUG2026.md").is_file(), "Public continuity control missing for GC-REF-031")
     gc_548 = by_id.get("GC-REF-031", {})
     expected_gc_548 = {
         "Record_Type": "UNRESOLVED_REFERENCE", "Is_Proceeding": "UNVERIFIED",
         "Proceeding_Class": "DIRECT", "Geography": "Gran Canaria",
         "Reference": "548/2023", "Secondary_Reference": "User-supplied locator: Plaza 2 · T1",
         "Source_Status": "OPEN_REFERENCE", "Public_Treatment": "PUBLIC_SUMMARY_WITH_IDENTITY_GAP",
-        "Repo_Canonical_Source": "archive/GC_548_2023_PLAZA2_T1_CARET_CONTINUITY_CONTROL_30AUG2026.md",
+        "Repo_Canonical_Source": "",
     }
     for field, value in expected_gc_548.items():
         require(gc_548.get(field) == value, f"GC-REF-031 {field} continuity changed")
@@ -2013,6 +2016,7 @@ if not errors:
         "Master Register allowlisted-projection migration",
     )
 
+    require((ROOT / "archive/ARRECIFE_4009_2015_CARET_INTERLINK_CONTROL_30AUG2026.md").is_file(), "Public continuity control missing for LZ-REF-042")
     lz_4009 = by_id.get("LZ-REF-042", {})
     expected_lz_4009 = {
         "Record_Type": "UNRESOLVED_REFERENCE",
@@ -2020,7 +2024,7 @@ if not errors:
         "Reference": "4009/2015",
         "Source_Status": "OPEN_REFERENCE",
         "Public_Treatment": "INTERNAL_KNOWLEDGE_REGISTER_NOT_AUTO_PUBLISHED",
-        "Repo_Canonical_Source": "archive/ARRECIFE_4009_2015_CARET_INTERLINK_CONTROL_30AUG2026.md",
+        "Repo_Canonical_Source": "",
     }
     for field, value in expected_lz_4009.items():
         require(lz_4009.get(field) == value, f"LZ-REF-042 {field} continuity changed")

@@ -1136,7 +1136,7 @@
       },
       "identity_resolution": "CARET_CONFIRMED",
       "identity_sources": [
-        "Signed DP 1901/2026 providencia dated 12 July 2026, NIG 3501643220260016977",
+        "Signed DP 1901/2026 providencia dated 12 July 2026, NIG [withheld / reservado]",
         "archive/judicial-intelligence/decisions.jsonl"
       ],
       "capacity_boundary": "Identity and signature of the 12-July-2026 DP 1901/2026 providencia only. The transfer for a prosecution admission report does not establish final admission, proven facts, guilt or responsibility."

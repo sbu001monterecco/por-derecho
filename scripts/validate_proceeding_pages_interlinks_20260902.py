@@ -18,7 +18,9 @@ assert graph_doc['record_count'] == len(records) == len(graph)
 assert set(routes) == set(by_id) == set(graph)
 assert 'LZ-CIV-050' not in by_id, 'duplicate 1041/2017 row survived reconciliation'
 assert sum(r.get('Reference') == 'Diligencias Preliminares 1041/2017' for r in records) == 1
-assert by_id['GC-CIV-003']['NIG'] == '3501642120170028407'
+assert by_id['GC-CIV-003']['NIG'] == ''
+from public_tracking import verify_source
+verify_source("GC-CIV-003", "d2ea96ca7af1ba19982baa5907b57c0c9de2d3f4fad3df9d74173daebe8150e6")
 
 for mid, row in by_id.items():
     for lang in ('es','en'):

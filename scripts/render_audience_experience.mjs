@@ -144,6 +144,76 @@ try {
       if (metrics.horizontalOverflow > 2) failures.push(`${prefix}: horizontal overflow ${metrics.horizontalOverflow}px`);
 
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-top.png`), fullPage: false });
+      // The public warning must be visible before expanding the evidence.
+      const statement = page.locator('section#pd-accountability-1427');
+      const notice = statement.locator('#pd-accountability-1427-notice');
+      const warning = statement.locator('a[href="#pd-accountability-1427-notice"]');
+      const proof = statement.locator('#pd-accountability-1427-money');
+      metrics.accountability = await statement.evaluate(el => ({
+        beforeMain: Boolean(el.compareDocumentPosition(document.querySelector('main')) & Node.DOCUMENT_POSITION_FOLLOWING),
+        warningTop: el.querySelector('a[href="#pd-accountability-1427-notice"]').getBoundingClientRect().top,
+        overflow: el.scrollWidth - el.clientWidth,
+        anchors: [...el.querySelectorAll('a[href^="#"]')].every(a => document.getElementById(a.hash.slice(1))),
+        title: el.querySelector('h2').innerText
+      }));
+      if (!metrics.accountability.beforeMain || metrics.accountability.warningTop >= viewport.height ||
+          metrics.accountability.overflow > 2 || !metrics.accountability.anchors ||
+          !(await warning.isVisible()) || !(await notice.isVisible()) || !(await proof.isVisible()))
+        failures.push(prefix + ': missing opening warning, money trail or local targets');
+      const noticeText = await notice.innerText();
+      if (!noticeText.includes(item.lang === 'es' ? 'directos e indirectos' : 'direct and indirect'))
+        failures.push(prefix + ': incomplete damages warning');
+      await notice.screenshot({path: path.join(outputDir, item.lang + '-' + viewport.name + '-notice.png')});
+      await proof.screenshot({path: path.join(outputDir, item.lang + '-' + viewport.name + '-account.png')});
+      const summaries = statement.locator('details > summary');
+      if (await summaries.count() !== 3) failures.push(prefix + ': missing accountability panels');
+      for (const summary of await summaries.all()) {
+        await summary.focus();
+        await page.keyboard.press('Enter');
+        if (!await summary.evaluate(n => n.parentElement.open && n.parentElement.scrollWidth <= n.parentElement.clientWidth + 2))
+          failures.push(prefix + ': accountability panel inaccessible or overflowing');
+      }
+      if (!await statement.locator('a[href]').evaluateAll(links =>
+          links.length >= 40 && links.every(a => a.innerText.trim() && a.getClientRects().length)))
+        failures.push(prefix + ': evidence links are missing or hidden');
+      for (const summary of await summaries.all()) {
+        await summary.focus();
+        await page.keyboard.press('Enter');
+      }
+      // Test actual keyboard navigation after all scheduled layout passes.
+      const judgment = page.locator('main > .hero:first-child > #pd-s1427-record:first-child');
+      metrics.judgmentColors = await judgment.evaluate(node => [
+        getComputedStyle(node).backgroundColor,
+        getComputedStyle(node.querySelector('h2')).color,
+        getComputedStyle(node.querySelector('h2 + p')).color,
+      ]);
+      if (metrics.judgmentColors.join('/') !== 'rgb(237, 245, 242)/rgb(21, 59, 64)/rgb(22, 50, 57)')
+        failures.push(`${prefix}: unexpected judgment contrast ${metrics.judgmentColors}`);
+      metrics.judgmentStable = await judgment.evaluate(async node => {
+        const hero = node.parentElement;
+        const main = hero.parentElement;
+        if (main.firstElementChild !== hero || hero.firstElementChild !== node) return false;
+        let moved = false;
+        const watch = new MutationObserver(records => {
+          if (main.firstElementChild !== hero || hero.firstElementChild !== node ||
+              records.some(r => [...r.removedNodes].some(el => el === hero || el === node))) moved = true;
+        });
+        watch.observe(main, { childList: true });
+        watch.observe(hero, { childList: true });
+        await new Promise(resolve => setTimeout(resolve, 1200));
+        watch.disconnect();
+        return !moved && node.isConnected && main.firstElementChild === hero && hero.firstElementChild === node;
+      });
+      if (!metrics.judgmentStable) failures.push(`${prefix}: judgment did not remain first in the opening hero`);
+      const skip = page.locator('a.skip-link');
+      await skip.focus();
+      await page.keyboard.press('Enter');
+      await page.waitForURL(url => url.hash === (item.lang === 'en' ? '#content' : '#contenido'));
+      await page.keyboard.press('Tab');
+      metrics.judgmentFocus = await judgment.evaluate(node => document.activeElement === node.querySelector('a[href]'));
+      if (!metrics.judgmentFocus) failures.push(`${prefix}: skip link missed first judgment link`);
+      await page.waitForTimeout(450);
+      await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-skip.png`), fullPage: false });
       await page.locator('section[data-pd-five-ac]').scrollIntoViewIfNeeded();
       await page.waitForTimeout(250);
       await page.screenshot({ path: path.join(outputDir, `${item.lang}-${viewport.name}-five-actors-ac-judge.png`), fullPage: false });
@@ -160,6 +230,92 @@ try {
       results.push({ route: item.route, viewport: viewport.name, ...metrics });
       await page.close();
     }
+    // Cover every S1427 route in the same real browser and viewport as the home page.
+    const publication = JSON.parse(await fs.readFile('publication-manifests/PD-SP-S1427-INTEGRATION-20261222-001.json', 'utf8'));
+    const checks = [];
+    const site = baseURL.replace(/\/$/, '') + '/';
+    const targets = new Map();
+    const seen = new Set();
+    const page = await context.newPage();
+    for (const route of Object.values(publication.expected_routes).flat()) {
+      if (!/^(en|es)\/(?:[a-z0-9-]+\/)?index\.html$/.test(route)) throw Error('Unexpected public path');
+      const url = site + route.replace(/index\.html$/, '');
+      console.log('S1427 validating',viewport.name,route);
+      const res = await page.goto(url, {waitUntil:'domcontentloaded',timeout:30000});
+      if (res?.status() !== 200) throw Error(route+' HTTP '+res?.status());
+      if (/calificacion-rpl-2523-(evidence-map|mapa-prueba)\//.test(route)) {
+        const story=page.locator('#pd-s1427-story');
+        const summary=await story.evaluate(n=>({
+          counts:['evstage','evfile','evground','evwitness','evfiling'].map(k=>n.querySelectorAll('.'+k).length),
+          overflow:n.scrollWidth-n.clientWidth,
+          ids:[...n.querySelectorAll('[id]')].every(x=>document.querySelectorAll('#'+x.id).length===1),
+          links:[...n.querySelectorAll('a[href^="#"]')].every(x=>document.getElementById(x.hash.slice(1)) && x.getClientRects().length)
+        }));
+        if (!await story.isVisible() || summary.counts.join()!=='8,3,6,8,21' || summary.overflow>2 || !summary.ids || !summary.links)
+          failures.push(route+' incomplete classification story '+JSON.stringify(summary));
+        for (const target of ['appeals','witnesses','public-record']) {
+          const a=story.locator('.evintro a[href="#pd-s1427-story-'+target+'"]');
+          await a.focus();
+          await page.keyboard.press('Enter');
+          if (!page.url().endsWith('#pd-s1427-story-'+target)) failures.push(route+' cannot jump to '+target);
+        }
+        await story.locator('.evintro').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-story.png')});
+        await story.locator('#pd-s1427-story-appeals').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-appeals.png')});
+        console.log('Classification evidence map',route,viewport.name,summary);
+      }
+      if (/^(en|es)\/index.html$/.test(route)) {
+        const jump=page.locator('#pd-s1427-story-link a');
+        if (!await jump.isVisible() || !(await jump.getAttribute('href')).endsWith('/#pd-s1427-story'))
+          failures.push(route+' missing classification link');
+      }
+      const region = page.locator('#pd-s1427-record');
+      await region.waitFor({state:'attached', timeout:7000});
+      await page.waitForTimeout(300);
+      if (!await region.isVisible()) {
+        const scope=await region.evaluate(el=>{
+          const chain=[];
+          for (let n=el;n;n=n.parentElement) chain.push([n.tagName,n.id,n.className,getComputedStyle(n).display,n.hidden]);
+          return chain;
+        });
+        failures.push(route+' hidden '+JSON.stringify(scope));
+        console.error(route+' hidden '+JSON.stringify(scope));
+      }
+      const data = await region.evaluate(el => {
+        const rect = el.getBoundingClientRect();
+        const flow = document.getElementById('pd-s1427-flow');
+        const anchors = [...el.querySelectorAll('a')];
+        return {left: Math.floor(rect.left),right:Math.ceil(rect.right),height: Math.floor(rect.height),
+          overflow: el.scrollWidth-el.clientWidth, flowOverflow: flow ? flow.scrollWidth-flow.clientWidth : null,
+          title: document.getElementById(el.getAttribute('aria-labelledby'))?.innerText,
+          links: anchors.map(a=>a.href),hidden:anchors.some(a=>!a.textContent.trim() || !a.getClientRects().length),
+          ids: ['pd-s1427-record','pd-s1427-flow','document'].filter(id=>document.querySelectorAll('#'+id).length===1)};
+      });
+      if (!data.title || data.height < 50 || data.overflow > 2 || data.left < -1 ||
+          data.right > viewport.width+1 || data.hidden || data.flowOverflow>2)
+        failures.push(JSON.stringify({route,viewport,data}));
+      if (data.flowOverflow!==null && !await page.locator('#pd-s1427-flow').isVisible()) failures.push(route+' hidden flow');
+      data.ids.forEach(id=>seen.add(url+'#'+id));
+      data.links.forEach(href=>targets.set(href,route));
+      if (route.includes('1427-2026') && data.height) {
+        const pdf = await page.locator('#document a[download]').getAttribute('href');
+        const frame = page.locator('#document iframe[title]');
+        if (!pdf || !(await frame.getAttribute('src'))?.startsWith(pdf+'#') || !await frame.isVisible())
+          failures.push(route+' reader or direct download missing');
+        const response = await page.request.get(new URL(pdf,url).href);
+        const {createHash}=await import('node:crypto');
+        if (response.status()!==200 || createHash('sha256').update(await response.body()).digest('hex')!=='2ee8bb311b16748cd6f8bf5a64f7abe9ed703410188bdc8b98bb9c17fdfbce5d') failures.push(route+' V5 changed');
+        await region.screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-s1427.png')});
+      }
+      if (data.flowOverflow!==null && /situaci|situation/.test(route) && await page.locator("#pd-s1427-flow").isVisible())
+        await page.locator('#pd-s1427-flow').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-destinations.png')});
+      checks.push({route,...data});
+    }
+    await page.close();
+    for (const [url,route] of targets) if (!seen.has(url)) failures.push(route+' unresolved '+url);
+    if (checks.length!==46 || checks.filter(c=>c.ids.includes('document')).length<2 ||
+        checks.filter(c=>c.flowOverflow!==null).length!==4) failures.push('Incomplete S1427 inventory');
+    await fs.writeFile(path.join(outputDir,'s1427-'+viewport.name+'.json'),JSON.stringify(checks,null,2));
+    console.log('S1427 '+viewport.name+' checked '+checks.length+' pages, '+checks.flatMap(c=>c.links).length+' links, 2 V5 copies and 4 distribution paths');
     await context.close();
   }
 } finally {
