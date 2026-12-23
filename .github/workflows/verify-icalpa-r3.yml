@@ -115,8 +115,35 @@ jobs:
           let phase = 'snapshot', item = 0;
 
           // Compare the exact section only on legacy pages. Their other bytes may differ.
+          // GitHub added an exact bilingual LAJ section on 19 December.
+          // Verify the whole served page, its insert and the original R2 bytes.
+          const githubLanding = {
+            "en/icalpa-dip-79-appeal/": {
+              "size": 12738,
+              "full": "677845b1148c42ffd9b3453d03bcf433d85a113f7e84ee90e7147ae72e7c811a",
+              "start": 6021,
+              "end": 7237,
+              "addition": "19471657e10d835caba9c40e65d5de76ba0959f23fc2bbd7bf0f04330923ce18"
+            },
+            "es/icalpa-dip-79-alzada/": {
+              "size": 13262,
+              "full": "4edce2135610722a0c0c95eea60758f0f31bdd12544de59bb86b134f6966f26f",
+              "start": 6079,
+              "end": 7340,
+              "addition": "34a6f28f1540cf6fa61609f672866086289da33d892ca5491f0c6d3929909ef8"
+            }
+          };
+          const landingPin = row => origin === 'github' && row.kind === 'landing'
+            ? githubLanding[row.path] : null;
           function validateR2(row, raw) {
             let bytes = raw;
+            const pin = landingPin(row);
+            if (pin) {
+              check(raw.length === pin.size && hash(raw) === pin.full);
+              const insert = raw.subarray(pin.start, pin.end);
+              check(hash(insert) === pin.addition);
+              bytes = Buffer.concat([raw.subarray(0,pin.start), raw.subarray(pin.end)]);
+            }
             if (row.kind==='insert') {
               const text = new TextDecoder('utf-8',{fatal:true}).decode(raw);
               const match = text.match(/<main id="content">\s*(<section id="pd-icalpa79-review-20261218"[\s\S]*?<\/section>)/);
@@ -233,7 +260,7 @@ jobs:
           // Only fixed public HTTPS addresses. Never follow a redirect or print a response.
           function read(row) {
             return new Promise(resolve=>{
-              const max = ['insert','panel'].includes(row.kind) ? 2000000 : row.size;
+              const max = ['insert','panel'].includes(row.kind) ? 2000000 : (landingPin(row)?.size ?? row.size);
               const type = row.path.endsWith('.svg') ? 'image/svg+xml' : 'text/html';
               const req = get(url(row),{headers:{'Accept-Encoding':'identity','Cache-Control':'no-cache'},
                   signal:AbortSignal.timeout(12000)},res=>{
