@@ -1,0 +1,37 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-CRIMINAL-PATRIMONIAL-20261223-01",
+  "control_date": "2026-12-23",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Additive public owner position: criminal responsibility and patrimonial reparation in Spain and abroad subject to jurisdiction, evidence and law. Eight existing route pairs; prior originals and protected homepages preserved. No new filing or finding of wrongdoing.",
+  "expected_routes": {
+    "en": [
+      "en/asset-recovery-situation-room/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+      "en/insolvency-36-2012-institutional-accountability/index.html",
+      "en/public-prosecution-communications-proceedings/index.html",
+      "en/recovery-command-center/index.html",
+      "en/recovery-restitution-objectives/index.html",
+      "en/truth-machine/index.html"
+    ],
+    "es": [
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+      "es/centro-mando-recuperacion/index.html",
+      "es/concurso-36-2012-responsabilidad-institucional/index.html",
+      "es/fiscalia-comunicaciones-procedimientos/index.html",
+      "es/maquina-verdad/index.html",
+      "es/objetivos-recuperacion-restitucion/index.html",
+      "es/sala-situacion-recuperacion-activos/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "marker": "pd-s1427-criminal-patrimonial-20261223",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
