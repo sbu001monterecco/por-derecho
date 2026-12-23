@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 94,
   "owner": "2234:addbf90cc2bd21e3eed99ede1ad74c1e86e04814",
-  "phase": "MERGED",
+  "phase": "DEPLOYED",
   "pr": 2234,
   "base_sha": "81cb50366435ca13a4942fcb1945e1341b98d624",
   "candidate_sha": "addbf90cc2bd21e3eed99ede1ad74c1e86e04814",
@@ -5133,7 +5133,15 @@
       "evidence": {
         "merge_sha": "de91dd0fdd0f90f5d78d66bfb613b62790a339d1"
       }
+    },
+    {
+      "phase": "DEPLOYED",
+      "at": "2026-12-23T20:12:38.496750Z",
+      "evidence": {
+        "pages_run_id": 51427402884,
+        "merge_sha": "de91dd0fdd0f90f5d78d66bfb613b62790a339d1"
+      }
     }
   ],
-  "updated_at": "2026-12-23T20:11:20.390883Z"
+  "updated_at": "2026-12-23T20:12:38.496750Z"
 }
