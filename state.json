@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 95,
-  "owner": "2202:31bf86889cfa6d40120053038982b7f42415cbb4",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2202,
-  "base_sha": "de91dd0fdd0f90f5d78d66bfb613b62790a339d1",
-  "candidate_sha": "31bf86889cfa6d40120053038982b7f42415cbb4",
-  "run_id": 51432260218,
-  "claimed_at": "2026-12-23T20:35:05.220256Z",
+  "fence": 96,
+  "owner": "2167:5d01852d837ff7056893baf55b7448c05656a265",
+  "phase": "CLAIMED",
+  "pr": 2167,
+  "base_sha": "a54f3aa9128e79f89e07081b92f5dc4bbaded447",
+  "candidate_sha": "5d01852d837ff7056893baf55b7448c05656a265",
+  "run_id": 51433703432,
+  "claimed_at": "2026-12-23T20:43:30.747621Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5408,99 +5408,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-23T20:35:06.640487Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "PD release acceptance",
-            "id": 158921131046,
-            "conclusion": "success"
-          },
-          {
-            "name": "publication-integrity",
-            "id": 158921129624,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-23T20:35:56.044558Z",
-      "evidence": {
-        "pr": 2202
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-23T20:35:57.674799Z",
-      "evidence": {
-        "merge_sha": "a54f3aa9128e79f89e07081b92f5dc4bbaded447"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-23T20:37:15.824055Z",
-      "evidence": {
-        "pages_run_id": 51432226106,
-        "merge_sha": "a54f3aa9128e79f89e07081b92f5dc4bbaded447"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-23T20:37:24.658342Z",
-      "evidence": {
-        "merge_sha": "a54f3aa9128e79f89e07081b92f5dc4bbaded447",
-        "pages_run_id": 51432226106,
-        "exact_matches": [
-          {
-            "path": "en/icalpa-complaint-roadmap/index.html",
-            "sha256": "22025623f9aaa5c6dc8274683df63cc81e46ff0c571e67580891bf89dc38c872",
-            "bytes": 28240
-          },
-          {
-            "path": "en/index.html",
-            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
-            "bytes": 275573
-          },
-          {
-            "path": "en/lender-of-record/index.html",
-            "sha256": "5f1435d1feeb872179e035d424e8b7e21a81a603409b4388bd16391bba44f301",
-            "bytes": 56725
-          },
-          {
-            "path": "en/truth-machine/index.html",
-            "sha256": "fac6c5927cd1eac287ff5348291d270179ed19d4659fa15a5d571ea825e1692c",
-            "bytes": 27800
-          },
-          {
-            "path": "es/acreedor-de-registro/index.html",
-            "sha256": "1fa5aa3cf3dbf9ee13b7f211010e5f3f715a58ff42a0a2dac6ee26c5d8a11431",
-            "bytes": 59617
-          },
-          {
-            "path": "es/icalpa-recorrido-denuncia-deontologica/index.html",
-            "sha256": "78c969bb964d672d3ae6cdf696181d6b8f8c63d1d7016ee4be3794159ed9bca6",
-            "bytes": 29085
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
-            "bytes": 286712
-          },
-          {
-            "path": "es/maquina-verdad/index.html",
-            "sha256": "5edea7bc3111cca96881ef78769878ca8ea2147af31844060fc610650a857c72",
-            "bytes": 28912
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-23T20:37:24.658342Z"
+  "checkpoints": []
 }
