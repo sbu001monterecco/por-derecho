@@ -55,10 +55,10 @@
     "GC/836/P06"
   ],
   "source_anchors": [
-    "REGAGE26e00056359487",
-    "REGAGE26e00069061338",
+    "15 June 2026 (registration reference withheld)",
+    "28 July 2026 (registration reference withheld)",
     "CGPJ 25 September 2026",
-    "REGAGE26e00089911505",
+    "16 October 2026 (registration reference withheld)",
     "counsel notification 21 December 2026"
   ],
   "annex_status": "Band 2 original and SAIP contextual sources identified; binaries not attached or verified as public in v01",
@@ -75,7 +75,7 @@
     "es": {
       "title": "Carta abierta al CGPJ — Concurso 36/2012 y Audiencia Provincial de Las Palmas",
       "state": "BORRADOR PÚBLICO v01 · 23 diciembre 2026 · NO PRESENTADO",
-      "intro": "Texto íntegro de esta primera versión de trabajo para dos escritos coordinados. Sin firma ni justificante. No constituye recurso jurisdiccional, constatación de delito ni petición de un resultado judicial predeterminado. La publicación no sustituye la verificación de anexos y registro.",
+      "intro": "Texto público de esta primera versión de trabajo para dos escritos coordinados. Sin firma ni justificante. No constituye recurso jurisdiccional, constatación de delito ni petición de un resultado judicial predeterminado. La publicación no sustituye la verificación de anexos y registro.",
       "aTitle": "A — Aportación urgente de hechos sobrevenidos a DI 169/2026 y Alzada 286/2026",
       "a": [
         [
@@ -84,7 +84,7 @@
         ],
         [
           "EXPONE — Continuidad",
-          "La DI 169/2026 fue archivada el 14 de mayo de 2026. Consta recurso de alzada de 15 de junio (REGAGE26e00056359487), aportación de 28 de julio (REGAGE26e00069061338), comunicación de Recursos de 25 de septiembre confirmando entonces la tramitación y unión de determinados documentos, y solicitud de estado e índice de 16 de octubre (REGAGE26e00089911505). Se ha preparado una continuación de 7 de diciembre cuya presentación y tratamiento deben acreditarse. Se solicita confirmar el estado actual sin equiparar entrada registral con examen de fondo."
+          "La DI 169/2026 fue archivada el 14 de mayo de 2026. Consta recurso de alzada de 15 de junio (referencia de registro reservada), aportación de 28 de julio (referencia de registro reservada), comunicación de Recursos de 25 de septiembre confirmando entonces la tramitación y unión de determinados documentos, y solicitud de estado e índice de 16 de octubre (referencia de registro reservada). Se ha preparado una continuación de 7 de diciembre cuya presentación y tratamiento deben acreditarse. Se solicita confirmar el estado actual sin equiparar entrada registral con examen de fondo."
         ],
         [
           "EXPONE — Hecho sobrevenido",
@@ -138,7 +138,7 @@
     "en": {
       "title": "Open letter to the CGPJ — Insolvency 36/2012 and Las Palmas Provincial Court",
       "state": "PUBLIC DRAFT v01 · 23 December 2026 · NOT FILED",
-      "intro": "Full text of this first working version of two coordinated submissions. Unsigned; no filing receipt. It is not a judicial appeal, a finding of crime or a request for a predetermined judicial result. Publication does not replace annex and registration verification.",
+      "intro": "Public text of this first working version of two coordinated submissions. Unsigned; no filing receipt. It is not a judicial appeal, a finding of crime or a request for a predetermined judicial result. Publication does not replace annex and registration verification.",
       "aTitle": "A — Urgent supplement concerning supervening events to DI 169/2026 and Appeal 286/2026",
       "a": [
         [
@@ -147,7 +147,7 @@
         ],
         [
           "STATEMENT — Continuity",
-          "DI 169/2026 was closed on 14 May 2026. An appeal was filed on 15 June (REGAGE26e00056359487), a supplement on 28 July (REGAGE26e00069061338); the Appeals Section confirmed on 25 September that the appeal was then in progress and specified documents had been joined; a status/index request was made on 16 October (REGAGE26e00089911505). A continuation dated 7 December was prepared; filing and treatment require receipt evidence. Current status is requested without equating registry entry with substantive examination."
+          "DI 169/2026 was closed on 14 May 2026. An appeal was filed on 15 June (registration reference withheld), a supplement on 28 July (registration reference withheld); the Appeals Section confirmed on 25 September that the appeal was then in progress and specified documents had been joined; a status/index request was made on 16 October (registration reference withheld). A continuation dated 7 December was prepared; filing and treatment require receipt evidence. Current status is requested without equating registry entry with substantive examination."
         ],
         [
           "STATEMENT — Supervening event",
@@ -198,5 +198,10 @@
         "GC/836/P06 · Band 2 and nine stages"
       ]
     }
+  },
+  "public_projection": {
+    "version": "v01",
+    "basis": "Public draft. Registration identifiers withheld in both language versions. Unredacted source retained separately.",
+    "filing_receipt": null
   }
 }
