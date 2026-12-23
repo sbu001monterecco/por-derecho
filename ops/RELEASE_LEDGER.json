@@ -1,11 +1,11 @@
 {
   "schema": "por-derecho.operational-truth.release-ledger.v1",
   "record_type": "APPEND_ONLY_RELEASE_LEDGER",
-  "control_date": "2026-12-22",
+  "control_date": "2026-12-23",
   "append_only": true,
   "coverage": "Seeded with the controlling rollback anchor and principal observed releases from 24–26 August 2026; appended with the 19 September 2026 current-main observation. Earlier release backfill remains open. The 18 December entry records the ICALPA verification release.",
   "ordering": "Records are chronological by effective_at. Existing records must not be silently removed or rewritten; corrections are appended below and identify the affected release_id. current_at_observation records that a release was current at its own observation time, so multiple historical entries may retain true; latest_observation_release_id identifies the latest observation.",
-  "latest_observation_release_id": "operational-truth-observation-20261222-main-8d3f898",
+  "latest_observation_release_id": "operational-truth-observation-20261223-main-c3fc487",
   "releases": [
     {
       "release_id": "five-actor-preservation-guard-20260824-pr922",
@@ -213,6 +213,25 @@
       "live_verification_job_id": 157781622905,
       "scope": "PR #2212 added the bilingual institutional capital section on seven existing routes. Controller fence 90 matched deployed bytes on the seven pages and both language entry points.",
       "limits": "Verification covers these nine resources only. It is not proof of whole-site equality, access to a protected application, cross-host parity or any transaction."
+    },
+    {
+      "release_id": "operational-truth-observation-20261223-main-c3fc487",
+      "source_sha": "c3fc487456d0f8bf4f069004f3b3fec10be7b7a1",
+      "source_tree_sha": "d53e018c856b19bc5c2bdce55c97a9dcff5e7170",
+      "pull_request": 2230,
+      "state": "LIVE_VERIFIED",
+      "website_content_changed": true,
+      "current_at_observation": true,
+      "rollback_eligible": false,
+      "effective_at": "2026-12-23T14:21:42Z",
+      "observed_at": "2026-12-23T14:21:51.696896Z",
+      "pages_run_id": 51354320759,
+      "pages_run_number": 1998,
+      "live_verification_run_id": 51354325625,
+      "live_verification_run_number": 62,
+      "live_verification_job_id": 158659059670,
+      "scope": "GitHub Pages deployed PR #2230. After deployment, anonymous requests retrieved the English and Spanish CGPJ reader rooms with HTTP 200. Both SHA-256 digests matched their files at the served revision.",
+      "limits": "This check covers the two reader rooms only. It is not proof of the linked draft pages, whole-site equality, another host, a signature or filing."
     }
   ],
   "corrections": [
