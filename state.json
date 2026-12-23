@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 98,
   "owner": "2114:b49e9b013b36bbe90d63630991af17f45dbcbf1e",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2114,
   "base_sha": "73b3fb9668e608ebdbde6e006fbaf1f00986eea3",
   "candidate_sha": "b49e9b013b36bbe90d63630991af17f45dbcbf1e",
@@ -5523,6 +5523,82 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2114,
+      "candidate_sha": "b49e9b013b36bbe90d63630991af17f45dbcbf1e",
+      "at": "2026-12-23T21:14:10.947105Z",
+      "merge_sha": "3f6293ca5dc8e7b4f6fa29695229d51b327c5b46",
+      "pages_run_id": 51439224159,
+      "exact_matches": [
+        {
+          "path": "assets/data/gc836-20261025-public-source-manifest.json",
+          "sha256": "15f7d6b9792104e9b124153cf4e323c120a71c42ade17fff18dd65f78487bda2",
+          "bytes": 9180
+        },
+        {
+          "path": "assets/evidence/gc836/20261025/gc836-gr01-ministry-acknowledgement-2022-06-07-personal-data-redacted.pdf",
+          "sha256": "ecf324849fad424f041b31ebb70f979a351273b9e18de5ac6502dc5431a4114f",
+          "bytes": 154374
+        },
+        {
+          "path": "assets/evidence/gc836/20261025/gc836-gr02-council-assessment-2023-04-26-personal-data-redacted.pdf",
+          "sha256": "a3b389644c3123ec15a39f04fa6f6d31e0d1a95ff7b2ee3429d66fc791552cdc",
+          "bytes": 195292
+        },
+        {
+          "path": "assets/evidence/gc836/20261025/gc836-gr03-council-criteria-consolidated-2025-06-25-personal-data-redacted.pdf",
+          "sha256": "7221792c18c3a34ef684da6304376aa2b5e382c0ecca26056c2cb18d7e0a986e",
+          "bytes": 895104
+        },
+        {
+          "path": "assets/evidence/gc836/20261025/gc836-gr04-hnt-invitation-2026-02-25-personal-data-redacted.pdf",
+          "sha256": "2184a2abe86bd48a233812dad748931879a223163d9b8c4862bd5a77543935fa",
+          "bytes": 392320
+        },
+        {
+          "path": "assets/evidence/gc836/20261025/gc836-gr05-ministry-ctbg-report-2026-10-21-personal-data-redacted.pdf",
+          "sha256": "fc0d8a0b2ae61070a73b36081ba9fd870d221a175609fd57d75aa3e707583b31",
+          "bytes": 469937
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+          "bytes": 275573
+        },
+        {
+          "path": "en/regional-incentives-gc836-p06/recovered-records/index.html",
+          "sha256": "5198c1734f91dbc3a6793993c3fc2f5420de3b6732e6bd49cea9ca4727edaf27",
+          "bytes": 22161
+        },
+        {
+          "path": "es/incentivos-regionales-gc836-p06/fuentes-recuperadas/index.html",
+          "sha256": "642dc2adae4e2ec85821b18ac3e65d57682608ee20447e00b0f0b2090babc8b4",
+          "bytes": 22979
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+          "bytes": 286712
+        },
+        {
+          "path": "ops/gc836-five-saip-publication-authorization-20261026.json",
+          "sha256": "5e71b96bc676d478a26558f91a954c8d37ac5775fc3b296b33b44807feac51eb",
+          "bytes": 1397
+        },
+        {
+          "path": "ops/gc836-source-release-qa-20261026.json",
+          "sha256": "07293adb9e968397e9cdbe9bbc01bdd87ecc9f3c6599f7a9e70a83dbd533a845",
+          "bytes": 5837
+        },
+        {
+          "path": "ops/gc836-v2-deploy-safety-qa-20261026.json",
+          "sha256": "2b48da640a8ee3356a9edbc0a404df39d29c02d9f2aa36d59023c1c75c378742",
+          "bytes": 1064
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -5565,7 +5641,84 @@
         "pages_run_id": 51439224159,
         "merge_sha": "3f6293ca5dc8e7b4f6fa29695229d51b327c5b46"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-23T21:14:10.947030Z",
+      "evidence": {
+        "merge_sha": "3f6293ca5dc8e7b4f6fa29695229d51b327c5b46",
+        "pages_run_id": 51439224159,
+        "exact_matches": [
+          {
+            "path": "assets/data/gc836-20261025-public-source-manifest.json",
+            "sha256": "15f7d6b9792104e9b124153cf4e323c120a71c42ade17fff18dd65f78487bda2",
+            "bytes": 9180
+          },
+          {
+            "path": "assets/evidence/gc836/20261025/gc836-gr01-ministry-acknowledgement-2022-06-07-personal-data-redacted.pdf",
+            "sha256": "ecf324849fad424f041b31ebb70f979a351273b9e18de5ac6502dc5431a4114f",
+            "bytes": 154374
+          },
+          {
+            "path": "assets/evidence/gc836/20261025/gc836-gr02-council-assessment-2023-04-26-personal-data-redacted.pdf",
+            "sha256": "a3b389644c3123ec15a39f04fa6f6d31e0d1a95ff7b2ee3429d66fc791552cdc",
+            "bytes": 195292
+          },
+          {
+            "path": "assets/evidence/gc836/20261025/gc836-gr03-council-criteria-consolidated-2025-06-25-personal-data-redacted.pdf",
+            "sha256": "7221792c18c3a34ef684da6304376aa2b5e382c0ecca26056c2cb18d7e0a986e",
+            "bytes": 895104
+          },
+          {
+            "path": "assets/evidence/gc836/20261025/gc836-gr04-hnt-invitation-2026-02-25-personal-data-redacted.pdf",
+            "sha256": "2184a2abe86bd48a233812dad748931879a223163d9b8c4862bd5a77543935fa",
+            "bytes": 392320
+          },
+          {
+            "path": "assets/evidence/gc836/20261025/gc836-gr05-ministry-ctbg-report-2026-10-21-personal-data-redacted.pdf",
+            "sha256": "fc0d8a0b2ae61070a73b36081ba9fd870d221a175609fd57d75aa3e707583b31",
+            "bytes": 469937
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+            "bytes": 275573
+          },
+          {
+            "path": "en/regional-incentives-gc836-p06/recovered-records/index.html",
+            "sha256": "5198c1734f91dbc3a6793993c3fc2f5420de3b6732e6bd49cea9ca4727edaf27",
+            "bytes": 22161
+          },
+          {
+            "path": "es/incentivos-regionales-gc836-p06/fuentes-recuperadas/index.html",
+            "sha256": "642dc2adae4e2ec85821b18ac3e65d57682608ee20447e00b0f0b2090babc8b4",
+            "bytes": 22979
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+            "bytes": 286712
+          },
+          {
+            "path": "ops/gc836-five-saip-publication-authorization-20261026.json",
+            "sha256": "5e71b96bc676d478a26558f91a954c8d37ac5775fc3b296b33b44807feac51eb",
+            "bytes": 1397
+          },
+          {
+            "path": "ops/gc836-source-release-qa-20261026.json",
+            "sha256": "07293adb9e968397e9cdbe9bbc01bdd87ecc9f3c6599f7a9e70a83dbd533a845",
+            "bytes": 5837
+          },
+          {
+            "path": "ops/gc836-v2-deploy-safety-qa-20261026.json",
+            "sha256": "2b48da640a8ee3356a9edbc0a404df39d29c02d9f2aa36d59023c1c75c378742",
+            "bytes": 1064
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-23T21:14:04.342102Z"
+  "updated_at": "2026-12-23T21:14:10.947030Z"
 }
