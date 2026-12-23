@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 99,
   "owner": "2235:646f714e123219508a8384a60d5a8475e1242bad",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2235,
   "base_sha": "3f6293ca5dc8e7b4f6fa29695229d51b327c5b46",
   "candidate_sha": "646f714e123219508a8384a60d5a8475e1242bad",
@@ -5599,6 +5599,37 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2235,
+      "candidate_sha": "646f714e123219508a8384a60d5a8475e1242bad",
+      "at": "2026-12-23T21:40:19.290326Z",
+      "merge_sha": "1b866e7648ed324cdccb9d8943fc9cbeb2cf0ad5",
+      "pages_run_id": 51444107001,
+      "exact_matches": [
+        {
+          "path": "en/index.html",
+          "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+          "bytes": 275573
+        },
+        {
+          "path": "en/rsm/nnr4-1025c2f66/index.html",
+          "sha256": "c1f2c159f587a37e04815be099ebdc5980fbd8bf279b3fd20fa8d6d9ab26e200",
+          "bytes": 20359
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+          "bytes": 286712
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/index.html",
+          "sha256": "8b22448dac853687eb6197eacb923c70cb34467c73c5f47281887cd687284fc1",
+          "bytes": 21238
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -5641,7 +5672,39 @@
         "pages_run_id": 51444107001,
         "merge_sha": "1b866e7648ed324cdccb9d8943fc9cbeb2cf0ad5"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-23T21:40:19.290229Z",
+      "evidence": {
+        "merge_sha": "1b866e7648ed324cdccb9d8943fc9cbeb2cf0ad5",
+        "pages_run_id": 51444107001,
+        "exact_matches": [
+          {
+            "path": "en/index.html",
+            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+            "bytes": 275573
+          },
+          {
+            "path": "en/rsm/nnr4-1025c2f66/index.html",
+            "sha256": "c1f2c159f587a37e04815be099ebdc5980fbd8bf279b3fd20fa8d6d9ab26e200",
+            "bytes": 20359
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+            "bytes": 286712
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/index.html",
+            "sha256": "8b22448dac853687eb6197eacb923c70cb34467c73c5f47281887cd687284fc1",
+            "bytes": 21238
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-23T21:40:16.170562Z"
+  "updated_at": "2026-12-23T21:40:19.290229Z"
 }
