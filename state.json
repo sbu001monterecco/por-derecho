@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 96,
   "owner": "2167:5d01852d837ff7056893baf55b7448c05656a265",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2167,
   "base_sha": "a54f3aa9128e79f89e07081b92f5dc4bbaded447",
   "candidate_sha": "5d01852d837ff7056893baf55b7448c05656a265",
@@ -5406,6 +5406,67 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2167,
+      "candidate_sha": "5d01852d837ff7056893baf55b7448c05656a265",
+      "at": "2026-12-23T20:45:47.709662Z",
+      "merge_sha": "e57529676fb4c003b975cd8020d7e8ff1b807c28",
+      "pages_run_id": 51433830107,
+      "exact_matches": [
+        {
+          "path": "assets/evidence/eg-157-2026/analysis.json",
+          "sha256": "866b1a5af0ba95325039b1284d854eb8e8b74d949b11e6324338dee1d0494e67",
+          "bytes": 34818
+        },
+        {
+          "path": "assets/evidence/eg-157-2026/decreto-publicacion.pdf",
+          "sha256": "e9c4a92a548c88ac7767ef657b83a41fef27cafc42fc56950667cd38339f0445",
+          "bytes": 137213
+        },
+        {
+          "path": "assets/evidence/eg-157-2026/page-1.png",
+          "sha256": "589c49a6a6331724340155d64b97051555510f8df9c815af793cf2be7cc58c93",
+          "bytes": 324792
+        },
+        {
+          "path": "assets/evidence/eg-157-2026/page-2.png",
+          "sha256": "87426eee08f50b46e89cffc7c5f2f2f7dd3fe01e5a5bf645f7214e7b517bc0b8",
+          "bytes": 399841
+        },
+        {
+          "path": "assets/evidence/eg-157-2026/page-3.png",
+          "sha256": "d950db31bea6729c78d8ae76e44a1e75ce7d5b73f059115aad59031771dec4e2",
+          "bytes": 339269
+        },
+        {
+          "path": "assets/evidence/eg-157-2026/page-4.png",
+          "sha256": "50ff079226fbb3f1a675bcf272a877dbe1fe8172e61dcfca46bf3cf8ce82ceaa",
+          "bytes": 287650
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+          "bytes": 275573
+        },
+        {
+          "path": "en/prosecution/eg-157-2026/index.html",
+          "sha256": "f4ae03f4d0fc393fc37597cf75994ef230419450cb71619d041ba14f09d064a5",
+          "bytes": 39383
+        },
+        {
+          "path": "es/fiscalia/eg-157-2026/index.html",
+          "sha256": "22833ac90f8b0bfe04d7b7bd3b329dceac06460b37f4080b6a92f0cb5c80407d",
+          "bytes": 39645
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+          "bytes": 286712
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -5448,7 +5509,69 @@
         "pages_run_id": 51433830107,
         "merge_sha": "e57529676fb4c003b975cd8020d7e8ff1b807c28"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-23T20:45:47.709605Z",
+      "evidence": {
+        "merge_sha": "e57529676fb4c003b975cd8020d7e8ff1b807c28",
+        "pages_run_id": 51433830107,
+        "exact_matches": [
+          {
+            "path": "assets/evidence/eg-157-2026/analysis.json",
+            "sha256": "866b1a5af0ba95325039b1284d854eb8e8b74d949b11e6324338dee1d0494e67",
+            "bytes": 34818
+          },
+          {
+            "path": "assets/evidence/eg-157-2026/decreto-publicacion.pdf",
+            "sha256": "e9c4a92a548c88ac7767ef657b83a41fef27cafc42fc56950667cd38339f0445",
+            "bytes": 137213
+          },
+          {
+            "path": "assets/evidence/eg-157-2026/page-1.png",
+            "sha256": "589c49a6a6331724340155d64b97051555510f8df9c815af793cf2be7cc58c93",
+            "bytes": 324792
+          },
+          {
+            "path": "assets/evidence/eg-157-2026/page-2.png",
+            "sha256": "87426eee08f50b46e89cffc7c5f2f2f7dd3fe01e5a5bf645f7214e7b517bc0b8",
+            "bytes": 399841
+          },
+          {
+            "path": "assets/evidence/eg-157-2026/page-3.png",
+            "sha256": "d950db31bea6729c78d8ae76e44a1e75ce7d5b73f059115aad59031771dec4e2",
+            "bytes": 339269
+          },
+          {
+            "path": "assets/evidence/eg-157-2026/page-4.png",
+            "sha256": "50ff079226fbb3f1a675bcf272a877dbe1fe8172e61dcfca46bf3cf8ce82ceaa",
+            "bytes": 287650
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+            "bytes": 275573
+          },
+          {
+            "path": "en/prosecution/eg-157-2026/index.html",
+            "sha256": "f4ae03f4d0fc393fc37597cf75994ef230419450cb71619d041ba14f09d064a5",
+            "bytes": 39383
+          },
+          {
+            "path": "es/fiscalia/eg-157-2026/index.html",
+            "sha256": "22833ac90f8b0bfe04d7b7bd3b329dceac06460b37f4080b6a92f0cb5c80407d",
+            "bytes": 39645
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+            "bytes": 286712
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-23T20:45:39.030523Z"
+  "updated_at": "2026-12-23T20:45:47.709605Z"
 }
