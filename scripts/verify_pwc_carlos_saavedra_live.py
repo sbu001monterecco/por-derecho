@@ -78,16 +78,32 @@ def sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def records_sha256(rows: list[dict]) -> str:
+    """Pin the contents of each release independently of JSON formatting."""
+    return sha256(json.dumps(rows, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8"))
+
+
 def validate_json(kind: str, data: dict) -> dict[str, bool]:
     if kind == "pwc":
         counts = data.get("counts", {})
+        events = data.get("events", [])
+        evidence = data.get("evidence_records", [])
+        evidence_ids = {row["id"] for row in evidence}
+        references = {ref for event in events for ref in event["evidence_refs"]}
         return {
             "status_partial": data.get("status") == "PARTIAL_NOT_ALL_IS",
             "eligible_35": counts.get("identity_eligible") == 35,
             "confirmed_32": counts.get("identity_confirmed") == 32,
             "pending_3": counts.get("identity_pending") == 3,
-            "events_20": counts.get("events_registered") == 20,
-            "evidence_19": counts.get("evidence_records_registered") == 19,
+            # #1328 supplied the first 20 events and 19 evidence records.
+            "events_20": records_sha256(events[:20]) == "1e72cba0ac1ae5cfba754d7656de288fcc5f7db5ac8b05c270e53029fd46e586",
+            "evidence_19": records_sha256(evidence[:19]) == "eb6c8b68f98a54614583e13e39aad26f6801a3f951e7c809f62c4117bd481d29",
+            # #1662 retained that exact prefix and added four linked pairs.
+            "events_24": counts.get("events_registered") == len(events) == len({row["id"] for row in events}) == 24,
+            "evidence_23": counts.get("evidence_records_registered") == len(evidence) == len(evidence_ids) == 23,
+            "event_evidence_links": references == evidence_ids and all(event["evidence_refs"] for event in events),
+            "events_rescan": records_sha256(events) == "1cc85b73a468c45db4d049574a7a7107c87b46daa4b7e53ca234779eb0b546e2",
+            "evidence_rescan": records_sha256(evidence) == "40a5958d11e0470e366e236b60dcfaec627da32c78ad7bbc060f35a50ca6bf5c",
             "visual_1": counts.get("visual_assets_registered") == 1,
             "verdict_partial": data.get("verdict", "").endswith("PARTIAL — NOT ALL IS^"),
         }

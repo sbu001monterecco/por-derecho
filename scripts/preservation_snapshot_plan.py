@@ -26,6 +26,7 @@ def plan(main_sha, event_name, event, artifacts):
         raise ValueError("Artifact inventory is unavailable")
     for artifact in artifacts:
         if (artifact.get("name") == name and artifact.get("expired") is False
+                and artifact.get("completed_successfully") is True
                 and artifact.get("size_in_bytes", 0) > 0
                 and re.fullmatch(r"sha256:[0-9a-f]{64}", artifact.get("digest") or "")):
             return dict(result, reason="Reuse retained GitHub artifact; external custody remains separate",
@@ -53,6 +54,19 @@ def main():
     inventory = get("/actions/artifacts?per_page=100&name=" + urllib.parse.quote(name))
     if inventory.get("total_count", 0) > len(inventory.get("artifacts", [])):
         raise ValueError("Artifact inventory is truncated")
+    # A prior run can retain its ZIP and then fail its site checks. Fail closed
+    # when the producing run cannot be tied to a successful capture.
+    for artifact in inventory["artifacts"]:
+        artifact["completed_successfully"] = False
+        run_id = (artifact.get("workflow_run") or {}).get("id")
+        if artifact.get("name") != name or artifact.get("expired") is not False or type(run_id) is not int:
+            continue
+        run = get(f"/actions/runs/{run_id}")
+        artifact["completed_successfully"] = (
+            run.get("id") == run_id and run.get("conclusion") == "success"
+            and run.get("status") == "completed" and run.get("head_sha") == sha
+            and run.get("path") == ".github/workflows/off-github-preservation.yml"
+        )
     result = plan(sha, event_name, event, inventory["artifacts"])
     with open(os.environ["GITHUB_OUTPUT"], "a") as output:
         for key, value in result.items():

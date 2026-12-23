@@ -1,0 +1,108 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-INTEGRATION-20261222-001-R1",
+  "parent": "PD-SP-S1427-INTEGRATION-20261222-001",
+  "control_date": "2026-12-22",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Identify the classification appeals in RPL 2523/2025 separately from the removal proceedings. Clarify that the judgments do not establish payment to anyone named in the questions. Verify the existing bilingual Valencia links and the preserved PwC ledger. No change to the judgment, its publication copy or the underlying source records.",
+  "expected_routes": {
+    "en": [
+      "en/asset-recovery-situation-room/index.html",
+      "en/recovery-command-center/index.html"
+    ],
+    "es": [
+      "es/sala-situacion-recuperacion-activos/index.html",
+      "es/centro-mando-recuperacion/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "scripts/verify_pwc_carlos_saavedra_live.py",
+    "scripts/validate_caixabank_reader_repair_20260905.py"
+  ],
+  "marker": "pd-s1427-beneficiary-question-20261221",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "base_main": "32c71b1495d83c8dd71509b6793c7fbcc8a8f2c5",
+  "route_pins": {
+    "en/asset-recovery-situation-room/index.html": {
+      "before": {
+        "sha256": "ea98cfe364134a7621d61a16576bc4541e6f84473c4a68530146c11b09f263c6",
+        "bytes": 17414
+      },
+      "after": {
+        "sha256": "45c17b8fcaf251dc1242d20363da09d295a96fe33f16dda557f778418f9f8bfe",
+        "bytes": 17426
+      }
+    },
+    "en/recovery-command-center/index.html": {
+      "before": {
+        "sha256": "9e440b336fc1b9d828ad78c01e2abccb4a2a35297aed75cbd9d466dd6ba76051",
+        "bytes": 22007
+      },
+      "after": {
+        "sha256": "8c6c410bab5b95b7496d79d902994cf80ce7c3728f0437a2f992a2c1d225b3a1",
+        "bytes": 22019
+      }
+    },
+    "es/centro-mando-recuperacion/index.html": {
+      "before": {
+        "sha256": "f9b052ad7772273a20269e506f1cae9107d35c886718cc1512dff0bf4b760dca",
+        "bytes": 23052
+      },
+      "after": {
+        "sha256": "9ac9bf50b5df1e62bc6cd5d39cd8003e59fed5d2f3442a86a5a129bd791a4211",
+        "bytes": 23055
+      }
+    },
+    "es/sala-situacion-recuperacion-activos/index.html": {
+      "before": {
+        "sha256": "7134529bba6da17ceee8f877783c8ff98bf95861bed7245efaa7f88d6c30e6b7",
+        "bytes": 18129
+      },
+      "after": {
+        "sha256": "8de1ae16bf36f2022bcd2cb702c3c2708a662ac670702a623662c95700e50372",
+        "bytes": 18132
+      }
+    }
+  },
+  "validator_pins": {
+    "scripts/verify_pwc_carlos_saavedra_live.py": {
+      "before": {
+        "sha256": "abab60555e3d903e61a2e1afa666e8909773941d7e43bc1dbfff6a5af6332b68",
+        "bytes": 7825
+      },
+      "after": {
+        "sha256": "5d8aedaf829c846f83342799a5199ab7554a63230742d20edd517845b38b27e8",
+        "bytes": 9147
+      }
+    },
+    "scripts/validate_caixabank_reader_repair_20260905.py": {
+      "before": {
+        "sha256": "a9292ae3340b7b684386f130531a6486dd1b35d627f27f29c19dab08822e4a8f",
+        "bytes": 4557
+      },
+      "after": {
+        "sha256": "7d0eae0e8b60120dfebe81224ea92f02aac20ab23d54c870301e3e0ad9ba3b26",
+        "bytes": 5614
+      }
+    }
+  },
+  "pwc_census": {
+    "original_commit": "d1817de1b8613a8e0d340f1453acda99e440e5af",
+    "rescan_commit": "a9e71dc3a1640dceb1b636b59eb16bea0e7c3562",
+    "description": "20 events and 19 evidence records retained, plus four linked pairs in the September rescan.",
+    "source": "assets/data/caepr-caret-pwc-carlos-saavedra-first-hop-v1.json",
+    "rescan_sha256": "5ba5709fa4e3ef9eb6ea3c5c3da549ff906d5f197d2f7483419a1800eb6aabca"
+  },
+  "valencia_links": [
+    "en/caixabank-valencia-claim/index.html",
+    "es/reclamacion-caixabank-valencia/index.html",
+    "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+    "es/calificacion-rpl-2523-sentencia-1427-2026/index.html"
+  ],
+  "predecessor": "PD-SP-S1427-BENEFICIARY-20261221-001"
+}

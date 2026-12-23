@@ -1,28 +1,28 @@
 {
   "schema": "por-derecho.operational-truth.production-status.v2",
   "record_type": "OBSERVED_GITHUB_PAGES_DEPLOYMENT",
-  "observed_at": "2026-12-18T11:25:28Z",
+  "observed_at": "2026-12-23T14:21:51.696896Z",
   "production_repository": "sbu001monterecco/por-derecho",
   "production_branch": "main",
   "public_host": "https://sbu001monterecco.github.io/por-derecho/",
-  "served_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad",
-  "source_tree_sha": "06d5d6abbb7315f122ac42846fa0fcaa0c3e00e6",
+  "served_sha": "c3fc487456d0f8bf4f069004f3b3fec10be7b7a1",
+  "source_tree_sha": "d53e018c856b19bc5c2bdce55c97a9dcff5e7170",
   "deployment": {
     "platform": "GitHub Pages",
     "workflow_name": "pages build and deployment",
     "workflow_path": "dynamic/pages/pages-build-deployment",
-    "workflow_run_id": 50284726396,
-    "run_number": 1966,
+    "workflow_run_id": 51354320759,
+    "run_number": 1998,
     "event": "dynamic",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-18T11:21:15Z",
-    "completed_at": "2026-12-18T11:22:36Z",
-    "head_sha": "823a13daa7bb19badb81e1386d7bf119a16675ad"
+    "created_at": "2026-12-23T14:19:34Z",
+    "completed_at": "2026-12-23T14:21:01Z",
+    "head_sha": "c3fc487456d0f8bf4f069004f3b3fec10be7b7a1"
   },
   "verification": {
-    "state": "DEPLOYED_BUILD_SUCCESS",
-    "current_exact_route_content_verification": "NOT_RECORDED_FOR_SERVED_SHA",
+    "state": "LIVE_VERIFIED",
+    "current_exact_route_content_verification": "LIVE_VERIFIED_FOR_SERVED_SHA",
     "latest_live_verified_specialist_release": {
       "state": "LIVE_VERIFIED",
       "control_id": "PD-UNITARY-STATE-20260826-01",
@@ -44,7 +44,20 @@
       ],
       "limits": "Publication verification proves only the recorded deployment and public-route markers; it is not proof of the attributed enterprise allegation, any person's guilt, Penal Code articles 570 bis or 570 ter, an original pact, or evidential support from the Phase-A manifest."
     },
-    "meaning": "GitHub Pages deployed the recorded commit. The whole deployment remains at build verification level. Job 155100600831 separately matched the bounded ICALPA R1 static inventory after deployment. The August specialist release is historical."
+    "meaning": "GitHub Pages deployed PR #2230. After deployment, anonymous requests retrieved the English and Spanish CGPJ reader rooms with HTTP 200. Both SHA-256 digests matched their files at the served revision. This check covers the two reader rooms only. It is not proof of the linked draft pages, whole-site equality, another host, a signature or filing.",
+    "scope_readback": {
+      "workflow_run_id": 51354325625,
+      "job_id": 158659059670,
+      "verified_at": "2026-12-23T14:21:42Z",
+      "paths": [
+        "en/cgpj-permanent-commission-reader-room/index.html",
+        "es/cgpj-comision-permanente-sala-lectura/index.html"
+      ],
+      "sha256": {
+        "en/cgpj-permanent-commission-reader-room/index.html": "23994d7af529d18bc6770ff04bb3a90290a7ac69eac0e1ebe72483039e87944c",
+        "es/cgpj-comision-permanente-sala-lectura/index.html": "edfcdc0d9a9ce73018deee4a0a4e2dc790906e921c79ab855298a9289a4cd21e"
+      }
+    }
   },
   "specialist_state_routing": {
     "unitary_case_and_evidence_state": "ops/CURRENT_UNITARY_STATE.json",

@@ -60,8 +60,8 @@ jobs:
               ["es/registros-institucionales-colegios-abogacia-2026/",3838,"3024a503a96359644a542ec4d93f66e1c5250cfc94399bfc100068ead1a7bc97",null,null],
               ["en/recovery-restitution-objectives/",3655,"5d520156be5cc948ce95d5292e74c96f5ac2c574adaddcca540657a0a17aa321",null,null],
               ["es/objetivos-recuperacion-restitucion/",3810,"e32b93c31a42273824c74d6049884df98c35bf6515a345c3abcb64f198f59e50",null,null],
-              ["en/lender-of-record/",3732,"d3cd6eb50913e2b2f8d9080d67177c60ae25ab967f0772cd06160018cff221d3","f7ead4a197f57046dadf723cf177afb341e86235f49d81d3790eca1a6ddd6533",["<table class=\"evidence-table\" id=\"lender-chain-evidence-table\" style=\"overflow-wrap:anywhere\">","<table class=\"evidence-table\" style=\"overflow-wrap:anywhere\">"]],
-              ["es/acreedor-de-registro/",3913,"a7ca15e1b89a47eb8cf60b14398021d91bc4f64fd6ce4a42d21b33e0f8155238","7ed5fa7eb01ecf4bd0be2095c78305a4223f2cc8383942019de2df3d77d24072",["<table class=\"evidence-table\" id=\"lender-chain-evidence-table\" style=\"overflow-wrap:anywhere\">","<table class=\"evidence-table\" style=\"overflow-wrap:anywhere\">"]],
+              ["en/lender-of-record/",3732,"d3cd6eb50913e2b2f8d9080d67177c60ae25ab967f0772cd06160018cff221d3","5f1435d1feeb872179e035d424e8b7e21a81a603409b4388bd16391bba44f301",["<table class=\"evidence-table\" id=\"lender-chain-evidence-table\" style=\"overflow-wrap:anywhere\">","<table class=\"evidence-table\" style=\"overflow-wrap:anywhere\">"]],
+              ["es/acreedor-de-registro/",3913,"a7ca15e1b89a47eb8cf60b14398021d91bc4f64fd6ce4a42d21b33e0f8155238","1fa5aa3cf3dbf9ee13b7f211010e5f3f715a58ff42a0a2dac6ee26c5d8a11431",["<table class=\"evidence-table\" id=\"lender-chain-evidence-table\" style=\"overflow-wrap:anywhere\">","<table class=\"evidence-table\" style=\"overflow-wrap:anywhere\">"]],
               ["en/land-registry-implementation-property-by-property/",3642,"a29193a2b4a1f603383bc8d37290d90ccc39a47f79627b7500752ba7230c159b",null,null],
               ["es/implementacion-registral-finca-por-finca/",3822,"78c40ddd10e405860404c0b25197101ff255623d43313b852778d3d36b01523b",null,null],
               ["en/insolvency-36-2012-administrator-removal-rpl-3304-2025/",3662,"9242fa50342a0a0dc061c4504374b3c1f4d8e319df0a3f0d4a2cecc74db20a29",null,null],
@@ -80,8 +80,8 @@ jobs:
               ["es/icalpa-mesa-del-ponente/dip-79-2026/",8893,"6096330f402534c2a682463d97df64328828fb2b20e4ea567e829f7d4ecb5444",null,null],
               ["en/icalpa-rapporteur-workbench/dip-80-2026/",8308,"64989886e0fa06f1c64ee1a6b1559c38930b705d1a0f964bb340f15dc21d619d",null,null],
               ["es/icalpa-mesa-del-ponente/dip-80-2026/",8878,"184390d08ee8af19c33c764ea4521b97fd8c28e986bab8549442f19e13c5f7e3",null,null],
-              ["en/truth-machine/",11501,"63c5b537f75040c56cdafc174105a81e80da72c80d19647fcf0ab9576c7a2171","0aab2fa9fe41083f9a3dc264aa034f9df9b40fb36e24bcd5a70c4adf92fa5cdf",null],
-              ["es/maquina-verdad/",12079,"27c5be93bddc0cc02bc4783cac6c6353886a71f0482bc6e8265b58dbfcc75ef4","21e28b703d3e1e673cb940977f34018237f2f6deb5a06ab368174eeb04f6399d",["<table style=\"overflow-wrap:anywhere\">"]],
+              ["en/truth-machine/",11501,"63c5b537f75040c56cdafc174105a81e80da72c80d19647fcf0ab9576c7a2171","fac6c5927cd1eac287ff5348291d270179ed19d4659fa15a5d571ea825e1692c",null],
+              ["es/maquina-verdad/",12079,"27c5be93bddc0cc02bc4783cac6c6353886a71f0482bc6e8265b58dbfcc75ef4","5edea7bc3111cca96881ef78769878ca8ea2147af31844060fc610650a857c72",["<table style=\"overflow-wrap:anywhere\">"]],
               ["en/institutional-records/",8302,"059580ff4f7ac5fff749eb7d4478cd67f8c1fc054ce23b0a9d81c090735c29bb",null,null],
               ["es/registros-institucionales/",8844,"1dee0ce6d93f8f4b4c95caa35f3de2604e6bfa7f408bc6962e13176535bee482",null,null]
             ]
@@ -126,8 +126,16 @@ jobs:
             check(bytes.length===row.size && createHash('sha256').update(bytes).digest('hex')===row.digest);
           }
 
-          // Immutable URL list. Shared reader shells differ by host. Every verified
-          // panel is the final element in main, with one header and an explicit locale.
+          // Immutable URL list. Shared reader shells differ by host. Each panel ends the main
+          // region except for the six separately pinned GitHub Band 2 sections.
+          const githubSuffix = {
+            "en/public-prosecution-communications-proceedings/": "49daaf34c0820a33f164cab22aefdff080ab1bb1644be4102d8e0ec583eda584",
+            "es/fiscalia-comunicaciones-procedimientos/": "43584d9b61289d065b467f038cdb0403d46e8e1be16a0488dc45b24da6eddad3",
+            "en/recovery-restitution-objectives/": "faf9d5bd62a45dd3d7ea5fe3ad9e4502513625965a715923fb7cd85b1936ecf1",
+            "es/objetivos-recuperacion-restitucion/": "e819e2dcf38c4c4f89f6bf20d0055bf49b5a8522851bca8029d87a1a7c5ff0fb",
+            "en/truth-machine/": "ecc7ec2e009a2a7bae380e1310e8e0ba63ac9e0ea88f83567d25ffdb3c48f5ad",
+            "es/maquina-verdad/": "11ad8f96f2bc403a4b9d728f20ac82326c507b6cf17a571ee0e0fb19649adbe8"
+          };
           const panelMark = 'icalpa-multitrack-ragplus';
           const hash = b => createHash('sha256').update(b).digest('hex');
           function panel(spec,raw){
@@ -139,7 +147,15 @@ jobs:
             const i = text.indexOf(start);
             check(i>0 && text.indexOf(start,i+1)<0 && !/<base\b/i.test(text));
             check(text.slice(0,i).match(/<main\b/gi)?.length===1 && text.split('</main>').length===2);
-            const block = text.slice(i,text.indexOf('</main>'));
+            const region = Buffer.from(text.slice(i,text.indexOf('</main>')));
+            const tail = region.subarray(size);
+            if (origin === 'github' && Object.hasOwn(githubSuffix, path)) {
+              check(tail.length > 0 && hash(tail) === githubSuffix[path]);
+              check(tail.toString('utf8').startsWith('\n<section id="band2-work-20261222"'));
+            } else {
+              check(tail.length === 0);
+            }
+            const block = new TextDecoder('utf-8',{fatal:true}).decode(region.subarray(0,size));
             const bytes = Buffer.from(block);
             check(bytes.length===size && hash(bytes)===digest && block.endsWith('</section>'));
             check(block.startsWith(start+' lang="'+path.slice(0,2)+'"'));

@@ -11,7 +11,7 @@ class SnapshotDecisionTests(unittest.TestCase):
 
     def artifact(self, **changes):
         return dict({"id": 123, "name": "por-derecho-off-github-backup-" + self.sha,
-                     "expired": False, "size_in_bytes": 99, "digest": "sha256:" + "b" * 64}, **changes)
+                     "expired": False, "completed_successfully": True, "size_in_bytes": 99, "digest": "sha256:" + "b" * 64}, **changes)
 
     def test_first_accepted_main_is_captured(self):
         self.assertEqual(plan(self.sha, "workflow_run", self.event(), [])["create"], "true")
@@ -25,6 +25,13 @@ class SnapshotDecisionTests(unittest.TestCase):
         for changes in ({"name": "other-main"}, {"expired": True}, {"size_in_bytes": 0}, {"digest": None}):
             with self.subTest(changes=changes):
                 self.assertEqual(plan(self.sha, "workflow_run", self.event(), [self.artifact(**changes)])["create"], "true")
+
+    def test_partial_or_unverified_outcome_never_suppresses_capture(self):
+        for result in (False, None, "true", 1):
+            partial = self.artifact(completed_successfully=result)
+            self.assertEqual(plan(self.sha, "workflow_run", self.event(), [partial])["create"], "true")
+        diagnostic = self.artifact(name="partial-site-" + self.sha + "-123-1")
+        self.assertEqual(plan(self.sha, "workflow_run", self.event(), [diagnostic])["create"], "true")
 
     def test_old_or_failed_or_pr_acceptance_cannot_start_capture(self):
         for event in (self.event(sha="c" * 40), self.event(conclusion="failure"), self.event(branch="feature")):
