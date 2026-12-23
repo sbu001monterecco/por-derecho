@@ -1,5 +1,20 @@
 {
+  "schema": "por-derecho.publication-state.v1",
   "schema_version": "1.0.0",
+  "publication_id": "PD-CGPJ-CONC36-AP-LPA-20261223-01-v01",
+  "control_date": "2026-12-23",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "expected_routes": {
+    "es": [
+      "es/cgpj-carta-abierta-20261223/index.html",
+      "es/cgpj-comision-permanente-sala-lectura/index.html"
+    ],
+    "en": [
+      "en/cgpj-open-letter-20261223/index.html",
+      "en/cgpj-permanent-commission-reader-room/index.html"
+    ]
+  },
   "canonical_id": "PD-UCF-20260901-01/CGPJ-CONC36-AP-LPA-20261223-01",
   "version": "v01",
   "date": "2026-12-23",
