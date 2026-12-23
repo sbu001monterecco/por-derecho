@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "canonical_id": "PD-UCF-20260901-01/CGPJ-CONC36-AP-LPA-20261223-01",
+  "version": "v01",
+  "date": "2026-12-23",
+  "document_state": "DRAFT_NOT_FILED",
+  "filing_receipt": null,
+  "paths": {
+    "es": "es/cgpj-carta-abierta-20261223/index.html",
+    "en": "en/cgpj-open-letter-20261223/index.html",
+    "manifest": "publication-manifests/PD-CGPJ-CONC36-AP-LPA-20261223-01-v01.json"
+  },
+  "related_readers": {
+    "es": [
+      "es/cgpj-comision-permanente-sala-lectura/",
+      "es/control-24-denuncia-juez-concurso-36-2012/",
+      "es/concurso-36-2012-ap-seccion-4/",
+      "es/procedimientos/gc-app-004/",
+      "es/incentivos-regionales-gc836-p06/#band2-work-20261222"
+    ],
+    "en": [
+      "en/cgpj-permanent-commission-reader-room/",
+      "en/control-24-insolvency-judge-complaint-36-2012/",
+      "en/insolvency-36-2012-ap-section-4/",
+      "en/proceedings/gc-app-004/",
+      "en/regional-incentives-gc836-p06/#band2-work-20261222"
+    ]
+  },
+  "related_ids": [
+    "PD-UCF-20260901-01",
+    "DI 169/2026",
+    "Alzada 286/2026",
+    "Concurso 36/2012",
+    "Ref. 24",
+    "GC-APP-004",
+    "RPL 2523/2025",
+    "S163/2023",
+    "S1427/2026",
+    "F360-FISCAL-20190312",
+    "GC/836/P06"
+  ],
+  "source_anchors": [
+    "REGAGE26e00056359487",
+    "REGAGE26e00069061338",
+    "CGPJ 25 September 2026",
+    "REGAGE26e00089911505",
+    "counsel notification 21 December 2026"
+  ],
+  "annex_status": "Band 2 original and SAIP contextual sources identified; binaries not attached or verified as public in v01",
+  "retrieval_contract": {
+    "key": "PD-UCF-20260901-01/CGPJ-CONC36-AP-LPA-20261223-01",
+    "queries": [
+      "CGPJ escalation draft and filing status",
+      "Concurso judge and AP S1427 connection",
+      "Band 2 context"
+    ],
+    "production_ingestion": "NOT_VERIFIED"
+  },
+  "texts": {
+    "es": {
+      "title": "Carta abierta al CGPJ — Concurso 36/2012 y Audiencia Provincial de Las Palmas",
+      "state": "BORRADOR PÚBLICO v01 · 23 diciembre 2026 · NO PRESENTADO",
+      "intro": "Texto íntegro de esta primera versión de trabajo para dos escritos coordinados. Sin firma ni justificante. No constituye recurso jurisdiccional, constatación de delito ni petición de un resultado judicial predeterminado. La publicación no sustituye la verificación de anexos y registro.",
+      "aTitle": "A — Aportación urgente de hechos sobrevenidos a DI 169/2026 y Alzada 286/2026",
+      "a": [
+        [
+          "AL CONSEJO GENERAL DEL PODER JUDICIAL — Comisión Permanente / Sección de Recursos",
+          "Gil Marer, en nombre propio, propone comunicar hechos sobrevenidos relativos al Concurso Ordinario 36/2012 y solicitar su tratamiento dentro del expediente existente, o por la vía procedente si se hubiera dictado resolución posterior."
+        ],
+        [
+          "EXPONE — Continuidad",
+          "La DI 169/2026 fue archivada el 14 de mayo de 2026. Consta recurso de alzada de 15 de junio (REGAGE26e00056359487), aportación de 28 de julio (REGAGE26e00069061338), comunicación de Recursos de 25 de septiembre confirmando entonces la tramitación y unión de determinados documentos, y solicitud de estado e índice de 16 de octubre (REGAGE26e00089911505). Se ha preparado una continuación de 7 de diciembre cuya presentación y tratamiento deben acreditarse. Se solicita confirmar el estado actual sin equiparar entrada registral con examen de fondo."
+        ],
+        [
+          "EXPONE — Hecho sobrevenido",
+          "La Audiencia Provincial de Las Palmas dictó Sentencia 1427/2026 el 17 de diciembre, RPL 2523/2025, comunicada por los abogados el 21 de diciembre. Estos informan de la desestimación de los recursos contra S163/2023. La consecuencia económica que el interesado identifica es una indemnización de 3.032.010,34 euros más intereses; deben comprobarse el fallo exacto, firmeza, exigibilidad y eventual destino, sin presumir cobro ni beneficiario final."
+        ],
+        [
+          "EXPONE — Conexión material",
+          "El interesado sostiene que debe examinarse conjuntamente la secuencia de actuaciones del administrador concursal, supervisión judicial, informe de calificación de 11 de febrero de 2019, dictamen fiscal de 12 de marzo de 2019, oposiciones, prueba y sentencias de primera y segunda instancia. Solicita determinar qué documentos estuvieron efectivamente a disposición de cada órgano, qué cuestiones fueron examinadas y qué respuesta se dio. Las alegaciones de falta de neutralidad y eventual responsabilidad requieren prueba individualizada y no derivan automáticamente del resultado desfavorable."
+        ],
+        [
+          "EXPONE — Contexto económico",
+          "La historia de Sun Park, su explotación, los derechos de terceros, las alternativas de conservación y financiación, la liquidación, la ulterior explotación bajo la marca MYND Yaiza, las ayudas públicas y el destino de los valores económicos forman el contexto. Se pide contrastar las alegaciones con las resoluciones adversas y explicaciones alternativas, distinguiendo los derechos de la concursada y de terceros. Band 2 y sus nueve etapas son un mapa explicativo, no sustituyen las fuentes primarias."
+        ],
+        [
+          "SOLICITA",
+          "1. Acusar recibo e identificar órgano competente y estado actual. 2. Incorporar o remitir de forma trazable el hecho sobrevenido y documentación pertinente. 3. Certificar índice, incorporación y tratamiento de aportaciones anteriores. 4. Examinar individualizadamente las cuestiones de supervisión, imparcialidad y funcionamiento de competencia gubernativa o disciplinaria, preservando la contradicción. 5. Obtener o preservar, cuando legalmente proceda, testimonios y registros necesarios. 6. Motivar el tratamiento y eventual remisión. No se solicita revocar la sentencia ni sustituir a los tribunales; las vías judiciales, penales y sus plazos se mantienen separadas."
+        ]
+      ],
+      "bTitle": "B — Comunicación diferenciada sobre la actuación de la Audiencia Provincial",
+      "b": [
+        [
+          "AL ÓRGANO COMPETENTE DEL CGPJ EN MATERIA DISCIPLINARIA",
+          "Gil Marer propone comunicar la nueva sentencia en conexión expresa con DI 169/2026 y Alzada 286/2026, solicitando determinar si existe materia disciplinaria diferenciada y, si procede, referencia propia con enlaces recíprocos."
+        ],
+        [
+          "EXPONE — Objeto",
+          "No se pretende revisar el mérito jurisdiccional ni sustituir los recursos legales. S1427/2026 y RPL 2523/2025 deben confrontarse con el expediente de calificación, las alegaciones de las partes y la documentación efectivamente incorporada. La identidad, función y participación de cada magistrado se verificarán en la resolución auténtica y registros pertinentes."
+        ],
+        [
+          "EXPONE — Comprobaciones concretas",
+          "Determinar: a) qué información tuvo la Sala y cuándo; b) cómo se trataron las pruebas y alegaciones sobre los informes del administrador y del Fiscal, alternativas de financiación, derechos de terceros y perjuicio; c) si existen hechos concretos ajenos a la mera discrepancia jurisdiccional que justifiquen examen disciplinario; d) si existe algún elemento verificable de abstención, conflicto o actuación irregular, sin inferirlo de la coincidencia de criterios o del fallo."
+        ],
+        [
+          "EXPONE — Cautelas",
+          "El interesado denuncia una posible continuidad de conductas institucionales que considera perjudiciales. Es una hipótesis de parte que requiere comprobación, incluida prueba contraria y posibles explicaciones lícitas. La responsabilidad de magistrados, juez del concurso, administrador y Ministerio Fiscal son cuestiones diferenciadas. Competencia, prescripción y eventual relevancia penal corresponden a las autoridades competentes."
+        ],
+        [
+          "SOLICITA",
+          "1. Registrar por la vía procedente e identificar alcance y referencia. 2. Preservar los vínculos con DI 169/2026, Alzada 286/2026, Concurso 36/2012 y RPL 2523/2025. 3. Determinar motivadamente si hay hechos susceptibles de comprobación disciplinaria y realizar o derivar las diligencias legalmente procedentes. 4. Informar de recepción, incorporación, decisión y eventual remisión. 5. Mantener la independencia judicial y no interferir con recursos, plazos o ejecución de competencia ajena."
+        ]
+      ],
+      "context": "Lectores existentes y fuentes: no son certificaciones judiciales. El anexo Band 2 original completo de siete páginas, fuentes SAIP y eventual sucesor deberán cotejarse y adjuntarse en versión autorizada. Esta versión de texto no afirma que los binarios estén adjuntos. Se excluyen datos de contacto privados y reproducciones reservadas. Se conservarán versiones, escrito firmado y justificante por separado.",
+      "labels": [
+        "CGPJ · expediente existente",
+        "Ref. 24 · denuncia sobre juez del concurso",
+        "AP Las Palmas · Sección 4",
+        "GC-APP-004 / RPL 2523/2025",
+        "GC/836/P06 · Band 2 y nueve etapas"
+      ]
+    },
+    "en": {
+      "title": "Open letter to the CGPJ — Insolvency 36/2012 and Las Palmas Provincial Court",
+      "state": "PUBLIC DRAFT v01 · 23 December 2026 · NOT FILED",
+      "intro": "Full text of this first working version of two coordinated submissions. Unsigned; no filing receipt. It is not a judicial appeal, a finding of crime or a request for a predetermined judicial result. Publication does not replace annex and registration verification.",
+      "aTitle": "A — Urgent supplement concerning supervening events to DI 169/2026 and Appeal 286/2026",
+      "a": [
+        [
+          "TO THE GENERAL COUNCIL OF THE JUDICIARY — Permanent Commission / Appeals Section",
+          "Gil Marer, acting in his own name, proposes to communicate supervening events relating to Insolvency 36/2012 and request treatment within the existing record, or the appropriate route if a subsequent decision has been issued."
+        ],
+        [
+          "STATEMENT — Continuity",
+          "DI 169/2026 was closed on 14 May 2026. An appeal was filed on 15 June (REGAGE26e00056359487), a supplement on 28 July (REGAGE26e00069061338); the Appeals Section confirmed on 25 September that the appeal was then in progress and specified documents had been joined; a status/index request was made on 16 October (REGAGE26e00089911505). A continuation dated 7 December was prepared; filing and treatment require receipt evidence. Current status is requested without equating registry entry with substantive examination."
+        ],
+        [
+          "STATEMENT — Supervening event",
+          "The Las Palmas Provincial Court issued Judgment 1427/2026 on 17 December, RPL 2523/2025, communicated by counsel on 21 December. Counsel reports dismissal of the appeals against S163/2023. The financial consequence identified by the interested party is compensation of EUR 3,032,010.34 plus interest; the exact operative effect, finality, enforceability and potential destination require verification, without assuming collection or ultimate beneficiary."
+        ],
+        [
+          "STATEMENT — Material connection",
+          "The interested party maintains that the insolvency administrator's actions, judicial supervision, 11 February 2019 classification report, 12 March 2019 prosecutor's opinion, oppositions, evidence and first-instance and appellate judgments should be examined as a connected sequence. Establish what documents were actually available to each authority, which issues were examined and what response was given. Allegations of non-neutrality and potential liability require individualised evidence and do not automatically follow from an adverse outcome."
+        ],
+        [
+          "STATEMENT — Economic context",
+          "The history of Sun Park, its operation, third-party rights, preservation and financing alternatives, liquidation, later operation under the MYND Yaiza brand, public funding and destination of economic value form the context. Test allegations against adverse decisions and alternative explanations, distinguishing debtor and third-party rights. Band 2 and its nine stages are explanatory maps, not substitutes for primary sources."
+        ],
+        [
+          "REQUEST",
+          "1. Acknowledge receipt, identify competent body and current status. 2. Incorporate or traceably refer the supervening event and pertinent documents. 3. Certify index, incorporation and treatment of prior submissions. 4. Individually examine supervision, impartiality and functioning within administrative or disciplinary competence, preserving the right to respond. 5. Obtain or preserve certified records when legally appropriate. 6. Give reasons for treatment and any referral. The CGPJ is not asked to revoke the judgment or replace the courts; judicial and criminal routes and deadlines remain separate."
+        ]
+      ],
+      "bTitle": "B — Differentiated communication concerning the Provincial Court",
+      "b": [
+        [
+          "TO THE COMPETENT CGPJ DISCIPLINARY AUTHORITY",
+          "Gil Marer proposes to communicate the new judgment expressly connected to DI 169/2026 and Appeal 286/2026, requesting determination whether there is a differentiated disciplinary matter and, where appropriate, a separate reference with reciprocal links."
+        ],
+        [
+          "STATEMENT — Object",
+          "The object is not review of judicial merits or replacement of legal remedies. S1427/2026 and RPL 2523/2025 should be compared with the classification record, party submissions and documents actually incorporated. Each magistrate's identity, function and participation must be verified against the authentic decision and relevant records."
+        ],
+        [
+          "STATEMENT — Specific enquiries",
+          "Determine: a) what information was available to the court and when; b) how evidence and submissions on administrator and prosecutor reports, financing alternatives, third-party rights and harm were treated; c) whether specific facts beyond disagreement with judicial reasoning justify disciplinary verification; d) whether there is verifiable evidence of abstention, conflict or irregular conduct, without inferring it from shared reasoning or outcome."
+        ],
+        [
+          "STATEMENT — Safeguards",
+          "The interested party alleges possible continuity of institutional conduct he considers harmful. This is a party hypothesis requiring examination, including contrary evidence and possible lawful explanations. Responsibility of the appellate magistrates, insolvency judge, administrator and prosecution service are distinct questions. Competence, limitation and potential criminal relevance are for competent authorities."
+        ],
+        [
+          "REQUEST",
+          "1. Register through the appropriate route and identify scope and reference. 2. Preserve links with DI 169/2026, Appeal 286/2026, Insolvency 36/2012 and RPL 2523/2025. 3. Determine with reasons whether specific conduct warrants disciplinary examination and perform or refer lawful enquiries. 4. Report receipt, incorporation, decision and referral. 5. Maintain judicial independence and avoid interference with remedies, deadlines or enforcement within other authorities' competence."
+        ]
+      ],
+      "context": "Existing documentary readers and sources are not court certifications. The complete original seven-page Band 2, SAIP sources and possible successor must be checked and attached in the authorised version. This text version does not assert that the binaries are attached. Private contact details and restricted source reproductions are excluded. Revisions, signed submission and receipt will be retained separately.",
+      "labels": [
+        "CGPJ · existing file",
+        "Ref. 24 · insolvency judge complaint",
+        "Las Palmas Provincial Court · Section 4",
+        "GC-APP-004 / RPL 2523/2025",
+        "GC/836/P06 · Band 2 and nine stages"
+      ]
+    }
+  }
+}
