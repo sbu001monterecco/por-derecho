@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+from public_tracking import public_value, audit as audit_tracking
 import csv
 import hashlib
 import json
@@ -194,8 +195,16 @@ def main() -> int:
     if unknown_treatments:
         errors.append("canonical CSV contains unreviewed public treatments")
 
+    audit_tracking()
+    # Full checkouts independently reproduce the redaction against Git history.
+    # A shallow checkout must still pass the exact original and successor pins.
+    import subprocess
+    previous = "5f1f46029aacf28c0b626cdb2203897d09eccc66:archive/PROCEEDINGS_MASTER_REGISTER.csv"
+    if subprocess.run(["git","cat-file","-e",previous],cwd=ROOT,stderr=subprocess.DEVNULL).returncode == 0:
+        from public_tracking import replay_register
+        replay_register(subprocess.check_output(["git","show",previous],cwd=ROOT))
     expected_public = [
-        {field: row.get(field, "") or "" for field in FIELD_ALLOWLIST}
+        {field: public_value(field, row.get(field, "") or "") for field in FIELD_ALLOWLIST}
         for row in rows
         if (row.get("Public_Treatment") or "").strip() in PUBLIC_TREATMENTS
     ]
@@ -319,7 +328,7 @@ def main() -> int:
     print(f"Static isolation eligibility: {len(isolation_destination_ids)}/{len(exact_public_records)} TRUE records eligible; {len(non_exact_public_records)}/{len(non_exact_public_records)} FALSE/UNVERIFIED records ineligible")
     print("Browser-rendered isolation-link enforcement must be verified by the dedicated Playwright smoke; this static audit does not infer it.")
     print("Runtime allowlisted projection, bilingual routes, exact-trace/isolation links and navigation/timeline interlinking verified.")
-    print("PUBLICATION BOUNDARY GAP: current-tree/Pages unpublishing of the canonical operational source is not verified by this audit.")
+    print("CSV display verified locally. Historical copies and the deployed response require separate checks.")
     return 0
 
 

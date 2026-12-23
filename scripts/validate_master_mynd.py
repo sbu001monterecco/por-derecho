@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite MASTER MYND publication contract; no writes, network or proof upgrades."""
 from __future__ import annotations
-import argparse, hashlib, json
+import argparse, hashlib, json, subprocess
 from pathlib import Path
 from urllib.parse import urljoin,urlparse,unquote
 from bs4 import BeautifulSoup
@@ -19,7 +19,7 @@ def validate(root: Path) -> dict:
     assert rows[0]['canonical_address']['display']==address
     assert rows[0]['legacy']==['ricpe_hnt_mynd']
     assert profile['plan_identification']['status']=='AUTHOR_ASSERTED_IDENTIFICATION_INDEPENDENT_MATCH_NOT_COMPLETED'
-    result={'status':'PASS_FOR_FINITE_SOURCE_CONTRACT','images':[],'routes':[],'backlinks':[]}
+    result={'status':'PASS_FOR_FINITE_SOURCE_CONTRACT','images':[],'routes':[],'backlinks':[],'surface_carets':[]}
     for record in profile['images']:
         p=root/record['path'];data=p.read_bytes()
         assert len(data)==record['bytes']
@@ -55,10 +55,77 @@ def validate(root: Path) -> dict:
             urls=[urlparse(urljoin('https://sbu001monterecco.github.io/por-derecho'+edge['route'],a['href'])).path for a in s.find_all('a',href=True)]
             assert '/por-derecho'+profile['routes'][lang] in urls,(edge['route'],'missing backlink')
             result['backlinks'].append(edge['route'])
-    # Check every newly admitted byte-object rather than treating HTTP existence as decoding proof.
+
+    # Every caret denotes one immutable byte object. Resolve the old page bytes
+    # at the fixed source commit and the successor bytes in this working tree.
     digital=json.loads((root/'data/digital-media-asset-register-v1.json').read_text())
-    for f in digital['files']:
-        if f.get('logical_asset') in {'PD-DMA-0005','PD-DMA-0006'}:
+    source_head='6411d28961ac0de052f163c3363489e752de548f'
+    def historic(path: str) -> bytes:
+        return subprocess.run(
+            ['git','show',f'{source_head}:{path}'],cwd=root,check=True,
+            stdout=subprocess.PIPE,stderr=subprocess.PIPE,
+        ).stdout
+    old_register=json.loads(historic('data/digital-media-asset-register-v1.json'))
+    assert old_register['control_date']=='2026-10-01'
+    assert digital['control_date']=='2026-12-22'
+    files=digital['files'];old_files=old_register['files']
+    page_rows=[f for f in files if f.get('logical_asset')=='PD-DMA-0005' and
+               f.get('role')=='DISCLOSED_EDITORIAL_PUBLICATION_SURFACE']
+    assert len(page_rows)==6, 'expected two current and four historic page carets'
+    asset=next(a for a in digital['logical_assets'] if a['reference']=='PD-DMA-0005')
+    for lang,path in [('ES','es/acosta-matos-familia/index.html'),
+                      ('EN','en/acosta-matos-family/index.html')]:
+        old_ref=f'PD-DMA-0005-{lang}-PAGE^'
+        new_ref=f'PD-DMA-0005-{lang}-PAGE-20261123^'
+        prior=[f for f in page_rows if f['reference']==old_ref]
+        live_ref=f'PD-DMA-0005-{lang}-PAGE-20261222^'
+        lineage=[f for f in page_rows if f['reference']==new_ref]
+        current=[f for f in page_rows if f['reference']==live_ref and
+                 f.get('publication_status')=='PUBLIC' and f.get('repository_mirror') is True]
+        assert len(prior)==len(lineage)==len(current)==1, (lang,'ambiguous page carets')
+        assert sum(f.get('publication_status')=='PUBLIC' and f.get('repository_path')==path
+                   for f in page_rows)==1, (lang,'multiple current pages')
+        old,new,live=prior[0],lineage[0],current[0]
+        base=next(f for f in old_files if f['reference']==old_ref)
+        assert old['bytes']==base['bytes'] and old['sha256']==base['sha256']
+        assert old['prior_surface_versions']==base['prior_surface_versions']
+        assert old['public_url']==new['public_url']==base['public_url']
+        assert old['repository_path']==old['source_path']==new['repository_path']==path
+        assert old['source_head']==source_head
+        assert old['publication_status']=='SUPERSEDED_PUBLIC_URL_SERVES_REPLACEMENT'
+        assert old['repository_mirror'] is False
+        assert old['superseded_by']==new_ref and new['supersedes']==old_ref
+        assert old['correction_date']==new['control_date']=='2026-11-23'
+        november_head='cef39a6ad2f8709454ad861868e75c3076121ed1'
+        def november_bytes(object_path):
+            return subprocess.run(['git','show',f'{november_head}:{object_path}'],
+                                  cwd=root,check=True,stdout=subprocess.PIPE).stdout
+        november=json.loads(november_bytes('data/digital-media-asset-register-v1.json'))
+        assert november['control_date']=='2026-11-23'
+        record=next(f for f in november['files'] if f['reference']==new_ref)
+        assert record['publication_status']=='PUBLIC' and record['repository_mirror'] is True
+        assert all(new[k]==record[k] for k in record if k not in ('publication_status','repository_mirror'))
+        assert new['publication_status']=='SUPERSEDED_PUBLIC_URL_SERVES_REPLACEMENT'
+        assert new['repository_mirror'] is False and new['source_head']==november_head
+        assert new['source_path']==live['repository_path']==path and live['public_url']==new['public_url']
+        assert new['superseded_by']==live_ref and live['supersedes']==new_ref
+        assert new['correction_date']==live['control_date']=='2026-12-22'
+        before=historic(path);after=november_bytes(path);present=(root/path).read_bytes()
+        assert len(before)==old['bytes'] and hashlib.sha256(before).hexdigest()==old['sha256'],old_ref
+        assert len(after)==new['bytes'] and hashlib.sha256(after).hexdigest()==new['sha256'],new_ref
+        assert len(present)==live['bytes'] and hashlib.sha256(present).hexdigest()==live['sha256'],live_ref
+        start=b'\n<section id="band2-work-20261222"'
+        assert present.count(start)==1
+        prefix,panel=present.split(start)
+        addition,suffix=panel.split(b'</section>\n',1)
+        assert b'#b2w-actors' in addition and prefix+suffix==after
+        result['surface_carets'].append({'current':live_ref,'supersedes':new_ref,
+                                         'source_head':november_head,'historic':old_ref})
+        assert asset['web_file' if lang=='ES' else 'web_file_en']==live_ref
+    # Keep the unchanged image-byte checks, including the original photograph.
+    for f in files:
+        if f.get('logical_asset') in {'PD-DMA-0005','PD-DMA-0006'} and \
+           f.get('role')!='DISCLOSED_EDITORIAL_PUBLICATION_SURFACE':
             b=(root/f['repository_path']).read_bytes()
             assert len(b)==f['bytes'] and hashlib.sha256(b).hexdigest()==f['sha256'],f['reference']
     return result

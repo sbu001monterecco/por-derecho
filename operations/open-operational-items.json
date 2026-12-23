@@ -1,6 +1,6 @@
 {
   "registry_version": 1,
-  "as_of": "2026-08-22",
+  "as_of": "2026-12-18",
   "owner": "Por Derecho / Project Sun Rock",
   "policy": "Open operational work must be explicit, owned, linked, review-dated and closed only by evidence. Malformed, unowned, untracked, contradictory or falsely closed status is a hard CI failure. Review-due status is an advisory warning in universal CI and becomes a hard stop only for a separately scoped action or current-state claim that actually relies on it.",
   "items": [
@@ -33,16 +33,17 @@
       "id": "OPS-2026-002",
       "title": "Materialize and publish the dedicated DIP 80/2026 living casebook",
       "severity": "P0",
-      "status": "BLOCKED",
+      "status": "CLOSED",
       "owner": "sbu001monterecco",
       "last_verified_at": "2026-08-22",
       "review_by": "2026-08-29",
       "tracking": {
-        "github_pr": 366,
+        "github_pr": 525,
+        "historical_github_pr": 366,
         "publication_manifest": "publication-manifests/icalpa-dip80-open-kimono-20260818.json"
       },
       "blocks": {
-        "publication": true,
+        "publication": false,
         "repository_hardening": false,
         "security_assurance": false,
         "deletion_safety": false
@@ -52,8 +53,14 @@
         "Diagnose DIP 80 payload inventory succeeded on that head.",
         "Materialise DIP 80 living casebook and Publication integrity gate remain failed on that head, and the PR base predates substantial subsequent main-branch work."
       ],
-      "next_action": "Recover or materialize the complete ordinary source tree, validate all 14 ES/EN routes and case-specific controls, rebase/update from current main, obtain green CI, merge, deploy and directly verify the public routes.",
-      "closure_test": "Close only after ordinary source exists in Git, case-specific and universal gates pass, the controlling PR merges, Pages deploys and the intended ES/EN routes are directly live-verified."
+      "next_action": "Maintain the bilingual casebook, its noindex,follow,noarchive boundary and the separate OPEN_P0_LEGACY_REMEDIATION review in the controlling manifest.",
+      "closure_test": "Close only after ordinary source exists in Git, case-specific and universal gates pass, the controlling PR merges, Pages deploys and the intended ES/EN routes are directly live-verified.",
+      "closure_evidence": [
+        "18 December 2026 reconciliation of the source and publication task only. The August BLOCKED entry and its overdue review date refer to the earlier attempt in PR #366, which closed unmerged on 26 August.",
+        "The controlling manifest traces the ordinary bilingual source to PR #525, merged on 19 August at e81a3ec5e4791b978f69b932c786233e7cf552c4. Publication integrity run 32296899135, Pages deployment 32296898556 and later bilingual readback 32308264245 succeeded.",
+        "DIP 80 lineage run 50279932025 and publication integrity run 50279932037 passed after the subsequent privacy edits. Pages run 50286059700 and publication integrity run 50286063513 succeeded on 78d40982c035de75eacd6119663a22cc7a81816e.",
+        "On 18 December the lineage validator confirmed all 16 current routes and three source assets. Independent public checks matched the main content and noindex,follow,noarchive directive on all eight English and eight Spanish routes. The separate legacy privacy review remains open."
+      ]
     },
     {
       "id": "OPS-2026-003",

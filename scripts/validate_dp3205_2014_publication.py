@@ -780,7 +780,7 @@ for field, expected in {
     "Reference": REFERENCE,
     "Origin_Organ": HISTORIC_ORGAN,
     "Current_Custodian": CURRENT_ORGAN,
-    "Primary_Source_Anchor": f"{COURT_SOURCE_ID}; {COMPLAINT_SOURCE_ID}; {SUMMARY_SOURCE_ID}",
+    "Primary_Source_Anchor": "",
     "Source_Status": SOURCE_STATUS,
     "Is_Proceeding": "TRUE",
     "Stream": "Criminal",
@@ -792,8 +792,13 @@ require(
 )
 for field in ("Parent_Master_ID", "Linked_Proceedings", "Appeal_or_Review"):
     require(not master_row.get(field, "").strip(), f"Master Register incorrectly creates a formal link in {field}")
-includes(master_row.get("Notes", ""), "Keep distinct", "Master Register isolation note")
-includes(master_row.get("Notes", ""), "absent primary proof", "Master Register isolation note")
+from public_tracking import verify_register
+verify_register()
+require(master_row.get("Notes") == "", "Reserved notes in displayed register")
+anchor = f"{COURT_SOURCE_ID}; {COMPLAINT_SOURCE_ID}; {SUMMARY_SOURCE_ID}"
+import hashlib
+require(hashlib.sha256(anchor.encode()).hexdigest() == "35ebb8ea710bfaa4aef71f70286713e7f2a82a364c757f17c3e1da37b661f20a",
+        "Isolated source set drift")
 
 
 # P19 is direct only in the Arrecife lane; its other materialised coordinates
@@ -978,7 +983,10 @@ for page in (
 # The convergence graph must expose DP3205 as a bounded mid-chain node and retain
 # direct, functional and attributed-inference grades without transferring mens rea.
 graph = read_json(CONVERGENCE_GRAPH)
-require(graph.get("control_date") == "2026-08-30", "convergence graph control date is stale")
+# The August DP3205 source remains historical. The full convergence master was
+# source-controlled on 4 October; its public-safe wording was projected later.
+require(graph.get("control_date") == "2026-10-04", "convergence graph source control date drift")
+require(graph.get("public_projection_date") == "2026-11-23", "convergence graph public projection date drift")
 require(graph.get("parallel_spines", {}).get("claimed_office_incident") == ["aizpurua", "fmmm", "dp3205", "community", "cam"], "claimed-office incident spine is incomplete")
 stage2 = read_json(CONVERGENCE_STAGE2).get("nodes", [])
 require(any(item.get("key") == "dp3205" and item.get("registry_id") == PROCEEDING_ID for item in stage2 if isinstance(item, dict)), "convergence graph lacks the DP3205 proceeding node")

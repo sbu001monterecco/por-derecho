@@ -1,0 +1,74 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "control_date": "2026-12-22",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "publication_id": "PD-SP-S1427-ACCOUNTABILITY-20261222-001",
+  "marker": "pd-accountability-1427",
+  "base_main": "decb6eaeefb52254184ea2476dd2de77dd53d734",
+  "parent": "PD-SP-S1427-INTEGRATION-20261222-001",
+  "expected_routes": {
+    "en": [
+      "en/index.html"
+    ],
+    "es": [
+      "es/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "scripts/render_audience_experience.mjs"
+  ],
+  "route_pins": {
+    "en/index.html": {
+      "before": {
+        "sha256": "2f74ee04199550088f48d29ec3ff7d44db28b2cdef68ec3032a21da8fcb9b9c7",
+        "bytes": 240598
+      },
+      "after": {
+        "sha256": "106fc6f5afb4ed6680c70c21dcc85bc87ca7d8c4bc17a700ae909b43abd0c264",
+        "bytes": 275025
+      }
+    },
+    "es/index.html": {
+      "before": {
+        "sha256": "74d0ea3d9f7d97750a598f1dcbf3bb1df74b4470e2556b6f02c3bc04a46a8e3a",
+        "bytes": 250457
+      },
+      "after": {
+        "sha256": "d9849c89692bf3a0c02584abad0bb8b0afec5c5be017e3f8f94495e1eb495fb6",
+        "bytes": 286185
+      }
+    }
+  },
+  "source_pins": {
+    "scripts/render_audience_experience.mjs": {
+      "before": {
+        "sha256": "78c0a77ff652579b4a67e9a5e39728e7643ed40420a4a67034ad3b74e1b82ea6",
+        "bytes": 21691
+      },
+      "after": {
+        "sha256": "3115f46bd641cebf4514584bac3f96b911bfc405d01271e96fd2ff8d10614e09",
+        "bytes": 24302
+      }
+    }
+  },
+  "section_sha256": {
+    "en/index.html": "27b4898e1a7829f9cd6f37a915b7c08e56bac3900fd92acb5524650467aae023",
+    "es/index.html": "b2306aee6b003749c3ab148092f000a4042fb30efd1764220b988a09ff8dfffa"
+  },
+  "scope": "Gil Marer’s public bilingual statement on S1427/2026, his demand for investigation and his reservation of rights. Two homepage inserts immediately before the existing main landmarks. The order identifies the estate. Receipt, distributions, private benefit, external pressure and criminal liability remain unproven. No correspondence, service or filing.",
+  "sources": [
+    "S1427/2026 pp. 2, 11–13, 18, 21–23",
+    "Administrator classification report 11 February 2019",
+    "Fiscal opinion 12 March 2019",
+    "Administrator report 28 September 2023 §§ 1–2",
+    "R33 p. 2, separate opposition to removal"
+  ],
+  "verification": "Check the opening warning, disclosures, money trail, links and previous judgment controls in English and Spanish at mobile and desktop widths. Record protected checks and deployed URLs separately.",
+  "rollback": "Remove only the exact language-specific insertion and its following newline and two spaces before main. Preserve earlier and later releases. Revert associated additive rendering tests together with the notice."
+}

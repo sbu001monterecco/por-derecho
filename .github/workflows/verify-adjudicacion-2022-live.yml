@@ -10,6 +10,7 @@ on:
       - 'en/corrections-version-control/index.html'
       - 'assets/adjudicacion-provenance-cross-site-20260819.js'
       - 'assets/site.js'
+      - 'assets/site-pre-matkator-8584-20260903.js'
       - 'assets/site-pre-treasury-154-hq-20260828.js'
       - 'assets/site-pre-intervencion-highlight-20260820.js'
       - 'assets/site-pre-intervencion-highlight-before-eg95-20260823.js'
@@ -204,6 +205,14 @@ jobs:
               "outer_loader": {
                   "url": f"{base}/assets/site.js",
                   "path": "assets/site.js",
+                  "markers": [
+                      "site-pre-matkator-8584-20260903.js?v=20260903a",
+                      "data-pre-matkator-8584-site-loader",
+                  ],
+              },
+              "matkator_wrapper": {
+                  "url": f"{base}/assets/site-pre-matkator-8584-20260903.js",
+                  "path": "assets/site-pre-matkator-8584-20260903.js",
                   "markers": [
                       "site-pre-treasury-154-hq-20260828.js?v=20260828a",
                       "data-pre-treasury-154-site-loader",

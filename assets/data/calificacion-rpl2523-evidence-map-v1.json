@@ -158,5 +158,696 @@
     "institutional_connection_is_capture": false,
     "right_of_reply": "Substantive source-backed corrections and contrary evidence receive equivalent visibility."
   },
-  "controlling_internal_source": "archive/CALIFICACION_OPPOSITIONS_APPEALS_FIVE_PARTY_SOURCE_CONTROL_23AUG2026.md"
+  "controlling_internal_source": "archive/CALIFICACION_OPPOSITIONS_APPEALS_FIVE_PARTY_SOURCE_CONTROL_23AUG2026.md",
+  "current_record": {
+    "as_of": "2026-12-22",
+    "publication": "PD-SP-S1427-ACCOUNTABILITY-20261222-001-STORY",
+    "appeal_roll": "RPL 2523/2025",
+    "later_merits_decision_located": true,
+    "decision": "S1427/2026",
+    "outcome": "APPEALS_DISMISSED",
+    "version_note": "The 24 August root fields are a historical snapshot. This dated update supersedes that snapshot where the record changed.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "stages": [
+      {
+        "key": "report",
+        "heading": [
+          "11 Feb 2019 · The administrator’s case",
+          "11 feb 2019 · La tesis de la administración concursal"
+        ],
+        "body": [
+          "In Section VI of Insolvency 36/2012, the administrator asked the court to classify the insolvency of Luchy Playa Blanca, S.L.U. (LPB) as culpable. The 47-page report questioned the lease, uncollected claims, accounting, possible concealment of assets, filing time and cooperation. Gil Marer disputes the accuracy of the report and asks who actually caused or aggravated each loss. The administrator sought 15 years for Marer and €3,032,010.34. Measure the evidence for each demand against what the court actually allowed.",
+          "En la sección sexta del concurso 36/2012, la administración concursal pidió declarar culpable el concurso de Luchy Playa Blanca, S.L.U. (LPB). El informe de 47 páginas cuestionó el arrendamiento, los créditos sin reclamar, la contabilidad, el posible alzamiento de bienes, el plazo de solicitud y la colaboración. Gil Marer impugna la veracidad del informe y pregunta quién causó o agravó cada pérdida. Pidió para Marer 15 años de inhabilitación y 3.032.010,34 € de indemnización. Compárese el fundamento de cada petición con lo que el juzgado concedió."
+        ],
+        "ref": "AC · 11.02.2019 · pp. 43–47  /  S1427 · pp. 3–4",
+        "links": [
+          "ac",
+          "#grounds",
+          "#custody",
+          "#dating",
+          "#prior"
+        ]
+      },
+      {
+        "key": "opinion",
+        "heading": [
+          "12 Mar 2019 · Fiscalía backed culpable classification",
+          "12 mar 2019 · Fiscalía apoyó la calificación culpable"
+        ],
+        "body": [
+          "The two-page opinion signed by Ricardo de Mosteyrín Sampalo sought 15 years’ disqualification for the affected individuals, loss of creditor rights, damages and deficit coverage. It cited the administrator’s reports and asked for documents and evidence from the participants. Its first ground refers to the insolvency administrator, while its list of responsible persons names company directors. Was that a drafting error? Which material did Fiscalía verify for itself? The opinion also proposed treating both Pink and Patricia as accomplices. The first judgment rejected personal complicity for Patricia.",
+          "El dictamen de dos páginas firmado por Ricardo de Mosteyrín Sampalo pidió 15 años de inhabilitación para las personas físicas afectadas, pérdida de créditos, indemnización y cobertura del déficit. Citó los informes concursales y pidió documental y declaraciones. El primer motivo menciona al administrador concursal, mientras que la lista de responsables identifica a administradores sociales. ¿Fue un error de redacción? ¿Qué comprobó la Fiscalía por sí misma? El dictamen propuso además declarar cómplices a Pink y a Patricia. La sentencia de primera instancia descartó la complicidad personal de Patricia."
+        ],
+        "ref": "Ministerio Fiscal · 12.03.2019 · pp. 1–2",
+        "links": [
+          "fiscal",
+          "#public-record",
+          "#sanctions",
+          "#prior",
+          "#June"
+        ]
+      },
+      {
+        "key": "defence",
+        "heading": [
+          "2019–2021 · Three oppositions, three answers",
+          "2019–2021 · Tres oposiciones y tres respuestas"
+        ],
+        "body": [
+          "LPB’s 23 April 2019 opposition, with nine annexes, disputed the lease theory, accounting allegations, the €405,000 pledge and causation. Gil’s 64-page opposition, dated 6 June and signed 10 June 2019, separated ownership from operation, contested recoverability and delivery allegations, and sought a fortuitous classification or his exclusion. Pink Canary Services, S.L.U. and Patricia Domínguez jointly denied complicity and challenged the alleged loss in a six-page paper dated 23 March 2021 and filed on 24 March. The 24 April LPB receipt flagged a size problem. Check each annex against the court index. The court recorded the opposition.",
+          "La oposición de LPB de 23 de abril de 2019, con nueve anexos, discutió el arrendamiento, la contabilidad, la prenda de 405.000 € y la causalidad. Gil distinguió propiedad y explotación, impugnó la exigibilidad de créditos y la supuesta falta de entrega, y pidió la calificación fortuita o su exclusión en 64 páginas fechadas el 6 de junio y firmadas el 10 de junio de 2019. Pink Canary Services, S.L.U. y Patricia Domínguez negaron conjuntamente la complicidad y cuestionaron el perjuicio en un escrito de seis páginas fechado el 23 de marzo de 2021 y presentado el 24. El justificante de LPB del 24 de abril alertó de un problema de tamaño. Cotejen cada anexo con el índice judicial. El juzgado dejó constancia de la oposición."
+        ],
+        "ref": "LPB · pp. 2–19, 25–26  /  Gil · pp. 11–25, 32–45, 61  /  Pink · pp. 2–5  /  S163 · pp. 2–6",
+        "links": [
+          "#lease",
+          "#books",
+          "#economic-expert",
+          "#simo",
+          "#pwc-record"
+        ]
+      },
+      {
+        "key": "hearing",
+        "heading": [
+          "24–25 Jul 2023 · What evidence could the court read?",
+          "24–25 jul 2023 · ¿Qué pruebas pudo consultar el juzgado?"
+        ],
+        "body": [
+          "On the eve of the hearing, an economic expert reported being told that some files on a submitted CD could not be opened. The scope and subsequent recovery require the exhibit index and access history. The judgment discusses expert reports, so the material cannot all be treated as missing. Gil and Pink later challenged the hearing for lack of legal representation. Section Four rejected that challenge on the procedural history, including the withdrawals and absence of a request to adjourn.",
+          "La víspera de la vista, un perito económico comunicó que le habían indicado que no se podían abrir ciertos archivos de un CD aportado. El índice y el historial de acceso permitirían precisar cuáles y si se recuperaron. La sentencia analiza informes periciales, por lo que no cabe dar toda la prueba por perdida. Gil y Pink impugnaron después la vista por falta de asistencia letrada. La Sección Cuarta rechazó la nulidad atendiendo al historial de renuncias y a la ausencia de solicitud de suspensión."
+        ],
+        "ref": "24.07.2023  /  S163 · pp. 6, 10, 13–14, 18  /  S1427 · pp. 5–7",
+        "links": [
+          "#witnesses",
+          "#economic-expert",
+          "#simo",
+          "#operation"
+        ]
+      },
+      {
+        "key": "first",
+        "heading": [
+          "28 Sep 2023 · What the first judge accepted and rejected",
+          "28 sep 2023 · Qué acogió y qué rechazó el juzgado"
+        ],
+        "body": [
+          "Judgment 163/2023 treated the failure to claim rent or end the lease as decisive. It also upheld accounting and cooperation breaches and attributed the late filing to the earlier director. The court rejected concealment of assets, distinguished the lease price from non-collection and made no separate deficit award. It classified the insolvency as culpable, found Pink complicit and ordered Gil to pay €3,032,010.34 plus interest to the estate. A separate report that same day recorded €2,098 in cash and a pending €20,914.44 tax refund. Trace any later collection through the estate accounts to the actual recipient.",
+          "La Sentencia 163/2023 consideró decisiva la falta de reclamación de las rentas o de resolución del contrato. También apreció incumplimientos contables y de colaboración e imputó el retraso en solicitar el concurso al administrador anterior. Descartó el alzamiento de bienes, distinguió el precio pactado de la falta de cobro y no impuso una condena separada al déficit. Calificó el concurso de culpable, declaró cómplice a Pink y condenó a Gil a indemnizar a la masa activa con 3.032.010,34 € más intereses. Otro informe de ese día consignó 2.098 € en tesorería y una devolución tributaria pendiente de 20.914,44 €. Sígase todo cobro posterior en las cuentas de la masa hasta su destinatario efectivo."
+        ],
+        "ref": "S163 · pp. 9–23, 25–27  /  S1427 · p. 2",
+        "links": [
+          "#ledger",
+          "#sanctions",
+          "command",
+          "#lease",
+          "#books"
+        ]
+      },
+      {
+        "key": "appeals",
+        "heading": [
+          "30 Oct – 2 Nov 2023 · Three appeals for four interests",
+          "30 oct – 2 nov 2023 · Tres recursos para cuatro intereses"
+        ],
+        "body": [
+          "Each principal PDF matches the document hash on its filing receipt. The dates below are transmission dates. The joint paper was dated one day before it was sent. The two directions of 6 November recorded the first two appeals and requested deposit evidence for LPB. No separate appeal by AWESWELL LIMITED appears in this classification case.",
+          "El hash de cada PDF principal coincide con el justificante de presentación. Las fechas que siguen son las de envío. El escrito conjunto lleva fecha del día anterior a su presentación. Las dos diligencias de 6 de noviembre tuvieron por interpuestos los dos primeros recursos y reclamaron la acreditación del depósito de LPB. No consta recurso separado de AWESWELL LIMITED en esta pieza."
+        ],
+        "ref": "30.10.2023  /  31.10.2023  /  02.11.2023  /  06.11.2023",
+        "links": [
+          "court",
+          "#grounds",
+          "#public-record",
+          "#operation",
+          "#cuatrecasas"
+        ]
+      },
+      {
+        "key": "responses",
+        "heading": [
+          "14 Dec 2023 · Two responses to the appeals",
+          "14 dic 2023 · Dos oposiciones a los recursos"
+        ],
+        "body": [
+          "The court office recorded that Fiscalía and the insolvency administrator had each opposed the appeals. It ordered transmission to Section Four. The direction proves both submissions existed. Their precise arguments need the two underlying briefs. The administrator’s later R33 filing concerns removal in RPL 3304/2025 and cannot stand in for either response. A later source does give part of the answer. The 5 November 2026 decree in DIP 12/2026 quotes Fiscalía seeking dismissal of Gil’s appeal and confirmation. Identify the author, date and full text before attributing the response to the signatory of the 2019 opinion.",
+          "La oficina judicial dejó constancia de sendos escritos de oposición a los recursos del Ministerio Fiscal y de la administración concursal. Acordó remitir los autos a la Sección Cuarta. La diligencia acredita ambos escritos. Para conocer sus argumentos concretos hacen falta los dos textos. El escrito posterior R33 se refiere a la separación del administrador en el RPL 3304/2025 y no sustituye ninguna de las dos oposiciones. Una fuente posterior aporta una respuesta parcial. El decreto de 5 de noviembre de 2026 en DIP 12/2026 transcribe la petición fiscal de desestimar la apelación de Gil y confirmar la sentencia. Verifíquense autoría, fecha y texto íntegro antes de atribuir la oposición al firmante del dictamen de 2019."
+        ],
+        "ref": "Diligencia de ordenación · 14.12.2023 · p. 1  /  S1427 · pp. 2–3",
+        "links": [
+          "r33",
+          "removal",
+          "fiscal",
+          "#closure",
+          "#P17"
+        ]
+      },
+      {
+        "key": "appeal-decision",
+        "heading": [
+          "17 Dec 2026 · The appellate ruling and its limits",
+          "17 dic 2026 · El fallo de apelación y sus límites"
+        ],
+        "body": [
+          "The appeal office recorded appearances on 14 October 2025. The 11 May 2026 order set deliberation for 4 June. Section Four of the Audiencia Provincial de Las Palmas dismissed the appeals in RPL 2523/2025 and upheld the judgment in full, with appeal costs and loss of deposits. It recorded that no new evidence was requested on appeal and there was no appellate hearing. Page 18 confirms Gil’s timely filing after appointment. Page 22 excludes review of the administrator’s conduct from this incident. The insolvency ruling makes no criminal conviction and identifies no ultimate recipient beyond the estate.",
+          "La oficina de apelación hizo constar personaciones el 14 de octubre de 2025. La resolución de 11 de mayo de 2026 señaló la deliberación para el 4 de junio. La Sección Cuarta de la Audiencia Provincial de Las Palmas desestimó los recursos del RPL 2523/2025 y confirmó íntegramente la sentencia, con costas y pérdida de depósitos. Hizo constar que no se pidió prueba en segunda instancia y no se celebró vista de apelación. La página 18 reconoce que Gil solicitó el concurso en plazo desde su nombramiento. La página 22 excluye de este incidente la valoración de la conducta de la administración concursal. El fallo concursal no impone condena penal ni identifica al beneficiario final más allá de la masa activa."
+        ],
+        "ref": "S1427 · pp. 2–3, 18, 22–23",
+        "links": [
+          "judgment",
+          "#grounds",
+          "#public-record",
+          "command"
+        ]
+      }
+    ],
+    "appeals": [
+      [
+        "30.10.2023",
+        "Gil Marer",
+        "29 pp.",
+        "Whistleblower protection, representation at the hearing, reasoning, rent, accounting, filing time, cooperation and the length of disqualification.",
+        "Protección del denunciante, asistencia letrada en la vista, motivación, rentas, contabilidad, plazo de solicitud, colaboración y duración de la inhabilitación."
+      ],
+      [
+        "31.10.2023",
+        "Pink Canary + Patricia",
+        "17 pp.",
+        "Dated 30 October. Hearing, procedural protection, complicity, expert evidence, upkeep and the calculation of loss. The earlier 19-page draft is separate.",
+        "Fechado el 30 de octubre. Vista, protección procesal, complicidad, prueba pericial, mantenimiento y cuantificación del perjuicio. El borrador anterior de 19 páginas es distinto."
+      ],
+      [
+        "02.11.2023",
+        "LPB",
+        "17 pp.",
+        "Reasons, lease and net benefit, books, timing and Bankia, Community claims. Requested a fortuitous classification. See pp. 2–5, 5–9, 9–12, 12–14 and 14–17.",
+        "Motivación, arrendamiento y beneficio neto, libros, plazo y Bankia, créditos frente a la Comunidad. Pidió la calificación fortuita. Véanse las págs. 2–5, 5–9, 9–12, 12–14 y 14–17."
+      ]
+    ],
+    "grounds": [
+      {
+        "key": "lease",
+        "heading": [
+          "Rent, repairs and the measure of loss",
+          "Rentas, reparaciones y cuantificación del daño"
+        ],
+        "body": [
+          "The joint appeal, p. 13, compared 46 months at €24,575 with the award. The product is €1,130,450. The panel instead traced €2,733,923.64 plus interest to the 2015 rent judgment and €3,032,010.34 to the 2016 enforcement order. Reconcile the periods, legal bases, payments and interest before attributing a difference or duplicate recovery. Match the TAXA condition study and Gesvalt valuations cited by Pink to invoices and actual work.",
+          "La apelación conjunta, pág. 13, comparó 46 meses a 24.575 € con la indemnización. El producto es 1.130.450 €. La Sala tomó como referencia 2.733.923,64 € más intereses de la sentencia de rentas de 2015 y 3.032.010,34 € del auto de ejecución de 2016. Hay que conciliar periodos, conceptos, pagos e intereses antes de atribuir diferencias o doble cobro. Contrástense el informe de estado de TAXA y las tasaciones de Gesvalt citados por Pink con las facturas y obras reales."
+        ],
+        "ref": "Pink · pp. 11–14  /  S163 · pp. 13–14  /  S1427 · pp. 11–13",
+        "links": [
+          "#economic-expert",
+          "#simo",
+          "command"
+        ]
+      },
+      {
+        "key": "books",
+        "heading": [
+          "Books and annual accounts are different evidence",
+          "Los libros y las cuentas anuales son pruebas distintas"
+        ],
+        "body": [
+          "The defence points to professional accounting work and documents provided. The court upheld failure to keep the required journal and inventory books. It did not uphold the separate annual accounts presumption. Identify the entity, year, signed accounts, journal, opening balances, inventory, accounting export and actual handover for each year. Compare the period before liquidation with the administrator’s subsequent duties.",
+          "La defensa señala el trabajo profesional y la documentación entregada. La Sala mantuvo el incumplimiento sobre los libros Diario e Inventarios. No prosperó la presunción separada sobre las cuentas anuales. Identifíquense por entidad y ejercicio las cuentas firmadas, diario, saldos de apertura, inventario, exportaciones y entregas efectivas. Distínganse la etapa anterior a la liquidación y las funciones posteriores de la administración concursal."
+        ],
+        "ref": "Gil · pp. 40–45  /  LPB · pp. 9–12  /  S1427 · pp. 13–16",
+        "links": [
+          "#cls",
+          "#bdo",
+          "#simo",
+          "#custody"
+        ]
+      },
+      {
+        "key": "ledger",
+        "heading": [
+          "The missing link in the Community claims",
+          "El eslabón pendiente en los créditos frente a la Comunidad"
+        ],
+        "body": [
+          "The dispute narrowed to supporting documents for two claims against the operating community. The panel relied on a request of 18 January 2018 and point 9 of the 30 January reply promising separate delivery. An answer exists. Proof of the later delivery was missing from the panel’s record. Match the exact claim, sender, original attachment, accounting period and recipient. Earlier ledgers alone cannot prove that later handover. On 1 February 2018 CLS offered journals but said it lacked the support for the claims and dividend. Identify the original custodian of each item.",
+          "La controversia se redujo a los justificantes de dos créditos frente a la Comunidad de Explotación. La Sala se apoyó en el requerimiento de 18 de enero de 2018 y en el punto 9 de la respuesta de 30 de enero, que anunciaba una entrega separada. Hubo respuesta. La Sala no tuvo constancia de la entrega posterior. Hay que cotejar crédito, remitente, adjunto original, periodo contable y destinatario. Los mayores anteriores no acreditan por sí solos esa entrega. El 1 de febrero de 2018 CLS ofreció diarios pero indicó que carecía de justificantes de los créditos y del dividendo. Identifíquese al custodio original de cada documento."
+        ],
+        "ref": "S163 · pp. 10–11, 21–22  /  S1427 · pp. 19–21  /  CLS · 01.02.2018",
+        "links": [
+          "#simo",
+          "#pwc-record",
+          "#custody"
+        ]
+      },
+      {
+        "key": "origin",
+        "heading": [
+          "Bank financing, the €405,000 pledge and the filing date",
+          "Financiación bancaria, prenda de 405.000 € y plazo concursal"
+        ],
+        "body": [
+          "LPB relied on the financing structure and disputed when it could no longer meet current obligations. The court rejected the concealment allegation concerning the deposit. The panel upheld the earlier director’s delay while recording Gil’s compliance. Trace the 2008 financing, swap and application of the pledge in the Valencia records, separately from the insolvency findings. Test other causes against the dated cash flows and attempted rescue. Both Gil and LPB also cited the €850,000 refinancing.",
+          "LPB invocó la estructura de financiación y discutió cuándo dejó de atender regularmente sus obligaciones. El juzgado rechazó el alzamiento relativo al depósito. La Sala mantuvo el retraso atribuido al anterior administrador y reconoció que Gil cumplió el plazo. Rastréense la financiación de 2008, el swap y la aplicación de la prenda en Valencia por separado de la calificación concursal. Contrástense otras causas con los flujos de caja y los intentos de rescate. Gil y LPB invocaron además la refinanciación de 850.000 €."
+        ],
+        "ref": "S163 · pp. 18–20  /  LPB · pp. 12–14  /  S1427 · pp. 16–19  /  Gil · p. 19",
+        "links": [
+          "valencia",
+          "#economic-expert",
+          "#cuatrecasas"
+        ]
+      },
+      {
+        "key": "sanctions",
+        "heading": [
+          "What survived the initial demand?",
+          "¿Qué subsistió de la petición inicial?"
+        ],
+        "body": [
+          "The earlier demands included fifteen years and deficit coverage. The confirmed order disqualifies Gil for ten years and the earlier director for two from finality. Pink was found complicit. The dispositions include lost creditor rights, an indemnity against Gil and no separate deficit award. The joint filing included Patricia, while the operative ruling on appeal names Gil, Pink and LPB. Do not infer a separate personal order against Patricia.",
+          "Se solicitaron quince años y cobertura del déficit. El fallo confirmado inhabilita a Gil durante diez años y al anterior administrador durante dos desde la firmeza. Declaró cómplice a Pink. Incluye pérdida de derechos de crédito e indemnización a cargo de Gil, sin condena separada al déficit. El recurso conjunto incluía a Patricia, mientras que el fallo de apelación nombra a Gil, Pink y LPB. No cabe inferir una condena personal separada a Patricia."
+        ],
+        "ref": "Fiscalía · pp. 1–2  /  S1427 · pp. 1–2, 22–23",
+        "links": [
+          "#opinion",
+          "#appeals",
+          "judgment",
+          "room"
+        ]
+      },
+      {
+        "key": "dating",
+        "heading": [
+          "Did the report reproduce the right email?",
+          "¿Reprodujo el informe el correo correcto?"
+        ],
+        "body": [
+          "Page 26 of the administrator’s report attributes a passage to 8 May 2017 that refers to the liquidation order of 19 December 2017. Similar text appears under 3 January 2018. The May message located concerns possession and departure from the complex. Compare exhibit 7 to both original messages and establish which version Fiscalía and the two courts used. A copying error is possible. The discrepancy alone cannot establish intent.",
+          "La página 26 del informe concursal atribuye al 8 de mayo de 2017 un texto que cita el auto de liquidación de 19 de diciembre de 2017. Un texto similar figura bajo el 3 de enero de 2018. El mensaje de mayo localizado trata de la posesión y la salida del complejo. Cotéjese el documento 7 con los originales y aclárese qué versión usaron Fiscalía y los dos tribunales. Es posible un error de copia. La discrepancia por sí sola no acredita intencionalidad."
+        ],
+        "ref": "AC · pp. 26, 29–30  /  08.05.2017 · 03.01.2018",
+        "links": [
+          "#report",
+          "#opinion",
+          "#ledger",
+          "r33"
+        ]
+      }
+    ],
+    "witnesses": [
+      {
+        "key": "cls",
+        "heading": [
+          "Asesoría CLS Consultoría · The later journals exist",
+          "Asesoría CLS Consultoría · Existen diarios posteriores"
+        ],
+        "body": [
+          "On 28 June 2012 the accounting correspondence included journals for 2008–2011 and a partial 2012 file. A different CLS transmission on 17 June 2015 contains full-year LPB journals for 2012, 2013 and 2014 with closing entries, plus trial balances. The 2015 file sent by Jonathan Simó on 20 June contains only the opening entry. Obtain the original exports and match them to every delivery list. Which versions reached the administrator and the court?",
+          "La correspondencia contable de 28 de junio de 2012 incluía diarios de 2008 a 2011 y un fichero parcial de 2012. Otro envío de CLS, de 17 de junio de 2015, contiene diarios anuales de LPB de 2012, 2013 y 2014 con asientos de cierre, además de balances de sumas y saldos. El fichero de 2015 enviado por Jonathan Simó el 20 de junio solo contiene la apertura. Recábense las exportaciones originales y cotéjense con cada relación de entregas. ¿Qué versiones llegaron a la administración concursal y al juzgado?"
+        ],
+        "ref": "28.06.2012 · 17–20.06.2015  /  S163 · p. 15  /  S1427 · pp. 15–16",
+        "links": [
+          "#books",
+          "#custody",
+          "#bdo"
+        ]
+      },
+      {
+        "key": "simo",
+        "heading": [
+          "Jonathan Simó Morales · What did the operator pay?",
+          "Jonathan Simó Morales · ¿Qué pagó la explotadora?"
+        ],
+        "body": [
+          "Simó worked with CLS and was proposed by LPB and Pink as an expert witness. His 2018 cost study supports the case that the operator paid substantial expenses. Pink cited it as exhibit 4. The judge identified €414,697.10 for 2012–2015 and excluded €573,311.96 in earlier staff costs. The panel wanted revenue as well. Reconstruct occupancy, income, work and payments by month, separately for each entity. The 2019 rent study cited by Gil is a different report.",
+          "Simó trabajaba con CLS. LPB y Pink lo propusieron como testigo-perito. Su estudio de costes de 2018 respalda la tesis de que la explotadora asumió gastos importantes. Pink lo aportó como documento 4. El juez identificó 414.697,10 € de 2012 a 2015 y excluyó 573.311,96 € de personal de años anteriores. La Sala echó en falta los ingresos. Reconstrúyanse por mes y entidad la ocupación, ingresos, obras y pagos. El estudio de rentas de 2019 citado por Gil es otro informe."
+        ],
+        "ref": "15.05.2018  /  LPB · p. 26  /  Pink · pp. 4–5  /  Gil §30  /  S163 · pp. 13–14  /  S1427 · pp. 11–13",
+        "links": [
+          "#lease",
+          "#pwc-record",
+          "#cls",
+          "#bdo"
+        ]
+      },
+      {
+        "key": "pwc-record",
+        "heading": [
+          "PwC · Carlos Saavedra was proposed",
+          "PwC · Sí se propuso a Carlos Saavedra"
+        ],
+        "body": [
+          "The joint opposition identifies the 2016 meeting recording and transcript as exhibit 3. On page 6 it expressly requests Saavedra and a second lawyer to testify about negotiations over alleged obstruction by the owners’ community. Saavedra appears on page 1 of S1427. In June 2016 Simó sent working costs and accounts to PwC. July correspondence records a request to explore the criminal route. Preserve the original recording, advice chronology and invitations. Was the testimony admitted, taken, waived or refused, and why? The recovered 149-page transcript labels both Simó and Saavedra as speakers on pages 2 and 4. Email records trace two audio files to June 2016 and their retransmission on 24 March 2021. Match them to the exhibit actually filed.",
+          "La oposición conjunta identifica como documento 3 la grabación y transcripción de la reunión de 2016. En la página 6 pide expresamente la declaración de Saavedra y otra letrada sobre las negociaciones por las supuestas trabas de la comunidad de propietarios. Saavedra figura en la página 1 de S1427. En junio de 2016 Simó remitió costes y cuentas de trabajo a PwC. La correspondencia de julio recoge una petición de explorar la vía penal. Consérvense el audio original, la secuencia de asesoramiento y las citaciones. ¿Se admitió, se practicó o se denegó la prueba? ¿Hubo renuncia y por qué? La transcripción localizada de 149 páginas identifica a Simó y Saavedra como interlocutores en las páginas 2 y 4. Los correos permiten seguir dos audios de junio de 2016 y su reenvío el 24 de marzo de 2021. Cotéjense con el material efectivamente presentado."
+        ],
+        "ref": "06.06.2016 · 20.07.2016  /  Pink · pp. 4–6  /  S1427 · p. 1  /  10–11.06.2016 · 17–24.03.2021",
+        "links": [
+          "pwc",
+          "#hearing",
+          "#operation"
+        ]
+      },
+      {
+        "key": "bdo",
+        "heading": [
+          "BDO Madrid · Who prepared the accounts?",
+          "BDO Madrid · ¿Quién elaboró las cuentas?"
+        ],
+        "body": [
+          "Gil’s appeal refers to an audit. The June 2015 pro forma combines LPB and Pink for 2014. Its separate company columns and elimination of intra-group items offer a way to test the missing revenue question. BDO clarified on 27 January 2025 that it assisted with preparation, performed no audit procedures and issued no audit report. It says its 2016 proposal was not accepted. Reconcile the operator’s results with receipts, earned revenue, advances and bank records. The aggregate alone cannot show rent paid or books delivered.",
+          "El recurso de Gil alude a una auditoría. Los estados proforma de junio de 2015 agregan LPB y Pink para 2014. Las columnas individuales y las eliminaciones intragrupo permiten investigar los ingresos que la Sala echó en falta. BDO aclaró el 27 de enero de 2025 que ayudó a elaborarlos, sin procedimientos ni informe de auditoría. Según BDO, la propuesta de 2016 no se aceptó. Contrástense resultados de la explotadora, cobros, devengos, anticipos y extractos bancarios. El agregado por sí solo no acredita pago de rentas ni entrega de libros."
+        ],
+        "ref": "BDO · 11.06.2015 · pp. 7, 10, 20, 25  /  27.01.2025  /  Gil · pp. 16–17",
+        "links": [
+          "#books",
+          "#cls",
+          "prof",
+          "#simo",
+          "#lease"
+        ]
+      },
+      {
+        "key": "cuatrecasas",
+        "heading": [
+          "Cuatrecasas · Were alternatives pursued?",
+          "Cuatrecasas · ¿Se intentaron otras vías?"
+        ],
+        "body": [
+          "The correspondence documents work on the administrator and community dispute in October 2014, a sale mandate in July 2015, financing and rescue work in June 2018 and review of a draft to Fiscalía in January 2019. Test alleged inaction against dated instructions, drafts, work logs, unbilled work and replies. A draft gives no proof of filing. Identify who could authorise a claim, what prevented it and which alternative would have preserved value.",
+          "La correspondencia documenta trabajo sobre la administración concursal y la Comunidad en octubre de 2014, un mandato de venta en julio de 2015, financiación y rescate en junio de 2018 y revisión de un borrador para Fiscalía en enero de 2019. Contrástese la supuesta inacción con instrucciones, borradores, partes de horas, trabajo sin facturar y respuestas. El borrador no acredita presentación. ¿Quién podía autorizar una reclamación, qué la impidió y qué alternativa habría preservado el valor?"
+        ],
+        "ref": "23.10.2014 · 07–15.07.2015 · 13.06.2018 · 08.01.2019  /  Gil · pp. 22–25",
+        "links": [
+          "counsel",
+          "#origin",
+          "#June"
+        ]
+      },
+      {
+        "key": "custody",
+        "heading": [
+          "Rafael Franco Miranda and the administrator · Receipt by whom?",
+          "Rafael Franco Miranda y la administración concursal · ¿Quién recibió qué?"
+        ],
+        "body": [
+          "Pink proposed Franco as a collaborator of the administrator who, it says, received Simó’s accounting records. LPB cites its document log, registry evidence and 10 July 2012 meeting minutes in exhibits 6, 6 bis and 7. S163 acknowledged delivery of available accounts. Match each request to a dated file and recipient. Separate the 3 January 2018 books request from the 18 January claims request. Ask the administrator and his proposed expert Oliver Trujillo Paz to identify their source files and calculations.",
+          "Pink propuso a Franco como colaborador de la administración concursal que, según su escrito, recibía documentación contable de Simó. LPB cita su relación de entregas, la certificación registral y el acta de 10 de julio de 2012 en los documentos 6, 6 bis y 7. S163 reconoció entregas de la contabilidad disponible. Cotejen cada requerimiento con fichero, fecha y receptor. Distínganse las peticiones de libros de 3 de enero de 2018 y de justificantes de créditos del día 18. Pídase a la administración concursal y a su perito propuesto Oliver Trujillo Paz que identifiquen fuentes y cálculos."
+        ],
+        "ref": "AC · p. 47  /  Pink · p. 6  /  LPB · pp. 15–16  /  S163 · p. 22  /  R33 · pp. 8–9",
+        "links": [
+          "#ledger",
+          "#cls",
+          "r33",
+          "ac"
+        ]
+      },
+      {
+        "key": "economic-expert",
+        "heading": [
+          "Economic expert · Could LPB recover the money?",
+          "Pericial económica · ¿Podía LPB recuperar el dinero?"
+        ],
+        "body": [
+          "The expert evidence cuts both ways. On the €737,338.85 claim the court used Gil’s own exhibit 3 to question the suggestion that LPB would be claiming against itself. It also used LPB’s exhibit 5 when rejecting concealment of the pledged deposit. Both Gil and LPB proposed the expert. Obtain the schedules supporting each figure. The panel considered market rent a different issue from failure to collect agreed rent.",
+          "La pericial opera en ambos sentidos. Para el crédito de 737.338,85 €, el juzgado usó el documento 3 de Gil para cuestionar que LPB tuviera que reclamarse a sí misma. También se apoyó en el documento 5 de LPB al descartar el alzamiento relativo a la prenda. Tanto Gil como LPB propusieron al perito. Recábense los desgloses de cada cifra. La Sala distinguió la renta de mercado de la falta de cobro de la renta pactada."
+        ],
+        "ref": "Gil · pp. 62–63  /  LPB · p. 26  /  S163 · pp. 10, 18  /  S1427 · p. 13",
+        "links": [
+          "#origin",
+          "#ledger",
+          "#lease"
+        ]
+      },
+      {
+        "key": "operation",
+        "heading": [
+          "Who could operate Sun Park, and who prevented it?",
+          "¿Quién podía explotar Sun Park y qué lo impidió?"
+        ],
+        "body": [
+          "Gil proposed Antonio López Álvarez and Noemi Arbelo on the 2016 tourism inspections. Pink also sought testimony from a hotel operator, the former hotel director, the former accountant and a maintenance worker. Compare inspection files, licence records, management offers, access logs and repair invoices with the joint appeal’s allegation of pressure by dissenting Monte Lanza shareholders. Marer places the loss of effective control by 7 June 2018 at the latest. Test that date independently of the later MYND Yaiza opening.",
+          "Gil propuso a Antonio López Álvarez y Noemi Arbelo sobre las inspecciones turísticas de 2016. Pink pidió además la declaración de un operador hotelero, el antiguo director, el anterior contable y un trabajador de mantenimiento. Contrástense inspecciones, licencias, ofertas de gestión, accesos y facturas de obras con la alegación de acoso por socios disidentes de Monte Lanza en el recurso conjunto. Marer sitúa la pérdida del control efectivo a más tardar el 7 de junio de 2018. Verifíquese esa fecha con independencia de la posterior apertura de MYND Yaiza."
+        ],
+        "ref": "Gil · pp. 62–63  /  Pink · pp. 5–6  /  RPL · Pink · p. 14  /  S1427 · p. 1",
+        "links": [
+          "control",
+          "#pwc-record",
+          "#lease"
+        ]
+      }
+    ],
+    "reports": [
+      {
+        "key": "prior",
+        "period": "2018–2019",
+        "reference": "DI 248/2018",
+        "office": "Fiscalía Provincial de Las Palmas",
+        "route": {
+          "es": "/es/registro-maestro-procedimientos/",
+          "en": "/en/master-proceedings-register/"
+        },
+        "en": "Gil Marer and AWESWELL LIMITED raised the administrator’s conduct and Construcciones Acosta Matos before the classification report. The complaint bears the date 12 September 2018. Further evidence is dated 7 February 2019. The closure decree of 7 May 2019 cited the adverse classification position and found no crime. Which facts were checked independently?",
+        "es": "Gil Marer y AWESWELL LIMITED plantearon la actuación de la administración concursal y de Construcciones Acosta Matos antes del informe de calificación. La denuncia está fechada el 12 de septiembre de 2018. Consta prueba adicional de 7 de febrero de 2019. El decreto de archivo de 7 de mayo de 2019 citó la posición fiscal adversa en la calificación y no apreció delito. ¿Qué hechos se comprobaron de forma independiente?"
+      },
+      {
+        "key": "di113",
+        "period": "2023-02-08",
+        "reference": "DI 113/2022",
+        "office": "Fiscalía Provincial de Las Palmas",
+        "route": {
+          "es": "/es/registro-maestro-procedimientos/",
+          "en": "/en/master-proceedings-register/"
+        },
+        "en": "The decree closed the company’s complaint, citing earlier judicial proceedings and no new material. Check which facts and documents overlapped.",
+        "es": "El decreto archivó la denuncia de la sociedad por apreciar actuaciones judiciales anteriores y falta de elementos nuevos. Compárense los hechos y documentos de ambos expedientes."
+      },
+      {
+        "key": "EPPO",
+        "period": "2022–2026",
+        "reference": "PP.01772/2022/EN · P.000839/2022",
+        "office": "Fiscalía Europea",
+        "route": {
+          "es": "/es/registros-redsara-age-y-respuestas-autoridades/",
+          "en": "/en/red-sara-age-filings-authority-responses/"
+        },
+        "en": "The European Public Prosecutor’s Office closed the 2022 report on 14 November for lack of competence. The catalogue lists a further submission about EU financial interests on 21 June 2026. Reopening remains unverified.",
+        "es": "La Fiscalía Europea cerró la comunicación de 2022 el 14 de noviembre por falta de competencia. El catálogo recoge otra presentación de 21 de junio de 2026 sobre intereses financieros de la Unión. No consta reapertura."
+      },
+      {
+        "key": "ST104",
+        "period": "2025",
+        "reference": "ST 104/2025",
+        "office": "Secretaría Técnica de la Fiscalía General del Estado",
+        "route": {
+          "es": "/es/ministerio-fiscal/",
+          "en": "/en/public-prosecution-service/"
+        },
+        "en": "On 11 February the Technical Secretariat reported forwarding the complaint and attachments to Las Palmas. On 17 December it acknowledged further communications. Establish the receiving file and any action taken.",
+        "es": "El 11 de febrero la Secretaría Técnica comunicó la remisión de la denuncia y sus anexos a Las Palmas. El 17 de diciembre acusó recibo de otras comunicaciones. Identifíquense el expediente receptor y las actuaciones."
+      },
+      {
+        "key": "LZ",
+        "period": "2025–2026",
+        "reference": "E.G. 352/2025 · E.G. 86/2026",
+        "office": "Fiscalía Anticorrupción · Fiscalía de la Audiencia Nacional",
+        "route": {
+          "es": "/es/fiscalia-comunicaciones-procedimientos/",
+          "en": "/en/public-prosecution-communications-proceedings/"
+        },
+        "en": "Two separate referrals to Arrecife require their own receiving numbers, annex lists and responses. The Anti-Corruption Office’s referral dates from September 2025 and the National Court prosecution office’s from August 2026.",
+        "es": "Las dos remisiones a Arrecife requieren sus propios asientos de destino, anexos y respuestas. La de Anticorrupción data de septiembre de 2025 y la de la Fiscalía de la Audiencia Nacional de agosto de 2026."
+      },
+      {
+        "key": "LP",
+        "period": "2026-02-11 – 2026-11-18",
+        "reference": "DI 22/2026",
+        "office": "Fiscalía Provincial de Las Palmas",
+        "route": {
+          "es": "/es/fiscalia-comunicaciones-procedimientos/",
+          "en": "/en/public-prosecution-communications-proceedings/"
+        },
+        "en": "Las Palmas closed DI 22 on 11 February. Later decrees added documents while maintaining closure, citing existing court proceedings. On 18 November it directed the request for the 29 July opinion to the court. Which issues and exhibits did each decision address?",
+        "es": "Las Palmas archivó DI 22 el 11 de febrero. Decretos posteriores unieron documentos y mantuvieron el archivo por la existencia de actuaciones judiciales. El 18 de noviembre remitió al interesado al juzgado para el informe de 29 de julio. ¿Qué cuestiones y anexos examinó cada decisión?"
+      },
+      {
+        "key": "DIP2",
+        "period": "2026-03-06",
+        "reference": "DIP 2/2026",
+        "office": "Fiscalía Superior de Canarias",
+        "route": {
+          "es": "/es/fiscalia-comunicaciones-procedimientos/",
+          "en": "/en/public-prosecution-communications-proceedings/"
+        },
+        "en": "The 6 March decree found no indication of a criminal offence and preserved the possibility of approaching the competent court. Test the procedural premises against the dated appeal records.",
+        "es": "El decreto de 6 de marzo no apreció indicios de infracción penal y preservó la posibilidad de acudir al órgano judicial competente. Contrástense las premisas procesales con los documentos fechados de los recursos."
+      },
+      {
+        "key": "June",
+        "period": "2026-06-02 – 2026-06-04",
+        "reference": "Concurso 36/2012 · 12.03.2019",
+        "office": "Fiscalía Provincial de Las Palmas · Fiscalía Superior de Canarias · FGE",
+        "route": {
+          "es": "/es/fiscalia-comunicaciones-procedimientos/",
+          "en": "/en/public-prosecution-communications-proceedings/"
+        },
+        "en": "Gil Marer expressly requested review of the prosecution’s 12 March 2019 position. His June submissions asked whether it would be maintained, revised, corrected, referred or investigated. What evidence supported the response in each office?",
+        "es": "Gil Marer pidió expresamente revisar la posición fiscal de 12 de marzo de 2019. En junio preguntó si se mantendría, revisaría, corregiría, derivaría o investigaría. ¿Qué documentación sustentó la respuesta de cada órgano?"
+      },
+      {
+        "key": "specialist",
+        "period": "2026-06 – 2026-10",
+        "reference": "E.G. 49/2026 · E.G. 58/2026",
+        "office": "FGE · Administración Pública · Delitos Económicos",
+        "route": {
+          "es": "/es/ministerio-fiscal/",
+          "en": "/en/public-prosecution-service/"
+        },
+        "en": "The two specialist offices cited limits on their functions. The Economic Crime Unit also confirmed on 19 October that it added the 9 October submission to E.G. 58. Identify any subsequent substantive examination.",
+        "es": "Las dos unidades especializadas invocaron límites funcionales. El 19 de octubre la Unidad de Delitos Económicos confirmó además la unión del escrito de 9 de octubre a E.G. 58. Identifíquese cualquier examen sustantivo posterior."
+      },
+      {
+        "key": "ST553",
+        "period": "2026-07-02",
+        "reference": "ST 553/2026",
+        "office": "Secretaría Técnica de la Fiscalía General del Estado",
+        "route": {
+          "es": "/es/ministerio-fiscal/",
+          "en": "/en/public-prosecution-service/"
+        },
+        "en": "The Technical Secretariat acknowledged the 4 June challenge concerning the 2019 opinion. Its reply invoked non-interference in the ordinary functions of territorial offices. Which office took responsibility for examining the underlying evidence?",
+        "es": "La Secretaría Técnica acusó recibo del escrito de 4 de junio sobre el dictamen de 2019 e invocó la no injerencia en las funciones ordinarias de los órganos territoriales. ¿Qué órgano asumió el examen de las pruebas de fondo?"
+      },
+      {
+        "key": "inspection",
+        "period": "2026-08-26 – 2026-10-01",
+        "reference": "E.G. 745/2026",
+        "office": "FGE · Inspección Fiscal",
+        "route": {
+          "es": "/es/fiscalia-inspeccion-exp-gub-745-2026/",
+          "en": "/en/public-prosecution-inspection-exp-gub-745-2026/"
+        },
+        "en": "The Inspectorate found insufficiently specific attribution and closed the file on 26 August. The reconsideration request entered on 21 September. The 29 September decree, notified on 1 October, rejected it and confirmed closure, finding no identifiable disciplinary or other irregular conduct. Compare that reasoning with the later, individually attributed complaint.",
+        "es": "La Inspección archivó el 26 de agosto por considerar insuficiente la atribución individual. El recurso de reposición entró el 21 de septiembre. El decreto de 29 de septiembre, notificado el 1 de octubre, lo desestimó y confirmó el archivo sin apreciar infracción disciplinaria ni actuación irregular atribuible. Compárese esa motivación con la denuncia personal posterior."
+      },
+      {
+        "key": "complaint",
+        "period": "2026-10-25",
+        "reference": "DIP 12/2026 · Concurso 36/2012",
+        "office": "Fiscalía Superior de Canarias",
+        "route": {
+          "es": "/es/ricardo-de-mosteyrin-sampalo/",
+          "en": "/en/ricardo-de-mosteyrin-sampalo/"
+        },
+        "en": "Five registrations documented one personal complaint by Gil Marer. The 24 listed attachments included the prosecutor’s opinion, the administrator’s 47-page report, S163/2023, adverse rulings and R33. What entered the decision file, and what was considered?",
+        "es": "Cinco registros documentan una denuncia personal de Gil Marer. Entre los 24 adjuntos figuran el dictamen fiscal, el informe de 47 páginas de la administración concursal, S163/2023, resoluciones contrarias y R33. ¿Qué se incorporó al expediente y qué se examinó?"
+      },
+      {
+        "key": "closure",
+        "period": "2026-11-05",
+        "reference": "DIP 12/2026 · pp. 5–6, 9–11",
+        "office": "Fiscalía Superior de Canarias",
+        "route": {
+          "es": "/es/ricardo-de-mosteyrin-sampalo/",
+          "en": "/en/ricardo-de-mosteyrin-sampalo/"
+        },
+        "en": "The Superior Prosecutor closed the complaint and found no indication of criminal participation by the prosecutor. The decree describes reliance on the administrator’s technical conclusions and partial acceptance by the first court. It quotes a later prosecution opinion requesting dismissal of Gil Marer’s appeal and confirmation of the judgment.",
+        "es": "El Fiscal Superior archivó la denuncia sin apreciar indicios de participación delictiva del fiscal. El decreto recoge el apoyo en las conclusiones técnicas de la administración concursal y la acogida parcial en primera instancia. Transcribe un informe fiscal posterior que pide desestimar la apelación de Gil Marer y confirmar la sentencia."
+      },
+      {
+        "key": "P17",
+        "period": "2026-12-07",
+        "reference": "DIP 12/2026 · P17",
+        "office": "Fiscalía Superior de Canarias",
+        "route": {
+          "es": "/es/ricardo-de-mosteyrin-sampalo/",
+          "en": "/en/ricardo-de-mosteyrin-sampalo/"
+        },
+        "en": "Marer requested the records linking the five batches and the date, author or unit, reference and location of the appeal opinion. A separate corrective registration supplied the correct main document after the wrong lead attachment was submitted. Verify the original opinion and the complete court file.",
+        "es": "Marer pidió las constancias de asociación de los cinco lotes y la fecha, autor o unidad, referencia y localización del informe de apelación. Un registro correctivo aportó el escrito principal correcto tras el error de adjunto inicial. Compruébense el dictamen original y el expediente judicial completo."
+      },
+      {
+        "key": "FGE",
+        "period": "2026-10-25 – 2026-12-07",
+        "reference": "Art. 144 · P04",
+        "office": "FGE · Inspección Fiscal",
+        "route": {
+          "es": "/es/fiscalia-inspeccion-exp-gub-745-2026/",
+          "en": "/en/public-prosecution-inspection-exp-gub-745-2026/"
+        },
+        "en": "The 25 and 28 October submissions and 7 December follow-up asked for central oversight. The acknowledgment referring to a communication received on 26 October does not identify the exact packet by itself. Establish the routing and separate response.",
+        "es": "Las presentaciones de 25 y 28 de octubre y el seguimiento de 7 de diciembre pidieron supervisión central. El acuse referido a una comunicación recibida el 26 de octubre no identifica por sí solo el envío exacto. Determínense el circuito y la respuesta diferenciada."
+      },
+      {
+        "key": "CGPJ",
+        "period": "2026-05-14 – 2026-12-07",
+        "reference": "DI 169/2026 · Alzada 286/2026",
+        "office": "CGPJ",
+        "route": {
+          "es": "/es/cgpj-supervision-masa-activa/",
+          "en": "/en/cgpj-insolvency-estate-supervision/"
+        },
+        "en": "The disciplinary promoter closed DI 169 on 14 May and maintained closure on 10 July. The Council confirmed processing of appeal 286 and joinder of a July submission. Marer sought an updated index and status. A final determination requires separate evidence.",
+        "es": "El Promotor archivó DI 169 el 14 de mayo y mantuvo el archivo el 10 de julio. El Consejo confirmó la tramitación de la alzada 286 y la unión de un escrito de julio. Marer pidió índice y estado actualizados. Se necesita constancia separada de la resolución definitiva."
+      },
+      {
+        "key": "TSJC",
+        "period": "2026-09-20 – 2026-11-23",
+        "reference": "A11 · Acuerdos 102/2026, 381/2026",
+        "office": "TSJC · Sala de Gobierno",
+        "route": {
+          "es": "/es/control-24-denuncia-juez-concurso-36-2012/",
+          "en": "/en/control-24-insolvency-judge-complaint-36-2012/"
+        },
+        "en": "The court governing chamber ordered delivery of the general allocation rules in response to A11. Recover the individual routing records for the complaints concerning private actors, the administrator and the insolvency judge.",
+        "es": "La Sala de Gobierno acordó entregar las normas generales de reparto en respuesta a A11. Recupérense los asientos concretos de las denuncias sobre particulares, administración concursal y magistrado del concurso."
+      },
+      {
+        "key": "DP1901",
+        "period": "2026-07-29 – 2026-12-18",
+        "reference": "DP 1901/2026 · E.G. 127/2026 · ETP 29/2026",
+        "office": "Fiscalía Superior de Canarias · FGE",
+        "route": {
+          "es": "/es/dp-1901-2026/",
+          "en": "/en/dp-1901-2026/"
+        },
+        "en": "The 5 October decree declined the request and directed access questions to court. The 15 December transparency ruling, notified on 18 December, upheld the earlier refusal. Establish the author, text and scope of the 29 July opinion separately from the insolvency appeal.",
+        "es": "El decreto de 5 de octubre denegó lo solicitado y remitió el acceso al juzgado. La resolución de transparencia de 15 de diciembre, notificada el 18, mantuvo la decisión anterior. Identifíquense autoría, texto y alcance del informe de 29 de julio por separado de la apelación concursal."
+      },
+      {
+        "key": "EG157",
+        "period": "2026-12-09",
+        "reference": "E.G. 157/2026",
+        "office": "Fiscalía Superior de Canarias",
+        "route": {
+          "es": "/es/fiscalia-comunicaciones-procedimientos/",
+          "en": "/en/public-prosecution-communications-proceedings/"
+        },
+        "en": "The 9 December decree closed the administrative file without opening a criminal investigation. Trace the particular submission forwarded on 16 November and the exhibits associated with it.",
+        "es": "El decreto de 9 de diciembre archivó el expediente gubernativo sin abrir investigación penal. Identifíquense el escrito remitido el 16 de noviembre y los documentos que lo acompañaron."
+      },
+      {
+        "key": "Tenerife",
+        "period": "2026-12-07 – 2026-12-15",
+        "reference": "DP 748/2026 · E.G. 139/2026 · RPL 1126/2026",
+        "office": "Fiscalía Provincial de Santa Cruz · Fiscalía Superior · FGE",
+        "route": {
+          "es": "/es/dp-748-2026/",
+          "en": "/en/dp-748-2026/"
+        },
+        "en": "Three separate complaints concerning DP 748 were registered in nine parts. Fiscal Inspection acknowledged three emails. Santa Cruz closed the complaint on 11 December. The separate judicial appeal entered the Sixth Section on 10 December and was registered by direction of 14 December.",
+        "es": "Se registraron en nueve partes tres quejas relativas a DP 748. La Inspección Fiscal acusó recibo de tres correos. Santa Cruz archivó la queja el 11 de diciembre. La apelación judicial separada llegó a la Sección Sexta el 10 de diciembre y se registró por diligencia de 14 de diciembre."
+      },
+      {
+        "key": "Lanzarote",
+        "period": "2026-10-16 – 2026-12-21",
+        "reference": "E.G. 19/26 → E.G. 30/26 → DI 22/2026",
+        "office": "Fiscalía de Área de Arrecife–Puerto del Rosario",
+        "route": {
+          "es": "/es/fiscalia-comunicaciones-procedimientos/",
+          "en": "/en/public-prosecution-communications-proceedings/"
+        },
+        "en": "The notice dated 21 October and received on 21 December reports transfer to Las Palmas on 16 October for inclusion in DI 22. The 18 November decree joined two different submissions. Show the entry, exhibit list, actual review and decision for E.G. 30.",
+        "es": "El oficio de 21 de octubre recibido el 21 de diciembre comunica la remisión a Las Palmas el 16 de octubre para incorporar E.G. 30 a DI 22. El decreto de 18 de noviembre unió dos escritos distintos. Muéstrense el asiento, los anexos, el examen y la decisión sobre E.G. 30."
+      }
+    ]
+  }
 }

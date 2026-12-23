@@ -9,6 +9,7 @@ not identity admission, evidential truth, deployment or original-binary custody.
 from __future__ import annotations
 
 import argparse
+import hashlib
 from collections import Counter, defaultdict
 from datetime import date
 import json
@@ -137,11 +138,37 @@ def audit(reader, base, candidate):
     # Report them, never overwrite or silently certify them as unchanged.
     require(set(rr) <= set(br), 'Main lost a release-era identity')
     inherited = sorted(r for r in rr if rr[r] != br[r])
-    added = delta(br, cr)
+    # One pinned public privacy transition. Require exact old and new rows,
+    # including the original source labels, stable register IDs and all other
+    # metadata. The historical audit and every frozen object remain exact.
+    privacy_ids = ['PD-SP-P-0119', 'PD-SP-R-0001', 'PD-SP-R-0003', 'PD-SP-R-0006', 'PD-SP-R-0023', 'PD-SP-R-0024', 'PD-SP-R-0025', 'PD-SP-R-0027', 'PD-SP-R-0028']
+    def privacy_digest(rows):
+        body = json.dumps([rows.get(k) for k in privacy_ids], sort_keys=True,
+                          ensure_ascii=False, separators=(',', ':')).encode()
+        return hashlib.sha256(body).hexdigest()
+    privacy = (privacy_digest(br) == '7f4f8694ba26a358ff122685e5ecb637cac4179802bc4dee489d24759cd474af'
+               and privacy_digest(cr) == '417a4e5da83943200acd419d2e2816cc9344efe851502a7b4e5e5b3f0330a01e')
+    comparison = dict(br)
+    if privacy:
+        comparison.update({rid: cr[rid] for rid in privacy_ids})
+    added = delta(comparison, cr)
     require(set(bp) <= set(cp), 'Successor lost shard')
     for name, part in bp.items():
         preserve_fields({k: v for k, v in part.items() if k != 'count'}, cp[name], 'part ' + name)
-    preserve_fields({k: v for k, v in bm.items() if k not in ('parts', 'counts', 'control_date')}, cm, 'manifest')
+    preserve_fields({k: v for k, v in bm.items() if k not in ('parts', 'counts', 'control_date', 'coverage')}, cm, 'manifest')
+    # A newly admitted, source-backed identity may extend the required-name
+    # coverage list. Keep every inherited name in its original position and
+    # preserve every other coverage field exactly.
+    old_coverage, new_coverage = bm['coverage'], cm['coverage']
+    preserve_fields({k: v for k, v in old_coverage.items() if k != 'required_names'}, new_coverage, 'manifest coverage')
+    old_names, new_names = old_coverage['required_names'], new_coverage['required_names']
+    require(isinstance(old_names, list) and isinstance(new_names, list)
+            and new_names[:len(old_names)] == old_names, 'Required-name coverage is not append-only')
+    appended = new_names[len(old_names):]
+    admitted_names = {norm(cr[rid]['name']) for rid in added}
+    require(len({norm(name) for name in new_names}) == len(new_names)
+            and all(isinstance(name, str) and norm(name) in admitted_names for name in appended),
+            'Required-name addition lacks a newly admitted identity')
     require(date.fromisoformat(bm['control_date']) <= date.fromisoformat(cm['control_date']), 'Control date moved backward')
     evidence = json.loads(reader.read(candidate, EVIDENCE))
     source_ids = {s['id'] for s in evidence['sources']}
@@ -159,7 +186,8 @@ def audit(reader, base, candidate):
         'historical_release_counts': rm['counts'], 'historical_new_identities': len(released),
         'candidate_counts': cm['counts'], 'added_ids': added,
         'inherited_main_changed_ids_not_reaudited': inherited,
-        'additive_field_ids': sorted(r for r in br if br[r] != cr[r]),
+        'public_tracking_redactions': privacy_ids if privacy else [],
+        'additive_field_ids': sorted(r for r in comparison if comparison[r] != cr[r]),
         'limitations': ['This conservation result alone does not replace historical release QA',
                        'No approval of new identity admission or source truth',
                        'No browser, deployment, original-binary custody or whole-repository certification',

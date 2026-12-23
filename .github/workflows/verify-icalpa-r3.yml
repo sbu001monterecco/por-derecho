@@ -1,0 +1,578 @@
+name: Verify ICALPA R3 public pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-icalpa-r3.yml'
+      - 'en/icalpa-complaint-roadmap/index.html'
+      - 'en/lender-of-record/index.html'
+      - 'en/truth-machine/index.html'
+      - 'es/acreedor-de-registro/index.html'
+      - 'es/icalpa-recorrido-denuncia-deontologica/index.html'
+      - 'es/maquina-verdad/index.html'
+      - 'es/icalpa-dip-79-alzada/index.html'
+      - 'en/icalpa-dip-79-appeal/index.html'
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/verify-icalpa-r3.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: none
+
+jobs:
+  verify:
+    name: Check ${{ matrix.origin }} Pages · ${{ github.event_name == 'pull_request' && 'R2 baseline only' || 'R3 live' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        origin: [github, gitlab-root, gitlab-project]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Confirm deployed bytes and follow the bilingual links in Chrome
+        shell: bash
+        env:
+          ORIGIN: ${{ matrix.origin }}
+          EVENT: ${{ github.event_name }}
+          R2_ROWS: |
+            [
+              {"kind":"landing","lang":"en","path":"en/icalpa-dip-79-appeal/","size":11522,"digest":"1f67c48804a18b37a9bb6c2d2a9b0e91a9b6034355ddcc4bc70d224d7f348008"},
+              {"kind":"band2","lang":"en","path":"assets/graphics/pwc-band2-connected-economic-perimeter-20261018-en.svg","size":11331,"digest":"9525a21a6e26578368d03bebe10e2d2e246a14a5823bbf16d73909dfad417355"},
+              {"kind":"tracks","lang":"en","path":"assets/visuals/icalpa-dip80/icalpa-multitrack-ragplus-20261218-en.svg","size":5360,"digest":"8d418f7afdf75a849653eb2ca25c07ac8af5fe6248acd20a7f822766841afd91"},
+              {"kind":"landing","lang":"es","path":"es/icalpa-dip-79-alzada/","size":12001,"digest":"4a65a12de261a10d2ec509ca673597451723ad2320b4243a3ab6c342421b34b5"},
+              {"kind":"band2","lang":"es","path":"assets/graphics/pwc-band2-connected-economic-perimeter-20261018-es.svg","size":11860,"digest":"0261759568030b519926b30e9ce8f8d569fd152ace87ba72091a01cec2841994"},
+              {"kind":"tracks","lang":"es","path":"assets/visuals/icalpa-dip80/icalpa-multitrack-ragplus-20261218-es.svg","size":5411,"digest":"a64ea458905ab0b5fa7487939d844759cc895631100aadbdacba11812c02e789"},
+              {"kind":"insert","lang":"en","path":"en/icalpa-complaint-roadmap/","size":1120,"digest":"819089463e21ad9e452faaef8c3a2de578006cd1488bdd04013c02a8713a54b6"},
+              {"kind":"insert","lang":"en","path":"en/icalpa-rapporteur-workbench/dip-79-2026/","size":1123,"digest":"679579ea1ca7375c278de6bef264fd2cfbe81db2863ac94b5f5ede82801447e1"},
+              {"kind":"insert","lang":"es","path":"es/icalpa-mesa-del-ponente/dip-79-2026/","size":1181,"digest":"3ebccd15426592be0ca32c5c816af0ea138d9116953bd5bde80433eb84766a56"},
+              {"kind":"insert","lang":"es","path":"es/icalpa-recorrido-denuncia-deontologica/","size":1178,"digest":"444d23c0fab112edc52b929022eaf709f95ca2552b1dfb1774a0830d99275899"}
+            ]
+          PANEL_PINS: |
+            [
+              ["en/dp-1956-2026/",3612,"a7694ac48541c2a28efcca48886c8e940e8d4c53e4ab3ed583c346404886e924",null,null],
+              ["es/dp-1956-2026/",3768,"76ac8f5baa40f5d280822e64e05e3d2f82c8c65a3b88a851c2636c505fe680d7",null,null],
+              ["en/cgpj-insolvency-estate-supervision/",3643,"b1bf3ade66eeee9fd420c9ee5a1be012f5ed55c2526a418137363b0fb6aec64c",null,null],
+              ["es/cgpj-supervision-masa-activa/",3829,"13cec992c31ae3d8b930e09ff3c0980d773d84c03ee9f77e205c85a6ffaa6e95",null,null],
+              ["en/public-prosecution-communications-proceedings/",3668,"adc2a19a08c9ea7a8c443d8bb854741488cde442cd34b5253a0aa9e5610413c8",null,null],
+              ["es/fiscalia-comunicaciones-procedimientos/",3797,"4749a101c44b97f26a4dacb52b766ff839b7133f8484737cafc4621928467a9e",null,null],
+              ["en/institutional-records-bar-bodies-2026/",3684,"f4ca4005c9e3efb1fbe6a039caf840303586a2751c990cf72bd8e0ff5b196098",null,null],
+              ["es/registros-institucionales-colegios-abogacia-2026/",3838,"3024a503a96359644a542ec4d93f66e1c5250cfc94399bfc100068ead1a7bc97",null,null],
+              ["en/recovery-restitution-objectives/",3655,"5d520156be5cc948ce95d5292e74c96f5ac2c574adaddcca540657a0a17aa321",null,null],
+              ["es/objetivos-recuperacion-restitucion/",3810,"e32b93c31a42273824c74d6049884df98c35bf6515a345c3abcb64f198f59e50",null,null],
+              ["en/lender-of-record/",3732,"d3cd6eb50913e2b2f8d9080d67177c60ae25ab967f0772cd06160018cff221d3","5f1435d1feeb872179e035d424e8b7e21a81a603409b4388bd16391bba44f301",["<table class=\"evidence-table\" id=\"lender-chain-evidence-table\" style=\"overflow-wrap:anywhere\">","<table class=\"evidence-table\" style=\"overflow-wrap:anywhere\">"]],
+              ["es/acreedor-de-registro/",3913,"a7ca15e1b89a47eb8cf60b14398021d91bc4f64fd6ce4a42d21b33e0f8155238","1fa5aa3cf3dbf9ee13b7f211010e5f3f715a58ff42a0a2dac6ee26c5d8a11431",["<table class=\"evidence-table\" id=\"lender-chain-evidence-table\" style=\"overflow-wrap:anywhere\">","<table class=\"evidence-table\" style=\"overflow-wrap:anywhere\">"]],
+              ["en/land-registry-implementation-property-by-property/",3642,"a29193a2b4a1f603383bc8d37290d90ccc39a47f79627b7500752ba7230c159b",null,null],
+              ["es/implementacion-registral-finca-por-finca/",3822,"78c40ddd10e405860404c0b25197101ff255623d43313b852778d3d36b01523b",null,null],
+              ["en/insolvency-36-2012-administrator-removal-rpl-3304-2025/",3662,"9242fa50342a0a0dc061c4504374b3c1f4d8e319df0a3f0d4a2cecc74db20a29",null,null],
+              ["es/concurso-36-2012-separacion-administrador-concursal-rpl-3304-2025/",3801,"89276b6a817d1eaf2601ad3754f123296041fad8016975a2bd4f5b107b688c8a",null,null],
+              ["en/cabildo-lanzarote-tourism-traceability/",3662,"0fe2661289a1246260db98e6dcf8358c2834022390f17487be23a457e9aa8d20",null,null],
+              ["es/cabildo-lanzarote-turismo-trazabilidad/",3839,"511c9c29936bcf49c0d0477aa05d94738ffb103e6813763658803b9476ed70d0",null,null],
+              ["en/sra-cuatrecasas-london-professional-conduct/",3646,"29da4d61a33e4bd1651e30ee7a4b7fe0cc56d94ab2fbc7c39178d85fb3f8a3c5",null,null],
+              ["es/sra-cuatrecasas-londres-conducta-profesional/",3804,"3fffd8e69cb48542f2aec6c899a84b2f580cd59bc6dc8a52bba413f46436e3fa",null,null],
+              ["en/icalpa-correspondence-2025-2026/",3616,"a2e8c16f077d3732df34422b01d7d3205223064d80d12bec5b12ac559cc7e80d",null,null],
+              ["es/icalpa-correspondencia-2025-2026/",3786,"9271e135f5ae370025d345f6ecbaa4c11d3277c418c63da0959e877fe5cc1542",null,null],
+              ["en/icalpa-rapporteur-workbench/dip-80-2026/update-16-november-2026/",3631,"e6255d7fa7d8a67f60c21a35dc49a234efc090a703845f706e684222785d590d",null,null],
+              ["es/icalpa-mesa-del-ponente/dip-80-2026/actualizacion-16-noviembre-2026/",3771,"2173f95abb1c8996573de868c52c06e69a29b6971a104ed866d34139823d1c4f",null,null],
+              ["en/icalpa-complaint-roadmap/",20511,"e598a2a25ee33d1cd8d72713088d3ade87cfb25d92a1628fa309239e5fa9a389","22025623f9aaa5c6dc8274683df63cc81e46ff0c571e67580891bf89dc38c872",null],
+              ["es/icalpa-recorrido-denuncia-deontologica/",21148,"b9fe951a8840a2169198bc5998c222795ceec5fc313e1549875f12d9f9194f90","78c969bb964d672d3ae6cdf696181d6b8f8c63d1d7016ee4be3794159ed9bca6",null],
+              ["en/icalpa-rapporteur-workbench/dip-79-2026/",8323,"95985caacb69e1a3f917250b8f47cdfde1456e64ef36a70925171806a1049abb",null,null],
+              ["es/icalpa-mesa-del-ponente/dip-79-2026/",8893,"6096330f402534c2a682463d97df64328828fb2b20e4ea567e829f7d4ecb5444",null,null],
+              ["en/icalpa-rapporteur-workbench/dip-80-2026/",8308,"64989886e0fa06f1c64ee1a6b1559c38930b705d1a0f964bb340f15dc21d619d",null,null],
+              ["es/icalpa-mesa-del-ponente/dip-80-2026/",8878,"184390d08ee8af19c33c764ea4521b97fd8c28e986bab8549442f19e13c5f7e3",null,null],
+              ["en/truth-machine/",11501,"63c5b537f75040c56cdafc174105a81e80da72c80d19647fcf0ab9576c7a2171","fac6c5927cd1eac287ff5348291d270179ed19d4659fa15a5d571ea825e1692c",null],
+              ["es/maquina-verdad/",12079,"27c5be93bddc0cc02bc4783cac6c6353886a71f0482bc6e8265b58dbfcc75ef4","5edea7bc3111cca96881ef78769878ca8ea2147af31844060fc610650a857c72",["<table style=\"overflow-wrap:anywhere\">"]],
+              ["en/institutional-records/",8302,"059580ff4f7ac5fff749eb7d4478cd67f8c1fc054ce23b0a9d81c090735c29bb",null,null],
+              ["es/registros-institucionales/",8844,"1dee0ce6d93f8f4b4c95caa35f3de2604e6bfa7f408bc6962e13176535bee482",null,null]
+            ]
+        run: |
+          node - <<'NODE'
+          'use strict';
+          const {get} = require('node:https');
+          const {createHash} = require('node:crypto');
+          const {spawn} = require('node:child_process');
+          const {mkdtempSync, rmSync} = require('node:fs');
+          const {tmpdir} = require('node:os');
+          const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+          const origin = process.env.ORIGIN;
+          const bases = {
+            github:'https://sbu001monterecco.github.io/por-derecho/',
+            'gitlab-root':'https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/',
+            'gitlab-project':'https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/por-derecho-setup-or-gitlab-setup/'
+          };
+          const r2 = JSON.parse(process.env.R2_ROWS);
+          const panels = JSON.parse(process.env.PANEL_PINS);
+          const preMerge = process.env.EVENT==='pull_request';
+          const release = [...r2,...panels.filter(p=>!r2.some(r=>r.path===p[0]))
+            .map(([path,size,digest])=>({kind:'panel',path,lang:path.slice(0,2),size,digest}))];
+          // A PR can verify the deployed R2 baseline. R3 requires a post-merge run.
+          const rows = preMerge ? r2 : release;
+          const marker = 'pd-icalpa79-review-20261218';
+          const check = ok => { if (!ok) throw Error(); };
+          const url = row => bases[origin]+row.path;
+          const select = (lang,kind) => rows.find(r=>r.lang===lang && r.kind===kind);
+          const cache = new Map();
+          let phase = 'snapshot', item = 0;
+
+          // Compare the exact section only on legacy pages. Their other bytes may differ.
+          // GitHub added an exact bilingual LAJ section on 19 December.
+          // Verify the whole served page, its insert and the original R2 bytes.
+          const githubLanding = {
+            "en/icalpa-dip-79-appeal/": {
+              "size": 12738,
+              "full": "677845b1148c42ffd9b3453d03bcf433d85a113f7e84ee90e7147ae72e7c811a",
+              "start": 6021,
+              "end": 7237,
+              "addition": "19471657e10d835caba9c40e65d5de76ba0959f23fc2bbd7bf0f04330923ce18"
+            },
+            "es/icalpa-dip-79-alzada/": {
+              "size": 13262,
+              "full": "4edce2135610722a0c0c95eea60758f0f31bdd12544de59bb86b134f6966f26f",
+              "start": 6079,
+              "end": 7340,
+              "addition": "34a6f28f1540cf6fa61609f672866086289da33d892ca5491f0c6d3929909ef8"
+            }
+          };
+          const landingPin = row => origin === 'github' && row.kind === 'landing'
+            ? githubLanding[row.path] : null;
+          function validateR2(row, raw) {
+            let bytes = raw;
+            const pin = landingPin(row);
+            if (pin) {
+              check(raw.length === pin.size && hash(raw) === pin.full);
+              const insert = raw.subarray(pin.start, pin.end);
+              check(hash(insert) === pin.addition);
+              bytes = Buffer.concat([raw.subarray(0,pin.start), raw.subarray(pin.end)]);
+            }
+            if (row.kind==='insert') {
+              const text = new TextDecoder('utf-8',{fatal:true}).decode(raw);
+              const match = text.match(/<main id="content">\s*(<section id="pd-icalpa79-review-20261218"[\s\S]*?<\/section>)/);
+              check(match && text.split(marker).length===2);
+              bytes = Buffer.from(match[1]);
+            }
+            check(bytes.length===row.size && createHash('sha256').update(bytes).digest('hex')===row.digest);
+          }
+
+          // Immutable URL list. Shared reader shells differ by host. Each panel ends the main
+          // region except for the six separately pinned GitHub Band 2 sections.
+          const githubSuffix = {
+            "en/public-prosecution-communications-proceedings/": "49daaf34c0820a33f164cab22aefdff080ab1bb1644be4102d8e0ec583eda584",
+            "es/fiscalia-comunicaciones-procedimientos/": "43584d9b61289d065b467f038cdb0403d46e8e1be16a0488dc45b24da6eddad3",
+            "en/recovery-restitution-objectives/": "faf9d5bd62a45dd3d7ea5fe3ad9e4502513625965a715923fb7cd85b1936ecf1",
+            "es/objetivos-recuperacion-restitucion/": "e819e2dcf38c4c4f89f6bf20d0055bf49b5a8522851bca8029d87a1a7c5ff0fb",
+            "en/truth-machine/": "ecc7ec2e009a2a7bae380e1310e8e0ba63ac9e0ea88f83567d25ffdb3c48f5ad",
+            "es/maquina-verdad/": "11ad8f96f2bc403a4b9d728f20ac82326c507b6cf17a571ee0e0fb19649adbe8"
+          };
+          const panelMark = 'icalpa-multitrack-ragplus';
+          const hash = b => createHash('sha256').update(b).digest('hex');
+          function panel(spec,raw){
+            const [path,size,digest,full] = spec;
+            if (full && origin==='github') check(hash(raw)===full);
+            const text = new TextDecoder('utf-8',{fatal:true}).decode(raw);
+            if(spec[4])check(JSON.stringify(text.match(/<table\b[^>]*>/gi)||[])===JSON.stringify(spec[4]));
+            const start = '<section id="'+panelMark+'"';
+            const i = text.indexOf(start);
+            check(i>0 && text.indexOf(start,i+1)<0 && !/<base\b/i.test(text));
+            check(text.slice(0,i).match(/<main\b/gi)?.length===1 && text.split('</main>').length===2);
+            const region = Buffer.from(text.slice(i,text.indexOf('</main>')));
+            const tail = region.subarray(size);
+            if (origin === 'github' && Object.hasOwn(githubSuffix, path)) {
+              check(tail.length > 0 && hash(tail) === githubSuffix[path]);
+              check(tail.toString('utf8').startsWith('\n<section id="band2-work-20261222"'));
+            } else {
+              check(tail.length === 0);
+            }
+            const block = new TextDecoder('utf-8',{fatal:true}).decode(region.subarray(0,size));
+            const bytes = Buffer.from(block);
+            check(bytes.length===size && hash(bytes)===digest && block.endsWith('</section>'));
+            check(block.startsWith(start+' lang="'+path.slice(0,2)+'"'));
+            check(!/<(?:script|style|iframe|form|object|embed)\b|\bon\w+\s*=|(?:src|href)="(?:[a-z]+:|\/\/)|REGAGE\d+e\d+|[\w.-]+@[\w.-]+\.\w+|(?<![a-z0-9])1[0-9a-f]{15}(?![a-z0-9])/i.test(block));
+            const ids=Array.from(block.matchAll(/\sid="([^"]+)"/g),x=>x[1]);
+            const unique = new Set(ids);
+            check(ids.length===unique.size && unique.has('icalpa-explorer-title'));
+            const occurrences = new Map();
+            for (const m of text.matchAll(/\sid=(["'])([^"']+)\1/gi))
+              occurrences.set(m[2],(occurrences.get(m[2])||0)+1);
+            check(ids.every(id=>occurrences.get(id)===1));
+            const controls = (block.match(/<summary\b/g)||[]).length;
+            check(controls>0 && controls===(block.match(/<details\b/g)||[]).length);
+            return {block,ids:unique,controls};
+          }
+
+          function connectivity(){
+            const urls=panels.map(p=>bases[origin]+p[0]);
+            const docs=panels.map((p,i)=>panel(p,cache.get(urls[i]).raw));
+            const edges=docs.map(()=>new Set());
+            let links=0,fragments=0,hotspots=0,images=0,summaries=0;
+            docs.forEach(({block,controls},i)=>{
+              summaries+=controls;
+              check((block.match(/<img\b/g)||[]).length===1);
+              for(const m of block.matchAll(/<(a|img)\s[^>]+>/g)){
+                const uri = m[0].match(/\s(?:href|src)="([^"]+)"/)?.[1];
+                check(uri);
+                const abs=new URL(uri,urls[i]), id=abs.hash.slice(1);
+                abs.hash='';
+                const dest=urls.indexOf(abs.href);
+                const visual=select(i%2?'es':'en','tracks');
+                check(dest>=0 || abs.href===url(visual));
+                if(m[1]==='img'){
+                  check(abs.href===url(visual) && /\salt="[^"]*\S[^"]*"/.test(m[0]));
+                  images++;
+                }else{
+                  links++;
+                  if(/^#icalpa-track-/.test(uri) && /\saria-label="[^"]+"/.test(m[0])) hotspots++;
+                }
+                if(id){
+                  check(dest>=0 && docs[dest].ids.has(decodeURIComponent(id)));
+                  fragments++;
+                }
+                if(dest>=0 && dest!==i)edges[i].add(dest);
+              }
+              check(edges[i].has(i^1));
+            });
+            let directed=0,reciprocal=0;
+            edges.forEach((targets,i)=>{
+              const seen=new Set([i]);
+              for(const j of targets){
+                directed++;
+                if(i<j && edges[j].has(i))reciprocal++;
+                check(edges[i^1].has(j^1));
+              }
+              for(let depth=1;depth<=3;depth++){
+                for(const j of Array.from(seen)) for(const k of edges[j])seen.add(k);
+                if(depth===2)check(urls.every((_,k)=>k%2!==i%2 || seen.has(k)));
+              }
+              check(seen.size===34);
+            });
+            for(const i of [30,31])for(let j=i%2;j<20;j+=2)
+              check(edges[i].has(j) && edges[j].has(i));
+            check(links===522 && fragments===282 && hotspots===18 && images===34 &&
+              summaries===52 && directed===254 && reciprocal===97);
+            return {links,fragments,hotspots,images,summaries,directed,reciprocal};
+          }
+
+          function validate(row,raw) {
+            if(row.kind!=='panel')validateR2(row,raw);
+            const p=panels.find(p=>p[0]===row.path);
+            if(p && !preMerge)panel(p,raw);
+          }
+
+          // Only fixed public HTTPS addresses. Never follow a redirect or print a response.
+          function read(row) {
+            return new Promise(resolve=>{
+              const max = ['insert','panel'].includes(row.kind) ? 2000000 : (landingPin(row)?.size ?? row.size);
+              const type = row.path.endsWith('.svg') ? 'image/svg+xml' : 'text/html';
+              const req = get(url(row),{headers:{'Accept-Encoding':'identity','Cache-Control':'no-cache'},
+                  signal:AbortSignal.timeout(12000)},res=>{
+                const fail=()=>{res.destroy();resolve(false);};
+                if(res.statusCode!==200 || (res.headers['content-encoding']||'identity')!=='identity' || (res.headers['content-type']||'').split(';')[0].trim()!==type) return fail();
+                const chunks=[];
+                let length=0;
+                res.on('error',fail);
+                res.on('aborted',fail);
+                res.on('data',chunk=>{length+=chunk.length;if(length>max)fail();else chunks.push(chunk);});
+                res.on('end',()=>{
+                  try {
+                    const raw=Buffer.concat(chunks);
+                    check(res.complete);
+                    validate(row,raw);
+                    cache.set(url(row),{raw,type});
+                    resolve(true);
+                  } catch {resolve(false);}
+                });
+              });
+              req.on('error',()=>resolve(false));
+            });
+          }
+
+          async function poll() {
+            const stop = Date.now()+420000;
+            let tries=0;
+            while(true) {
+              tries++;
+              const missing=[];
+              cache.clear();
+              for(let i=0;i<rows.length;i+=3) {
+                if(Date.now()+12000>stop) throw Error();
+                const group=rows.slice(i,i+3);
+                const replies=await Promise.all(group.map(read));
+                replies.forEach((ok,j)=>{if(!ok)missing.push(i+j+1);});
+              }
+              console.log(JSON.stringify({origin,tries,exact:cache.size,pending:missing}));
+              if(!missing.length)return;
+              if(Date.now()+27000>stop)throw Error();
+              await pause(15000);
+            }
+          }
+
+          // Chrome receives the captured responses at their original URLs over a local
+          // debugging pipe. Block all unrelated resources, scripts and service workers.
+          async function render() {
+            const dir=mkdtempSync(tmpdir()+'/icalpa-r3-');
+            const child=spawn('/usr/bin/google-chrome',[
+              '--headless=new','--no-first-run','--no-default-browser-check','--disable-sync',
+              '--disable-background-networking','--disable-component-update','--disable-extensions',
+              '--host-resolver-rules=MAP * ~NOTFOUND','--no-proxy-server','--remote-debugging-pipe',
+              '--user-data-dir='+dir,'about:blank'
+            ], {env:{HOME:dir,PATH:process.env.PATH,LANG:'C.UTF-8'},stdio:['ignore','ignore','ignore','pipe','pipe']});
+            const pending=new Map();
+            let id=0,sessionId,buffer='',stopped=false;
+            let firstPage=false;
+            function stop(){
+              stopped=true;
+              for(const respond of pending.values())respond({error:true});
+            }
+            child.on('error',stop);
+            child.on('exit',stop);
+            child.stdio[3].on('error',stop);
+            function send(method,params={},session=sessionId) {
+              return new Promise((resolve,reject)=>{
+                check(!stopped);
+                if(!firstPage)phase='startup '+method;
+                const key=++id;
+                const timer=setTimeout(()=>{pending.delete(key);reject(Error());},firstPage ? 8000 : 35000);
+                pending.set(key,r=>{
+                  clearTimeout(timer);pending.delete(key);
+                  if(r.error)reject(Error());else resolve(r.result);
+                });
+                child.stdio[3].write(JSON.stringify({id:key,method,params,sessionId:session})+'\0');
+              });
+            }
+            child.stdio[4].setEncoding('utf8');
+            child.stdio[4].on('error',stop);
+            child.stdio[4].on('data',chunk=>{
+              buffer+=chunk;
+              const parts=buffer.split('\0');
+              buffer=parts.pop();
+              for(const line of parts) {
+                const msg=JSON.parse(line);
+                if(msg.id)pending.get(msg.id)?.(msg);
+                if(msg.method!=='Fetch.requestPaused')continue;
+                const {request,requestId}=msg.params;
+                const hit=request.method==='GET' && cache.get(request.url);
+                const response=hit ? send('Fetch.fulfillRequest',{
+                  requestId,responseCode:200,body:hit.raw.toString('base64'),responseHeaders:[
+                    {name:'Content-Type',value:hit.type+'; charset=utf-8'},
+                    {name:'Content-Security-Policy',value:"default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'"}
+                  ]},msg.sessionId) : send('Fetch.failRequest',{requestId,errorReason:'BlockedByClient'},msg.sessionId);
+                response.catch(()=>{});
+              }
+            });
+            async function evaluate(fn,...args) {
+              const expression='('+String(fn)+')(...'+JSON.stringify(args)+')';
+              const reply=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});
+              check(!reply.exceptionDetails);
+              return reply.result.value;
+            }
+            async function ready(row) {
+              const end=Date.now()+6500;
+              while(Date.now()<end){
+                try {
+                  if(await evaluate(dest=>location.href.split('#')[0]===dest && document.readyState==='complete' && (!location.hash || !!document.getElementById(decodeURIComponent(location.hash.slice(1)))),url(row)))return;
+                } catch {}
+                await pause(80);
+              }
+              throw Error();
+            }
+            async function visit(row){
+              const r=await send('Page.navigate',{url:url(row)});
+              check(!r.errorText);
+              await ready(row);
+            }
+            async function click(dest,scope) {
+              const point=await evaluate((to,root)=>{
+                const a=Array.from(document.querySelectorAll(root+' a[href]')).find(x=>x.href.split('#')[0]===to);
+                if(!a || a.hasAttribute('download') || a.closest('[inert],[hidden],[aria-hidden="true"]'))return null;
+                a.scrollIntoView({block:'center',behavior:'instant'});
+                for(const b of a.getClientRects()) {
+                  const x=b.left+b.width/2, y=b.top+b.height/2;
+                  if(b.width>1 && b.height>1 && document.elementFromPoint(x,y)?.closest('a')===a)return {x,y};
+                }
+                return null;
+              },url(dest),scope);
+              check(point);
+              for(const type of ['mousePressed','mouseReleased'])
+                await send('Input.dispatchMouseEvent',{...point,type,button:'left',clickCount:1});
+              await ready(dest);
+            }
+            // Exercise the changed panels using the browser's native disclosure controls.
+            let interactions=0, toggles=0, readers=0;
+            async function toggle(n,space,expected) {
+              const key=space?{key:' ',code:'Space',windowsVirtualKeyCode:32}:{key:'Enter',code:'Enter',windowsVirtualKeyCode:13};
+              check(await evaluate((id,index)=>{
+                const el=document.getElementById(id).querySelectorAll('details > summary')[index];
+                el.scrollIntoView({block:'center',behavior:'instant'});
+                el.focus();
+                return el===document.activeElement && el.getBoundingClientRect().height>0;
+              },panelMark,n));
+              const text=space?' ':'\r';
+              await send('Input.dispatchKeyEvent',{type:'keyDown',...key,text,unmodifiedText:text});
+              await send('Input.dispatchKeyEvent',{type:'keyUp',...key});
+              check(await evaluate((id,index)=>document.getElementById(id).querySelectorAll('details')[index].open,panelMark,n)===expected);
+              toggles++;
+            }
+            async function fragment(target){
+              const point=await evaluate((id,hash)=>{
+                const a=document.getElementById(id).querySelector('a[href="'+hash+'"]');
+                if(!a || a.hasAttribute('download') || a.closest('[inert],[hidden],[aria-hidden="true"]'))return null;
+                a.scrollIntoView({block:'center',behavior:'instant'});
+                const r=a.getBoundingClientRect(), x=r.left+r.width/2, y=r.top+r.height/2;
+                if(r.width>=24 && r.height>=24 && document.elementFromPoint(x,y)?.closest('a')===a)return {x,y};
+              },panelMark,target);
+              check(point);
+              for(const type of ['mousePressed','mouseReleased'])
+                await send('Input.dispatchMouseEvent',{...point,type,button:'left',clickCount:1});
+              for(let i=0;i<20;i++){
+                if(await evaluate(hash=>location.hash===hash && !!document.getElementById(hash.slice(1)),target)){
+                  interactions++;
+                  return;
+                }
+                await pause(50);
+              }
+              throw Error();
+            }
+            async function changed() {
+              for(const width of [320,390,768,1280]){
+                await send('Emulation.setDeviceMetricsOverride',{width,height:840,deviceScaleFactor:1,mobile:false});
+                for(const lang of ['en','es']){
+                  const route=k=>rows.find(r=>r.path===panels[k+(lang==='en'?0:1)][0]);
+                  const bank=route(10),roadmap=route(24),truth=route(30);
+                  for(const row of [truth,bank,roadmap]){
+                    item=rows.indexOf(row)+1;
+                    phase='reader';
+                    await visit(row);
+                    const kind=row===truth?'truth':row===bank?'bank':'map';
+                    check(await evaluate((id,kind,lang)=>{
+                      const root=document.getElementById(id);
+                      if(!root || root.lang!==lang || document.querySelectorAll('#'+id).length!==1 ||
+                        !root.querySelector('h2')?.innerText.trim() || root.clientWidth<1 ||
+                        root.getBoundingClientRect().width>innerWidth+1)return false;
+                      const visible=root.querySelectorAll('details[open]').length;
+                      const controls=root.querySelectorAll('details > summary').length;
+                      if(kind==='map')return visible===9 && controls===9 &&
+                        Array.from(root.querySelectorAll('details > summary')).every(s=>{
+                          const key=s.id.replace('icalpa-track-','');
+                          const m=document.getElementById('icalpa-map-'+key);
+                          return m?.getAttribute('href')==='#'+s.id && !!s.parentElement.querySelector('a[href="#'+m.id+'"]');
+                        });
+                      return !visible && controls===(kind==='truth'?2:1);
+                    },panelMark,kind,lang));
+                    phase='keyboard';
+                    const index=kind==='truth'?1:0;
+                    await toggle(index,false,kind!=='map');
+                    phase='reader-image';
+                    check(await evaluate(async(id,expected,kind)=>{
+                      const panel=document.getElementById(id), image=panel.querySelector('img');
+                      image.scrollIntoView({block:'center',behavior:'instant'});
+                      await image.decode();
+                      const links=panel.querySelectorAll('details')[1]?.querySelectorAll('a[href]');
+                      if(kind==='truth' && (links?.length!==10 || !Array.from(links).every(a=>a.getClientRects().length && a.innerText.trim())))return false;
+                      return image.src===expected && !!image.alt.trim() && image.naturalWidth>0 && image.width>0;
+                    },panelMark,url(select(lang,'tracks')),kind));
+                    await toggle(index,true,kind==='map');
+                    readers++;
+                  }
+                  phase='truth-return';
+                  await visit(truth);
+                  await toggle(1,false,true);
+                  await click(bank,'#'+panelMark+' > details:nth-of-type(2)');
+                  interactions++;
+                  phase='bank-track';
+                  await click(roadmap,'#'+panelMark);
+                  check(await evaluate(()=>location.hash==='#icalpa-track-bank' &&
+                    document.getElementById('icalpa-track-bank')?.parentElement.open===true));
+                  interactions++;
+                  phase='back-to-map';
+                  await fragment('#icalpa-map-bank');
+                  phase='map-hotspot';
+                  await fragment('#icalpa-track-bank');
+                }
+              }
+              check(interactions===32 && toggles===56 && readers===24);
+              return {interactions,toggles,readers};
+            }
+
+            try {
+              check(!!(await send('Browser.getVersion')).protocolVersion);
+              const target=await send('Target.createTarget',{url:'about:blank'});
+              sessionId=(await send('Target.attachToTarget',{targetId:target.targetId,flatten:true})).sessionId;
+              await send('Page.enable');
+              await send('Network.enable');
+              await send('Network.setCacheDisabled',{cacheDisabled:true});
+              await send('Fetch.enable',{patterns:[{urlPattern:'*'}]});
+              for(const width of [390,1280]) {
+                await send('Emulation.setDeviceMetricsOverride',{width,height:840,deviceScaleFactor:1,mobile:false});
+                for(const row of rows.filter(x=>x.kind==='insert')) {
+                  firstPage=true;
+                  item=rows.indexOf(row)+1;
+                  phase='historical-insert';
+                  await visit(row);
+                  check(await evaluate(m=>document.querySelector('main#content > section:first-child')?.id===m &&
+                    document.querySelectorAll('#'+m).length===1 && !!document.querySelector('#'+m+' h2')?.innerText.trim(),marker));
+                  await click(select(row.lang,'landing'),'#'+marker);
+                  phase='return';
+                  await click(row,'body');
+                }
+                for(const lang of ['es','en']) {
+                  const landing=select(lang,'landing');
+                  item=rows.indexOf(landing)+1;
+                  phase='language';
+                  await visit(landing);
+                  await click(select(lang==='es'?'en':'es','landing'),'body');
+                  for(const kind of ['band2','tracks']) {
+                    phase=kind;
+                    const chart=select(lang,kind);
+                    await visit(landing);
+                    check(await evaluate(async (lang,src)=>{
+                      const img=Array.from(document.images).find(i=>i.src===src);
+                      if(!img)return false;
+                      img.scrollIntoView({block:'center',behavior:'instant'});
+                      await img.decode();
+                      return document.documentElement.lang===lang && !!document.querySelector('h1')?.innerText.trim()
+                        && document.documentElement.scrollWidth<=innerWidth+2 && img.complete && img.naturalWidth>0
+                        && img.naturalHeight>0 && img.width>0 && img.height>0 && !!img.alt.trim();
+                    },lang,url(chart)));
+                    await click(chart,'body');
+                    check(await evaluate(()=>document.documentElement.localName==='svg' &&
+                      document.documentElement.getBoundingClientRect().width>0 && document.querySelectorAll('text').length>1));
+                  }
+                }
+              }
+              return preMerge ? null : await changed();
+            } finally {
+              child.kill();
+              await pause(200);
+              rmSync(dir,{recursive:true,force:true,maxRetries:2});
+            }
+          }
+
+          async function main(){
+            check(Object.hasOwn(bases,origin) && r2.length===10 && panels.length===34 &&
+              ['pull_request','push','workflow_dispatch'].includes(process.env.EVENT) &&
+              release.length===40 && new Set(release.map(url)).size===40 &&
+              rows.length===(preMerge?10:40) && new Set(rows.map(url)).size===rows.length &&
+              r2.filter(r=>r.kind==='insert').length===4 && panels.filter(p=>p[3]).length===6 &&
+              panels.reduce((n,p)=>n+(p[4]?.length||0),0)===5);
+            await poll();
+            phase='connectivity';
+            const navigation=preMerge?null:connectivity();
+            let controls;
+            phase='chrome';
+            try {controls=await render();}
+            catch(e) {
+              // Only restart a failed cold start, before visiting ANY page.
+              // Keep every response digest, viewport and navigation assertion mandatory.
+              if(item!==0 || !phase.startsWith('startup '))throw e;
+              console.log(JSON.stringify({origin,phase,restartingBeforeFirstPage:true}));
+              controls=await render();
+            }
+            if(preMerge){
+              check(controls===null);
+              console.log(JSON.stringify({origin,scope:'R2 baseline only',urls:10,inserts:4,exact:6,widths:[390,1280],clicks:28}));
+              return;
+            }
+            check(controls && navigation);
+            console.log(JSON.stringify({origin,checked:new Date().toISOString(),urls:40,exact:6,inserts:4,panels:34,tables:5,wholeReaders:origin==='github'?6:0,widths:[390,1280],clicks:28,navigation,readerWidths:[320,390,768,1280],controls}));
+          }
+          main().catch(()=>{console.error(JSON.stringify({origin,phase,item,verified:false}));process.exitCode=1;});
+          NODE

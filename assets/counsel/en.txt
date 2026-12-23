@@ -1,0 +1,524 @@
+SUN PARK  |  36/2012  |  PD-SP-COUNSEL-20261214-001  |  EN
+
+Document cut-off 14 December 2026. Por Derecho seeks a different judge. A recusal filing is unverified here. DP 1901/2026 records a sobreseimiento libre and DP 1956/2026 a provisional dismissal. Check scope and finality separately. The historical register may omit later decisions.
+
+Reference links
+https://sbu001monterecco.github.io/por-derecho/assets/counsel/en.txt
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/
+
+PUBLIC DOSSIER · 30 RECORDS · 66 REFERENCES
+
+Reading check. This file ends with END / 30 / 66. If that marker is missing the text may be partial. Distinguish the summaries from their sources. A reference to a pleading does not establish filing. Confidential material is outside this edition.
+
+Reference guide · https://sbu001monterecco.github.io/por-derecho/en/counsel-desk/
+
+Appeals and standing · PD-SP36-01, PD-SP36-16, PD-SP36-17
+
+Criminal matters and closures · PD-SP36-19, PD-SP36-20, PD-SP36-21
+
+Recusal and fees · PD-SP36-14, PD-SP36-15, PD-SP36-16
+
+Property, title and charges · PD-SP36-02, PD-SP36-04, PD-SP36-06, PD-SP36-18, PD-SP36-29
+
+Sale, debt and implementation · PD-SP36-03, PD-SP36-04, PD-SP36-05, PD-SP36-06, PD-SP36-29
+
+Companies and beneficial ownership · PD-SP36-07, PD-SP36-08, PD-SP36-09, PD-SP36-13
+
+Loans and incentives · PD-SP36-10, PD-SP36-11, PD-SP36-12, PD-SP36-22
+
+Requests and public oversight · PD-SP36-13, PD-SP36-21, PD-SP36-23, PD-SP36-24, PD-SP36-25
+
+Owners, advisers and operations · PD-SP36-26, PD-SP36-27, PD-SP36-28, PD-SP36-30
+
+RECORDS AND LIMITS
+
+PD-SP36-01  |  Aweswell Limited  |  2018 – 2025  |  Document summary
+Aweswell appeared in 2018 and survived a challenge to its participation in 2019. On 12 September 2025 the court distinguished its role as sole shareholder from creditor status when considering removal of the administrator.
+Limit or contrary reading · Appearance leaves the right to sue on behalf of the estate to be determined.
+Locator · R05 / R09
+Question · Who may pursue each remedy, and for whose benefit?
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item01
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item01
+Sources · R05, R09
+
+PD-SP36-02  |  Luchy Playa Blanca, S.L.U. (LPB)  |  2012 – 2022  |  Document summary
+LPB is the debtor. Liquidation opened on 19 December 2017. Operating the complex as one hotel does not determine ownership of each property or which third-party rights survived.
+The 31 premises and pool properties are described separately from the 159 properties transferred in payment of debt.
+Limit or contrary reading · The plan shows 220 accommodation units. The July 2021 count of 262 properties does not certify current ownership.
+Locator · Nine-block plan. July 2021 breakdown.
+Question · Match the inventory to the deed and registry entries in force at each transaction.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item02
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item02
+Sources · map, split, fees, e1
+
+PD-SP36-03  |  Francisco de Borja Rodríguez-Batllori Laffitte  |  28.11.2018  |  Document summary
+The administrator acted for LPB in deed 2150. The 16 April plan set conditions for a sale of the facilities. Authority to sell and authority to release rights attached to other properties are separate questions.
+Limit or contrary reading · Check the rights linked to other properties separately from the sale of commercial premises and pools.
+Locator · Deed 2150. Plan of 16 April 2018.
+Question · Identify authority, consideration, recipient and registry entry for each asset.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item03
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item03
+Sources · e1, e3, p25
+
+PD-SP36-04  |  Tías Land Registry and Commercial Court No. 1  |  2018 – 2020  |  Document summary
+On 9 January 2019 the Registry partially suspended registration. On 24 October the court refused to validate the separate sale and set aside the 12 December 2018 direction. The 12 May 2020 order confirmed that decision.
+Limit or contrary reading · Suspension was partial. Refusal to validate the sale cannot establish cancellation of every entry.
+Locator · Registry qualification of 9 January 2019. Orders of 24 October 2019 and 12 May 2020.
+Question · Which entries were made or corrected? Cancellation of all 31 transactions cannot be assumed.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item04
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item04
+Sources · e3, e4, e5, p25
+
+PD-SP36-05  |  Commercial Court No. 1 and CAM  |  18.05.2021  |  Document summary
+The court approved the proposal from Construcciones Acosta Matos, S.A. (CAM). It also recorded a third party’s €14.8 million interest and the absence of the required €735,694.02 deposit. That figure does not represent a completed alternative sale.
+Limit or contrary reading · The alternative lacked the required deposit. Gross price comparisons cannot measure harm.
+Locator · PD-SP-EV-05 / PD-SP-EV-06 / Por Derecho · 2021–22
+Question · Identify changes in assets, charges and terms since 2019 before comparing the orders.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item05
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item05
+Sources · e5, e6, title
+
+PD-SP36-06  |  LPB and CAM  |  21.02.2022  |  Document summary
+The deed records 159 apartments and €13,168,082.02 of debt as consideration (p. 28). Pages 12 and 19 include the range 8,561–8,563. Page one of both 2022 reports jumps from 8,561 to 8,563. The discrepancy could be a transcription issue.
+The deed says “8.561 a 8.563”. Each report says “8.561, 8.563”. The lists contain 159, 158 and 158 properties. Only property 8,562 differs. The six amounts total €13,065,186.68. Increasing first-ranking default interest from €3,079,104.66 to the €3,182,000 cap adds €102,895.34 and reconciles the total.
+Limit or contrary reading · A repeated transcription error could explain the gap. A list alone proves no theft, loss or current title. Actual interest requires daily settlement figures.
+Locator · Deed 457, pp. 12, 19 and 28–29. Reports dated 25 January and 25 April 2022, p. 1 of each.
+Correction · 2026-12-14 · The comparison separates the report dates and distinguishes the interest cap from actual settlement.
+Question · Trace property 8,562 through title, registration and debt release. Debt discharged is distinct from cash received.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item06
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item06
+Sources · e7, title, crime
+
+PD-SP36-07  |  CAM and Hotel New Trend, S.L.U. (HNT)  |  30.10.2022  |  Document summary
+The BORME notice identifies Sun Park as the business unit which both companies approved transferring to HNT for conversion and operation as MYND Yaiza. Laura Patricia Acosta Matos signed as CAM’s board secretary and HNT’s sole director.
+Limit or contrary reading · The notice identifies the business unit. Each property and charge needs its own title check.
+Locator · BORME-C-2022-7271 / Por Derecho · 2021–22
+Question · Match the plan, transfer deed and schedules against each property’s title and charges.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item07
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item07
+Sources · bo1, title
+
+PD-SP36-08  |  Grupo Patrimonial Acosta Matos, S.L.  |  2023 – 2025  |  Document summary
+The 2023 CAM demerger identifies five recipients. The entry of 19 June 2024 names Grupo Patrimonial Acosta Matos as HNT’s sole shareholder. RICPE’s accounts also describe its guarantee and pledges from the borrower.
+Limit or contrary reading · The entry identifies the sole shareholder. Beneficial ownership and liability require separate evidence.
+Locator · BORME-C-2023-6632 / BORME · 287289 / RICPE 2025 · HNT (4) / Q31 · RCTIR
+Question · Identify the successor to each liability. Corporate shareholding and beneficial ownership are different questions.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item08
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item08
+Sources · bo2, bo3, ac, control_today
+
+PD-SP36-09  |  MYND Yaiza · Grupo Acosta Matos · Canarian Hospitality  |  undated  |  Attributed account
+The group’s project page describes Hotel New Trend, S.L. as owner and Grupo Acosta Matos, S.L. as operator. MYND’s terms identify Canarian Hospitality, S.L. as website proprietor. These descriptions concern different roles.
+Limit or contrary reading · Commercial descriptions do not establish who collected payment. Group turnover cannot measure hotel receipts.
+Locator · Acosta Matos · MYND Yaiza / MYND · § 1 / BORME-C-2022-7271
+Question · Who contracted for accommodation, invoiced, collected and settled each season’s revenues?
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item09
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item09
+Sources · h1, h2, bo1
+
+PD-SP36-10  |  RIC Private Equity Investment Partners, S.C.R., S.A. (RICPE)  |  2022 – 2023  |  Attributed account
+The 2025 accounts identify Hotel New Trend, S.L. as borrower. The two facilities total €6,573,703.10. The second was drawn in June and July 2023. The €6,570,713.56 prospectus total leaves €2,989.54 to reconcile.
+Two participating loans. Series F, 16 December 2022, €1,598,849.32. Series G, 21 June 2023, €2,818,523.76 and 19 July 2023, €2,156,330.02.
+Limit or contrary reading · The prospectus and accounts differ by €2,989.54. Financing establishes neither ultimate use nor loss.
+Locator · RICPE 2025 accounts, financing table and HNT (4) detail, PDF p. 26.
+The link targets the loan table. For individual drawdowns, also check printed p. 31 of the 2025 report and confirm the pagination of the copy used.
+Correction · 2026-12-14 · The second facility was drawn in June and July 2023. Assigning the whole amount to June is incorrect.
+Question · Check agreements, drawdowns, security, use and repayment. Financing does not measure a loss.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item10
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item10
+Sources · ac, p24, cnmv
+
+PD-SP36-11  |  Canary Islands Government and AEAT  |  17.11 – 01.12.2022  |  Document summary
+Government item F.O.D. 25 records approval on 1 December of eligibility for a RICPE issue. The issuer links the project to Decree 224/2022 and an AEAT report of 17 November. The published government item does not specify those conditions.
+Limit or contrary reading · The issuer identifies the decree and report. Their full terms and covered series remain to be verified.
+Locator · F.O.D. 25, p. 7. Issuer presentation, p. 25.
+Question · Obtain the full instruments, limits and covered series. Tax eligibility does not establish title.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item11
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item11
+Sources · gov, commercial2, p23
+
+PD-SP36-12  |  Spanish Ministry of Finance and Public Administration  |  26.05.2023  |  Document summary
+The BOE lists HNT in Yaiza with €11,469,714 of investment, an award of €3,440,914.20 and 60 jobs in the conditions table. The incentive and the participating loans are separate records.
+Limit or contrary reading · The award does not establish payment, jobs delivered or double funding. Check disbursement and compliance records.
+Locator · BOE-A-2023-12305, PDF p. 5, row GC/836/P06.
+Question · Verify eligible spending, disbursement, jobs and checks. Do not add the award to the loans as cash received.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item12
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item12
+Sources · bo4, p17, p18, p20
+
+PD-SP36-13  |  Justice Ministry · RCTIR  |  08 – 14.12.2026  |  Document summary
+Access to HNT’s beneficial ownership information was requested on 8 December. The Directorate-General for Legal Security and Public Faith refused access on 11 December. An administrative appeal and supporting submission were registered on 14 December.
+Limit or contrary reading · The refusal concerns access. The appeal identifies no beneficial owner.
+Locator · DGSJFP · 2026 / Q31 · RCTIR / BORME · 287289
+Question · The refusal concerns access. What will the authority decide and what information will be released?
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item13
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item13
+Sources · p26, control_today, bo3
+
+PD-SP36-14  |  Judge and review of fees  |  25.01 – 24.02.2021  |  Document summary
+The administrator sought extra time and continuing fees. Point two of Aweswell’s 15 February reply referred to section IV of the administrator’s request about Bankia. The fifth recital records broader agreement. The operative order extended liquidation for one year.
+We seek recusal of the judge in this case. Filing is unverified here. Admission, transfer, a stay, a decision and implementation each require a separate record. Point two supports the Bankia litigation without expressly approving fees in that passage.
+Limit or contrary reading · The fifth recital records wider consent and the reasons support a possible implied authorisation. A present personal interest still requires proof.
+Locator · 25 January 2021, section IV and prayer. 15 February, point two. 24 February, fifth recital, reasons and operative part.
+Por Derecho seeks recusal. Filing, admission, service on the other parties, stay, decision and implementation unverified.
+Correction · 2026-12-14 · Section IV belongs to the administrator’s 25 January filing. Aweswell refers to it in point two on 15 February.
+Question · Would any outstanding decision require the judge to assess his own conduct? What specific, present personal interest can be shown?
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item14
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item14
+Sources · judge, fees, tc, lopj, R09
+
+PD-SP36-15  |  Administrator and court  |  2018 – 2025  |  Document summary
+The reports repeat 27 due dates from March 2018 to May 2020, totalling €134,511.69 before IGIC. All precede the 2021 request. The court required a breakdown on 8 July 2021. Its February reasons support an argument for implied authorisation.
+Distinguish judicial authority for remuneration from authority to instruct a transfer. For each payment match the service period, governing order, bank mandate, date and recipient.
+Limit or contrary reading · The July direction shows scrutiny. A due date cannot establish accrual, individual authority or a bank payment.
+Locator · Reports dated 25 January and 25 April 2022, pp. 2–3. Direction of 8 July 2021.
+Question · Match each service month to its authority, bank date and recipient. What, if anything, remains unexamined?
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item15
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item15
+Sources · judge, fees, law, R09
+
+PD-SP36-16  |  Las Palmas Provincial Court · Section Four  |  2025 – 2026  |  Document summary
+Appeals 3304/2025 and 3319/2025 were joined on administrator removal. Appeal 421/2026 concerns standing to pursue the estate claim. Appeal 2523/2025 concerns insolvency classification. Recusal follows a separate procedure.
+Limit or contrary reading · Joinder determines neither the merits nor each appellant’s standing.
+Locator · AP · Sección 4 / RPL 3304/2025 / R30 / F15
+Question · Identify what the court received and what each party could challenge in each appeal.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item16
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item16
+Sources · ap, p7, R30, F15
+
+PD-SP36-17  |  Aweswell, LPB and administrator  |  2024 – 2026  |  Open question
+The claim sought €110,956.97 for the estate. Judgment 4/2026 dismissed it for lack of standing. Aweswell appealed on 23 February. A direction signed on 6 April and notified on 7 April recorded the appeal as duly filed. This is not a payment award.
+Limit or contrary reading · Dismissal for lack of standing did not quantify loss. The judgment awarded no amount to the estate.
+Locator · Judgment 4/2026 and direction of 6 April 2026.
+Question · Who has standing and what net loss can be attributed to an identified act? Remove any double counting.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item17
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item17
+Sources · F13, F15, F18, fees
+
+PD-SP36-18  |  Owners and third-party rights  |  undated  |  Open question
+Start with the owner and date, possession, charges, rights of use, consideration and beneficiary. Returning third-party property held by the debtor requires the statutory conditions to be met. A list omission alone is insufficient.
+Identify who owned the right on the relevant date and who can claim for the estate or for direct injury. No single claimant is established for every item.
+Limit or contrary reading · The omission cannot identify the claimant. Third-party rights, estate claims and direct injury have separate requirements.
+Locator · TRLC · 94–98, 239 / Ley 16/2022 · DT 1 / Por Derecho · 262 / PD-SP-EV-07
+Question · Separate an owner’s right, loss to the estate and direct loss. Check the law applicable at the time, limitation, earlier rulings and defences.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item18
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item18
+Sources · tr, tt, map, e7
+
+PD-SP36-19  |  Canary Islands prosecution service and investigating courts  |  2026  |  Document summary
+DIP 2/2026 was closed on 6 March. In DP 1901/2026 the 14 September order directed sobreseimiento libre. DP 1956/2026 records a provisional dismissal. Each has a separate scope.
+Limit or contrary reading · Check allocation, scope and finality. Provisional dismissal does not establish reopening. The other dismissal cannot identify the originating submission on its own.
+Locator · DIP 2/2026, decree of 6 March. DP 1901/2026, order of 14 September. DP 1956/2026, provisional dismissal.
+Correction · 2026-12-14 · The two dismissals and prosecutorial closure are separate.
+Question · Check originating submission, referral, scope and finality. Do not assign an outcome to reference 24 without a verified match.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item19
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item19
+Sources · dp1901, dp1956, p0, e8, e9, p3
+
+PD-SP36-20  |  Complaint reference 24 and the competent court  |  18 / 25.06.2026  |  Open question
+Por Derecho seeks investigation of whether a knowingly unjust ruling was issued or the separate test under Article 447 is met. For each economic transaction we seek the authority exercised, act, recipient, specific statutory conduct and any damage. Allocation of the complaint to the Canary Islands High Court is unverified here.
+Reference 24 identifies the June complaint. It cannot establish a recusal filing.
+Limit or contrary reading · Allocation of reference 24 remains unverified here. An adverse ruling establishes neither an offence nor knowledge of injustice.
+Locator · Complaint of 18 June 2026, reference 24, and supplement of 25 June 2026.
+Question · What did the decision-maker know then, and what tenable interpretation was available? An adverse ruling does not establish a crime.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item20
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item20
+Sources · dp1901, dp1956, crime, penal, e8, e9
+
+PD-SP36-21  |  Judicial Council and prosecution inspectorate  |  2026  |  Document summary
+In the Judicial Council proceedings, DI 169/2026 was archived in May and that position maintained in July. Appeal 286/2026 is separate. In the prosecution inspectorate, reconsideration of the closure of E.G. 745/2026 was rejected on 29 September.
+Limit or contrary reading · An appeal alone does not reverse closure. Recusal from this case is distinct from removal from judicial office.
+Locator · DI 169/2026, appeal 286/2026 and E.G. 745/2026. The GitLab page records the later ruling.
+The GitLab entry includes a later update. Compare the dates before relying on the GitHub version.
+Correction · 2026-12-14 · The record includes the inspectorate’s subsequent 29 September decision.
+Question · Identify the documents each body examined. Removal from judicial office requires its own legal basis and decision.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item21
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item21
+Sources · p8, p3, lopj
+
+PD-SP36-22  |  CNMV and issuer  |  2021 – 2026  |  Document summary
+The published record describes a January 2021 communication and file ED/36/2021. A 2026 response confirms supervisory activity. RICPE’s registration and supervision do not certify title to individual properties.
+Limit or contrary reading · Supervision alone establishes neither a sanction nor approval of each transaction.
+Locator · CNMV · ED/36/2021 / CNMV · 295 / 07.2021
+Question · Check the precise notice, recipient, enquiries and response to each point.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item22
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item22
+Sources · p21, cnmv, split
+
+PD-SP36-23  |  Yaiza municipal authority and Lanzarote island council  |  2026  |  Document summary
+The transparency authority partly upheld a request for access to three municipal files. A separate challenge about island file 18735/2026 also records a favourable reply on point four.
+Limit or contrary reading · Point four received a favourable reply. An access decision cannot establish title.
+Locator · Yaiza · R2026000054 / Cabildo · 18735/2026
+Question · Match applicants, plans, authorisations and conditions to properties and dates. A licence is not evidence of title.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item23
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item23
+Sources · p15, p16
+
+PD-SP36-24  |  Canary Islands audit and internal control bodies  |  26.06 – 19.08.2026  |  Document summary
+The regional external audit body declined to open an audit. The internal control authority’s responses distinguished referral of information, RIC eligibility and a request for a general audit.
+Limit or contrary reading · Declining an audit leaves compliance with the award conditions unresolved.
+Locator · Audiencia de Cuentas / Intervención · 699645 / GC/836/P06
+Question · Determine whether any specific cost or payment was checked. Declining an audit does not decide the project’s compliance.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item24
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item24
+Sources · p12, p13, p17
+
+PD-SP36-25  |  Ángel Víctor Torres and Román Rodríguez  |  11.2020 / 14.09.2022  |  Attributed account
+Press coverage reported Ángel Víctor Torres’s support for the RICPE initiative in 2020. In 2022 Román Rodríguez discussed indirect investment through the RIC. These statements provide context for examining administrative decisions.
+Limit or contrary reading · Public support establishes no party funding, personal benefit or agreement on the application.
+Locator · Diario de Avisos · 2020 / Gobierno de Canarias · 14.09.2022 / Gobierno de Canarias · F.O.D. 25
+Question · Verify competence and signed acts separately. These statements do not establish party funding or a decision on a specific award.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item25
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item25
+Sources · pol1, pol2, gov
+
+PD-SP36-26  |  Owners’ community  |  2011 – 2018  |  Attributed account
+The Por Derecho record identifies Francisco Mario Matos Matas in community administration, Antonio Cogolludo Rojas in representation and Shaila María Cogolludo Ramos in communications and voting. Each document must be read individually.
+Limit or contrary reading · Check the mandate for each act. Community authority alone cannot establish power over an individually owned property.
+Locator · Por Derecho · 03 / Por Derecho · 01 / Por Derecho · 262
+Question · Check mandates, notice, voting shares, debt, votes, keys and security instructions. Separate common areas from private property.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item26
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item26
+Sources · comm, roles, map
+
+PD-SP36-27  |  José Daniel Acosta Matos and Laura Patricia Acosta Matos  |  2018 – 2022  |  Attributed account
+The dossier records accounts of visits by José Daniel before 7 June 2018 and a later community presidency. It does not establish his presence that day. It distinguishes Laura Patricia’s buyer representation from the roles published in 2022.
+Limit or contrary reading · Earlier visits do not establish presence on 7 June. Family ties cannot prove instructions or coordination.
+Locator · Por Derecho · 01 / Por Derecho · CAM / BORME-C-2022-7271
+Question · Attribute each instruction to its author with date, authority and evidence. A family link or surname cannot supply that evidence.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item27
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item27
+Sources · roles, control, bo1
+
+PD-SP36-28  |  PwC and Carlos Saavedra Rodríguez  |  26.04.2016  |  Attributed account
+The April meeting record attributes representation of unit 708, property 8,557, to Carlos Saavedra. Enquiries must distinguish each professional, client, firm and team at each date.
+Limit or contrary reading · Representing one unit does not establish what others or their teams knew.
+Locator · 26.04.2016 / PwC / Por Derecho · 03
+Question · Check the mandate and information flow before attributing knowledge or a conflict to anyone else.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item28
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item28
+Sources · pw, pw2, comm
+
+PD-SP36-29  |  Bankia and CAM  |  2017 – 2021  |  Attributed account
+The certificate of 20 October 2017 records secured claims assigned to CAM. The proposed swap litigation is a separate issue. Taking an assignment of mortgage debt does not by itself establish ownership of the underlying property.
+Limit or contrary reading · An assignment of mortgage debt alone does not transfer title to the property.
+Locator · Bankia / Por Derecho · CAM / PD-SP-EV-07
+Question · Match assignments, balances, interest and security to each property and release.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item29
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item29
+Sources · bank, control, e7
+
+PD-SP36-30  |  Commercial alternatives · ONA, Meeting Point and FTI  |  2018 – 2020  |  Open question
+Gil Marer maintains that a funded exit was available with ONA as the proposed operating partner. Separately, Meeting Point and FTI materials refer to the complex’s address. A common address does not establish an executed agreement.
+Limit or contrary reading · The proposed alternative is a party’s account. A shared address cannot establish a contract or loss.
+Locator · ONA / FTI / Meeting Point
+Question · Check binding offers, available funds, contracts, cancellations and net loss to each claimant. Keep the transactions separate.
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-36/#item30
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/sun-park-36/#item30
+Sources · ona, commercial
+
+SOURCE DIRECTORY · External entries include press and corporate sources. Verify authorship and originals.
+
+[R05] Por Derecho · R05
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/#R05
+
+[R09] Por Derecho · R09
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/#R09
+
+[map] Por Derecho · Por Derecho · 262
+https://sbu001monterecco.github.io/por-derecho/en/sun-park-forensic-map-262-properties/
+
+[split] Por Derecho · 07.2021
+https://sbu001monterecco.github.io/por-derecho/en/ric-private-equity-sun-park/#what-the-2021-alert-communicated
+
+[fees] Por Derecho · 36/2012 · 27 vencimientos / 27 maturities
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-administrator-removal-fees/#recusacion-36-2012-20261214
+
+[e1] Por Derecho · PD-SP-EV-01
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-01
+
+[e3] Por Derecho · PD-SP-EV-03
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-03
+
+[p25] Por Derecho · Registro · 2019
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-registry-ob-rem-notice/#chain
+
+[e4] Por Derecho · PD-SP-EV-04
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-04
+
+[e5] Por Derecho · PD-SP-EV-05
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-05
+
+[e6] Por Derecho · PD-SP-EV-06
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-06
+
+[title] Por Derecho · Por Derecho · 2021–22
+https://sbu001monterecco.github.io/por-derecho/en/ric-private-equity-sun-park/#knowledge-decision-title-chain-2021-2022
+
+[e7] Por Derecho · PD-SP-EV-07
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-07
+
+[crime] Por Derecho · Ref. 24
+https://sbu001monterecco.github.io/por-derecho/en/control-24-insolvency-judge-complaint-36-2012/#recusacion-36-2012-20261214
+
+[bo1] External · BORME-C-2022-7271
+https://www.boe.es/buscar/doc.php?id=BORME-C-2022-7271
+
+[bo2] External · BORME-C-2023-6632
+https://www.boe.es/borme/dias/2023/11/10/pdfs/BORME-C-2023-6632.pdf
+
+[bo3] External · BORME · 287289
+https://www.boe.es/borme/dias/2024/06/26/pdfs/BORME-A-2024-122-35.pdf#page=1
+
+[ac] External · RICPE 2025 · HNT (4)
+https://www.cnmv.es/portal/verGesDoc.axd?t=%7B16cf00bd-2c2e-4503-9f7b-c32868c0e0af%7D#page=26
+
+[control_today] Por Derecho · Q31 · RCTIR
+https://sbu001monterecco.github.io/por-derecho/en/ricpe-hnt-gc836-traceability/#q31-rctir-20261214
+
+[h1] External · Acosta Matos · MYND Yaiza
+https://www.acostamatos.com/hoteles/hotel-mynd-yaiza/
+
+[h2] External · MYND · § 1
+https://www.myndhotels.com/es/landing-pro/condiciones-generales/
+
+[p24] Por Derecho · RICPE · 2023
+https://sbu001monterecco.github.io/por-derecho/en/ric-private-equity-sun-park/#ricpe-series-fg-control
+
+[cnmv] External · CNMV · 295
+https://www.cnmv.es/portal/consultas/ecr/sociedad?lang=es&nif=A76335900&vista=3
+
+[gov] External · Gobierno de Canarias · F.O.D. 25
+https://www.gobiernodecanarias.org/cmsgob1/export/sites/transparencia/temas/accion-gobierno-normativa/consejo-gobierno/acuerdos/doc/2022/diciembre/48-orden-del-dia-gobierno-1-diciembre.pdf#page=7
+
+[commercial2] External · RICPE · p. 25
+https://ric.capital/cms/uploads/1687169604-RICPrivateEquityProyectos2023.pdf#page=25
+
+[p23] Por Derecho · RIC · 27.4.D.3º
+https://sbu001monterecco.github.io/por-derecho/en/ricpe-idoneidad-series-f-g/
+
+[bo4] External · BOE-A-2023-12305 · p. 5
+https://www.boe.es/boe/dias/2023/05/26/pdfs/BOE-A-2023-12305.pdf#page=5
+
+[p17] Por Derecho · GC/836/P06
+https://sbu001monterecco.github.io/por-derecho/en/regional-incentives-gc836-p06/#pd-official-documents-20261025
+
+[p18] Por Derecho · CTBG 3929/2026
+https://sbu001monterecco.github.io/por-derecho/en/regional-incentives-gc836-p06/#october-2026-source-reconciliation
+
+[p20] Por Derecho · SNCA / FEDER
+https://sbu001monterecco.github.io/por-derecho/en/snca-eu-funds-traceability/
+
+[p26] Por Derecho · DGSJFP · 2026
+https://sbu001monterecco.github.io/por-derecho/en/institutional-records/#q31-rctir-20261214
+
+[judge] Por Derecho · 36/2012 · 14.12.2026
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-mercantile-court-1/#recusacion-36-2012-20261214
+
+[tc] External · ATC 33/2026 · FJ 2–3
+https://hj.tribunalconstitucional.es/es/Resolucion/Show/32110
+
+[lopj] External · LOPJ · 219, 223, 228
+https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666
+
+[law] External · Ley 25/2015 · DT 3 b
+https://www.boe.es/buscar/act.php?id=BOE-A-2015-8469
+
+[ap] Por Derecho · AP · Sección 4
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-ap-section-4/#recusacion-36-2012-20261214
+
+[p7] Por Derecho · RPL 3304/2025
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-administrator-removal-rpl-3304-2025/#convergence
+
+[R30] Por Derecho · R30
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/#R30
+
+[F15] Por Derecho · F15
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/#F15
+
+[F13] Por Derecho · F13
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/#F13
+
+[F18] Por Derecho · F18
+https://sbu001monterecco.github.io/por-derecho/en/insolvency-36-2012-orders-decisions/#F18
+
+[tr] External · TRLC · 94–98, 239
+https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859
+
+[tt] External · Ley 16/2022 · DT 1
+https://www.boe.es/buscar/act.php?id=BOE-A-2022-14580
+
+[dp1901] Por Derecho · DP 1901/2026
+https://sbu001monterecco.github.io/por-derecho/en/dp-1901-2026/#order-14sep2026
+
+[dp1956] Por Derecho · DP 1956/2026
+https://sbu001monterecco.github.io/por-derecho/en/dp-1956-2026/
+
+[p0] Por Derecho · DIP 2/2026
+https://sbu001monterecco.github.io/por-derecho/en/fiscalia-dip-2-2026/#official-records
+
+[e8] Por Derecho · PD-SP-EV-08
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-08
+
+[e9] Por Derecho · PD-SP-EV-09
+https://sbu001monterecco.github.io/por-derecho/en/accountability-chain-2018-2022/#pd-sp-ev-09
+
+[p3] Por Derecho · E.G. 745/2026
+https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/en/public-prosecution-inspection-exp-gub-745-2026/#current-state-1oct2026
+https://sbu001monterecco.github.io/por-derecho/en/public-prosecution-inspection-exp-gub-745-2026/#filing-completion-20260921
+
+[penal] External · CP · 252, 259, 446, 447
+https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444
+
+[p8] Por Derecho · CGPJ · DI 169/2026
+https://sbu001monterecco.github.io/por-derecho/en/cgpj-permanent-commission-reader-room/#status
+
+[p21] Por Derecho · CNMV · ED/36/2021
+https://sbu001monterecco.github.io/por-derecho/en/institutional-records/#cnmv
+
+[p15] Por Derecho · Yaiza · R2026000054
+https://sbu001monterecco.github.io/por-derecho/en/institutional-records/#yaiza
+
+[p16] Por Derecho · Cabildo · 18735/2026
+https://sbu001monterecco.github.io/por-derecho/en/institutional-records/#communication-PD-SP-EVT-0607
+
+[p12] Por Derecho · Audiencia de Cuentas
+https://sbu001monterecco.github.io/por-derecho/en/canary-islands-external-audit/#decision
+
+[p13] Por Derecho · Intervención · 699645
+https://sbu001monterecco.github.io/por-derecho/en/intervencion-general-699645-2026/
+
+[pol1] External · Diario de Avisos · 2020
+https://diariodeavisos.elespanol.com/2020/11/ric-private-equity-pilotara-con-empresarios-canarios-el-reinicio-y-transformacion-del-sector-turistico/
+
+[pol2] External · Gobierno de Canarias · 14.09.2022
+https://www3.gobiernodecanarias.org/noticias/hemeroteca/category/consejeria-hacienda-presupuestos-y-asuntos-europeos/asuntos-europeos/page/11/
+
+[comm] Por Derecho · Por Derecho · 03
+https://sbu001monterecco.github.io/por-derecho/en/community-instrumentalisation/
+
+[roles] Por Derecho · Por Derecho · 01
+https://sbu001monterecco.github.io/por-derecho/en/#private-actors
+
+[control] Por Derecho · Por Derecho · CAM
+https://sbu001monterecco.github.io/por-derecho/en/cam-creditor-control-shadow-administration-judicial-omission/#capacities
+
+[pw] Por Derecho · 26.04.2016
+https://sbu001monterecco.github.io/por-derecho/en/ric-private-equity-sun-park/#pwc-units-question
+
+[pw2] Por Derecho · PwC
+https://sbu001monterecco.github.io/por-derecho/en/pwc-canarias-carlos-saavedra-sun-park/
+
+[bank] Por Derecho · Bankia
+https://sbu001monterecco.github.io/por-derecho/en/ric-private-equity-sun-park/#bankia-package-separation
+
+[ona] Por Derecho · ONA
+https://sbu001monterecco.github.io/por-derecho/en/ona-hotels-insolvency-exit-36-2012/
+
+[commercial] Por Derecho · FTI / Meeting Point
+https://sbu001monterecco.github.io/por-derecho/en/fti-meeting-point-ricpe-whistleblower-continuity/#chain
+
+Matter and subject directory · https://sbu001monterecco.github.io/por-derecho/assets/counsel/directory.json
+
+END / 30 / 66 · PD-SP-COUNSEL-20261214-001

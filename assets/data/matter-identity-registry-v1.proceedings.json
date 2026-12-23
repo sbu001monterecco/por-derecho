@@ -19,7 +19,7 @@
         "GC-JUD-001"
       ],
       "competent_organ": "PD-SP-I-0001",
-      "nig": "3501647120120000351",
+      "nig": "",
       "procedural_state": "LONG_RUNNING_INSOLVENCY_WITH_MULTIPLE_SECTIONS_AND_APPEALS",
       "identity_boundary": "Exact core insolvency proceeding identity only. Its sections, incidents and appeals remain separate procedural nodes; identity does not transfer facts, knowledge, conduct or legal conclusions between them."
     },
@@ -52,7 +52,7 @@
         "TF-CRI-003"
       ],
       "competent_organ": "PD-SP-I-0037",
-      "nig": "3802343220260002351",
+      "nig": "",
       "procedural_state": "PROVISIONAL_DISMISSAL_MAINTAINED_16JUL2026_REFORM_PARTLY_UPHELD_SUBSIDIARY_APPEAL_ADMITTED_PROCESSING_OPEN",
       "related_master_register_ids": [
         "TF-CIV-001",
@@ -103,7 +103,7 @@
         "GC-FIS-017"
       ],
       "competent_organ": "PD-SP-I-0028",
-      "nig": "3501670220260000245",
+      "nig": "",
       "procedural_state": "ARCHIVED_6_MARCH_2026; APPEAL_STATUS_CORRECTION_COMMUNICATED_11_MARCH; POST_CORRECTION_TREATMENT_NOT_LOCATED; DP1901_PROPAGATION_AUDIT_OPEN",
       "related_master_register_ids": [
         "GC-CRI-008",
@@ -349,7 +349,7 @@
         "Rollo 1010/2018",
         "Auto 804/2018",
         "Order 804/2018",
-        "NIG 3500443220180003508"
+        "LZ-JUD-003"
       ],
       "routes": {
         "es": "/es/arrecife-1103-2018-cadena-procesal/",
@@ -368,7 +368,7 @@
         "Juzgado de Instrucción nº 2 de Arrecife (antiguo Juzgado Mixto nº 7)",
         "Audiencia Provincial de Las Palmas, Sección Segunda"
       ],
-      "nig": "3500443220180003508",
+      "nig": "",
       "proceeding_nodes": [
         {
           "master_register_id": "LZ-JUD-003",
@@ -403,14 +403,14 @@
       "aliases": [
         "DI 248/2018",
         "000248/2018",
-        "NIG 3501670220180002532"
+        "GC-FIS-013"
       ],
       "identity_resolution": "CARET_CONFIRMED",
       "master_register_ids": [
         "GC-FIS-013"
       ],
       "competent_organ": "PD-SP-I-0020",
-      "nig": "3501670220180002532",
+      "nig": "",
       "procedural_state": "ARCHIVED_7_MAY_2019",
       "identity_sources": [
         "Signed DI 248/2018 archive decree dated 7 May 2019",
@@ -425,14 +425,14 @@
       "name": "DI 113/2022 — Fiscalía Provincial de Las Palmas",
       "aliases": [
         "DI 113/2022",
-        "NIG 3501670220220003722"
+        "GC-FIS-014"
       ],
       "identity_resolution": "CARET_CONFIRMED",
       "master_register_ids": [
         "GC-FIS-014"
       ],
       "competent_organ": "PD-SP-I-0020",
-      "nig": "3501670220220003722",
+      "nig": "",
       "procedural_state": "ARCHIVED_8_FEBRUARY_2023_COPY_DECISION_23_FEBRUARY_2026",
       "related_master_register_ids": [
         "LZ-JUD-046"
@@ -475,14 +475,14 @@
       "aliases": [
         "DI 114/2025",
         "DIP 114/2025",
-        "NIG 3501670220250003875"
+        "LZ-FIS-045"
       ],
       "identity_resolution": "CARET_CONFIRMED",
       "master_register_ids": [
         "LZ-FIS-045"
       ],
       "competent_organ": "PD-SP-I-0026",
-      "nig": "3501670220250003875",
+      "nig": "",
       "procedural_state": "ARCHIVED_NOTICE_14_JANUARY_2026_JUDICIAL_REITERATION_PRESERVED",
       "identity_sources": [
         "Official three-page DI 114/2025 decree and notification received 14 January 2026"
@@ -496,14 +496,14 @@
       "aliases": [
         "DIP 20/2026",
         "0000020/2026",
-        "NIG 3803870220260000387"
+        "TF-FIS-007"
       ],
       "identity_resolution": "CARET_CONFIRMED",
       "master_register_ids": [
         "TF-FIS-007"
       ],
       "competent_organ": "PD-SP-I-0027",
-      "nig": "3803870220260000387",
+      "nig": "",
       "procedural_state": "OPENED_AND_TERRITORIALLY_REFERRED_27_JANUARY_2026",
       "related_master_register_ids": [
         "GC-FIS-016"

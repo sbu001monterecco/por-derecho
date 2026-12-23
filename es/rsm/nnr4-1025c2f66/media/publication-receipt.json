@@ -1,0 +1,57 @@
+{
+  "id": "PD-RSM-MEDIA-EXECUTE-20261015-018",
+  "state": "EXACT_PUBLIC_ARTIFACT_VERIFIED_BEFORE_PAGES_PUBLICATION",
+  "prepared_at_utc": "2026-10-15T10:34:03.141106+00:00",
+  "source_control": "PD-RSM-MEDIA-RELEASE-20261015-017",
+  "source_zip_sha256": "a1719cafef12bf5e7a279ae922bc2450f64658d67f390cf44084cc4ee19ffc12",
+  "source_date": "2026-10-15",
+  "user_publication_authorization": "Explicit publication and media distribution instruction in the current conversation",
+  "commit": "d1c5c50d50394fac3ec4e30d9b548ef016f0c922",
+  "pipeline_id": "2950425530",
+  "job_id": "17197990275",
+  "pages_path_prefix": "rsm-media-20261015-018",
+  "main_website_modified": false,
+  "private_sources_published": false,
+  "original_pdfs_unchanged": true,
+  "independent_legal_approval_claimed": false,
+  "factual_merits_adjudicated": false,
+  "media_dispatch_inferred": false,
+  "files": [
+    {
+      "path": "assets/second-pair-eyes.svg",
+      "bytes": 801,
+      "sha256": "807e2e4f805f936c97751be8b475b9a820908eaa518458c0e9407eff515d0b94",
+      "original_source_sha256": "807e2e4f805f936c97751be8b475b9a820908eaa518458c0e9407eff515d0b94"
+    },
+    {
+      "path": "downloads/PD_RSM_ACCESO_Y_CONTINUIDAD_ES_EN_20261015.pdf",
+      "bytes": 53035,
+      "sha256": "3e5b31edcd411ae467e7847ffad1267c7b71cc6e96fa7498ef3630ac1224cad4",
+      "original_source_sha256": "3e5b31edcd411ae467e7847ffad1267c7b71cc6e96fa7498ef3630ac1224cad4"
+    },
+    {
+      "path": "downloads/PD_RSM_MEDIOS_FACILITACION_Y_CAPITAL_ES_20261015.pdf",
+      "bytes": 105141,
+      "sha256": "07c6f7d6ec6b934c7e61bd971394dd7625323b9d4809de8422218a7f6748c398",
+      "original_source_sha256": "07c6f7d6ec6b934c7e61bd971394dd7625323b9d4809de8422218a7f6748c398"
+    },
+    {
+      "path": "downloads/PD_RSM_MEDIOS_TRES_MINUTOS_ES_EN_20261015.pdf",
+      "bytes": 81456,
+      "sha256": "3e07f1b93831a07d486d9cd4d86034cd6f1dbd4d31e0efc2163ae14d38a968cd",
+      "original_source_sha256": "3e07f1b93831a07d486d9cd4d86034cd6f1dbd4d31e0efc2163ae14d38a968cd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 17879,
+      "sha256": "d406cff416e049164d73beec7088eb0403690444fda5b672955b16e03b206be0",
+      "original_source_sha256": "48850ea0f95db47322254407d15bb8dfc61f72ccd4a69b8f22d319dbe3c219b7"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 1081,
+      "sha256": "3bedf0e8eeef804aecf559322a62ae2f49512d22cdc1e3c6f2c4c3044b57b2ce",
+      "original_source_sha256": "3bedf0e8eeef804aecf559322a62ae2f49512d22cdc1e3c6f2c4c3044b57b2ce"
+    }
+  ]
+}

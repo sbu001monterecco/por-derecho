@@ -1,0 +1,547 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-INTEGRATION-20261222-001",
+  "control_date": "2026-12-22",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Connect 23 existing route pairs to the appellate decision, primary sources, limits, adverse evidence and recovery questions. Existing redacted publication unchanged.",
+  "expected_routes": {
+    "en": [
+      "en/asset-recovery-situation-room/index.html",
+      "en/caixabank-valencia-claim/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+      "en/cuatrecasas-sun-park/index.html",
+      "en/index.html",
+      "en/insolvency-36-2012-ac-opposition-lpb-appeal-september-2026/index.html",
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/insolvency-36-2012-insolvency-administrator/index.html",
+      "en/insolvency-36-2012-institutional-accountability/index.html",
+      "en/insolvency-36-2012-laj/index.html",
+      "en/insolvency-36-2012-registry-ob-rem-notice/index.html",
+      "en/lender-of-record/index.html",
+      "en/ph122-cerberus-haya-bankia-external-perimeter/index.html",
+      "en/prosecutorial-professional-evidence-pwc-grant-thornton-rsm/index.html",
+      "en/public-authority-unitary-case-reconstruction/index.html",
+      "en/public-prosecution-communications-proceedings/index.html",
+      "en/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "en/r33-truth-machine-visual/index.html",
+      "en/recovery-command-center/index.html",
+      "en/recovery-restitution-objectives/index.html",
+      "en/sun-park-material-control-chronology/index.html",
+      "en/truth-machine/index.html"
+    ],
+    "es": [
+      "es/acreedor-de-registro/index.html",
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+      "es/centro-mando-recuperacion/index.html",
+      "es/concurso-36-2012-administrador-concursal/index.html",
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/concurso-36-2012-aviso-registro-ob-rem/index.html",
+      "es/concurso-36-2012-laj/index.html",
+      "es/concurso-36-2012-oposicion-ac-apelacion-lpb-septiembre-2026/index.html",
+      "es/concurso-36-2012-responsabilidad-institucional/index.html",
+      "es/cronologia-control-material-sun-park/index.html",
+      "es/cuatrecasas-sun-park/index.html",
+      "es/fiscalia-comunicaciones-procedimientos/index.html",
+      "es/fiscalia-evidencia-profesional-pwc-grant-thornton-rsm/index.html",
+      "es/index.html",
+      "es/maquina-verdad/index.html",
+      "es/objetivos-recuperacion-restitucion/index.html",
+      "es/perimetro-ph122-cerberus-haya-bankia-externo/index.html",
+      "es/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "es/r33-maquina-verdad-visual/index.html",
+      "es/reclamacion-caixabank-valencia/index.html",
+      "es/reconstruccion-unitaria-autoridades-publicas/index.html",
+      "es/sala-situacion-recuperacion-activos/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "scripts/s1427_existing_routes.py",
+    "scripts/render_audience_experience.mjs"
+  ],
+  "marker": "pd-s1427-record",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "base_main": "cb2aebca467f0c44923a2e25eb3b87ed6d8562e2",
+  "route_pins": {
+    "en/asset-recovery-situation-room/index.html": {
+      "before": {
+        "sha256": "2c33b8cea8efda81311b2ff7c6c3d75383c1c3c4127db8a085567dbff76da870",
+        "bytes": 14670
+      },
+      "after": {
+        "sha256": "ea98cfe364134a7621d61a16576bc4541e6f84473c4a68530146c11b09f263c6",
+        "bytes": 17414
+      }
+    },
+    "en/caixabank-valencia-claim/index.html": {
+      "before": {
+        "sha256": "e06f41dfc289265a3e8350f7a03c0c3bca0995da9cc738170e7defb8c43f610c",
+        "bytes": 47360
+      },
+      "after": {
+        "sha256": "71e2824909203aa4aac3479ad4fdf6f2ea4dddaeee3115dfedc143c05724ede1",
+        "bytes": 50101
+      }
+    },
+    "en/calificacion-rpl-2523-evidence-map/index.html": {
+      "before": {
+        "sha256": "b7b3eeca2219325dfa5421b363d037ed3c8058ee7ef4f387b0042bf0f3dd5807",
+        "bytes": 16440
+      },
+      "after": {
+        "sha256": "fc207b08551ea0b26d9a93a30e0e4abccb0fe012a72426c692ad1041ea310cbd",
+        "bytes": 19107
+      }
+    },
+    "en/calificacion-rpl-2523-judgment-1427-2026/index.html": {
+      "before": {
+        "sha256": "2c1760baf930926b8a89022b91c01af3814f23d9d64ca364532601fcd4a388f2",
+        "bytes": 4125
+      },
+      "after": {
+        "sha256": "cfb6342daacbd323ff9a0f09299cea4da11686bc3d38d4a688c5fd0587c37833",
+        "bytes": 14074
+      }
+    },
+    "en/cuatrecasas-sun-park/index.html": {
+      "before": {
+        "sha256": "91fd4a6744a2836f12545d013fdde77446ce1a33e08a44076d08591579d7f471",
+        "bytes": 65671
+      },
+      "after": {
+        "sha256": "3a3b12c92e8628e3001304e178f26edd8023cb48ceae1967ff3a12febbe48226",
+        "bytes": 68157
+      }
+    },
+    "en/index.html": {
+      "before": {
+        "sha256": "2a007e221dd93a9c2328493fbf52db0ac53a896a4be49bc4926fa11b5923fcf8",
+        "bytes": 237885
+      },
+      "after": {
+        "sha256": "4c40d4cd42ffd90d49d295de08e074a07db20ceb42b2564d0b9db6b44e4d049f",
+        "bytes": 240598
+      }
+    },
+    "en/insolvency-36-2012-ac-opposition-lpb-appeal-september-2026/index.html": {
+      "before": {
+        "sha256": "2c91d59e4f4e3885de538b8418ae986aa30b94e660246e80cd38d4361b11277c",
+        "bytes": 23781
+      },
+      "after": {
+        "sha256": "669e9d82f4d31319ad5f5946153c9d9ef89fffc59b4e496852505a78afff1299",
+        "bytes": 26173
+      }
+    },
+    "en/insolvency-36-2012-ap-section-4/index.html": {
+      "before": {
+        "sha256": "81ef8db6db6042f0269723b9a2aaa885c9fc087ee3b3f8be37cce23de639dfb9",
+        "bytes": 41163
+      },
+      "after": {
+        "sha256": "c9c324f496b049f53f6108f1c4b8e3cd4ac4e3592154d13c217db376b400a257",
+        "bytes": 43600
+      }
+    },
+    "en/insolvency-36-2012-insolvency-administrator/index.html": {
+      "before": {
+        "sha256": "69789e8a3fd8a83382e68d43df13c472f1997a50822d84649b42c0320cee81e7",
+        "bytes": 34497
+      },
+      "after": {
+        "sha256": "0aee0bf7e23e695a53e5547bdba9f21b685e4c7556f3f6bc9566155382ac5bbc",
+        "bytes": 36996
+      }
+    },
+    "en/insolvency-36-2012-institutional-accountability/index.html": {
+      "before": {
+        "sha256": "1ad2b3507fcffe2108154643764b2a48fd3eebf1376760ab946cdb061cfe14d0",
+        "bytes": 13964
+      },
+      "after": {
+        "sha256": "ed9c1726c88135af3d28ed67a1852868d55b4cd3339c350870770f7638b7d0d1",
+        "bytes": 16422
+      }
+    },
+    "en/insolvency-36-2012-laj/index.html": {
+      "before": {
+        "sha256": "da108d8982916f03ebcd3c267603541cc92fc295477957e3df538b02d6027958",
+        "bytes": 26378
+      },
+      "after": {
+        "sha256": "e7caaeaa5d1db19ed0b5b93f5c16b7aa6c4492ab3ef2d362a739cdeb6ba7f9ed",
+        "bytes": 28762
+      }
+    },
+    "en/insolvency-36-2012-registry-ob-rem-notice/index.html": {
+      "before": {
+        "sha256": "fc4cb196e97e5359a36ead7dc6d9b8cf3d8adc364a09e8aba4f0d540d74a9b45",
+        "bytes": 38662
+      },
+      "after": {
+        "sha256": "923e6ed927fc7ad176f7958c3defd990c03dc7e1e4c2429f09a66275ff723c86",
+        "bytes": 41074
+      }
+    },
+    "en/lender-of-record/index.html": {
+      "before": {
+        "sha256": "9f3b4045608c52f365f856c26319f4093a27c7a52e87dfddbe125a2f4deff9ee",
+        "bytes": 51272
+      },
+      "after": {
+        "sha256": "9f1d6adf5da6fb85aa451a1a89ffb3bb90895f6971f8b0022a97df1bad8ad983",
+        "bytes": 53672
+      }
+    },
+    "en/ph122-cerberus-haya-bankia-external-perimeter/index.html": {
+      "before": {
+        "sha256": "5b7d06ab885745aac09d040b8796f54861c00bea76ae8f110911d66c357373dd",
+        "bytes": 20388
+      },
+      "after": {
+        "sha256": "ba2833629277ecb3bb7e01ce4bc648aaf1ecb0ea4f72796440adf68044bcb061",
+        "bytes": 22800
+      }
+    },
+    "en/prosecutorial-professional-evidence-pwc-grant-thornton-rsm/index.html": {
+      "before": {
+        "sha256": "e03fe5855205092289e49586ec7ff9087e4299abb66b94e17d9d53b508654aff",
+        "bytes": 20344
+      },
+      "after": {
+        "sha256": "b3f4a742584ec6117b33f7320f2592f0ce6d79367d1e398dc242d4fd10f86c63",
+        "bytes": 23048
+      }
+    },
+    "en/public-authority-unitary-case-reconstruction/index.html": {
+      "before": {
+        "sha256": "5fbc366919ca5bacf3fe307e248dd7567a8620cd946065f46df7f0d3519a58a1",
+        "bytes": 41348
+      },
+      "after": {
+        "sha256": "527f8cef77b7c4c22194919d8f72fc35c7213608264e637cd7ee8ffbbb14128c",
+        "bytes": 44018
+      }
+    },
+    "en/public-prosecution-communications-proceedings/index.html": {
+      "before": {
+        "sha256": "a4f9fca1a0fdd67fe36659436872020de08c3f58b260740dd641ac6dfbe0f0eb",
+        "bytes": 24197
+      },
+      "after": {
+        "sha256": "b13df44d8c821ba8ba7d1f11f4c847a6a6e8016d5cfce782bfdde94ea6c15873",
+        "bytes": 27938
+      }
+    },
+    "en/pwc-canarias-carlos-saavedra-sun-park/index.html": {
+      "before": {
+        "sha256": "e4d20a150644cbe3eac3b52689b53ab3fe1832818e82994e19873bc933d21128",
+        "bytes": 77062
+      },
+      "after": {
+        "sha256": "046db4eb1ee9ec64ef64700a27001d8d24c9ce66ef1689508019696b079cbc75",
+        "bytes": 79519
+      }
+    },
+    "en/r33-truth-machine-visual/index.html": {
+      "before": {
+        "sha256": "784cbc693f9611ed1e683ce827ede5d1b39229b47ea8fa796a0b24875a62fbfe",
+        "bytes": 24287
+      },
+      "after": {
+        "sha256": "a36b37031143d7aca7c058f25f35087b3ca7fe699bc8bccd0a5b8ff6b77814b1",
+        "bytes": 27072
+      }
+    },
+    "en/recovery-command-center/index.html": {
+      "before": {
+        "sha256": "bc6dbdbfe2a94f92262647b48678be3508ed4726bce32644668c57febb275e2b",
+        "bytes": 19250
+      },
+      "after": {
+        "sha256": "9e440b336fc1b9d828ad78c01e2abccb4a2a35297aed75cbd9d466dd6ba76051",
+        "bytes": 22007
+      }
+    },
+    "en/recovery-restitution-objectives/index.html": {
+      "before": {
+        "sha256": "52704b232cb2752ea85b9f1ade567de3933d51cce0fe536e45a8eb0aa0f2ee82",
+        "bytes": 37501
+      },
+      "after": {
+        "sha256": "f9b6a2cecfa71ef9e0c6de8bdcea9f3e053e94cb32149060074803bb21379881",
+        "bytes": 40161
+      }
+    },
+    "en/sun-park-material-control-chronology/index.html": {
+      "before": {
+        "sha256": "33adba18b427f6f41d12ac7aaa248b3f1ca370202608e6a81957190627c9c612",
+        "bytes": 13016
+      },
+      "after": {
+        "sha256": "a4fae4986e6201db180e96d0966583fffcb884c4e0b79557dc2a04dcc1ef3560",
+        "bytes": 15529
+      }
+    },
+    "en/truth-machine/index.html": {
+      "before": {
+        "sha256": "9ca895f3778a776a3a6733c145d491ee9c7695a574d2b6c4dba25889eeb12b80",
+        "bytes": 17373
+      },
+      "after": {
+        "sha256": "20d6ac53dc3580ef3e7033e1e80153392545051f6d3c484d41550b352a3abc9b",
+        "bytes": 20043
+      }
+    },
+    "es/acreedor-de-registro/index.html": {
+      "before": {
+        "sha256": "367baf101692dc88e289654e1d1439c6a922b61ce346e9f0f3d58fce8f8df24e",
+        "bytes": 54004
+      },
+      "after": {
+        "sha256": "f3935bd37f5bb01d6a3eca223c1aebbe82afb840f289b8e1ff9210bc52146058",
+        "bytes": 56421
+      }
+    },
+    "es/calificacion-rpl-2523-mapa-prueba/index.html": {
+      "before": {
+        "sha256": "08cdf2226a5a48ef79c8c71936c61ffc93c77547580b8f2fc59852a1af3fcd12",
+        "bytes": 17213
+      },
+      "after": {
+        "sha256": "233ca3a96a00c5101f4534834a1f6571ee1420c3a721c6f018b46ceeef36d921",
+        "bytes": 19870
+      }
+    },
+    "es/calificacion-rpl-2523-sentencia-1427-2026/index.html": {
+      "before": {
+        "sha256": "cabe17dd14d53ad276cb2b0c2747d189d003c6296a284668cfa9d2651de8415e",
+        "bytes": 4309
+      },
+      "after": {
+        "sha256": "592d8ebf7be724bfe29b8064daf9ac23dcbdfee82af1f8974c530929d82ea989",
+        "bytes": 14392
+      }
+    },
+    "es/centro-mando-recuperacion/index.html": {
+      "before": {
+        "sha256": "463b2381433670fb39383efc7e2cc35a96092b6f036e5e8dece60dad3b00354b",
+        "bytes": 20268
+      },
+      "after": {
+        "sha256": "f9b052ad7772273a20269e506f1cae9107d35c886718cc1512dff0bf4b760dca",
+        "bytes": 23052
+      }
+    },
+    "es/concurso-36-2012-administrador-concursal/index.html": {
+      "before": {
+        "sha256": "6feb577f5cda442d3f29ae1e671cb549487a2ac6179493691316048fbd3936ec",
+        "bytes": 38380
+      },
+      "after": {
+        "sha256": "9942c38ae3af91f54a9ca044c826b1de6702447e0b3588a862c0394e4e9cb2ae",
+        "bytes": 40891
+      }
+    },
+    "es/concurso-36-2012-ap-seccion-4/index.html": {
+      "before": {
+        "sha256": "eab2f1ccb87ca5ebf5f0b521d1c380fac7fe6e3154bb2c2eebcd8cf22681c3a2",
+        "bytes": 42363
+      },
+      "after": {
+        "sha256": "8842fd0f7f08f697c497f47e34cedb8abff19724f254f7877d9eed721559ca10",
+        "bytes": 44845
+      }
+    },
+    "es/concurso-36-2012-aviso-registro-ob-rem/index.html": {
+      "before": {
+        "sha256": "b109d696f1be102ff3561cf9474d1381513261d8f404e8a672678b74c96bfde9",
+        "bytes": 39924
+      },
+      "after": {
+        "sha256": "814d20f94ecfcae4908cad68801a4c0f860c91fd81e26985a23ffa4a4477f174",
+        "bytes": 42381
+      }
+    },
+    "es/concurso-36-2012-laj/index.html": {
+      "before": {
+        "sha256": "02bf396b2e8fae170e80649cbb094c67ce0260922271fff0d60aa88e066714a7",
+        "bytes": 28032
+      },
+      "after": {
+        "sha256": "be280281db37e96a3140c11af0d3f32ec384e4f5403f4cab8f8845b7adcf0438",
+        "bytes": 30479
+      }
+    },
+    "es/concurso-36-2012-oposicion-ac-apelacion-lpb-septiembre-2026/index.html": {
+      "before": {
+        "sha256": "5eccae9915b661ee2d01e51aa814a527f360a0ffc4c9b595f687b363efb1933f",
+        "bytes": 41053
+      },
+      "after": {
+        "sha256": "e7b3726f3c684bdf17822934276a0a3cbb928f372f97db2f43b1f7f72501b70b",
+        "bytes": 43467
+      }
+    },
+    "es/concurso-36-2012-responsabilidad-institucional/index.html": {
+      "before": {
+        "sha256": "d8052895bc225f5a3e0702d0137996a58e527ff5e2b821d496ca75a015987e20",
+        "bytes": 14000
+      },
+      "after": {
+        "sha256": "ec718bd98a9cfe8e30307f7011a41d0c5a536c0d1740d9ae66b6dbf902c9cd54",
+        "bytes": 16484
+      }
+    },
+    "es/cronologia-control-material-sun-park/index.html": {
+      "before": {
+        "sha256": "89cd7e003adb61c4e3725d04d3aa57cafd21a93ae1177cb399cc1c08d0d7afc9",
+        "bytes": 13616
+      },
+      "after": {
+        "sha256": "1f464e5d669adaea5b07ce235b7517c9b9ff920ae3171eb90604dc7588272bd2",
+        "bytes": 16162
+      }
+    },
+    "es/cuatrecasas-sun-park/index.html": {
+      "before": {
+        "sha256": "863b9a1474c387f24a39fb800132d06fe2f316909bc12fa7fadcce39ff7df676",
+        "bytes": 121077
+      },
+      "after": {
+        "sha256": "cea7a6464bcf012f8ccd52db9099061acd8e50b2ed8acb62f007e94d9ad56979",
+        "bytes": 123575
+      }
+    },
+    "es/fiscalia-comunicaciones-procedimientos/index.html": {
+      "before": {
+        "sha256": "05141bd86586e7f6ddd010947d83f56d72fb2ad524dc295e65a88b425c65ff96",
+        "bytes": 24804
+      },
+      "after": {
+        "sha256": "26e77720e8f485991dd69df1c9290b47d538ca2d520b7be4920e149f23fbef13",
+        "bytes": 28604
+      }
+    },
+    "es/fiscalia-evidencia-profesional-pwc-grant-thornton-rsm/index.html": {
+      "before": {
+        "sha256": "a983e27d2103c8f5672055d6ac74545f5b0b606d238226944dcb4b9db364f397",
+        "bytes": 21026
+      },
+      "after": {
+        "sha256": "95265a34270bf808b4f270708b77b7eddf305037cce4d7be6ad995431edb1285",
+        "bytes": 23746
+      }
+    },
+    "es/index.html": {
+      "before": {
+        "sha256": "8454df2163aa02c178bce803fb09814e462b9978c534adaa41c9cc4779b3aadb",
+        "bytes": 247706
+      },
+      "after": {
+        "sha256": "f33b754719b005d870e61425dd99560dec4ce9dbfaa5e5f023900125f77daac0",
+        "bytes": 250457
+      }
+    },
+    "es/maquina-verdad/index.html": {
+      "before": {
+        "sha256": "b39baac9118000a3062847ad66581b135ecc6b731f837f464bc965107e81b870",
+        "bytes": 18240
+      },
+      "after": {
+        "sha256": "ec0a14195a0d72aafdc27ad02ddbf9124905b6bd3fe267f2f0ac0e9e1f4c36ba",
+        "bytes": 20930
+      }
+    },
+    "es/objetivos-recuperacion-restitucion/index.html": {
+      "before": {
+        "sha256": "330e66d8ddc7133d345bda0274ed7939e42561e495292c8d6dbd35470a5c7481",
+        "bytes": 38506
+      },
+      "after": {
+        "sha256": "ae428ffc990897f546018d4e97b74ebcf7cf004523792ebd9e3d1bb5db96d441",
+        "bytes": 41177
+      }
+    },
+    "es/perimetro-ph122-cerberus-haya-bankia-externo/index.html": {
+      "before": {
+        "sha256": "62b76125461131dc373f1fee9097138824c9daf2431b4afde6f9aa88223e2b65",
+        "bytes": 21162
+      },
+      "after": {
+        "sha256": "6efd46a9aad854d4238e5a3b9ff3d17703c94356b74c115f1a0f516811d05aa0",
+        "bytes": 23592
+      }
+    },
+    "es/pwc-canarias-carlos-saavedra-sun-park/index.html": {
+      "before": {
+        "sha256": "bc510db1b8fc9fe38ad01a003b848823e56a9f5f596bdd84446e1ddb7a30d38e",
+        "bytes": 77891
+      },
+      "after": {
+        "sha256": "191aaddef0faafd61cb7e1d4c44144d68eaeaea7969e77af7120685a58229579",
+        "bytes": 80349
+      }
+    },
+    "es/r33-maquina-verdad-visual/index.html": {
+      "before": {
+        "sha256": "2f993b76ee579d71d9c611275f66345a49aeb10e5e3992d940286730d0753749",
+        "bytes": 24718
+      },
+      "after": {
+        "sha256": "08389ca9d715f679720c71a7461aed5fc01fa7813484ccff37f5804d36f3dbcc",
+        "bytes": 27553
+      }
+    },
+    "es/reclamacion-caixabank-valencia/index.html": {
+      "before": {
+        "sha256": "defa234899512c7192e130874d50f26b4fe73b987acc588d42db2b5cafa5fff1",
+        "bytes": 49833
+      },
+      "after": {
+        "sha256": "d74afb706a1100d3d7dd3defc6a42b45cae229f83a5fd20ffd344ff2ad438132",
+        "bytes": 52564
+      }
+    },
+    "es/reconstruccion-unitaria-autoridades-publicas/index.html": {
+      "before": {
+        "sha256": "c47f93a1eb0c951f704c43d8decd85c9624cfbe712ebf0909646e4edbf50f658",
+        "bytes": 42621
+      },
+      "after": {
+        "sha256": "84dbf01008c5c502fc3d12120f344e0848e3a35061cb7a55f121ade3c7e1b0f6",
+        "bytes": 45306
+      }
+    },
+    "es/sala-situacion-recuperacion-activos/index.html": {
+      "before": {
+        "sha256": "32173324841d8b0391f5cfd51ef5154377a98acd9002d34be6cae7152f64af3f",
+        "bytes": 15349
+      },
+      "after": {
+        "sha256": "7134529bba6da17ceee8f877783c8ff98bf95861bed7245efaa7f88d6c30e6b7",
+        "bytes": 18129
+      }
+    }
+  },
+  "render_check": {
+    "before": {
+      "sha256": "d3bfeb69c7d0c4c48de9061c946ce41676d309c1fe6424a1d49d9e1440371448",
+      "bytes": 15116
+    },
+    "after": {
+      "sha256": "5edf26e2668a909c16c75fc1a1f10e83acf548ad8e00c965175ed33276c9bb30",
+      "bytes": 19486
+    }
+  },
+  "generator_pin": {
+    "sha256": "2fd68b5837c31041e43bf8783b45ec47dee4a2ada3548fd3816cb2701bb6ac7c",
+    "bytes": 30335
+  }
+}

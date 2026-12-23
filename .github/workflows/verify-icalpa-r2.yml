@@ -1,0 +1,283 @@
+name: Verify ICALPA R2 public pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-icalpa-r2.yml'
+      - 'es/icalpa-dip-79-alzada/index.html'
+      - 'en/icalpa-dip-79-appeal/index.html'
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/verify-icalpa-r2.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: none
+
+jobs:
+  verify:
+    name: Check ${{ matrix.origin }} Pages
+    strategy:
+      fail-fast: false
+      matrix:
+        origin: [github, gitlab-root, gitlab-project]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Confirm deployed bytes and follow the bilingual links in Chrome
+        shell: bash
+        env:
+          ORIGIN: ${{ matrix.origin }}
+        run: |
+          node - <<'NODE'
+          'use strict';
+          const {get} = require('node:https');
+          const {createHash} = require('node:crypto');
+          const {spawn} = require('node:child_process');
+          const {mkdtempSync, rmSync} = require('node:fs');
+          const {tmpdir} = require('node:os');
+          const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+          const origin = process.env.ORIGIN;
+          const bases = {
+            github:'https://sbu001monterecco.github.io/por-derecho/',
+            'gitlab-root':'https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/',
+            'gitlab-project':'https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/por-derecho-setup-or-gitlab-setup/'
+          };
+          const rows = [
+            {"kind": "landing", "lang": "en", "path": "en/icalpa-dip-79-appeal/", "size": 11522, "digest": "1f67c48804a18b37a9bb6c2d2a9b0e91a9b6034355ddcc4bc70d224d7f348008"},
+            {"kind": "band2", "lang": "en", "path": "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-en.svg", "size": 11331, "digest": "9525a21a6e26578368d03bebe10e2d2e246a14a5823bbf16d73909dfad417355"},
+            {"kind": "tracks", "lang": "en", "path": "assets/visuals/icalpa-dip80/icalpa-multitrack-ragplus-20261218-en.svg", "size": 5360, "digest": "8d418f7afdf75a849653eb2ca25c07ac8af5fe6248acd20a7f822766841afd91"},
+            {"kind": "landing", "lang": "es", "path": "es/icalpa-dip-79-alzada/", "size": 12001, "digest": "4a65a12de261a10d2ec509ca673597451723ad2320b4243a3ab6c342421b34b5"},
+            {"kind": "band2", "lang": "es", "path": "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-es.svg", "size": 11860, "digest": "0261759568030b519926b30e9ce8f8d569fd152ace87ba72091a01cec2841994"},
+            {"kind": "tracks", "lang": "es", "path": "assets/visuals/icalpa-dip80/icalpa-multitrack-ragplus-20261218-es.svg", "size": 5411, "digest": "a64ea458905ab0b5fa7487939d844759cc895631100aadbdacba11812c02e789"},
+            {"kind": "insert", "lang": "en", "path": "en/icalpa-complaint-roadmap/", "size": 1120, "digest": "819089463e21ad9e452faaef8c3a2de578006cd1488bdd04013c02a8713a54b6"},
+            {"kind": "insert", "lang": "en", "path": "en/icalpa-rapporteur-workbench/dip-79-2026/", "size": 1123, "digest": "679579ea1ca7375c278de6bef264fd2cfbe81db2863ac94b5f5ede82801447e1"},
+            {"kind": "insert", "lang": "es", "path": "es/icalpa-mesa-del-ponente/dip-79-2026/", "size": 1181, "digest": "3ebccd15426592be0ca32c5c816af0ea138d9116953bd5bde80433eb84766a56"},
+            {"kind": "insert", "lang": "es", "path": "es/icalpa-recorrido-denuncia-deontologica/", "size": 1178, "digest": "444d23c0fab112edc52b929022eaf709f95ca2552b1dfb1774a0830d99275899"}
+          ];
+          const marker = 'pd-icalpa79-review-20261218';
+          const check = ok => { if (!ok) throw Error(); };
+          const url = row => bases[origin]+row.path;
+          const select = (lang,kind) => rows.find(r=>r.lang===lang && r.kind===kind);
+          const cache = new Map();
+          let phase = 'snapshot', item = 0;
+
+          // Compare the exact section only on legacy pages. Their other bytes may differ.
+          function validate(row, raw) {
+            let bytes = raw;
+            if (row.kind==='insert') {
+              const text = new TextDecoder('utf-8',{fatal:true}).decode(raw);
+              const match = text.match(/<main id="content">\s*(<section id="pd-icalpa79-review-20261218"[\s\S]*?<\/section>)/);
+              check(match && text.split(marker).length===2);
+              bytes = Buffer.from(match[1]);
+            }
+            check(bytes.length===row.size && createHash('sha256').update(bytes).digest('hex')===row.digest);
+          }
+
+          // Only fixed public HTTPS addresses. Never follow a redirect or print a response.
+          function read(row) {
+            return new Promise(resolve=>{
+              const max = row.kind==='insert' ? 2000000 : row.size;
+              const type = row.path.endsWith('.svg') ? 'image/svg+xml' : 'text/html';
+              const req = get(url(row),{headers:{'Accept-Encoding':'identity','Cache-Control':'no-cache'},
+                  signal:AbortSignal.timeout(12000)},res=>{
+                const fail=()=>{res.destroy();resolve(false);};
+                if(res.statusCode!==200 || (res.headers['content-type']||'').split(';')[0].trim()!==type) return fail();
+                const chunks=[];
+                let length=0;
+                res.on('error',fail);
+                res.on('aborted',fail);
+                res.on('data',chunk=>{length+=chunk.length;if(length>max)fail();else chunks.push(chunk);});
+                res.on('end',()=>{
+                  try {
+                    const raw=Buffer.concat(chunks);
+                    check(res.complete);
+                    validate(row,raw);
+                    cache.set(url(row),{raw,type});
+                    resolve(true);
+                  } catch {resolve(false);}
+                });
+              });
+              req.on('error',()=>resolve(false));
+            });
+          }
+
+          async function poll() {
+            const stop = Date.now()+420000;
+            let tries=0;
+            while(true) {
+              tries++;
+              const missing=[];
+              cache.clear();
+              for(let i=0;i<rows.length;i+=3) {
+                if(Date.now()+12000>stop) throw Error();
+                const group=rows.slice(i,i+3);
+                const replies=await Promise.all(group.map(read));
+                replies.forEach((ok,j)=>{if(!ok)missing.push(i+j+1);});
+              }
+              console.log(JSON.stringify({origin,tries,exact:cache.size,pending:missing}));
+              if(!missing.length)return;
+              if(Date.now()+27000>stop)throw Error();
+              await pause(15000);
+            }
+          }
+
+          // Chrome receives the captured responses at their original URLs over a local
+          // debugging pipe. Block all unrelated resources, scripts and service workers.
+          async function render() {
+            const dir=mkdtempSync(tmpdir()+'/icalpa-r2-');
+            const child=spawn('/usr/bin/google-chrome',[
+              '--headless=new','--no-first-run','--no-default-browser-check','--disable-sync',
+              '--disable-background-networking','--disable-component-update','--disable-extensions',
+              '--host-resolver-rules=MAP * ~NOTFOUND','--no-proxy-server','--remote-debugging-pipe',
+              '--user-data-dir='+dir,'about:blank'
+            ], {env:{HOME:dir,PATH:process.env.PATH,LANG:'C.UTF-8'},stdio:['ignore','ignore','ignore','pipe','pipe']});
+            const pending=new Map();
+            let id=0,sessionId,buffer='',stopped=false;
+            let firstPage=false;
+            function stop(){
+              stopped=true;
+              for(const respond of pending.values())respond({error:true});
+            }
+            child.on('error',stop);
+            child.on('exit',stop);
+            child.stdio[3].on('error',stop);
+            function send(method,params={},session=sessionId) {
+              return new Promise((resolve,reject)=>{
+                check(!stopped);
+                if(!firstPage)phase='startup '+method;
+                const key=++id;
+                const timer=setTimeout(()=>{pending.delete(key);reject(Error());},firstPage ? 8000 : 35000);
+                pending.set(key,r=>{
+                  clearTimeout(timer);pending.delete(key);
+                  if(r.error)reject(Error());else resolve(r.result);
+                });
+                child.stdio[3].write(JSON.stringify({id:key,method,params,sessionId:session})+'\0');
+              });
+            }
+            child.stdio[4].setEncoding('utf8');
+            child.stdio[4].on('error',stop);
+            child.stdio[4].on('data',chunk=>{
+              buffer+=chunk;
+              const parts=buffer.split('\0');
+              buffer=parts.pop();
+              for(const line of parts) {
+                const msg=JSON.parse(line);
+                if(msg.id)pending.get(msg.id)?.(msg);
+                if(msg.method!=='Fetch.requestPaused')continue;
+                const {request,requestId}=msg.params;
+                const hit=request.method==='GET' && cache.get(request.url);
+                const response=hit ? send('Fetch.fulfillRequest',{
+                  requestId,responseCode:200,body:hit.raw.toString('base64'),responseHeaders:[
+                    {name:'Content-Type',value:hit.type+'; charset=utf-8'},
+                    {name:'Content-Security-Policy',value:"default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'"}
+                  ]},msg.sessionId) : send('Fetch.failRequest',{requestId,errorReason:'BlockedByClient'},msg.sessionId);
+                response.catch(()=>{});
+              }
+            });
+            async function evaluate(fn,...args) {
+              const expression='('+String(fn)+')(...'+JSON.stringify(args)+')';
+              const reply=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});
+              check(!reply.exceptionDetails);
+              return reply.result.value;
+            }
+            async function ready(row) {
+              const end=Date.now()+6500;
+              while(Date.now()<end){
+                try {
+                  if(await evaluate(dest=>location.href.split('#')[0]===dest && document.readyState==='complete' && (!location.hash || !!document.getElementById(decodeURIComponent(location.hash.slice(1)))),url(row)))return;
+                } catch {}
+                await pause(80);
+              }
+              throw Error();
+            }
+            async function visit(row){
+              const r=await send('Page.navigate',{url:url(row)});
+              check(!r.errorText);
+              await ready(row);
+            }
+            async function click(dest,scope) {
+              const point=await evaluate((to,root)=>{
+                const a=Array.from(document.querySelectorAll(root+' a[href]')).find(x=>x.href.split('#')[0]===to);
+                if(!a || a.hasAttribute('download') || a.closest('[inert],[hidden],[aria-hidden="true"]'))return null;
+                a.scrollIntoView({block:'center',behavior:'instant'});
+                for(const b of a.getClientRects()) {
+                  const x=b.left+b.width/2, y=b.top+b.height/2;
+                  if(b.width>1 && b.height>1 && document.elementFromPoint(x,y)?.closest('a')===a)return {x,y};
+                }
+                return null;
+              },url(dest),scope);
+              check(point);
+              for(const type of ['mousePressed','mouseReleased'])
+                await send('Input.dispatchMouseEvent',{...point,type,button:'left',clickCount:1});
+              await ready(dest);
+            }
+            try {
+              await send('Browser.getVersion');
+              const target=await send('Target.createTarget',{url:'about:blank'});
+              sessionId=(await send('Target.attachToTarget',{targetId:target.targetId,flatten:true})).sessionId;
+              await send('Page.enable');
+              await send('Network.enable');
+              await send('Network.setCacheDisabled',{cacheDisabled:true});
+              await send('Fetch.enable',{patterns:[{urlPattern:'*'}]});
+              for(const width of [390,1280]) {
+                await send('Emulation.setDeviceMetricsOverride',{width,height:840,deviceScaleFactor:1,mobile:false});
+                for(const row of rows.filter(x=>x.kind==='insert')) {
+                  firstPage=true;
+                  item=rows.indexOf(row)+1;
+                  phase='historical-insert';
+                  await visit(row);
+                  check(await evaluate(m=>document.querySelector('main#content > section:first-child')?.id===m &&
+                    document.querySelectorAll('#'+m).length===1 && !!document.querySelector('#'+m+' h2')?.innerText.trim(),marker));
+                  await click(select(row.lang,'landing'),'#'+marker);
+                  phase='return';
+                  await click(row,'body');
+                }
+                for(const lang of ['es','en']) {
+                  const landing=select(lang,'landing');
+                  item=rows.indexOf(landing)+1;
+                  phase='language';
+                  await visit(landing);
+                  await click(select(lang==='es'?'en':'es','landing'),'body');
+                  for(const kind of ['band2','tracks']) {
+                    phase=kind;
+                    const chart=select(lang,kind);
+                    await visit(landing);
+                    check(await evaluate(async (lang,src)=>{
+                      const img=Array.from(document.images).find(i=>i.src===src);
+                      if(!img)return false;
+                      img.scrollIntoView({block:'center',behavior:'instant'});
+                      await img.decode();
+                      return document.documentElement.lang===lang && !!document.querySelector('h1')?.innerText.trim()
+                        && document.documentElement.scrollWidth<=innerWidth+2 && img.complete && img.naturalWidth>0
+                        && img.naturalHeight>0 && img.width>0 && img.height>0 && !!img.alt.trim();
+                    },lang,url(chart)));
+                    await click(chart,'body');
+                    check(await evaluate(()=>document.documentElement.localName==='svg' &&
+                      document.documentElement.getBoundingClientRect().width>0 && document.querySelectorAll('text').length>1));
+                  }
+                }
+              }
+            } finally {
+              child.kill();
+              await pause(200);
+              rmSync(dir,{recursive:true,force:true,maxRetries:2});
+            }
+          }
+
+          async function main(){
+            check(Object.hasOwn(bases,origin) && rows.length===10 && new Set(rows.map(url)).size===10);
+            await poll();
+            phase='chrome';
+            try {await render();}
+            catch(e) {
+              // Only restart a failed cold start, before visiting ANY page.
+              // Keep every response digest, viewport and navigation assertion mandatory.
+              if(item!==0 || !phase.startsWith('startup '))throw e;
+              console.log(JSON.stringify({origin,phase,restartingBeforeFirstPage:true}));
+              await render();
+            }
+            console.log(JSON.stringify({origin,checked:new Date().toISOString(),exact:6,inserts:4,widths:[390,1280],clicks:28}));
+          }
+          main().catch(()=>{console.error(JSON.stringify({origin,phase,item,verified:false}));process.exitCode=1;});
+          NODE

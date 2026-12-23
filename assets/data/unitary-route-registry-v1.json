@@ -2348,5 +2348,169 @@
       "Las Palmas correspondence",
       "Tenerife correspondence"
     ]
+  },
+  {
+    "lang": "en",
+    "path": "en/acosta-ricpe-people-network/",
+    "title": "Acosta Matos–RICPE people and corporate network",
+    "type": "institution",
+    "summary": "Dated, source-qualified family, professional, governance and corporate relationships; uncertain connections are labelled.",
+    "tags": [
+      "Acosta Matos",
+      "RICPE",
+      "Canarian Hospitality",
+      "family",
+      "directors",
+      "employees",
+      "Fernando Aguiar Acosta",
+      "Laura Aguiar Acosta"
+    ],
+    "aliases": [
+      "people graph",
+      "family tree",
+      "organogram",
+      "corporate network",
+      "board"
+    ]
+  },
+  {
+    "lang": "es",
+    "path": "es/acosta-ricpe-people-network/",
+    "title": "Red de personas y entidades Acosta Matos–RICPE",
+    "type": "institution",
+    "summary": "Relaciones familiares, profesionales, de gobierno y corporativas fechadas y vinculadas a fuentes; las conexiones inciertas se indican.",
+    "tags": [
+      "Acosta Matos",
+      "RICPE",
+      "Canarian Hospitality",
+      "familia",
+      "consejeros",
+      "empleados",
+      "Fernando Aguiar Acosta",
+      "Laura Aguiar Acosta"
+    ],
+    "aliases": [
+      "árbol familiar",
+      "organigrama",
+      "red de personas",
+      "red corporativa",
+      "consejo"
+    ]
+  },
+  {
+    "lang": "en",
+    "path": "en/sun-park-36/",
+    "title": "Sun Park · Insolvency 36/2012 · Property 8,562 and recusal",
+    "type": "proceeding",
+    "summary": "Compare the deed with two reports and check for a possible transcription error. We seek a different judge in this case. Trace who could authorise payments and who could claim recovery.",
+    "tags": [
+      "Sun Park",
+      "8562",
+      "recusal",
+      "36/2012",
+      "Section IV",
+      "Control 24",
+      "HNT drawdowns",
+      "incentive payment",
+      "judicial powers",
+      "asset recovery"
+    ],
+    "aliases": [
+      "property 8562",
+      "recusación",
+      "recusal status",
+      "Concurso 36/2012",
+      "8.562",
+      "Sun Park 36",
+      "prerogatives",
+      "authority to pay",
+      "administrator fees",
+      "prevaricación judicial",
+      "two dismissals"
+    ]
+  },
+  {
+    "lang": "es",
+    "path": "es/sun-park-36/",
+    "title": "Sun Park · Concurso 36/2012 · Finca 8.562 y recusación",
+    "type": "proceeding",
+    "summary": "Compare la escritura y los dos informes para comprobar si hubo un error de transcripción. Pedimos que otro juez continúe el concurso. ¿Quién podía autorizar pagos y quién podría reclamar la restitución?",
+    "tags": [
+      "Sun Park",
+      "8562",
+      "recusación",
+      "36/2012",
+      "apartado IV",
+      "Control 24",
+      "disposiciones HNT",
+      "pago del incentivo",
+      "facultades del juez",
+      "recuperación de activos"
+    ],
+    "aliases": [
+      "finca 8562",
+      "recusal",
+      "estado de la recusación",
+      "Insolvency 36/2012",
+      "8,562",
+      "Sun Park 36",
+      "prerrogativas",
+      "facultades de pago",
+      "honorarios del administrador concursal",
+      "prevaricación judicial",
+      "dos desestimaciones"
+    ]
+  },
+  {
+    "lang": "en",
+    "path": "en/counsel-desk/",
+    "title": "Prepare a submission · Legal notebook and AI",
+    "type": "proceeding",
+    "summary": "Prompts for counsel with public records, sources, objections and a directory of matters.",
+    "tags": [
+      "Sun Park",
+      "IA jurídica",
+      "legal AI",
+      "36/2012",
+      "letrados",
+      "lawyers",
+      "fuentes",
+      "evidence"
+    ],
+    "aliases": [
+      "counsel desk",
+      "prepare a submission",
+      "legal notebook",
+      "legal drafting"
+    ],
+    "exactTerms": [
+      "counsel desk"
+    ]
+  },
+  {
+    "lang": "es",
+    "path": "es/mesa-juridica/",
+    "title": "Preparar un escrito · Cuaderno jurídico e IA",
+    "type": "proceeding",
+    "summary": "Consultas para letrados con fichas públicas, fuentes, objeciones e índice de expedientes.",
+    "tags": [
+      "Sun Park",
+      "IA jurídica",
+      "legal AI",
+      "36/2012",
+      "letrados",
+      "lawyers",
+      "fuentes",
+      "evidence"
+    ],
+    "aliases": [
+      "mesa jurídica",
+      "preparar un escrito",
+      "cuaderno jurídico",
+      "asistente jurídico"
+    ],
+    "exactTerms": [
+      "mesa jurídica"
+    ]
   }
 ]

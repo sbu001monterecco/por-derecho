@@ -118,6 +118,8 @@ try {
           firstVisibleTag: firstVisible?.tagName || '',
           heroVisible: visible(hero),
           heroFirst: firstVisible === hero,
+          judgmentFirst: home && !!hero && hero.firstElementChild?.id === 'pd-s1427-record' &&
+            visible(hero.firstElementChild) && visible(hero.firstElementChild.querySelector('a[href]')),
           hasIntent: Boolean(document.querySelector('#psr-reader-intent')),
           hasDepth: Boolean(document.querySelector('#psr-depth-switcher')),
           hasNext: Boolean(document.querySelector('#psr-next-step')),
@@ -284,6 +286,8 @@ try {
       const prefix = `${item.name}/${viewport.name}`;
       if (!state.heroVisible) errors.push(`${prefix}: recipient hero is not visible`);
       if (!state.heroFirst) errors.push(`${prefix}: recipient hero is not the first visible main module (${state.firstVisibleClass})`);
+      if (item.home && (!state.judgmentFirst || !state.reloadAfterOptimiser.heroFirst || !state.reloadAfterOptimiser.judgmentFirst))
+        errors.push(`${prefix}: judgment must open the home hero on load and reload`);
       if (!state.hasProgress) errors.push(`${prefix}: reading progress control missing`);
       if (state.duplicateIds.length) errors.push(`${prefix}: duplicate IDs: ${state.duplicateIds.join(', ')}`);
       if (state.railCurrent > 1) errors.push(`${prefix}: more than one current journey step`);

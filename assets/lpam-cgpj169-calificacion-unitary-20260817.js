@@ -116,7 +116,10 @@
       <p class="note"><strong>Boundary:</strong> institutional knowledge plus a documented allegation warrants verification; it does not by itself prove influence, coordination, corruption or judicial prevarication.</p>
     </div>`;
 
-  section.innerHTML = isFull ? (isEs ? esFull : enFull) : (isEs ? esCompact : enCompact);
+  const copy = isFull ? (isEs ? esFull : enFull) : (isEs ? esCompact : enCompact);
+  // Apply the same display redaction before the institutional reader inserts the supplement.
+  const institutionalReader = /\/(?:es\/registros-institucionales|en\/institutional-records)\/$/.test(path);
+  section.innerHTML = institutionalReader ? copy.replace(/\bREGAGE\d{2}e\d{6,}\b/gi, '[withheld / reservado]') : copy;
 
   const main = document.querySelector('main');
   if (!main) return;
