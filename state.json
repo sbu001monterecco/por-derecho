@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 97,
   "owner": "2098:f3920696c88b2e24b5ebe30cda4ab15d5ebfb68c",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2098,
   "base_sha": "e57529676fb4c003b975cd8020d7e8ff1b807c28",
   "candidate_sha": "f3920696c88b2e24b5ebe30cda4ab15d5ebfb68c",
@@ -5467,6 +5467,62 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2098,
+      "candidate_sha": "f3920696c88b2e24b5ebe30cda4ab15d5ebfb68c",
+      "at": "2026-12-23T21:06:33.642234Z",
+      "merge_sha": "73b3fb9668e608ebdbde6e006fbaf1f00986eea3",
+      "pages_run_id": 51437732384,
+      "exact_matches": [
+        {
+          "path": "en/index.html",
+          "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+          "bytes": 275573
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+          "bytes": 286712
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/assets/second-pair-eyes.svg",
+          "sha256": "807e2e4f805f936c97751be8b475b9a820908eaa518458c0e9407eff515d0b94",
+          "bytes": 801
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/downloads/PD_RSM_ACCESO_Y_CONTINUIDAD_ES_EN_20261015.pdf",
+          "sha256": "3e5b31edcd411ae467e7847ffad1267c7b71cc6e96fa7498ef3630ac1224cad4",
+          "bytes": 53035
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/downloads/PD_RSM_MEDIOS_FACILITACION_Y_CAPITAL_ES_20261015.pdf",
+          "sha256": "07c6f7d6ec6b934c7e61bd971394dd7625323b9d4809de8422218a7f6748c398",
+          "bytes": 105141
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/downloads/PD_RSM_MEDIOS_TRES_MINUTOS_ES_EN_20261015.pdf",
+          "sha256": "3e07f1b93831a07d486d9cd4d86034cd6f1dbd4d31e0efc2163ae14d38a968cd",
+          "bytes": 81456
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/index.html",
+          "sha256": "d406cff416e049164d73beec7088eb0403690444fda5b672955b16e03b206be0",
+          "bytes": 17879
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/publication-receipt.json",
+          "sha256": "a9dd059c4b954fc4ceb579a70ea3f1966b75f616dea7ecba8df7faf873555ae7",
+          "bytes": 2530
+        },
+        {
+          "path": "es/rsm/nnr4-1025c2f66/media/source-manifest.json",
+          "sha256": "3bedf0e8eeef804aecf559322a62ae2f49512d22cdc1e3c6f2c4c3044b57b2ce",
+          "bytes": 1081
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -5509,7 +5565,64 @@
         "pages_run_id": 51437732384,
         "merge_sha": "73b3fb9668e608ebdbde6e006fbaf1f00986eea3"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-23T21:06:33.642169Z",
+      "evidence": {
+        "merge_sha": "73b3fb9668e608ebdbde6e006fbaf1f00986eea3",
+        "pages_run_id": 51437732384,
+        "exact_matches": [
+          {
+            "path": "en/index.html",
+            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+            "bytes": 275573
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+            "bytes": 286712
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/assets/second-pair-eyes.svg",
+            "sha256": "807e2e4f805f936c97751be8b475b9a820908eaa518458c0e9407eff515d0b94",
+            "bytes": 801
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/downloads/PD_RSM_ACCESO_Y_CONTINUIDAD_ES_EN_20261015.pdf",
+            "sha256": "3e5b31edcd411ae467e7847ffad1267c7b71cc6e96fa7498ef3630ac1224cad4",
+            "bytes": 53035
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/downloads/PD_RSM_MEDIOS_FACILITACION_Y_CAPITAL_ES_20261015.pdf",
+            "sha256": "07c6f7d6ec6b934c7e61bd971394dd7625323b9d4809de8422218a7f6748c398",
+            "bytes": 105141
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/downloads/PD_RSM_MEDIOS_TRES_MINUTOS_ES_EN_20261015.pdf",
+            "sha256": "3e07f1b93831a07d486d9cd4d86034cd6f1dbd4d31e0efc2163ae14d38a968cd",
+            "bytes": 81456
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/index.html",
+            "sha256": "d406cff416e049164d73beec7088eb0403690444fda5b672955b16e03b206be0",
+            "bytes": 17879
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/publication-receipt.json",
+            "sha256": "a9dd059c4b954fc4ceb579a70ea3f1966b75f616dea7ecba8df7faf873555ae7",
+            "bytes": 2530
+          },
+          {
+            "path": "es/rsm/nnr4-1025c2f66/media/source-manifest.json",
+            "sha256": "3bedf0e8eeef804aecf559322a62ae2f49512d22cdc1e3c6f2c4c3044b57b2ce",
+            "bytes": 1081
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-23T21:06:26.743122Z"
+  "updated_at": "2026-12-23T21:06:33.642169Z"
 }
