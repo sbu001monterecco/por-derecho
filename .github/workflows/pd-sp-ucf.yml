@@ -1,0 +1,32 @@
+name: Unitary Sun Park publication
+on:
+  pull_request:
+    paths: ['publication-manifests/PD-SP-UCF-20261215-001.json']
+  push:
+    branches: [main]
+    paths: ['publication-manifests/PD-SP-UCF-20261215-001.json']
+permissions:
+  contents: read
+jobs:
+  verify-public-reader:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 23
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Validate procedure and public derivatives
+        run: |
+          python scripts/validate_dp748_appeal_reopening_control.py
+          python ci/pd_sp_ucf.py --source
+      - name: Check bilingual desktop and mobile controls
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.61.0
+          python -m playwright install --with-deps chromium
+          python ci/pd_sp_ucf.py
+      - name: Verify deployed bytes and interactions
+        if: github.event_name == 'push'
+        run: python ci/pd_sp_ucf.py --live

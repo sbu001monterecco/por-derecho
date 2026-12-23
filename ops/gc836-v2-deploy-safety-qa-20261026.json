@@ -9,8 +9,9 @@
   "excludes_root_index_html": true,
   "excludes_empty_build_report_json": true,
   "commit_contains_source_pdfs": false,
-  "commit_contains_reader_html": false,
+  "commit_contains_reader_html": true,
   "public_live_verified": false,
   "external_release_authorization": "User authorized five GC836 source documents with personal data redacted. Final protected CI and live readback remain required.",
-  "notice": "This file is QA metadata, not the five-document publication. Do not merge as a complete release until actual five V2 PDF binaries, two pages and the manifest are present and release checks pass."
+  "notice": "The original V2 ZIP checksum identifies the input package. See gc836-source-release-qa-20261026.json for the reviewed public derivatives and paired readers. Deployment and live readback are recorded separately.",
+  "commit_contains_public_derivatives": true
 }

@@ -131,3 +131,45 @@
 @media(max-width:760px){.pd-ucf{padding-inline:.75rem}.pd-ucf-section>header{align-items:stretch;flex-direction:column}.pd-ucf-summary,.pd-ucf-two,.pd-ucf-threshold dl,.pd-ucf-authority-stage dl{grid-template-columns:1fr}.pd-ucf-legend{grid-template-columns:repeat(2,minmax(0,1fr))}.pd-ucf-track-grid,.pd-ucf-communication-grid{grid-template-columns:1fr}.pd-ucf-controls{display:grid}.pd-ucf-controls input,.pd-ucf-controls select{width:100%;min-width:0}.pd-ucf-handling{grid-template-columns:repeat(2,minmax(0,1fr))}.pd-ucf-communication>header{display:grid}}
 @media(max-width:480px){.pd-ucf-metrics,.pd-ucf-legend{grid-template-columns:1fr}.pd-ucf-actions{display:grid}.pd-ucf-actions a{text-align:center}}
 @media print{.pd-ucf-mount{background:#fff}.pd-ucf{max-width:none;padding:0}.pd-ucf-header{background:#fff;color:#000;border:2px solid #000;box-shadow:none}.pd-ucf-header h1{color:#000}.pd-ucf-actions,.pd-ucf-controls{display:none}.pd-ucf-section{break-inside:avoid;border-color:#777}.pd-ucf-node{break-inside:avoid}}
+
+/* Keep the Atlas usable when a reference, a long Spanish label or a
+   filter is wider than its column. Wide tables retain their own scrollbar. */
+@media screen {
+  .dossier-page:has(main > #pd-atlas-17) main {
+    overflow-wrap: anywhere;
+  }
+  .pd-ucf-mount, .pd-ucf, .pd-ucf-section,
+  .pd-ucf-section > header > *, .pd-ucf-controls > *,
+  .pd-ucf :is(article, header, footer, dl, dd, li, code, a),
+  .dossier-page:has(#pd-atlas-17) .pointhead > * {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+  .pd-ucf :is(input, select, button, code),
+  .pd-ucf-table-wrap, .pd-ucf-controls label {
+    max-inline-size: 100%;
+  }
+  .pd-ucf :is(.pd-ucf-node, .pd-ucf-track, .pd-ucf-communication, .pd-ucf-acquisition) header {
+    flex-wrap: wrap;
+  }
+  .pd-ucf-table-wrap {
+    inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+  }
+  .pd-ucf-table :is(th, td) {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+@media screen and (max-width: 760px) {
+  .pd-ucf-controls, .pd-ucf-communication-grid, .pd-ucf-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dossier-page:has(#pd-atlas-17) .pointhead {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .dossier-page:has(#pd-atlas-17) .pointhead > :last-child {
+    grid-column: 2;
+  }
+}

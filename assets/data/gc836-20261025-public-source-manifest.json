@@ -1,0 +1,273 @@
+{
+  "schema": "por-derecho.gc836-personal-data-minimal-redaction-v2",
+  "id": "PD-GC836-PUBLIC-SAIP-5-SOURCE-20261025-v2",
+  "date": "2026-10-25",
+  "documents": [
+    {
+      "id": "GR-01",
+      "title": "Ministry acknowledgement of receipt",
+      "source_pages": 1,
+      "source_sha256": "d02945af282d72683607e96a421ae57b466272378a6af7ef5b26a22500e59a1c",
+      "source_bytes": 154052,
+      "published_filename": "gc836-gr01-ministry-acknowledgement-2022-06-07-personal-data-redacted.pdf",
+      "public_sha256": "ecf324849fad424f041b31ebb70f979a351273b9e18de5ac6502dc5431a4114f",
+      "public_bytes": 154374,
+      "redaction_count": 0,
+      "redactions": [],
+      "document_context": "Application entered Ministry registry 7 June 2022; acknowledgement signed 7 July 2022.",
+      "modified_from_source": true,
+      "public_declaration": "Personal-data-reviewed release copy, not native certified original"
+    },
+    {
+      "id": "GR-02",
+      "title": "Council assessment",
+      "source_pages": 1,
+      "source_sha256": "4e93b28b7a2ad499faaf0c594932505a7dcec20899c7fcb0fe16ad19f3131200",
+      "source_bytes": 194866,
+      "published_filename": "gc836-gr02-council-assessment-2023-04-26-personal-data-redacted.pdf",
+      "public_sha256": "a3b389644c3123ec15a39f04fa6f6d31e0d1a95ff7b2ee3429d66fc791552cdc",
+      "public_bytes": 195292,
+      "redaction_count": 0,
+      "redactions": [],
+      "document_context": "Council sitting 26 April 2023; signed 10 May 2023.",
+      "modified_from_source": true,
+      "public_declaration": "Personal-data-reviewed release copy, not native certified original"
+    },
+    {
+      "id": "GR-03",
+      "title": "Council criteria 2022–2027, consolidated 25 June 2025",
+      "source_pages": 42,
+      "source_sha256": "0ada3e8cf773454301ee3741aaf3e478f59affa2a0db1dc3918639f0ab76ee04",
+      "source_bytes": 931231,
+      "published_filename": "gc836-gr03-council-criteria-consolidated-2025-06-25-personal-data-redacted.pdf",
+      "public_sha256": "7221792c18c3a34ef684da6304376aa2b5e382c0ecca26056c2cb18d7e0a986e",
+      "public_bytes": 895104,
+      "redaction_count": 0,
+      "redactions": [],
+      "document_context": "2025 consolidated text, NOT necessarily the 2022–2023 applicable version.",
+      "modified_from_source": true,
+      "public_declaration": "Personal-data-reviewed release copy, not native certified original"
+    },
+    {
+      "id": "GR-04",
+      "title": "Ministry invitation to HNT to make representations",
+      "source_pages": 1,
+      "source_sha256": "2e25d076b21a18f5eb8e70b235da3a0b0e8ebc03c2d20a07c73a91eb4044d2df",
+      "source_bytes": 406762,
+      "published_filename": "gc836-gr04-hnt-invitation-2026-02-25-personal-data-redacted.pdf",
+      "public_sha256": "2184a2abe86bd48a233812dad748931879a223163d9b8c4862bd5a77543935fa",
+      "public_bytes": 392320,
+      "redaction_count": 0,
+      "redactions": [],
+      "document_context": "Invitation dated 25 February 2026; not the actual opposition.",
+      "modified_from_source": true,
+      "public_declaration": "Personal-data-reviewed release copy, not native certified original"
+    },
+    {
+      "id": "GR-05",
+      "title": "Ministry report to CTBG",
+      "source_pages": 8,
+      "source_sha256": "39777fe1dc78feb977ad6390795b7e855dd2f25a9daf09b29be73b2e47f7bc2c",
+      "source_bytes": 474218,
+      "published_filename": "gc836-gr05-ministry-ctbg-report-2026-10-21-personal-data-redacted.pdf",
+      "public_sha256": "fc0d8a0b2ae61070a73b36081ba9fd870d221a175609fd57d75aa3e707583b31",
+      "public_bytes": 469937,
+      "redaction_count": 17,
+      "redactions": [
+        {
+          "page": 1,
+          "kind": "individual applicant name",
+          "region": [
+            135.3,
+            369.1,
+            176.2,
+            379.8
+          ]
+        },
+        {
+          "page": 1,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 1,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 2,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 2,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 3,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 3,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 4,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 4,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 5,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 5,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 6,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 6,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 7,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 7,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        },
+        {
+          "page": 8,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            41.7,
+            314.9,
+            49.7,
+            433.9
+          ]
+        },
+        {
+          "page": 8,
+          "kind": "verification key for the identifiable original",
+          "region": [
+            75.6,
+            763.4,
+            252.5,
+            774.5
+          ]
+        }
+      ],
+      "document_context": "Dated 21 October 2026; Ministry position, NOT a final CTBG outcome.",
+      "modified_from_source": true,
+      "public_declaration": "Personal-data-reviewed release copy, not native certified original",
+      "v2_reading_copy_sha256": "a46ebf12ea86384919ffc58a9e6a6033292aa106b44eb04b99cb364221e2b7d6"
+    }
+  ],
+  "total_pages": 53,
+  "redaction_policy": {
+    "removed": "The applicant’s name in GR-05, the code that could retrieve the identifiable report on pages 1–8 and nonessential author metadata.",
+    "retained": "All official case content, public officials acting in official capacities, corporate identities and registered business addresses, shared corporate and official institutional email/telephone information, case references and source verification codes for GR-01 to GR-04.",
+    "originals": "Private certified originals preserved byte-identically elsewhere; do not conflate source/derivative or make native originality claim."
+  },
+  "legal_status": "Official records and opposition are reported as source statements, not findings of criminal liability.",
+  "image_policy": "No person portraits or private photographic annex in this release.",
+  "release_status": "AUTHORIZED_BY_USER_PUBLICATION_CANDIDATE_READY_FOR_CI",
+  "source_files_count": 5,
+  "viewer_languages": [
+    "es",
+    "en"
+  ],
+  "full_pdf_iframes_per_language": 6,
+  "public_release_scope": "The five personal-data-redacted certified reading copies in full and the BOE original in full, no images of people",
+  "release_notice": "Publication of the source PDFs to external websites requires a successful protected repository operation and live readback; a release ZIP alone does not make them live.",
+  "public_derivative_date": "2026-12-23",
+  "parent_archive_sha256": "832b93f225622d14699cdbe46a2cd0fb4f70ebd7da5d4214e15ac44da37cfee4"
+}

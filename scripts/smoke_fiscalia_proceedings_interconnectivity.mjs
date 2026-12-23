@@ -15,6 +15,7 @@ try {
   if (!octoberResponse.ok()) fail(`October descriptor returned ${octoberResponse.status()}`);
   const octoberBytes = await octoberResponse.body();
   const october = JSON.parse(octoberBytes.toString('utf8'));
+  if (createHash('sha256').update(octoberBytes).digest('hex') !== '191d22fd50d5409f963e0ffac995c4a05e4b18e61abd923c4de522ae940364a0') fail('October receipt descriptor changed: review the event-to-receipt mapping');
   const receiptReferences = new Set([
     'REGAGE26e00091776746', 'REGAGE26e00091777235', 'REGAGE26e00091777533',
     'REGAGE26e00091778502', 'REGAGE26e00091804140', 'REGAGE26e00091804303',
@@ -118,19 +119,46 @@ try {
     const page = await browser.newPage({ viewport: { width: 1360, height: 900 } });
     const readerResponse = await page.goto(`${base}${readerRoute}`, { waitUntil: 'networkidle' });
     if (!readerResponse?.ok()) fail(`${readerRoute}: institutional reader returned ${readerResponse?.status()}`);
+    // The institutional readers withhold the human-facing receipt number. Bind every
+    // public event to the exact descriptor above, then verify its visible facts.
+    // The source, canonical and projected reference equality checks still apply.
+    const lang = readerRoute.startsWith('/en/') ? 'en' : 'es';
+    const redaction = '[withheld / reservado]';
+    const status = await page.locator('.ir-status div:first-child strong').first().innerText();
+    if (!/ICALPA/i.test(status) || !/Fourteen|Catorce/i.test(status)) fail(`${readerRoute}: historic script has replaced the current supplemented register`);
+    const markup = await page.content();
+    // Report locations only. Never copy tracking values into the CI log.
+    const exposed = await page.evaluate(() => {
+      const match = /REGAGE\d+e\d+/i;
+      const shape = node => [node.tagName, ...node.classList].filter(x => /^[a-z_-]{1,60}$/i.test(x)).join('.');
+      return Array.from(document.querySelectorAll('*')).flatMap(el => {
+        const attrs = [...el.attributes].filter(a => match.test(a.value)).map(a => a.name);
+        if ([...el.childNodes].some(n => n.nodeType === 3 && match.test(n.textContent))) attrs.push('text');
+        if (!attrs.length) return [];
+        const path = [];
+        for (let node = el; node && path.length < 5; node = node.parentElement) path.push(shape(node));
+        return [path.reverse().join(' > ') + ' ' + attrs.join(',')];
+      });
+    });
+    if (/REGAGE\d+e\d+/i.test(markup)) fail(`${readerRoute}: registration reference exposed in ${exposed.length} elements: ${[...new Set(exposed)].slice(0, 8).join(' | ')}`);
     for (const item of october.items) {
-      const card = page.locator(`article#communication-${item.event_id}`);
-      if (await card.count() !== 1 || !(await card.isVisible()) || !(await card.innerText()).includes(item.reference)) fail(`${readerRoute}: October receipt is missing, duplicated or absent from the visible DOM: ${item.event_id}`);
-    }
-    for (const reference of ['REGAGE26e00091804140', 'REGAGE26e00091804303']) {
-      const item = october.items.find(entry => entry.reference === reference);
       const target = `communication-${item.event_id}`;
+      const card = page.locator(`article#${target}`);
+      if (await page.locator(`#${target}`).count() !== 1 || await card.count() !== 1 || !(await card.isVisible())) fail(`${readerRoute}: October receipt is missing, duplicated or hidden: ${item.event_id}`);
+      const number = card.locator('.ir-number');
+      const heading = card.locator('h3');
+      if (!(await number.isVisible()) || (await number.innerText()).trim() !== item.event_id ||
+          !(await heading.isVisible()) || (await heading.innerText()).trim() !== redaction) fail(`${readerRoute}: wrong receipt identity or privacy label: ${item.event_id}`);
+      const text = (await card.innerText()).replace(/\s+/g, ' ');
+      const facts = [item.presented_literal, item.registered_literal, item.office, item.dir3, item[`purpose_${lang}`], item[`limit_${lang}`], item.source_pages];
+      if (facts.some(value => !value || !text.includes(value))) fail(`${readerRoute}: mismatched October receipt facts: ${item.event_id}`);
+      const links = page.locator(`nav.ir-links a[href="#${target}"]`);
+      if (!(await links.count()) || !(await links.first().isVisible())) fail(`${readerRoute}: missing receipt navigation: ${item.event_id}`);
       const response = await page.goto(`${base}${readerRoute}#${target}`, { waitUntil: 'networkidle' });
       // Hash-only navigation has no new HTTP response; the initial reader request was checked above.
       if (response && !response.ok()) fail(`${readerRoute}: institutional reader returned ${response.status()}`);
-      const card = page.locator(`article#${target}`);
       await card.waitFor({ state: 'visible' });
-      if (await card.count() !== 1 || (await card.locator('h3').innerText()).trim() !== reference || !(await card.innerText()).includes(item.event_id)) fail(`${readerRoute}: fragment did not resolve to the identified registration card`);
+      if ((await heading.innerText()).trim() !== redaction || (await number.innerText()).trim() !== item.event_id || !(await card.innerText()).includes(item.registered_literal)) fail(`${readerRoute}: fragment did not resolve to the identified registration card`);
       // Let native smooth fragment scrolling settle; never force the target into view.
       try {
         await page.waitForFunction(id => {
@@ -143,6 +171,7 @@ try {
         fail(`${readerRoute}: ${target} did not scroll into the visible viewport`);
       }
     }
+    if (/REGAGE\d+e\d+/i.test(await page.content())) fail(`${readerRoute}: registration reference exposed after fragment navigation`);
     await page.close();
   }
 

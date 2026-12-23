@@ -1,0 +1,117 @@
+{
+  "adverse_evidence": "Ministry report to CTBG is an argument, not CTBG adjudication; 2025 Council consolidation is not assumed 2022-23 law; award is not payment.",
+  "control_id": "PD-CANON-AUDIT-20261024-001/GC836-DEPLOYSAFE-20261026-01",
+  "date": "2026-10-26",
+  "documents": [
+    {
+      "bytes": 154374,
+      "embedded_images_count": 2,
+      "id": "GR-01",
+      "page_count_verified": true,
+      "public_filename": "gc836-gr01-ministry-acknowledgement-2022-06-07-personal-data-redacted.pdf",
+      "public_pages": 1,
+      "rendered_privacy_review": "Rendered pages and extracted text screened 2026-12-23",
+      "sha256": "ecf324849fad424f041b31ebb70f979a351273b9e18de5ac6502dc5431a4114f",
+      "source_hash_verified": true,
+      "text_personal_identifier_screen_clear": true
+    },
+    {
+      "bytes": 195292,
+      "embedded_images_count": 2,
+      "id": "GR-02",
+      "page_count_verified": true,
+      "public_filename": "gc836-gr02-council-assessment-2023-04-26-personal-data-redacted.pdf",
+      "public_pages": 1,
+      "rendered_privacy_review": "Rendered pages and extracted text screened 2026-12-23",
+      "sha256": "a3b389644c3123ec15a39f04fa6f6d31e0d1a95ff7b2ee3429d66fc791552cdc",
+      "source_hash_verified": true,
+      "text_personal_identifier_screen_clear": true
+    },
+    {
+      "bytes": 895104,
+      "embedded_images_count": 1,
+      "id": "GR-03",
+      "page_count_verified": true,
+      "public_filename": "gc836-gr03-council-criteria-consolidated-2025-06-25-personal-data-redacted.pdf",
+      "public_pages": 42,
+      "rendered_privacy_review": "Rendered pages and extracted text screened 2026-12-23",
+      "sha256": "7221792c18c3a34ef684da6304376aa2b5e382c0ecca26056c2cb18d7e0a986e",
+      "source_hash_verified": true,
+      "text_personal_identifier_screen_clear": true
+    },
+    {
+      "bytes": 392320,
+      "embedded_images_count": 1,
+      "id": "GR-04",
+      "page_count_verified": true,
+      "public_filename": "gc836-gr04-hnt-invitation-2026-02-25-personal-data-redacted.pdf",
+      "public_pages": 1,
+      "rendered_privacy_review": "Rendered pages and extracted text screened 2026-12-23",
+      "sha256": "2184a2abe86bd48a233812dad748931879a223163d9b8c4862bd5a77543935fa",
+      "source_hash_verified": true,
+      "text_personal_identifier_screen_clear": true
+    },
+    {
+      "bytes": 469937,
+      "embedded_images_count": 7,
+      "id": "GR-05",
+      "page_count_verified": true,
+      "public_filename": "gc836-gr05-ministry-ctbg-report-2026-10-21-personal-data-redacted.pdf",
+      "public_pages": 8,
+      "rendered_privacy_review": "Rendered pages and extracted text screened 2026-12-23",
+      "sha256": "fc0d8a0b2ae61070a73b36081ba9fd870d221a175609fd57d75aa3e707583b31",
+      "source_hash_verified": true,
+      "text_personal_identifier_screen_clear": true
+    }
+  ],
+  "exclusion_safety": {
+    "empty_build_report_removed": true,
+    "original_zip_preserved": true,
+    "root_index_html_removed": true
+  },
+  "limitations": [
+    "This record concerns the pre-merge review. Live publication requires a separate deployment receipt.",
+    "Approval covers public reading copies only."
+  ],
+  "old_zip_hash_sha256": "31d6457091604652248ee8a185f53d3c268f4d5395ffcd4d37fb8431f0e0a045",
+  "public_release_scope": "Five minimally personal-data-redacted source records (53 pages) plus ES/EN pages and source manifest. No portraits, no originals.",
+  "readers": [
+    {
+      "all_local_iframes_in_zip": true,
+      "boe_iframes": 1,
+      "local_pdf_iframes": 5,
+      "path": "es/incentivos-regionales-gc836-p06/fuentes-recuperadas/index.html",
+      "portraits": 0,
+      "scripts": 0,
+      "sha256": "642dc2adae4e2ec85821b18ac3e65d57682608ee20447e00b0f0b2090babc8b4"
+    },
+    {
+      "all_local_iframes_in_zip": true,
+      "boe_iframes": 1,
+      "local_pdf_iframes": 5,
+      "path": "en/regional-incentives-gc836-p06/recovered-records/index.html",
+      "portraits": 0,
+      "scripts": 0,
+      "sha256": "5198c1734f91dbc3a6793993c3fc2f5420de3b6732e6bd49cea9ca4727edaf27"
+    }
+  ],
+  "required_paths_sorted": [
+    "assets/data/gc836-20261025-public-source-manifest.json",
+    "assets/evidence/gc836/20261025/gc836-gr01-ministry-acknowledgement-2022-06-07-personal-data-redacted.pdf",
+    "assets/evidence/gc836/20261025/gc836-gr02-council-assessment-2023-04-26-personal-data-redacted.pdf",
+    "assets/evidence/gc836/20261025/gc836-gr03-council-criteria-consolidated-2025-06-25-personal-data-redacted.pdf",
+    "assets/evidence/gc836/20261025/gc836-gr04-hnt-invitation-2026-02-25-personal-data-redacted.pdf",
+    "assets/evidence/gc836/20261025/gc836-gr05-ministry-ctbg-report-2026-10-21-personal-data-redacted.pdf",
+    "en/regional-incentives-gc836-p06/recovered-records/index.html",
+    "es/incentivos-regionales-gc836-p06/fuentes-recuperadas/index.html"
+  ],
+  "runtime_gate": "Protected GitHub checks, release controller, deployment and independent live readback required. GitLab reconciliation is separate under the December continuity authority.",
+  "schema": "por-derecho.gc836.v2.deploy-safe-qa.v1",
+  "security_gate": "Do not auto-publish private Drive source originals, portraits or unverified release-by-link data. Published version is a separate source-derived editorial copy.",
+  "source_v2_id": "PD-GC836-PUBLIC-SAIP-5-SOURCE-20261025-v2",
+  "status": "VERIFIED_LOCAL_PACKAGE__PROTECTED_MERGE_NOT_EXECUTED",
+  "total_pages": 53,
+  "derivative_review_date": "2026-12-23",
+  "v2_archive_sha256": "832b93f225622d14699cdbe46a2cd0fb4f70ebd7da5d4214e15ac44da37cfee4",
+  "review": "GR-01 to GR-04 are byte-identical to the V2 reading copies. GR-05 retains every page. Only the original verification key was additionally masked at two positions per page for applicant privacy. All remaining text and rendered page content compared with V2."
+}

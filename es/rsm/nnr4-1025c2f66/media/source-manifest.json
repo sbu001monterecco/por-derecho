@@ -1,0 +1,32 @@
+{
+  "control": "PD-RSM-MEDIA-RELEASE-20261015-017",
+  "content_date": "2026-10-15",
+  "note": "Content fingerprints only; presence of this file is not a deployment receipt.",
+  "files": [
+    {
+      "path": "assets/second-pair-eyes.svg",
+      "bytes": 801,
+      "sha256": "807e2e4f805f936c97751be8b475b9a820908eaa518458c0e9407eff515d0b94"
+    },
+    {
+      "path": "downloads/PD_RSM_ACCESO_Y_CONTINUIDAD_ES_EN_20261015.pdf",
+      "bytes": 53035,
+      "sha256": "3e5b31edcd411ae467e7847ffad1267c7b71cc6e96fa7498ef3630ac1224cad4"
+    },
+    {
+      "path": "downloads/PD_RSM_MEDIOS_FACILITACION_Y_CAPITAL_ES_20261015.pdf",
+      "bytes": 105141,
+      "sha256": "07c6f7d6ec6b934c7e61bd971394dd7625323b9d4809de8422218a7f6748c398"
+    },
+    {
+      "path": "downloads/PD_RSM_MEDIOS_TRES_MINUTOS_ES_EN_20261015.pdf",
+      "bytes": 81456,
+      "sha256": "3e07f1b93831a07d486d9cd4d86034cd6f1dbd4d31e0efc2163ae14d38a968cd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 17623,
+      "sha256": "48850ea0f95db47322254407d15bb8dfc61f72ccd4a69b8f22d319dbe3c219b7"
+    }
+  ]
+}

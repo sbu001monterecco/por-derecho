@@ -246,8 +246,8 @@ def main() -> int:
     p0 = dp748.get("p0_appeal_control", {})
     if p0.get("subsidiary_appeal_admitted") != "VERIFIED_BY_20MAY_PROVIDENCIA_INTERPOSED_IN_TIME_AND_FORM":
         fail("DP 748 control must preserve source-verified admission of the subsidiary appeal", errors)
-    if p0.get("appellate_roll") != "NOT_LOCATED" or p0.get("tf_app_004") != "UNVERIFIED_PLACEHOLDER":
-        fail("DP 748 control may not invent an appellate roll or promote TF-APP-004", errors)
+    if (p0.get("appellate_roll") != "RPL 1126/2026" or p0.get("tf_app_004") != "RPL_1126_2026_REGISTERED_MERITS_OPEN" or p0.get("merits") != "UNDECIDED"):
+        fail("DP 748 registration and open merits must match TF-APP-004", errors)
 
     if errors:
         print("Counsel/procurador governance audit FAILED")

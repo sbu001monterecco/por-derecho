@@ -1,6 +1,6 @@
 {
   "schema": "por-derecho-counsel-filing-register-v1",
-  "as_of": "2026-09-01",
+  "as_of": "2026-12-15",
   "status": "initialized_not_complete_denominator",
   "governance": "archive/COUNSEL_PROCURADOR_FILING_LINEAGE_GOVERNANCE_30AUG2026.md",
   "proceedings_protocol": "archive/PROCEEDINGS_MASTER_REGISTER_PROTOCOL.md",
@@ -207,7 +207,7 @@
           "court_laj_response_status": "20-May Providencia records reform and subsidiary appeal as interposed in time and form; 16-Jul Auto partly upholds reform for lack of reasons and otherwise maintains provisional dismissal",
           "result": "reforma_partly_upheld_reasoning_defect_archive_provisional_maintained",
           "appeal_followup_ref": "TF-APP-004; CP-GAP-012",
-          "appeal_followup_status": "09-Sep appellant allegations filed ad cautelam; 16-Sep LAJ order verifies origin processing and five-day transfer to Ministerio Fiscal; Audiencia remittal/roll not located",
+          "appeal_followup_status": "RPL_1126_2026_REGISTERED_MERITS_OPEN",
           "timeline_event_ref": "DP748-2026-20260417-REFORMA-SUB-APELACION",
           "source_confidence": "high_primary_procedural_source",
           "verification_status": "signed_filing_lexnet_presentation_and_court_admission_verified"
@@ -237,7 +237,7 @@
           "court_laj_response_status": "later reform Auto located; individual treatment of every requested diligencia not separately stated",
           "result": "joined_to_reform_lane_archive_provisional_maintained",
           "appeal_followup_ref": "TF-APP-004; CP-GAP-012",
-          "appeal_followup_status": "subsidiary_appeal_processing_after_reform_decision_open",
+          "appeal_followup_status": "RPL_1126_2026_REGISTERED_MERITS_OPEN",
           "timeline_event_ref": "DP748-2026-20260626-SINTESIS",
           "source_confidence": "high_primary_procedural_source",
           "verification_status": "signed_filing_and_primary_lexnet_presentation_verified"
@@ -298,7 +298,7 @@
           "court_laj_response_status": "16-Sep LAJ order joins filings and gives Ministerio Fiscal five days for submissions",
           "result": "origin_appeal_processing_verified",
           "appeal_followup_ref": "TF-APP-004",
-          "appeal_followup_status": "Fiscal_submission_and_Audiencia_remittal_roll_open",
+          "appeal_followup_status": "RPL_1126_2026_REGISTERED_MERITS_OPEN",
           "timeline_event_ref": "DP748-2026-20260909-IMPULSO-APELACION",
           "source_confidence": "high_primary_procedural_source",
           "verification_status": "signed_filing_and_signed_16sep_court_processing_act_verified",

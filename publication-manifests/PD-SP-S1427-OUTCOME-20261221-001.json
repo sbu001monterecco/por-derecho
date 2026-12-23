@@ -1,0 +1,32 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-OUTCOME-20261221-001",
+  "control_date": "2026-12-21",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Documented judgment outcome, dispute and reservation of lawful remedies; no private exhibit or new allegation of wrongdoing. Ten existing EN/ES routes. Six routes match the corresponding scoped GitLab release candidate; the four existing appeal and evidence-map pages are added on GitHub because GitLab's existing HTML adapter has a different template restriction. No claim of live parity or deployment.",
+  "expected_routes": {
+    "en": [
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/prosecutorial-professional-evidence-pwc-grant-thornton-rsm/index.html",
+      "en/recovery-command-center/index.html",
+      "en/asset-recovery-situation-room/index.html"
+    ],
+    "es": [
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/fiscalia-evidencia-profesional-pwc-grant-thornton-rsm/index.html",
+      "es/centro-mando-recuperacion/index.html",
+      "es/sala-situacion-recuperacion-activos/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "base_main": "85982b3aafda3e948ccefdb7390bff3287fe4279",
+  "marker": "pd-s1427-outcome-20261221",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}

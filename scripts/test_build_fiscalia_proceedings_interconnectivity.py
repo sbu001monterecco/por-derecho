@@ -16,6 +16,32 @@ import build_fiscalia_proceedings_interconnectivity as builder  # noqa: E402
 
 
 class FiscaliaInterconnectivityBuilderTest(unittest.TestCase):
+    def test_r865_cohort_is_source_checked_and_not_a_prosecution_filing(self):
+        events = json.loads(builder.COMMUNICATIONS.read_text())["events"]
+        cohort = builder.validated_r865_filing_event_ids(events, ROOT)
+        self.assertEqual(cohort, {"PD-SP-EVT-0606"})
+        payload = builder.build()
+        self.assertFalse(cohort & {event["event_id"] for event in payload["events"]})
+        self.assertEqual(payload["coverage"]["excluded_r865_registered_events"], 1)
+        self.assertEqual(payload["excluded_r865_cohort_control"]["event_ids"], sorted(cohort))
+        row = next(event for event in events if event["event_id"] in cohort)
+        changed = copy.deepcopy(events)
+        next(event for event in changed if event["event_id"] in cohort)["public_summary"] += " altered"
+        extra = copy.deepcopy(row)
+        extra["event_id"] = "PD-SP-EVT-0999"
+        prefix_changed = copy.deepcopy(events)
+        next(event for event in prefix_changed if event["event_id"] in cohort)["source_key"] = "UNREVIEWED"
+        for invalid in (
+            changed,
+            [event for event in events if event["event_id"] not in cohort],
+            events + [row],
+            events + [extra],
+            [event for event in events if event["event_id"] not in cohort] + [extra],
+            prefix_changed,
+        ):
+            with self.assertRaises(ValueError):
+                builder.validated_r865_filing_event_ids(invalid, ROOT)
+
     def test_platform_cohort_is_source_checked_and_not_a_fiscalia_filing(self):
         import copy
         import json
@@ -135,9 +161,31 @@ class FiscaliaInterconnectivityBuilderTest(unittest.TestCase):
             "by_master_id": "ac431ba901a43f6563ddb1818e562d1ba8e98bd6e6d2583b9076066b38fdcee5",
             "priority_chains": "c174287e6a1b303b91740d3857ed61c5178446043065864898186e09fd170d63",
         }
+        # The immutable predecessor pins above still cover the original
+        # 326 events and 164 proceeding edges. The two display-only successors
+        # retain every edge and direct/context classification.
+        display = {'events': '7744f7d46101e5011950350ce216a69de8e28be125094aa80e42f965b620882d', 'event_proceeding_edges': '033e2bd0db147b77fb892e15b3dd477890d3c3a33feb841113e801636fa68592'}
+        import subprocess
+        original = "5f1f46029aacf28c0b626cdb2203897d09eccc66:assets/data/fiscalia-proceedings-interconnectivity-v1.json"
+        if subprocess.run(["git","cat-file","-e",original],cwd=ROOT,stderr=subprocess.DEVNULL).returncode == 0:
+            prior = json.loads(subprocess.check_output(["git","show",original],cwd=ROOT))
+            from public_tracking import NUMBER
+            aliases = {}
+            for edge in prior["event_proceeding_edges"]:
+                for literal in edge["reference_literals"]:
+                    if NUMBER.search(literal):
+                        self.assertEqual(aliases.setdefault(literal,edge["master_id"]),edge["master_id"])
+            self.assertEqual(len(aliases),6)
+            for group in display:
+                old = [r for r in prior[group] if r["event_id"] not in ids]
+                encoded = json.dumps(old,sort_keys=True,ensure_ascii=False,separators=(",",":"))
+                self.assertEqual(hashlib.sha256(encoded.encode()).hexdigest(),expected[group])
+                for literal, master in aliases.items():
+                    encoded = encoded.replace(literal, master)
+                self.assertTrue(json.loads(encoded) == legacy[group], "Unrelated historical event or edge drift")
         for key, value in legacy.items():
             digest = hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
-            self.assertEqual(digest, expected[key], key)
+            self.assertEqual(digest, display.get(key, expected[key]), key)
 
     def test_dp1901_court_request_has_specific_relation(self):
         payload = builder.build()

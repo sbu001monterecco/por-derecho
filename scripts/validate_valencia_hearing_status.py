@@ -14,7 +14,7 @@ DATA_PATH = ROOT / "assets/data/valencia-hearing-status-v1.json"
 EXPECTED = {
     ("proceeding", "court"): "Juzgado de Primera Instancia nº 27 de Valencia",
     ("proceeding", "number"): "1859/2023-9",
-    ("proceeding", "nig"): "46250-42-1-2023-0049579",
+    ("proceeding", "nig"): "",
     ("original_hearing", "date"): "2025-11-06",
     ("original_hearing", "time"): "10:00",
     ("relisted_hearing", "date"): "2027-01-28",
@@ -27,13 +27,13 @@ REQUIRED = {
     "en/caixabank-valencia-claim/index.html": (
         "6 November 2025 at 10:00",
         "28 January 2027 at 10:00",
-        "46250-42-1-2023-0049579",
+        "N.I.G. <strong>[withheld]</strong>",
         "cancelled flight the evening before",
     ),
     "es/reclamacion-caixabank-valencia/index.html": (
         "6 de noviembre de 2025 a las 10:00",
         "28 de enero de 2027 a las 10:00",
-        "46250-42-1-2023-0049579",
+        "N.I.G. <strong>[reservado]</strong>",
         "cancelación de su vuelo la tarde anterior",
     ),
     "en/lender-of-record/index.html": ("6 November 2025 at 10:00", "28 January 2027 at 10:00"),
@@ -48,11 +48,13 @@ REQUIRED = {
     "es/actualizaciones/index.html": ("cronologia-vista-valencia-24ago", "28 de enero de 2027 a las 10:00"),
 }
 
-FORBIDDEN_PATTERNS = (
+FORBIDDEN_HEARING_DATES = (
     (r"(?<!\d)9 October 2026(?!\d)", "9 October 2026"),
     (r"(?<!\d)9 de octubre de 2026(?!\d)", "9 de octubre de 2026"),
     (r"(?<!\d)9-Oct-2026(?!\d)", "9-Oct-2026"),
     (r"(?<!\d)9 octubre 2026(?!\d)", "9 octubre 2026"),
+)
+FORBIDDEN_GLOBAL_IDENTIFIERS = (
     (r"46250-42-1-2023-0057718", "46250-42-1-2023-0057718"),
     (
         r"Juzgado de Primera Instancia e Instrucción nº 27 de Valencia",
@@ -65,6 +67,9 @@ SKIP_PARTS = {".git"}
 
 
 def main() -> int:
+    from public_tracking import verify_source, audit
+    verify_source("VAL-CIV-001", "f2a37c17ab25b3a9791889c00c5a510b282133d8f18ab3b9cb0db940f6d92b36")
+    audit()
     errors: list[str] = []
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     for path, expected in EXPECTED.items():
@@ -82,6 +87,21 @@ def main() -> int:
             if marker not in text:
                 errors.append(f"{relative}: missing {marker!r}")
 
+    # Preserve the exact source check separately. In the readers require the docket and
+    # withhold individual tracking numbers, including their formatted forms.
+    tracking = re.compile(r"(?<![0-9])\d{5}[ .-]?\d{2}[ .-]?\d[ .-]?(?:19|20)\d{2}[ .-]?\d{7}(?![0-9])")
+    for language, claim, master in [
+        ("en", "caixabank-valencia-claim", "master-proceedings-register"),
+        ("es", "reclamacion-caixabank-valencia", "registro-maestro-procedimientos"),
+    ]:
+        for route in (claim, master, "dp-1901-2026", "dp-1956-2026"):
+            page = ROOT / language / route / "index.html"
+            reader = page.read_text(encoding="utf-8")
+            if tracking.search(reader) or re.search(r"\bIUP\s+[A-Z]{0,3}\d{7,}", reader, re.I):
+                errors.append(f"{language}/{route}: court tracking reference visible")
+            if route in (claim, master) and data["proceeding"]["number"] not in reader:
+                errors.append(f"{language}/{route}: missing public Valencia docket")
+
     scanned = 0
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in TEXT_SUFFIXES:
@@ -92,9 +112,19 @@ def main() -> int:
             continue
         scanned += 1
         text = path.read_text(encoding="utf-8", errors="replace")
-        for pattern, marker in FORBIDDEN_PATTERNS:
+        relative = str(path.relative_to(ROOT))
+        for pattern, marker in FORBIDDEN_GLOBAL_IDENTIFIERS:
             if re.search(pattern, text):
                 errors.append(f"{path.relative_to(ROOT)}: forbidden superseded marker {marker!r}")
+        # A 9 October 2026 date is valid in other matters, including ICALPA's
+        # DIP 80 transmission chronology. Reject it on the enumerated Valencia
+        # hearing surfaces and wherever a local passage identifies this hearing.
+        for pattern, marker in FORBIDDEN_HEARING_DATES:
+            for match in re.finditer(pattern, text):
+                context = text[max(0, match.start() - 300):match.end() + 300]
+                if (relative in REQUIRED or "valencia" in relative.lower()
+                    or re.search(r"Valencia|1859/2023-9|46250-42-1-2023-0049579", context, re.I)):
+                    errors.append(f"{relative}: forbidden superseded Valencia hearing marker {marker!r}")
 
     if errors:
         print("FAIL: Valencia hearing chronology")

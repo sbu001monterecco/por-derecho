@@ -1,0 +1,540 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-36-RAGPLUS-LIVE-20261214-001",
+  "control_date": "2026-12-14",
+  "current_state": "PR_OPEN",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "expected_routes": {
+    "es": [
+      "es/cadena-responsabilidad-2018-2022/index.html",
+      "es/cgpj-comision-permanente-sala-lectura/index.html",
+      "es/comunidad-instrumentalizacion/index.html",
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/concurso-36-2012-magistrado-juez/index.html",
+      "es/concurso-36-2012-separacion-ac-honorarios/index.html",
+      "es/control-24-denuncia-juez-concurso-36-2012/index.html",
+      "es/control-acreedor-cam-administracion-hecho-omision-judicial/index.html",
+      "es/fti-meeting-point-ricpe-alertador-continuidad/index.html",
+      "es/incentivos-regionales-gc836-p06/index.html",
+      "es/index.html",
+      "es/mapa-forense-sun-park-262-fincas/index.html",
+      "es/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "es/registros-institucionales/index.html",
+      "es/ric-private-equity-sun-park/index.html",
+      "es/ricpe-hnt-gc836-trazabilidad/index.html",
+      "es/sun-park-36/index.html"
+    ],
+    "en": [
+      "en/accountability-chain-2018-2022/index.html",
+      "en/cam-creditor-control-shadow-administration-judicial-omission/index.html",
+      "en/cgpj-permanent-commission-reader-room/index.html",
+      "en/community-instrumentalisation/index.html",
+      "en/control-24-insolvency-judge-complaint-36-2012/index.html",
+      "en/fti-meeting-point-ricpe-whistleblower-continuity/index.html",
+      "en/index.html",
+      "en/insolvency-36-2012-administrator-removal-fees/index.html",
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/insolvency-36-2012-mercantile-court-1/index.html",
+      "en/institutional-records/index.html",
+      "en/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "en/regional-incentives-gc836-p06/index.html",
+      "en/ric-private-equity-sun-park/index.html",
+      "en/ricpe-hnt-gc836-traceability/index.html",
+      "en/sun-park-36/index.html",
+      "en/sun-park-forensic-map-262-properties/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/data/unitary-route-registry-v1.json",
+    "assets/images/sun-park-nine-block-approved-1408749b09a9.png",
+    "assets/sun-park-36/map.pdf",
+    "assets/sun-park-36/rag.json",
+    "sitemap-discovery-navigation.xml",
+    "scripts/validate_fti_meeting_point_professional_institutional_caret.py"
+  ],
+  "scope": "Bilingual Sun Park reader. Link 30 records and the deed comparison to the court, private and public roles, adverse decisions and possible remedies. Recusal sought. No assertion of filing or criminal finding. Preserve later releases and use only screened public records.",
+  "authority": "Owner authorisation of 14 December 2026 for this integrated release, its publication checks, public search and restricted custody. No additional disclosure.",
+  "review": {
+    "status": "PENDING_CURRENT_NATIVE_CI_AND_TECHNICAL_REVIEW",
+    "legal_review": "Public position and evidence limitations. No human legal sign-off asserted.",
+    "verification_method": "Check before and after digests, the 72 bilingual placements across both sites, shared downloads and reader outputs, source locators, discovery, native jobs and independent public readback."
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "mirror_base": "79f60b3804e89bd026283b4e4a47ac5c1cf4d294",
+  "canonical_candidate": "152c4ab71139b63ad438859efa7b977d738205cc",
+  "files": {
+    "es/index.html": {
+      "before": {
+        "sha256": "73b923c45010384fbb8b08b7c27ceda483cd548e4d5e1cb24119fcd621cf02d9",
+        "bytes": 244847
+      },
+      "after": {
+        "sha256": "e5e169705fd4e892708a84999626d096fb036aa18ab260571316ed387255da9d",
+        "bytes": 246618,
+        "git_blob_sha": "478066e31b0916829beae4bc0ceb6389095f10e0"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/index.html": {
+      "before": {
+        "sha256": "68bbcdf2db7f0fa9180f4939986f03d4a0f222ade5cbd3ad529be8712ebe5554",
+        "bytes": 235110
+      },
+      "after": {
+        "sha256": "e01db7b990892916a54003189f7446996f2e838cb06d6b733fd399c29bbce6b5",
+        "bytes": 236819,
+        "git_blob_sha": "069c2a89a6e1ca2b745e7435cfb9e0fac2af97cd"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-magistrado-juez/index.html": {
+      "before": {
+        "sha256": "645da6cd18e0501adc615ef2ad1243dd07ff07ecce8924798483846fca399304",
+        "bytes": 26100
+      },
+      "after": {
+        "sha256": "26943ac2a88d0b14130a3526404b0161831c43345d561d0e1b81bf4abd8223d4",
+        "bytes": 28550,
+        "git_blob_sha": "a6450f395b2f1e0aaa01a1776c4da14245de4ea2"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-mercantile-court-1/index.html": {
+      "before": {
+        "sha256": "8cbc1dda054aa0d5c75b1ab67cd2dc289e20f184d838b356b0d21632fcc3c8c6",
+        "bytes": 25685
+      },
+      "after": {
+        "sha256": "7bcebd7d3827d7627b50e56804e27996952aa9f7aecf633bb38d59011e9c2ccf",
+        "bytes": 27691,
+        "git_blob_sha": "119d9c654a7d2604f056da47df740ab1495c2fae"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-separacion-ac-honorarios/index.html": {
+      "before": {
+        "sha256": "75ded6b4514b181fb67e93c6b51c8f84e483840b6b0368b0ca6cbf57ced3aad2",
+        "bytes": 37111
+      },
+      "after": {
+        "sha256": "498321ad056bbcbfb48b1337a888d805118411002e47e5744ef7c4ee08e254bd",
+        "bytes": 40003,
+        "git_blob_sha": "6f22eb64fc1cd7a4d1cd63f55776cdb532d0dbcf"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-administrator-removal-fees/index.html": {
+      "before": {
+        "sha256": "034e2042cb18cdc177308cf39bb247fb90831bdac60d5cc6ad1e0fdd04c13a1d",
+        "bytes": 35445
+      },
+      "after": {
+        "sha256": "9b178fdd47c7c28eff15723c46730f5ecd25852dba1352664c779b96190a6e51",
+        "bytes": 37908,
+        "git_blob_sha": "463f47f37818c90252e624e51d9bb49a1da0df5a"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/concurso-36-2012-ap-seccion-4/index.html": {
+      "before": {
+        "sha256": "e4dcfb3563e724b789324b6a447074457cd46dd7109693ddee20714420b7aa9f",
+        "bytes": 24950
+      },
+      "after": {
+        "sha256": "423fd2cc6a20adc22466255eabdce2b7efbdbccadcf27f75051bb2dbb8e9913c",
+        "bytes": 27394,
+        "git_blob_sha": "725e22878c21553765eaf9b21cad4fd7faf5877b"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/insolvency-36-2012-ap-section-4/index.html": {
+      "before": {
+        "sha256": "b0eda2086e6541ecab16762cf7bf341ac4fa73bad607c0d6cf1d6cede43eb128",
+        "bytes": 24493
+      },
+      "after": {
+        "sha256": "f0e9b12aeab1c810584aa03cd40b5aa12b23fcabf6df73e409144615b8003bfd",
+        "bytes": 26557,
+        "git_blob_sha": "f017d81df5bcd1435b43a08ae7f01f5ca71828e4"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/control-24-denuncia-juez-concurso-36-2012/index.html": {
+      "before": {
+        "sha256": "d2434aedefa75b0d9ee5c38b9252c4c1c919f06fc3b0f27023b82ca9f3145a50",
+        "bytes": 42124
+      },
+      "after": {
+        "sha256": "daa660f75d8bd6c94a6c279b702b8cd1ebc51bdcde6619f8fbec106cebbb39cf",
+        "bytes": 43940,
+        "git_blob_sha": "2532b2b20876f5650a479ad9004ac6d6c8bda567"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/control-24-insolvency-judge-complaint-36-2012/index.html": {
+      "before": {
+        "sha256": "08763d3a9cf8c6246fc4c7f07323406d017ae8171b8fd583e3643af2d1928b82",
+        "bytes": 41163
+      },
+      "after": {
+        "sha256": "b5a1bcb51a172da8f70dfa47021c533b6bfc31038cdf07ab509a0a20330bc792",
+        "bytes": 42895,
+        "git_blob_sha": "5b9146fdf8c2b758f23a1611054109a38e80d5bf"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/cadena-responsabilidad-2018-2022/index.html": {
+      "before": {
+        "sha256": "5549af45b710a4fc64fbf51864c695b0f134eebe8179acbf8faac09ffdf9f539",
+        "bytes": 23497
+      },
+      "after": {
+        "sha256": "6b67cca1260d940d0143bcb43f251d265cbad0ef49fa9aa504b1357b8ed24a77",
+        "bytes": 24278,
+        "git_blob_sha": "0e59ae7d722f612071710032d19ccb2ba91556e3"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/accountability-chain-2018-2022/index.html": {
+      "before": {
+        "sha256": "ed817c8f37552f8b20aa0b9640e066a4670a69270e3ff01d11ef5101deac1087",
+        "bytes": 22992
+      },
+      "after": {
+        "sha256": "db34dd9cbdafec2c121a106e8a8d4b759a183544b3508a84f7b18b365d67a088",
+        "bytes": 23769,
+        "git_blob_sha": "0ff64cbb2fa336bd6cf740d123733fbf907e11af"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/mapa-forense-sun-park-262-fincas/index.html": {
+      "before": {
+        "sha256": "f85cd04c7a7d784b343890bbcca52ef0a8083636ceb48915b244c33392f0f5a3",
+        "bytes": 18920
+      },
+      "after": {
+        "sha256": "54e4a044f0b4d8274df3996cba0b6ed162f87003810ad84270a784a5f7d32817",
+        "bytes": 19696,
+        "git_blob_sha": "dadd1d972b46aeb1af3185d46537b8ec7a27143b"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/sun-park-forensic-map-262-properties/index.html": {
+      "before": {
+        "sha256": "209cf4b505e7e775d284226210caecd1759d4a5c381b349cd8d94de187cba905",
+        "bytes": 18574
+      },
+      "after": {
+        "sha256": "f9ffdec9b6f336bccc17fa8850d7761a36db242d9dc82733647de9e9e9526f18",
+        "bytes": 19359,
+        "git_blob_sha": "eedead5b5e764d42478fe7b960bf0862006ac5a4"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/control-acreedor-cam-administracion-hecho-omision-judicial/index.html": {
+      "before": {
+        "sha256": "b7280a62a5c147962f3435034a4fad7d9b1722eed8d5e0441aadc9e9319f3586",
+        "bytes": 45057
+      },
+      "after": {
+        "sha256": "e69235f97e2651ab0bcd886558b52817403d8c316157a078e42b4c1f062c1aa8",
+        "bytes": 45827,
+        "git_blob_sha": "fb5fd2c1f2c7a996a076a2bb6f10932d0133aae1"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/cam-creditor-control-shadow-administration-judicial-omission/index.html": {
+      "before": {
+        "sha256": "32e8fe920a772323fbb3499e0c514446c6ec4a6e6292010ca13a7d79c91fc95d",
+        "bytes": 42815
+      },
+      "after": {
+        "sha256": "fb881c2ddc8b98039896cd71a000a627d1f3c96e2e7938f75786fbbc34e78e96",
+        "bytes": 43587,
+        "git_blob_sha": "c5e5465ee722e571a710dd5d49ae70da37110336"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/comunidad-instrumentalizacion/index.html": {
+      "before": {
+        "sha256": "b515f713a6539b88dae93511aa35fff48ed5ddedcaa0edcea6539a6cf6a68e78",
+        "bytes": 60830
+      },
+      "after": {
+        "sha256": "645ef208a480f66e6f877514b0fda25af84c415c0110ea8e20251bfe8cb0d49d",
+        "bytes": 61599,
+        "git_blob_sha": "d980851b0888a0f1c421650d7bea9fc9e072cac9"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/community-instrumentalisation/index.html": {
+      "before": {
+        "sha256": "1bcc31910c1232519c18dce1d36ababec81af9d5e7fd71228e4a052e166febfa",
+        "bytes": 57704
+      },
+      "after": {
+        "sha256": "9f728e64dd09c00c74c40c25fcfc8e2b71ccff4f449bf6e3210dd6e246a44e58",
+        "bytes": 58478,
+        "git_blob_sha": "e51adeb46e4a4a70c86b702495cf3b59cac5489f"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/pwc-canarias-carlos-saavedra-sun-park/index.html": {
+      "before": {
+        "sha256": "21a423d73e86fa47918abc13c15ad0b346f3c7cbc26ffb57c33af2bcd90253b0",
+        "bytes": 77129
+      },
+      "after": {
+        "sha256": "bc510db1b8fc9fe38ad01a003b848823e56a9f5f596bdd84446e1ddb7a30d38e",
+        "bytes": 77891,
+        "git_blob_sha": "8c47f19654e816860025f1aceffadcfd638d9e8f"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/pwc-canarias-carlos-saavedra-sun-park/index.html": {
+      "before": {
+        "sha256": "4f9344f792886aaa70db58c2a4e5d48756eca62546537d308488769091bd5c27",
+        "bytes": 76299
+      },
+      "after": {
+        "sha256": "e4d20a150644cbe3eac3b52689b53ab3fe1832818e82994e19873bc933d21128",
+        "bytes": 77062,
+        "git_blob_sha": "6d03afa3c3889dae10769bed69874ba488dbc7f8"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/fti-meeting-point-ricpe-alertador-continuidad/index.html": {
+      "before": {
+        "sha256": "05803b288444bdacda9c06858200e1f3019b0a692317e6b3cc7ecc1e8f9f34af",
+        "bytes": 20944
+      },
+      "after": {
+        "sha256": "563132c2bc9c4bd765871c9eed831d176ddd6fd17f4f16fbf18f2fd6448ac07a",
+        "bytes": 21719,
+        "git_blob_sha": "e40eb3a2f2cd47ab714fa7fe44eec77ca9043d1d"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/fti-meeting-point-ricpe-whistleblower-continuity/index.html": {
+      "before": {
+        "sha256": "20c4ede102546383340f92d3472c4086a7d19d8299f31e0f9ac138e3002d112c",
+        "bytes": 20325
+      },
+      "after": {
+        "sha256": "4492ccc0640ca06c455dfb753382ae37e760febbf4ea03c9076708ebc8291633",
+        "bytes": 21098,
+        "git_blob_sha": "06f31937b7b4f1068e5899f9ca99bceca24bc411"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/ric-private-equity-sun-park/index.html": {
+      "before": {
+        "sha256": "94293c047e745e8f230b8b516957799816660b6997fee7d13c63f22a73857fbf",
+        "bytes": 180785
+      },
+      "after": {
+        "sha256": "408279f6a52e43402fd4fc8db3557f8a516c947b2e74e2b94728e615b15a04fd",
+        "bytes": 181557,
+        "git_blob_sha": "fb6114813f4544099f3053e8d2c500ba52032ccb"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/ric-private-equity-sun-park/index.html": {
+      "before": {
+        "sha256": "19c6110d2e1ebfba51df60b0925b5edd65a80d073285ab212212fb70d9e67796",
+        "bytes": 173848
+      },
+      "after": {
+        "sha256": "cb1c5cacd78e351da9a1ccdbc14622e9205970567eb8250cbb4b447d0eaaa123",
+        "bytes": 174616,
+        "git_blob_sha": "b2ec27f6e3079f3002727c4aeb3b689e30e12833"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/ricpe-hnt-gc836-trazabilidad/index.html": {
+      "before": {
+        "sha256": "a20cf4b75785b862890f99d52c762811ceef16198d13676e5a5ffc21f60ff0fd",
+        "bytes": 19582
+      },
+      "after": {
+        "sha256": "da0d40adef4102984902f8d5111f5e15090446091a7c1136c6d4a1b15cce7088",
+        "bytes": 20348,
+        "git_blob_sha": "543a51a06960a2d4890538941a71772a8992389d"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/ricpe-hnt-gc836-traceability/index.html": {
+      "before": {
+        "sha256": "51650cb89fc43e3399530ab785b126addd99290a5d829cda27decb8b59db1956",
+        "bytes": 18995
+      },
+      "after": {
+        "sha256": "864555a9b36513d467e933632303cf3716fe8febeb41eeee448a5650286b2229",
+        "bytes": 19773,
+        "git_blob_sha": "fa79b8750734a343ed918ec51fa247d48cbc346c"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/incentivos-regionales-gc836-p06/index.html": {
+      "before": {
+        "sha256": "2fab09ceb8ab2875464dd8e8c284d215ce7d0a38c13c52947112482d4092fab4",
+        "bytes": 36154
+      },
+      "after": {
+        "sha256": "546d59776ab48a7ab4c1ed98f2867503a53ea4620e0c4639ffbbbf1dbb33ea5c",
+        "bytes": 36924,
+        "git_blob_sha": "6e47f6b828b6f4f67e6ffb6184e4285a4831276d"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/regional-incentives-gc836-p06/index.html": {
+      "before": {
+        "sha256": "e07ad80a2cb04f3656514765da8bfb1c7e1dbfbfd3674e87950f76c05ddde5f7",
+        "bytes": 34871
+      },
+      "after": {
+        "sha256": "9771c68d672f8a9ae0fa73234d761347757d9804d7d953dc7e847404500eed57",
+        "bytes": 35642,
+        "git_blob_sha": "de6f7ea674e4685e51c4ea1fe7be823441a43609"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/registros-institucionales/index.html": {
+      "before": {
+        "sha256": "213b42f42528c266eab5d900c885588800ea388221cb7fa1a5affad7c39b9904",
+        "bytes": 122839
+      },
+      "after": {
+        "sha256": "b639133d23b992b80545e12f9c34dcbb263ec14ca10fe23eabeda1ed4cdff73f",
+        "bytes": 123832,
+        "git_blob_sha": "775c85bbeb1d6af9eb0efa40da4e8115a2c96640"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/institutional-records/index.html": {
+      "before": {
+        "sha256": "06bb2ffdf5d5ac59feb20477c04c47e48e09a5fc9e8841c7e1c3d9fcdebdb0ff",
+        "bytes": 120570
+      },
+      "after": {
+        "sha256": "b39b7994b92df81e75bc6db97ee6ac46173f835a9d4969fdd0a633a46088ebaf",
+        "bytes": 121559,
+        "git_blob_sha": "13528bcc15d6535b6b9c552b80050f3005861602"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/cgpj-comision-permanente-sala-lectura/index.html": {
+      "before": {
+        "sha256": "3f548c562fa054f32ab74d0647a547b2d15913023c377423f6a5b6c54a463b2c",
+        "bytes": 27648
+      },
+      "after": {
+        "sha256": "b3698e636ad9d6cbb4a7ce0203411b8d8f015d1dbb6baa5ab870e41954d6f25c",
+        "bytes": 28419,
+        "git_blob_sha": "d1b3dfe6c7c961a9da8b0f394a79c779343ba635"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/cgpj-permanent-commission-reader-room/index.html": {
+      "before": {
+        "sha256": "bcc5df53e9bfcbb187bafb80224b78959ff48bafdd695d409666e39312f0e3f5",
+        "bytes": 26921
+      },
+      "after": {
+        "sha256": "3dc77efc811f1d0e8d5a6bd2d3d4a927edf7cdde04b491309d55f50d0cb9b106",
+        "bytes": 27692,
+        "git_blob_sha": "14f0ffff091a144a1bc1f6b5dfab65d58793a260"
+      },
+      "verified_reversible_scope": true
+    },
+    "assets/data/unitary-route-registry-v1.json": {
+      "before": {
+        "sha256": "f1e1aff5f32c85465cfa49681145c0d50e51da3dac3eeb7b89371132eb5c5ed9",
+        "bytes": 69782
+      },
+      "after": {
+        "sha256": "1bac9beea109325495858200be8c0b80646e46829fa9a95ed3a901481a67cbfb",
+        "bytes": 71610,
+        "git_blob_sha": "7b6eef9a0eb7245eaaaf350fe6ed06c32e2c48d7"
+      },
+      "verified_reversible_scope": true
+    },
+    "sitemap-discovery-navigation.xml": {
+      "before": {
+        "sha256": "aaa8fe2176bac29a3955deb32878db28ca0b468cff6e75ddf7d2aab9322deefd",
+        "bytes": 6456
+      },
+      "after": {
+        "sha256": "bea24a392bc350ae74ca338b5ea6d837c77d9f82c7544cb15c4d3d8dc9ffa2a8",
+        "bytes": 7380,
+        "git_blob_sha": "8be1909a50536833253f1bd1eac1728fb0c79b4d"
+      },
+      "verified_reversible_scope": true
+    },
+    "es/sun-park-36/index.html": {
+      "before": null,
+      "after": {
+        "sha256": "8f9d34a83e31f6c6b7ecea867d708bf668a8d8caba6fc5cb25dea13789bd1d50",
+        "bytes": 72826,
+        "git_blob_sha": "432d8348eb93783ebccbf51bfdcfe15dc242dd1f"
+      },
+      "verified_reversible_scope": true
+    },
+    "en/sun-park-36/index.html": {
+      "before": null,
+      "after": {
+        "sha256": "f365adc523d362d38a50d88fe264644786937cdc303f98a71ede6bb1d4a7371c",
+        "bytes": 70578,
+        "git_blob_sha": "1046052e209592c6f96370bdcfc85ad952228be8"
+      },
+      "verified_reversible_scope": true
+    },
+    "assets/sun-park-36/map.pdf": {
+      "before": null,
+      "after": {
+        "sha256": "bd1b2d14bf2f158329b3b337413a4a2ddfc69973daca1c8cc52723173c6e60ed",
+        "bytes": 626078,
+        "git_blob_sha": "572755a651fddb14d3005b4826f1b5f761a6220e"
+      },
+      "verified_reversible_scope": true
+    },
+    "assets/sun-park-36/rag.json": {
+      "before": null,
+      "after": {
+        "sha256": "65c960bc165c6e543f67dd4b7556521bdebf340d10d918d74aeef06e4842f2f3",
+        "bytes": 107872,
+        "git_blob_sha": "b4212d7f97fea1cce462aba69fc9ad34213f6f2c"
+      },
+      "verified_reversible_scope": true
+    },
+    "assets/images/sun-park-nine-block-approved-1408749b09a9.png": {
+      "before": null,
+      "after": {
+        "sha256": "1408749b09a970e31b638a4de514c521f5889cfeb9558c816e378c16fdf10e93",
+        "bytes": 2814842,
+        "git_blob_sha": "942a0abf6daa486dc578d703355849f1bbde8a6e"
+      },
+      "verified_reversible_scope": true
+    },
+    "scripts/validate_fti_meeting_point_professional_institutional_caret.py": {
+      "before": {
+        "sha256": "0b295123874cf53070cf95d9954bf5332f76cc379090a216fd2ff39825b79bbd",
+        "bytes": 16724
+      },
+      "after": {
+        "sha256": "2669f2d748fb4114bb7bac16f4749cce100e5c47c931ee9bdd9450c6a4e47d59",
+        "bytes": 17704,
+        "git_blob_sha": "4cec8218117721c11571ed879dfde9074bf5d186"
+      },
+      "verified_reversible_scope": true
+    }
+  },
+  "unproven": [
+    "Current candidate workflow outcome",
+    "Merge, deployment and anonymous public readback"
+  ]
+}

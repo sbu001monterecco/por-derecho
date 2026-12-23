@@ -17,13 +17,13 @@ Controlled institutional-route denominator:
 - 3 automated route notices.
 
 Operating routes:
-- registro@icalpa.org
-- deontologia@icalpa.org
-- servicios@redabogacia.org
-- notificaciones_secretaria@icalpa.com
-- earlier general route: informacion@icalpa.com
+- [withheld / reservado]
+- [withheld / reservado]
+- [withheld / reservado]
+- [withheld / reservado]
+- earlier general route: [withheld / reservado]
 
-Do not treat 3077@icalpa.com / icalpa3077@icalpa.com as institutional ICALPA notice merely because the domain is ICALPA; the historical record uses those as lawyer-specific professional mailboxes linked to Rodríguez-Batllori.
+Do not treat [withheld / reservado] / [withheld / reservado] as institutional ICALPA notice merely because the domain is ICALPA; the historical record uses those as lawyer-specific professional mailboxes linked to Rodríguez-Batllori.
 
 Machine register:
 `assets/data/icalpa-correspondence-register-2025-2026.json`
@@ -58,7 +58,7 @@ This remains preventive and protective. It does not assert that a call, back cha
 - 7 unique direct messages.
 - 4 outgoing.
 - 3 incoming.
-- verified route set: registro@icatf.es, secretaria@icatf.es, informa@icatf.es, info@icatf.es, delegacionnorte@icatf.es.
+- verified route set: [withheld / reservado], [withheld / reservado], [withheld / reservado], [withheld / reservado], [withheld / reservado].
 
 The 21-Aug-2026 specific communication used Registry plus four copied routes. The 25-Aug traceability request narrowed to Registry + Secretariat.
 
@@ -71,6 +71,6 @@ Public routes:
 
 ## Privacy / publication boundary
 
-The public repository lists every located message in the controlled search universe by date, direction, type, subject, institutional route, attachment count and source-derived themes. Raw Gmail provider IDs, private phone numbers, private addresses and confidential body metadata are intentionally not published. Full message bodies remain preserved in the connected mailbox.
+The historical census records the messages located in the original review. The current ICALPA projection retains dates, directions, categories, delivery-route counts, attachment counts and themes. Subject lines, addresses, attachment names and quotations are withheld. Raw Gmail provider IDs, private phone numbers, private addresses and confidential body metadata are intentionally not published. Full message bodies remain preserved in the connected mailbox.
 
 No registry receipt is treated as a merits determination. No sent email is treated as incorporated unless a corresponding registration record supports that state.

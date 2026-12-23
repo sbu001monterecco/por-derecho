@@ -9,6 +9,8 @@ on:
       - 'en/index.html'
       - 'es/index.html'
       - 'assets/site.js'
+      - 'assets/site-pre-matkator-8584-20260903.js'
+      - 'assets/site-pre-treasury-154-hq-20260828.js'
       - 'assets/prosecution-public-entry-20260821.js'
       - 'assets/cam-direct-instruction-shadow-admin-judicial-omission-20260823.js'
       - 'assets/data/cam-creditor-control-criminal-lead-v1.json'
@@ -23,6 +25,8 @@ on:
       - 'en/index.html'
       - 'es/index.html'
       - 'assets/site.js'
+      - 'assets/site-pre-matkator-8584-20260903.js'
+      - 'assets/site-pre-treasury-154-hq-20260828.js'
       - 'assets/prosecution-public-entry-20260821.js'
       - 'assets/cam-direct-instruction-shadow-admin-judicial-omission-20260823.js'
       - 'assets/data/cam-creditor-control-criminal-lead-v1.json'
@@ -57,6 +61,23 @@ jobs:
 
       - name: Validate CAM attribution and source fidelity from checked-out source
         run: python3 scripts/validate_cam_creditor_control_criminal_lead.py
+
+      - name: Confirm the active loader chain in source before checking Pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          for file, target, key, variable in (
+              ('site.js', 'site-pre-matkator-8584-20260903.js?v=20260903a', 'data-pre-matkator-8584-site-loader', 'legacy'),
+              ('site-pre-matkator-8584-20260903.js', 'site-pre-treasury-154-hq-20260828.js?v=20260828a', 'data-pre-treasury-154-site-loader', 'prior'),
+          ):
+              code = (Path('assets') / file).read_text(encoding='utf-8')
+              parts = [f"{variable}.src = new URL('{target}', current.src).href;",
+                       f"{variable}.setAttribute('{key}',", f"document.head.appendChild({variable});"]
+              if any(code.count(part) != 1 for part in parts) or not code.index(parts[0]) < code.index(parts[1]) < code.index(parts[2]):
+                  raise SystemExit(f'Broken or duplicate loader in {file}')
+              if not (Path('assets') / target.split('?')[0]).is_file():
+                  raise SystemExit(f'Missing dependency of {file}')
+          PY
 
       - name: Verify merged CAM rule on the public edge
         if: github.event_name != 'pull_request'
@@ -128,7 +149,17 @@ jobs:
                   f"{base}/assets/site.js",
                   [
                       "site-pre-treasury-154-hq-20260828.js?v=20260828a",
-                      "data-pre-treasury-154-site-loader",
+                      "legacy.src = new URL('site-pre-matkator-8584-20260903.js?v=20260903a', current.src).href;",
+                      "legacy.setAttribute('data-pre-matkator-8584-site-loader','20260903a');",
+                      "document.head.appendChild(legacy);",
+                  ],
+              ),
+              "pre_matkator_historical_loader": (
+                  f"{base}/assets/site-pre-matkator-8584-20260903.js",
+                  [
+                      "prior.src = new URL('site-pre-treasury-154-hq-20260828.js?v=20260828a', current.src).href;",
+                      "prior.setAttribute('data-pre-treasury-154-site-loader', '20260828');",
+                      "document.head.appendChild(prior);",
                   ],
               ),
               "pre_treasury_historical_loader": (

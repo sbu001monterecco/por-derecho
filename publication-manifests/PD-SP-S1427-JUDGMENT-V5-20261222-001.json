@@ -1,0 +1,42 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-JUDGMENT-V5-20261222-001",
+  "control_date": "2026-12-22",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Exact owner-approved redacted V5 judgment, bilingual document-only reader and additive reader links on existing outcome notices. No private source register, original judgment, portraits or extended R33 material. Preserve historical notice wording except reader availability sentence; no claim of official certification or legal clearance.",
+  "expected_routes": {
+    "en": [
+      "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+      "en/insolvency-36-2012-ap-section-4/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/prosecutorial-professional-evidence-pwc-grant-thornton-rsm/index.html",
+      "en/recovery-command-center/index.html",
+      "en/asset-recovery-situation-room/index.html"
+    ],
+    "es": [
+      "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+      "es/concurso-36-2012-ap-seccion-4/index.html",
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/fiscalia-evidencia-profesional-pwc-grant-thornton-rsm/index.html",
+      "es/centro-mando-recuperacion/index.html",
+      "es/sala-situacion-recuperacion-activos/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf"
+  ],
+  "base_main": "887f180f188928b528fbc42c60c348f3ce6d4976",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "document": {
+    "version": "V5",
+    "bytes": 349077,
+    "sha256": "2ee8bb311b16748cd6f8bf5a64f7abe9ed703410188bdc8b98bb9c17fdfbce5d",
+    "git_blob": "426a801ff1ac066426a21da2a5e41aa34e9e4492",
+    "pages": 24
+  }
+}
