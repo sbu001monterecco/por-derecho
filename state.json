@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 100,
-  "owner": "2236:8ae783ed495874de25b9ded93840fd0cc5a933b9",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2236,
-  "base_sha": "1b866e7648ed324cdccb9d8943fc9cbeb2cf0ad5",
-  "candidate_sha": "8ae783ed495874de25b9ded93840fd0cc5a933b9",
-  "run_id": 51463023943,
-  "claimed_at": "2026-12-23T23:23:58.004223Z",
+  "fence": 101,
+  "owner": "2237:8ee9c4ea1e489661d1c8dcd612b96e5ecb27994b",
+  "phase": "CLAIMED",
+  "pr": 2237,
+  "base_sha": "bea25946edfa21f86c1a11a226b623f90f33bd65",
+  "candidate_sha": "8ee9c4ea1e489661d1c8dcd612b96e5ecb27994b",
+  "run_id": 51468709263,
+  "claimed_at": "2026-12-24T00:00:30.130418Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5658,74 +5658,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-23T23:23:59.312822Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "publication-integrity",
-            "id": 159030331682,
-            "conclusion": "success"
-          },
-          {
-            "name": "PD release acceptance",
-            "id": 159030330284,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-23T23:24:53.991741Z",
-      "evidence": {
-        "pr": 2236
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-23T23:24:55.452716Z",
-      "evidence": {
-        "merge_sha": "bea25946edfa21f86c1a11a226b623f90f33bd65"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-23T23:26:10.829575Z",
-      "evidence": {
-        "pages_run_id": 51462990141,
-        "merge_sha": "bea25946edfa21f86c1a11a226b623f90f33bd65"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-23T23:26:13.783564Z",
-      "evidence": {
-        "merge_sha": "bea25946edfa21f86c1a11a226b623f90f33bd65",
-        "pages_run_id": 51462990141,
-        "exact_matches": [
-          {
-            "path": "assets/docs/fiscalia-dip2-comunicacion-11mar2026.pdf",
-            "sha256": "43265e6e35c2432ec4fdeed3ac051f4b783cc8e73b2663243f8373e3c6994a87",
-            "bytes": 110086
-          },
-          {
-            "path": "en/index.html",
-            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
-            "bytes": 275573
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
-            "bytes": 286712
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-23T23:26:13.783564Z"
+  "checkpoints": []
 }
