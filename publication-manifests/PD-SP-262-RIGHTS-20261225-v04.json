@@ -1,0 +1,25 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-262-ORIGIN-TRANSACTION-001-RIGHTS-20261225-v04",
+  "control_date": "2026-12-25",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Dated owner statements on LPB participation in CEXP and the independence of Ottawa’s offer. EN/ES. Attributed positions only. Prior editions preserved. No change to letters, filing status, diagrams or annexes.",
+  "expected_routes": {
+    "en": [
+      "en/sun-park-rights/index.html",
+      "en/insolvency-36-2012-registry-ob-rem-notice/index.html"
+    ],
+    "es": [
+      "es/derechos-sun-park/index.html",
+      "es/concurso-36-2012-aviso-registro-ob-rem/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "marker": "owner-clarifications",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
