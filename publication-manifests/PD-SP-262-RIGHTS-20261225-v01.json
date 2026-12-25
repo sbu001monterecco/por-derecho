@@ -1,0 +1,23 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-262-ORIGIN-TRANSACTION-001-RIGHTS-20261225-v01",
+  "control_date": "2026-12-25",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Owner authorised bilingual rights and operations analysis. GC-CAL-002 and GC-APP-004. Public derivative only. No signing, submission, dispatch, restricted annexes or change of permissions.",
+  "expected_routes": {
+    "en": [
+      "en/sun-park-rights/index.html"
+    ],
+    "es": [
+      "es/derechos-sun-park/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "marker": "model",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
