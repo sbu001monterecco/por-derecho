@@ -1,0 +1,480 @@
+{
+ "id": "PD-SP-262-ORIGIN-TRANSACTION-001",
+ "version": "2026-12-25.1",
+ "references": [
+  "GC-CAL-002",
+  "GC-APP-004"
+ ],
+ "views": [
+  {
+   "id": "v01",
+   "title": {
+    "en": "The 262-property register",
+    "es": "Las 262 fincas registrales"
+   },
+   "source": "1987 · 3378 pp. 7–9, 134, art. 6  /  2018 pp. 2–8  /  8241 p. 2",
+   "description": {
+    "en": "The 9 November deed describes 220 apartments, 39 basement premises plus one other and two pool properties. The later registry and appraisal records support the 262-key series. The four physical pools described on page 11 of S1427 need a plan and a title crosswalk. A tourist room, a cadastral reference and a registered property are different counting units.",
+    "es": "La escritura del 9 de noviembre describe 220 apartamentos, 39 locales de sótano y otro local, y dos fincas de piscina. Registro y tasación posteriores respaldan la serie de 262 claves. Las cuatro piscinas físicas mencionadas en la página 11 de la S1427 exigen planos y cotejo de títulos. Habitación turística, referencia catastral y finca registral son unidades de cuenta distintas."
+   },
+   "svg": {
+    "en": "01-en.svg",
+    "es": "01-es.svg"
+   }
+  },
+  {
+   "id": "v02",
+   "title": {
+    "en": "Nine blocks, two different lists",
+    "es": "Nueve bloques, dos listas distintas"
+   },
+   "source": "A06 p. 1 + nn. 1–3  /  CP 26 IV 2016 pp. 39–43",
+   "description": {
+    "en": "Both lists contain 159 LPB apartment numbers. Only 149 match as printed. Ten are unique to each list. The operating sheet bears conflicting February and December dates and flags proposed swaps and disputed agreements. The block numbers group internal labels and do not locate cadastral boundaries. No transfer or current operator follows from this comparison.",
+    "es": "Ambas listas contienen 159 números de apartamento de LPB. Solo coinciden 149 números impresos. Diez son exclusivos de cada relación. La hoja de explotación lleva fechas discordantes de febrero y diciembre y señala permutas propuestas y contratos pendientes. Los bloques agrupan números internos sin delimitar parcelas. El cotejo no prueba transmisiones ni operador actual."
+   },
+   "svg": {
+    "en": "02-en.svg",
+    "es": "02-es.svg"
+   }
+  },
+  {
+   "id": "v03",
+   "title": {
+    "en": "Which properties appear under LPB?",
+    "es": "¿Qué fincas se atribuyen a LPB?"
+   },
+   "source": "2008 · 1250–1278  /  2016 · Propuesta Abril A3:Q264  /  CP pp. 39–43",
+   "description": {
+    "en": "The 202-entry acquisition reconstruction leaves 49 apartments and 11 premises outside it. The later 190-entry schedule leaves 61 apartments and 11 premises. The 12-unit change is a question for the deeds. Thirteen apartment references in the receipt inventory have different later labels. Reconcile title, date, sale price and settlement individually.",
+    "es": "La reconstrucción de 202 adquisiciones deja fuera 49 apartamentos y 11 locales. La relación posterior de 190 deja fuera 61 apartamentos y 11 locales. La diferencia de 12 exige examinar escrituras. Trece referencias de apartamentos del inventario de entrega tienen otra atribución posterior. Cotejar título, fecha, precio y liquidación uno por uno."
+   },
+   "svg": {
+    "en": "03-en.svg",
+    "es": "03-es.svg"
+   }
+  },
+  {
+   "id": "v04",
+   "title": {
+    "en": "The 0.770-point difference",
+    "es": "La diferencia de 0,770 puntos"
+   },
+   "source": "CP pp. 39–43, esp. 41  /  Propuesta Abril 2016 A3:Q264 × 2",
+   "description": {
+    "en": "Both copies of the proposal list 161 apartments for LPB. The CP lists 159. The two additional labels explain the full coefficient difference. A06 includes 912 and refers to 909 in a note. Verify the corrected minutes, proxies, arrears, resolutions and registry chain before drawing conclusions about voting or disposal.",
+    "es": "Las dos copias de la propuesta atribuyen 161 apartamentos a LPB. La CP relaciona 159. Las dos referencias adicionales explican toda la diferencia de cuota. A06 incluye 912 y menciona 909 en una nota. Verificar actas rectificadas, poderes, morosidad, acuerdos y cadena registral antes de deducir voto o disposición."
+   },
+   "svg": {
+    "en": "04-en.svg",
+    "es": "04-es.svg"
+   }
+  },
+  {
+   "id": "v05",
+   "title": {
+    "en": "Who could grant rights and who received value?",
+    "es": "¿Quién podía otorgar derechos y quién recibió valor?"
+   },
+   "source": "CP 1987 art. 6  /  29 IV 2008 pp. 3–4  /  CEXP arts. 1, 3–6, 8, 20–21  /  Ley 7/1995 arts. 38–39",
+   "description": {
+    "en": "The 1987 rules envisage unified tourist activity while owners retain their property. The 2008 assembly authorised a particular transaction with Montelanza. Test subscriptions, annual renewals, succession terms and the person empowered for each later agreement. A single operating business does not identify who could commit an individual property to a payment arrangement.",
+    "es": "Las reglas de 1987 prevén unidad turística y conservación de la propiedad individual. La junta de 2008 facultó una operación concreta con Montelanza. Comprobar adhesiones, prórrogas anuales, subrogaciones y quién podía celebrar cada contrato posterior. La unidad empresarial no identifica por sí misma quién podía comprometer una finca concreta en un régimen de pagos."
+   },
+   "svg": {
+    "en": "05-en.svg",
+    "es": "05-es.svg"
+   }
+  },
+  {
+   "id": "v06",
+   "title": {
+    "en": "Follow the money back",
+    "es": "Reconstruir el retorno del dinero"
+   },
+   "source": "CEXP arts. 5–6, 19–21  /  26 V 2008 §10 p. 13  /  2012 §§4–5",
+   "description": {
+    "en": "Direct operation allocated costs and profits by the subscribed units’ deed shares. The May agreement addresses the residual amount for entrusted apartments and decisions with owners. Check the treatment of premises separately. Outside bookings and UK sales require their own contracts, commissions, refunds and settlement records. A fixed payment and an owner distribution must not be counted twice.",
+    "es": "En gestión directa, gastos y beneficios seguían las cuotas escrituradas de las unidades adheridas. El pacto de mayo trata el remanente de apartamentos encomendados y las decisiones con los propietarios. Comprobar aparte los locales. Reservas externas y ventas británicas exigen contratos, comisiones, devoluciones y liquidaciones propios. Evitar duplicar un pago fijo y un reparto."
+   },
+   "svg": {
+    "en": "06-en.svg",
+    "es": "06-es.svg"
+   }
+  },
+  {
+   "id": "v07",
+   "title": {
+    "en": "The two dimensions of Sun Park",
+    "es": "Las dos dimensiones de Sun Park"
+   },
+   "source": "8241  /  CP 1987  /  CEXP 2008  /  36/2012  /  7 VI 2018",
+   "description": {
+    "en": "AWESWELL LIMITED and its historical UK names require a corporate chain separate from Spanish Monterecco Sun Park, S.L.U., later Pink Canary Services, S.L.U. Check Matkator, S.L.U., Hava Vida Travel & Tourism, S.L.U., LPB and independent owners in their own capacities. The alleged loss of material control by 7 June 2018 requires keys, access, bookings and bank records.",
+    "es": "AWESWELL LIMITED y sus denominaciones británicas históricas exigen una cadena societaria separada de la española Monterecco Sun Park, S.L.U., después Pink Canary Services, S.L.U. Examinar por separado Matkator, S.L.U., Hava Vida Travel & Tourism, S.L.U., LPB y propietarios independientes. La pérdida de control material alegada a 7 de junio de 2018 exige llaves, accesos, reservas y bancos."
+   },
+   "svg": {
+    "en": "07-en.svg",
+    "es": "07-es.svg"
+   }
+  },
+  {
+   "id": "v08",
+   "title": {
+    "en": "The bilateral contract in context",
+    "es": "El contrato bilateral en su contexto"
+   },
+   "source": "06 II 2012 §§4–5, 7.C, 10, 11.i  /  S1427 pp. 10–12",
+   "description": {
+    "en": "Another copy shows €23,000 and €28,683.68 with blank signature fields. The court applied the contractual model. Clause 10 puts trading on the operator’s own account and qualifies the capacity in which it acts. Read that language alongside the express charges and termination provisions. Resolve execution and authority before asserting that rent was impossible.",
+    "es": "Otra copia indica 23.000 € y 28.683,68 € con espacios de firma en blanco. La Sala aplicó el modelo contractual. La cláusula 10 atribuye la explotación por cuenta propia y matiza la condición en que se actúa. Leerla junto con los pagos expresos y la resolución. Aclarar firma y facultades antes de afirmar que la renta era imposible."
+   },
+   "svg": {
+    "en": "08-en.svg",
+    "es": "08-es.svg"
+   }
+  },
+  {
+   "id": "v09",
+   "title": {
+    "en": "Three levels of allegation",
+    "es": "Tres niveles de alegación"
+   },
+   "source": "2011 → 6 VI 2012 → 7 VI 2018 → 28 IX 2023 → 17 XII 2026",
+   "description": {
+    "en": "Gil Marer alleges interference in the Montelanza and Molina perimeter, followed by loss of control benefiting interests associated with Acosta Matos and RIC PE. He asks whether public actors enabled or protected it. Test each alleged intervenor, including lawful transactions, prior adverse decisions and independent causes. A later operator, investor or lender may have relied on apparently valid rights.",
+    "es": "Gil Marer alega injerencias en el entorno de Montelanza y Molina y pérdida posterior de control en beneficio de intereses vinculados a Acosta Matos y RIC PE. Pregunta si actores públicos lo facilitaron o protegieron. Contrastar cada intervención, negocios lícitos, decisiones adversas previas y causas independientes. Operadores, inversores o financiadores pudieron confiar en títulos aparentemente válidos."
+   },
+   "svg": {
+    "en": "09-en.svg",
+    "es": "09-es.svg"
+   }
+  },
+  {
+   "id": "v10",
+   "title": {
+    "en": "What caused the deterioration?",
+    "es": "¿Qué causó el deterioro?"
+   },
+   "source": "S1427 pp. 11–12, 15–16, 18–22  /  S163 pp. 10–14, 24–25",
+   "description": {
+    "en": "The administrator demanded action and later sued. Earlier enforcement, a replacement operator, continued trading or an alternative financing plan each needs proof of authority, timing and likely net return. The appeal distinguished upkeep from the obligation to pursue rent. It also upheld accounting deficiencies and failure to supply supporting material for claims against the operating community.",
+    "es": "La administración concursal exigió actuar y después demandó. Reclamar antes, sustituir al operador, continuar o refinanciar exigen probar facultad, plazo y retorno neto probable. La Sala distinguió mantenimiento y obligación de reclamar la renta. También confirmó deficiencias contables y falta de soporte de créditos frente a la comunidad de explotación."
+   },
+   "svg": {
+    "en": "10-en.svg",
+    "es": "10-es.svg"
+   }
+  },
+  {
+   "id": "v11",
+   "title": {
+    "en": "From enforcement to personal indemnity",
+    "es": "De la ejecución a la indemnización personal"
+   },
+   "source": "S268 pp. 1–3  /  ETJ 59 pp. 6–7  /  S163 pp. 24–27  /  S1427 pp. 2, 12, 21–23",
+   "description": {
+    "en": "The trial judgment bears 24 November 2015. The appeal refers to October. At €60,210.54 monthly including assumed tax and maintenance, 35 months give €2,107,368.90. Adding the pleaded 2012 charges would overshoot by €26,693.79. Neither scenario reconstructs the hearing. The estate award accrues legal interest plus two points from S163.",
+    "es": "La sentencia de origen lleva fecha de 24 de noviembre de 2015. La apelación menciona octubre. A 60.210,54 € al mes, incluido impuesto supuesto y mantenimiento, 35 meses suman 2.107.368,90 €. Añadir lo reclamado en 2012 excedería en 26.693,79 €. Ningún escenario reconstruye la vista. La indemnización a la masa devenga interés legal más dos puntos desde la S163."
+   },
+   "svg": {
+    "en": "11-en.svg",
+    "es": "11-es.svg"
+   }
+  },
+  {
+   "id": "v12",
+   "title": {
+    "en": "Individual responsibility and collective judgment",
+    "es": "Responsabilidad individual y decisión colegiada"
+   },
+   "source": "11 II 2019  /  12 III 2019  /  S163 pp. 24–27  /  S1427 pp. 1–3, 22–23",
+   "description": {
+    "en": "Compare the administrator’s report, the prosecutor’s exact attribution and the later summary. The trial judge relied on the earlier enforcement order. The panel upheld the result. Its scope ruling on page 22 leaves the wider criticism of the administrator undecided. Check separately whether particular limits on management could have altered loss or causation.",
+    "es": "Comparar informe concursal, atribución literal del fiscal y resumen posterior. El magistrado de instancia se apoyó en el auto previo de ejecución. La Sala confirmó el resultado. La delimitación de la página 22 deja sin resolver las críticas más amplias a la administración concursal. Examinar aparte si restricciones concretas a la gestión pudieron cambiar el daño o su causa."
+   },
+   "svg": {
+    "en": "12-en.svg",
+    "es": "12-es.svg"
+   }
+  },
+  {
+   "id": "v13",
+   "title": {
+    "en": "Jobs, funding and third-party reliance",
+    "es": "Empleo, ayudas y confianza de terceros"
+   },
+   "source": "Band 2 pp. 20, 24, 26  /  D04 p. 1 n. 4  /  GC/836/P06 · BOE-A-2023-12305",
+   "description": {
+    "en": "The next date after the 21 calculation rows belongs to note 4. The later €3,440,914.20 aid entry against €11,469,714 eligible investment is distinct from payment or retention of jobs. If fully informed outsiders would still have entered, inducement is weaker. Test separately whether their subsequent exposure was used to resist a remedy and whether safeguards were feasible.",
+    "es": "La fecha tras las 21 filas de cálculo corresponde a la nota 4. La ayuda posterior de 3.440.914,20 € sobre 11.469.714 € de inversión elegible no acredita pago ni mantenimiento de empleo. Si terceros plenamente informados hubieran entrado igualmente, se debilita la inducción. Examinar aparte si se usó después su exposición para impedir una reparación y si cabían garantías."
+   },
+   "svg": {
+    "en": "13-en.svg",
+    "es": "13-es.svg"
+   }
+  },
+  {
+   "id": "v14",
+   "title": {
+    "en": "Accountability, restitution and damages",
+    "es": "Responsabilidad, restitución e indemnización"
+   },
+   "source": "GC-CAL-002 → GC-APP-004  /  RPL 2523/2025  /  GC/836/P06",
+   "description": {
+    "en": "Seek a traceable decision for each request. Preserve records and separate title, control, net trading loss and actual proceeds. Identify the party with standing, applicable time limits and credits before quantifying relief. A UK connection alone does not establish a British offence. An EU route requires evidence of the relevant Union interest. Judicial remedies remain separate.",
+    "es": "Pedir una resolución trazable para cada solicitud. Conservar pruebas y separar dominio, control, pérdida comercial neta y producto real. Determinar legitimación, plazos y abonos antes de cuantificar. El vínculo británico no prueba por sí solo un delito británico. La vía europea exige acreditar el interés de la Unión. Se mantienen separadas las vías judiciales."
+   },
+   "svg": {
+    "en": "14-en.svg",
+    "es": "14-es.svg"
+   }
+  }
+ ],
+ "edges": [
+  [
+   "8241",
+   "divided_into",
+   "8497–8758",
+   "v01",
+   "historical"
+  ],
+  [
+   "8497–8758",
+   "derived_from",
+   "8241",
+   "v01",
+   "historical"
+  ],
+  [
+   "LPB",
+   "listed_against",
+   "CP:190",
+   "v04",
+   "2016-04-26"
+  ],
+  [
+   "CP:190",
+   "listed_for",
+   "LPB",
+   "v04",
+   "2016-04-26"
+  ],
+  [
+   "other owners",
+   "listed_against",
+   "CP:72",
+   "v04",
+   "2016-04-26"
+  ],
+  [
+   "CP:72",
+   "listed_for",
+   "other owners",
+   "v04",
+   "2016-04-26"
+  ],
+  [
+   "owner",
+   "subscribes_to",
+   "CEXP",
+   "v05",
+   "conditional"
+  ],
+  [
+   "CEXP",
+   "requires_accession",
+   "owner",
+   "v05",
+   "conditional"
+  ],
+  [
+   "CEXP",
+   "may_authorise",
+   "operator",
+   "v08",
+   "conditional"
+  ],
+  [
+   "operator",
+   "depends_on_mandate",
+   "CEXP",
+   "v08",
+   "conditional"
+  ],
+  [
+   "operator",
+   "collects",
+   "gross",
+   "v06",
+   "model"
+  ],
+  [
+   "gross",
+   "collected_by",
+   "operator",
+   "v06",
+   "model"
+  ],
+  [
+   "gross",
+   "funds",
+   "costs",
+   "v06",
+   "model"
+  ],
+  [
+   "costs",
+   "charged_against",
+   "gross",
+   "v06",
+   "model"
+  ],
+  [
+   "net",
+   "distributed_to",
+   "entitled participant",
+   "v06",
+   "conditional"
+  ],
+  [
+   "entitled participant",
+   "claims_share_of",
+   "net",
+   "v06",
+   "conditional"
+  ],
+  [
+   "S268",
+   "enforced_by",
+   "ETJ59",
+   "v11",
+   "judicial"
+  ],
+  [
+   "ETJ59",
+   "enforces",
+   "S268",
+   "v11",
+   "judicial"
+  ],
+  [
+   "ETJ59",
+   "relied_on_in",
+   "S163",
+   "v11",
+   "judicial"
+  ],
+  [
+   "S163",
+   "cites",
+   "ETJ59",
+   "v11",
+   "judicial"
+  ],
+  [
+   "S163",
+   "confirmed_by",
+   "S1427",
+   "v12",
+   "judicial"
+  ],
+  [
+   "S1427",
+   "confirms",
+   "S163",
+   "v12",
+   "judicial"
+  ],
+  [
+   "individual loss",
+   "requires",
+   "standing and causation",
+   "v14",
+   "open"
+  ],
+  [
+   "standing and causation",
+   "qualifies",
+   "individual loss",
+   "v14",
+   "open"
+  ]
+ ],
+ "letters": [
+  {
+   "k": "A",
+   "rec": "Consejo General del Poder Judicial · Comisión Permanente / Sección de Recursos",
+   "case": "DI 169/2026 · Alzada 286/2026",
+   "v": "02",
+   "vs": [
+    5,
+    9,
+    11,
+    12,
+    13
+   ],
+   "date": "2026-12-25T21:19:00Z",
+   "status": "DRAFT — NOT FILED / BORRADOR — NO PRESENTADO"
+  },
+  {
+   "k": "B",
+   "rec": "Consejo General del Poder Judicial · Promotor de la Acción Disciplinaria",
+   "case": "GC-CAL-002 · GC-APP-004 · RPL 2523/2025",
+   "v": "02",
+   "vs": [
+    8,
+    10,
+    11,
+    12,
+    13
+   ],
+   "date": "2026-12-25T21:19:00Z",
+   "status": "DRAFT — NOT FILED / BORRADOR — NO PRESENTADO"
+  },
+  {
+   "k": "C",
+   "rec": "Ministerio Fiscal · Fiscalía Provincial de Las Palmas · Fiscalía Jefatura",
+   "case": "Sun Park · 36/2012 · RPL 2523/2025",
+   "v": "01",
+   "vs": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "date": "2026-12-25T21:19:00Z",
+   "status": "DRAFT — NOT FILED / BORRADOR — NO PRESENTADO"
+  },
+  {
+   "k": "D",
+   "rec": "Ministerio de Hacienda · Unidad de Información de Transparencia / Dirección General de Fondos Europeos",
+   "case": "GC/836/P06 · Orden HFP/521/2023 · BOE-A-2023-12305",
+   "v": "01",
+   "vs": [
+    1,
+    3,
+    7,
+    9,
+    13,
+    14
+   ],
+   "date": "2026-12-25T21:19:00Z",
+   "status": "DRAFT — NOT FILED / BORRADOR — NO PRESENTADO"
+  }
+ ],
+ "edge_fields": [
+  "from",
+  "relation",
+  "to",
+  "view",
+  "evidence_state"
+ ]
+}
