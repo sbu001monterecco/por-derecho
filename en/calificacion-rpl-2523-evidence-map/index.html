@@ -13,6 +13,11 @@
   <script src="../../assets/site.js" defer></script>
   <style>
     .record{max-width:1160px}.control-band{background:#13252d;color:#fff;border-radius:18px;padding:1.25rem 1.4rem;margin-top:1.2rem}.control-band strong{display:block;font-size:1.12rem;margin-bottom:.35rem}.control-band nav{margin-top:.8rem}.control-band a{color:#fff}.map-table{width:100%;border-collapse:collapse;margin:1.2rem 0;background:#fff}.map-table th,.map-table td{padding:.8rem;vertical-align:top;border:1px solid rgba(19,37,45,.16);text-align:left}.map-table th{background:#e9e2d2;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase}.state{display:inline-block;padding:.23rem .48rem;border-radius:999px;background:#e9e2d2;color:#13252d;font-size:.75rem;font-weight:700}.state.open{background:#f5dfc7}.state.strong{background:#d9eadf}.five-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.five-map article{border:1px solid rgba(19,37,45,.16);border-radius:16px;padding:1.05rem;background:#fff}.five-map article:last-child{grid-column:1/-1}.five-map span{font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:#6b5841}.firewall{border-left:6px solid #8c6b2f;background:#f3efe4;border-radius:14px;padding:1.1rem 1.2rem}.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.legend div{border:1px dashed rgba(19,37,45,.35);padding:.85rem;border-radius:12px}.small{font-size:.92rem;color:#555}@media(max-width:800px){.five-map,.legend{grid-template-columns:1fr}.five-map article:last-child{grid-column:auto}.map-table{display:block;overflow-x:auto}}
+    /* Keep long terms in the cards. The instrument tables still scroll independently. */
+    @media (max-width: 800px) {
+      .five-map, .legend { grid-template-columns: minmax(0, 1fr); }
+      .five-map > article, .legend > div { min-width: 0; overflow-wrap: anywhere; }
+    }
   </style>
 <style>
 #pd-s1427-story{display:block;grid-column:1/-1;position:relative;isolation:isolate;text-align:left;max-width:1120px;width:calc(100% - 28px);margin:22px auto;background:#fff;color:#172f3a;font:400 1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
