@@ -1,0 +1,32 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-262-ORIGIN-TRANSACTION-001-RIGHTS-20261226-v06",
+  "control_date": "2026-12-26",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "P0 public reading edition 06. Owner allegations, the intervention sequence and joinder correction, 22 paired figures and expanded public Band 2 with D04. No new filing or change in draft status.",
+  "expected_routes": {
+    "en": [
+      "en/sun-park-rights/index.html",
+      "en/sun-park-band-2/index.html",
+      "en/proceedings/lz-civ-033/index.html",
+      "en/proceedings/lz-civ-034/index.html"
+    ],
+    "es": [
+      "es/derechos-sun-park/index.html",
+      "es/sun-park-banda-2/index.html",
+      "es/procedimientos/lz-civ-033/index.html",
+      "es/procedimientos/lz-civ-034/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/sun-park-p0-22/P0_Sun_Park_06_EN_ES.pdf",
+    "assets/sun-park-p0-22/band-2-public.pdf"
+  ],
+  "marker": "p0-opening",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
