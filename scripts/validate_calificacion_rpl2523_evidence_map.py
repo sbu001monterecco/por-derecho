@@ -2,7 +2,9 @@
 """Validate the bilingual Calificación / RPL 2523 evidence-addressability package."""
 from __future__ import annotations
 
+import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -87,8 +89,45 @@ def main() -> int:
         errors.append("evidence map JSON: expected five investigative pillars")
     if data.get("proof_boundary", {}).get("silence_is_admission") is not False:
         errors.append("evidence map JSON: silence/admission boundary missing")
-    if data.get("proceeding", {}).get("later_merits_decision_located") is not False:
-        errors.append("evidence map JSON: latest controlled merits state is not preserved")
+    # Preserve the historical assertion independently of the current answer.
+    old = data.get("superseded_20260824", {})
+    if old.get("proceeding", {}).get("later_merits_decision_located") is not False:
+        errors.append("evidence map JSON: historical merits state not preserved")
+    digest = hashlib.sha256(json.dumps(old, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    if digest != "f3afe5f53f16e92bac643dcdae23b6027be410fd4303c0bfef43254b9ca50ad1":
+        errors.append("evidence map JSON: review August snapshot against the historical blob")
+    if old.get("appeals", [{}, {}, {}])[2].get("evidence_state") != "REPORTED_FILED_SUPPORT_LOCATED":
+        errors.append("evidence map JSON: historical LPB status was lost")
+    for key in ("proceeding", "current_record"):
+        view = data.get(key, {})
+        if (view.get("later_merits_decision_located") is not True
+                or view.get("decision") != "S1427/2026" or view.get("outcome") != "APPEALS_DISMISSED"):
+            errors.append(f"{key}: current merits decision or outcome is missing")
+    expected = [
+        ("Gil Marer", "2023-10-30", 29),
+        ("Pink Canary Services", "2023-10-31", 17),
+        ("Luchy Playa Blanca, S.L.U.", "2023-11-02", 17),
+    ]
+    records = data.get("current_record", {}).get("appeals", [])
+    if len(appeals) != 4 or len(records) != 3:
+        errors.append("evidence map JSON: expected three distinct appeals and one excluded party")
+    for item, record, (party, sent, pages) in zip(appeals, records, expected):
+        date = ".".join(reversed(sent.split("-")))
+        if (party not in item["party_interests"] or item.get("transmitted_on") != sent
+                or item.get("pages") != pages or item.get("evidence_state") != "FILED_COPY_AND_RECEIPT_LOCATED"
+                or record[0] != date or record[2] != f"{pages} pp." or date not in en or date not in es):
+            errors.append(f"appeal chronology or receipt mismatch for {party}")
+    if (len(appeals) < 2 or appeals[1].get("instrument_dated") != "2023-10-30"
+            or "Dated 30 October" not in en or "Fechado el 30 de octubre" not in es):
+        errors.append("joint appeal: distinguish date of instrument from transmission")
+    if any(gap in data.get("finite_open_gaps", []) for gap in (
+        "Signed later merits judgment or order", "Exact LPB appeal and principal receipt",
+        "Gil principal filing receipt",
+    )):
+        errors.append("evidence map JSON: stale open gap")
+    for content in (en, es, json.dumps(data)):
+        if re.search(r"(?<![0-9])20[0-9]{13}(?![0-9])", content):
+            errors.append("public map: unexpected filing identifier")
 
     for path in ["es/index.html", "en/index.html"]:
         body = read(path)

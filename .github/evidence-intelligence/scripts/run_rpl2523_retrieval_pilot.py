@@ -2,7 +2,7 @@
 """Run a deterministic document-first hybrid retrieval proof for RPL 2523/2025."""
 from __future__ import annotations
 
-import argparse, json, math, re, sys, unicodedata
+import argparse, hashlib, json, math, re, sys, unicodedata
 from collections import Counter
 from dataclasses import dataclass, asdict
 from pathlib import Path
@@ -137,10 +137,20 @@ def evaluate(query: dict[str,Any], hits: list[Hit]) -> tuple[bool,list[str]]:
         if normalize(forbidden) in combined: errors.append(f"forbidden text present in top results: {forbidden!r}")
     return not errors,errors
 
+def public_hit(hit: Hit) -> dict[str, Any]:
+    # Evaluate the full source in memory. Preserve traceability without
+    # publishing excerpts from earlier assessments in fresh build artifacts.
+    record = asdict(hit)
+    body = record.pop("text")
+    record["text_sha256"] = hashlib.sha256(body.encode("utf-8")).hexdigest()
+    if hit.metadata.get("kind") == "source_control":
+        record["assessment"] = "HISTORICAL_20260823_CHECK_AGAINST_CURRENT_MAP"
+    return record
+
 def main() -> int:
     parser=argparse.ArgumentParser(); parser.add_argument("--repo-root",default="."); parser.add_argument("--output",default="artifacts/evidence-intelligence/rpl2523-retrieval-results.json"); args=parser.parse_args(); repo=Path(args.repo_root).resolve(); pilot=repo/".github/evidence-intelligence/pilots/rpl2523"; corpus=json.loads((pilot/"corpus.json").read_text()); query_set=json.loads((pilot/"queries.json").read_text()); sections=build_sections(repo,corpus); results=[]; failures=[]
     for query in query_set["evaluations"]:
-        hits=search(query["question"],query["proceeding_id"],sections,int(query["top_k"])); passed,errors=evaluate(query,hits); result={"evaluation_id":query["evaluation_id"],"question":query["question"],"passed":passed,"errors":errors,"hits":[{**asdict(h),"text":h.text[:1200]} for h in hits]}; results.append(result)
+        hits=search(query["question"],query["proceeding_id"],sections,int(query["top_k"])); passed,errors=evaluate(query,hits); result={"evaluation_id":query["evaluation_id"],"question":query["question"],"passed":passed,"errors":errors,"hits":[public_hit(h) for h in hits]}; results.append(result)
         if not passed: failures.append(result)
     output=repo/args.output; output.parent.mkdir(parents=True,exist_ok=True); payload={"schema":"por-derecho.retrieval-run.v1","run_id":corpus["pilot_id"],"proceeding_id":corpus["proceeding_id"],"method":corpus["retrieval_policy"],"section_count":len(sections),"evaluation_count":len(results),"pass_count":sum(r["passed"] for r in results),"fail_count":len(failures),"results":results}; output.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n")
     for result in results:

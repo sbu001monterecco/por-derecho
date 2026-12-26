@@ -121,20 +121,29 @@ export function amendSunParkMap(graph, lang) {
       en: 'The appeal required the court to decide intervention first. The owner was to be heard on the concession only if admitted.',
       es: 'La Audiencia exigió resolver primero la intervención. Solo si se admitía a la propietaria debía oírsela sobre el allanamiento.'
     } : why;
-    ft.contrary_explanation = ft.strongest_contrary_or_innocent_explanation = isAppeal ? {
+    const alternative = isAppeal ? {
       en: 'The judge relied on later acquisitions, insufficient direct and legitimate interest and the failure to specify a side.',
       es: 'La jueza se basó en adquisiciones posteriores, interés directo y legítimo insuficiente y falta de indicación de la posición procesal.'
     } : {
       en: 'Common issues may explain a stay even though joinder was refused.',
       es: 'La coincidencia de cuestiones puede explicar una suspensión aunque se denegara la acumulación.'
     };
+    // Keep the competence, personal attribution and file-specific safeguards
+    // when displaying the December correction in either language.
+    const contrary = {
+      en: 'The strongest hypothetical innocent or contrary explanation could be the following. ' +
+          alternative.en + ' Treat it as established only if the primary record establishes that the legally competent organ applied it. No act is attributed by this model to the recorded candidate.',
+      es: 'La explicación inocente o contraria hipotética más fuerte podría ser la siguiente. ' +
+          alternative.es + ' Tenerla por acreditada solo si la fuente primaria acredita que el órgano legalmente competente la aplicó. Este modelo no atribuye actuación alguna al candidato registrado.'
+    };
+    ft.contrary_explanation = ft.strongest_contrary_or_innocent_explanation = contrary;
     ft.if_confirmed = {
-      en: 'Record any later order, its scope, service and finality in the case to which it belongs.',
-      es: 'Registrar en su expediente cada resolución posterior, su alcance, notificación y firmeza.'
+      en: 'If the requested primary record confirms the later order, the legally competent organ could determine within its powers its effect, service and finality. The recorded candidate is not treated as competent merely because it is named in the register. Confirmation remains file-specific and does not establish personal knowledge or wrongdoing.',
+      es: 'Si la fuente primaria solicitada confirma la resolución posterior, el órgano legalmente competente podría determinar dentro de sus potestades sus efectos, notificación y firmeza. El candidato registrado no se considera competente por el mero hecho de figurar en el registro. La confirmación sigue siendo específica del expediente y no acredita conocimiento personal ni infracción.'
     };
     ft.if_refuted = {
-      en: 'Keep any conflicting order, correct the affected chronology and check whether it changed the outcome.',
-      es: 'Conservar cualquier resolución contradictoria, corregir la cronología y comprobar si alteró el resultado.'
+      en: 'If the primary record refutes this chronology, retain the conflicting order, correct the record and seek assessment by the legally competent organ of any file-specific consequence. The recorded candidate is not treated as competent or required to act by this model.',
+      es: 'Si la fuente primaria refuta la cronología, conservar la resolución contraria, corregir el registro y pedir que el órgano legalmente competente valore cualquier consecuencia específica del expediente. Este modelo no considera competente ni obliga a actuar al candidato registrado.'
     };
   }
   const c = graph.coverage;
