@@ -1,0 +1,25 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-262-ORIGIN-TRANSACTION-001-RIGHTS-20261226-v05",
+  "control_date": "2026-12-26",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "P0 public reading edition 05. 22 bilingual diagrams, rights, court records, attributed positions and open evidence tests. Prior editions preserved. All four letters remain drafts.",
+  "expected_routes": {
+    "en": [
+      "en/sun-park-rights/index.html"
+    ],
+    "es": [
+      "es/derechos-sun-park/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/sun-park-p0-22/Sun_Park_P0_Public_22_ES_EN.pdf"
+  ],
+  "marker": "p0-22",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
