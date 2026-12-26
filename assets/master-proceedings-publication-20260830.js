@@ -10,6 +10,8 @@
     es: new URL('es/registro-maestro-procedimientos/', repoBase).href
   };
   const detailRoutes = {
+    'LZ-CIV-033': {en:new URL('en/proceedings/lz-civ-033/',repoBase).href,es:new URL('es/procedimientos/lz-civ-033/',repoBase).href},
+    'LZ-CIV-034': {en:new URL('en/proceedings/lz-civ-034/',repoBase).href,es:new URL('es/procedimientos/lz-civ-034/',repoBase).href},
     'TF-APP-004': {en:new URL('en/sun-park-36/#uc-TF-APP-004',repoBase).href,es:new URL('es/sun-park-36/#uc-TF-APP-004',repoBase).href},
     'LZ-JUD-003': {
       en: new URL('en/arrecife-1103-2018-procedural-lineage/', repoBase).href,
@@ -125,6 +127,8 @@
           update.updates?.['TF-APP-004']?.[lang]?.Reference !== 'RPL 1126/2026') throw new Error('Register revision mismatch');
       // The existing Case Prism accepts only the IDs in its own reviewed snapshot.
       // Later verified IDs have their own directly tested source and counterevidence view.
+      const sunPark = await import(new URL('./sun-park-proceedings-20261226.js', assetBase).href);
+      sunPark.applySunParkCorrection(payload, lang);
       const prismIds = new Set(payload.records.filter(r => r.Is_Proceeding === 'TRUE').map(r => r.Master_ID));
       const rows = payload.records.map(row => {
         const amendment = update.updates[row.Master_ID]?.[lang];

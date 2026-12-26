@@ -299,6 +299,8 @@ window.setTimeout(mountTopLevel, 250);
     shards.forEach((shard) => (shard.records || []).forEach((record) => {
       if (record && record.id && !byId.has(record.id)) byId.set(record.id, makeEntry(record));
     }));
+    const sunPark = await import(new URL('./sun-park-proceedings-20261226.js', assetBase).href);
+    sunPark.applySunParkCorrection(master, lang);
     const masterEntries = (master.records || []).map(makeMasterEntry);
     entries = [...byId.values(), ...masterEntries];
 

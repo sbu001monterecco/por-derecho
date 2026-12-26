@@ -107,15 +107,16 @@
         },
         {
           "path": "en/sun-park-takeover-7-june-2018/index.html",
-          "github_blob_sha": "1af4ec982e5c1e8f988b4eb1e03debea4e3d8cfc",
+          "github_blob_sha": "55d98aa0e09b8a708286992a3ab9feae58bc067d",
           "gitlab_blob_sha": "ad8b10207f1001f48dc8991dc0f4cadf6a7ebdec",
-          "host_versions_intentionally_distinct": true
+          "host_versions_intentionally_distinct": true,
+          "pin_note": "26 Dec 2026 • Reviewed one added, dated rights-navigation section. The earlier 14-diagram link now opens the expanded collection. Historical entry, July minutes and contrary evidence retained. No change to merits or GitLab pin."
         }
       ],
       "next_action": "PACKET_MODE_SOURCE_BY_SOURCE_REVIEW"
     }
   ],
-  "updated_at": "2026-09-25",
+  "updated_at": "2026-12-26",
   "dynamic_surface": {
     "renderer": "assets/truth-machine-live.js",
     "poll_seconds": 60,

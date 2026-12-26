@@ -1,6 +1,6 @@
 {
   "schema": "por-derecho.calificacion-rpl2523-evidence-map.v1",
-  "control_date": "2026-08-24",
+  "control_date": "2026-12-26",
   "publisher_position": "Gil Marer / Por Derecho",
   "attribution_boundary": "This publication does not speak for the appellants collectively or for any procedural representative, and it does not amend any filed pleading.",
   "proceeding": {
@@ -10,10 +10,13 @@
     "appeal_roll": "RPL 2523/2025",
     "located_scheduling_decision": "Resolución firmada el 11 de mayo de 2026",
     "scheduled_deliberation_vote_decision": "2026-06-04",
-    "later_merits_decision_located": false,
+    "later_merits_decision_located": true,
     "service_record_located": false,
     "finality_or_pending_remedy_certificate_located": false,
-    "status_rule": "NOT_LOCATED_DOES_NOT_MEAN_NONEXISTENT"
+    "status_rule": "NOT_LOCATED_DOES_NOT_MEAN_NONEXISTENT",
+    "decision": "S1427/2026",
+    "outcome": "APPEALS_DISMISSED",
+    "status_scope": "A located judgment does not establish service, finality or further remedies. Check each separately."
   },
   "record_only_appeal_firewall": "RPL 2523/2025 must be determined only on its procedurally usable record, pleaded grounds, adversarial process and applicable law. Public post-record analysis is not asserted as appeal evidence.",
   "evidence_states": {
@@ -29,7 +32,9 @@
   "instrument_map": [
     {
       "stage": "FIRST_INSTANCE_OPPOSITION",
-      "party_interests": ["Luchy Playa Blanca, S.L.U."],
+      "party_interests": [
+        "Luchy Playa Blanca, S.L.U."
+      ],
       "instrument_count": 1,
       "instrument": "Separate opposition dated 23 April 2019",
       "evidence_state": "COMPLETE_SOURCE_SET_LOCATED",
@@ -38,25 +43,32 @@
     },
     {
       "stage": "FIRST_INSTANCE_OPPOSITION",
-      "party_interests": ["Gil Marer"],
+      "party_interests": [
+        "Gil Marer"
+      ],
       "instrument_count": 1,
       "instrument": "Separate 64-page opposition dated 6 June 2019 and digitally signed 10 June 2019",
       "evidence_state": "SIGNED_COPY_LOCATED",
-      "located_support": "Final signed PDF SHA-256 f442b6856ee73e2413d1877127456638eb5bbd4b577eb884621bb034802a9815; drafting provenance and separate unsigned draft are controlled.",
+      "located_support": "Signed opposition located. The separate unsigned draft and drafting history are distinguished.",
       "open_gap": "Certified court-file index and principal filing receipt."
     },
     {
       "stage": "FIRST_INSTANCE_OPPOSITION",
-      "party_interests": ["Pink Canary Services", "Patricia Domínguez"],
+      "party_interests": [
+        "Pink Canary Services",
+        "Patricia Domínguez"
+      ],
       "instrument_count": 1,
       "instrument": "Joint six-page opposition dated 23 March 2021 and filed 24 March 2021",
       "evidence_state": "FILED_COPY_AND_RECEIPT_LOCATED",
-      "located_support": "LexNET ID 202110397349419; principal-document SHA-256 fd87b9818a84506723ec9ba26a72afe467a59e806d34b8316478bb9b449f24fe; Sentencia 163/2023 AH 8.",
+      "located_support": "Filing receipt and corresponding opposition located. Sentencia 163/2023 AH 8.",
       "open_gap": "Certified service and court-file mapping."
     },
     {
       "stage": "FIRST_INSTANCE_OPPOSITION",
-      "party_interests": ["Aweswell Limited"],
+      "party_interests": [
+        "Aweswell Limited"
+      ],
       "instrument_count": 0,
       "instrument": "No Calificación opposition identified",
       "evidence_state": "NO_CALIFICACION_INSTRUMENT_IDENTIFIED",
@@ -65,34 +77,50 @@
     },
     {
       "stage": "APPEAL",
-      "party_interests": ["Gil Marer"],
+      "party_interests": [
+        "Gil Marer"
+      ],
       "instrument_count": 1,
-      "instrument": "Separate appeal filed 30 October 2023",
-      "evidence_state": "SIGNED_COPY_LOCATED",
-      "located_support": "Filed PDF and later deposit/filing-summary chain located; the 31 October receipt concerns the deposit, not by itself the principal appeal transmission.",
-      "open_gap": "Principal LexNET filing receipt and certified appellate mapping."
-    },
-    {
-      "stage": "APPEAL",
-      "party_interests": ["Pink Canary Services", "Patricia Domínguez"],
-      "instrument_count": 1,
-      "instrument": "Joint 17-page appeal filed 30 October 2023",
+      "instrument": "Separate 29-page appeal transmitted 30 October 2023",
       "evidence_state": "FILED_COPY_AND_RECEIPT_LOCATED",
-      "located_support": "Modified 17-page version and same-size returned PDF with filing receipt located on 31 October 2023; the separate 19-page version is a superseded draft.",
-      "open_gap": "Certified service and appellate docket mapping."
+      "located_support": "The actual filed appeal matches the principal receipt by document hash. The later deposit receipt is distinct.",
+      "open_gap": "Check formal service, the certified appeal index, the responses and the exact transmitted record.",
+      "transmitted_on": "2023-10-30",
+      "pages": 29
     },
     {
       "stage": "APPEAL",
-      "party_interests": ["Luchy Playa Blanca, S.L.U."],
+      "party_interests": [
+        "Pink Canary Services",
+        "Patricia Domínguez"
+      ],
       "instrument_count": 1,
-      "instrument": "Separate appeal reported filed 2 November 2023",
-      "evidence_state": "REPORTED_FILED_SUPPORT_LOCATED",
-      "located_support": "Contemporaneous filing report and later deposit/cure material located; the 11 May 2026 decision identifies LPB as an appellant.",
-      "open_gap": "Actual filed appeal, principal receipt, entry number, page count and grounds."
+      "instrument": "Joint 17-page appeal dated 30 October 2023 and transmitted 31 October 2023",
+      "evidence_state": "FILED_COPY_AND_RECEIPT_LOCATED",
+      "located_support": "The actual filed appeal matches the principal receipt by document hash. The separate 19-page draft was superseded.",
+      "open_gap": "Check formal service, the certified appeal index, the responses and the exact transmitted record.",
+      "transmitted_on": "2023-10-31",
+      "pages": 17,
+      "instrument_dated": "2023-10-30"
     },
     {
       "stage": "APPEAL",
-      "party_interests": ["Aweswell Limited"],
+      "party_interests": [
+        "Luchy Playa Blanca, S.L.U."
+      ],
+      "instrument_count": 1,
+      "instrument": "Separate 17-page LPB appeal transmitted 2 November 2023",
+      "evidence_state": "FILED_COPY_AND_RECEIPT_LOCATED",
+      "located_support": "The actual filed appeal matches the principal receipt by document hash. The later deposit and cure records are distinct.",
+      "open_gap": "Check formal service, the certified appeal index, the responses and the exact transmitted record.",
+      "transmitted_on": "2023-11-02",
+      "pages": 17
+    },
+    {
+      "stage": "APPEAL",
+      "party_interests": [
+        "Aweswell Limited"
+      ],
       "instrument_count": 0,
       "instrument": "No appeal identified from Sentencia 163/2023",
       "evidence_state": "NO_CALIFICACION_INSTRUMENT_IDENTIFIED",
@@ -100,7 +128,7 @@
       "open_gap": "None unless a certified Calificación docket contradicts this separation."
     }
   ],
-  "instrument_count_rule": "Three located/reported appeal instruments for four appellant interests.",
+  "instrument_count_rule": "Three appeal instruments for four appellant interests. The joint appeal counts once.",
   "five_pillar_map": [
     {
       "pillar": "MATERIALLY_EXCESSIVE_ADMINISTRATOR_ALLEGATIONS",
@@ -122,9 +150,9 @@
     },
     {
       "pillar": "SELECTED_JUDICIAL_ADOPTION",
-      "located_record": "Sentencia 163/2023 accepted selected adverse propositions, rejected or narrowed others and is under appeal.",
-      "status": "DECISION_UNDER_APPEAL",
-      "record_bridge_gap": "Certified evidence-before-court matrix, official hearing record, transmitted-record index and current appellate merits/status certification."
+      "located_record": "Sentencia 163/2023 accepted selected propositions and rejected or narrowed others. S1427/2026 dismissed the appeals and upheld that judgment.",
+      "status": "APPEALS_DISMISSED",
+      "record_bridge_gap": "Certified evidence index, official hearing record, formal service, finality and further remedy status."
     },
     {
       "pillar": "POSSIBLE_ACOSTA_MATOS_PERIMETER_BENEFIT",
@@ -141,15 +169,11 @@
     }
   ],
   "finite_open_gaps": [
-    "Signed later merits judgment or order",
-    "Service record",
+    "Formal service record for S1427/2026",
     "Finality or pending-remedy certification",
     "Certified appellate docket and transmitted-record index",
-    "Exact LPB appeal and principal receipt",
-    "Gil principal filing receipt",
-    "Oppositions, cross-appeals or Fiscalía appellate submissions",
-    "Admission, evidence, transmission and cure orders",
-    "Official hearing acta, certified recording and integrity/provenance record"
+    "Full opposition submissions from the prosecution and insolvency administrator",
+    "Official hearing minutes and certified recording with provenance"
   ],
   "proof_boundary": {
     "silence_is_admission": false,
@@ -158,7 +182,7 @@
     "institutional_connection_is_capture": false,
     "right_of_reply": "Substantive source-backed corrections and contrary evidence receive equivalent visibility."
   },
-  "controlling_internal_source": "archive/CALIFICACION_OPPOSITIONS_APPEALS_FIVE_PARTY_SOURCE_CONTROL_23AUG2026.md",
+  "controlling_internal_source": "publication-manifests/PD-SP-S1427-ACCOUNTABILITY-20261222-001-STORY.json",
   "current_record": {
     "as_of": "2026-12-22",
     "publication": "PD-SP-S1427-ACCOUNTABILITY-20261222-001-STORY",
@@ -166,7 +190,7 @@
     "later_merits_decision_located": true,
     "decision": "S1427/2026",
     "outcome": "APPEALS_DISMISSED",
-    "version_note": "The 24 August root fields are a historical snapshot. This dated update supersedes that snapshot where the record changed.",
+    "version_note": "The root fields now reflect this dated record. The earlier assessment is preserved under superseded_20260824.",
     "languages": [
       "en",
       "es"
@@ -849,5 +873,94 @@
         "es": "El oficio de 21 de octubre recibido el 21 de diciembre comunica la remisión a Las Palmas el 16 de octubre para incorporar E.G. 30 a DI 22. El decreto de 18 de noviembre unió dos escritos distintos. Muéstrense el asiento, los anexos, el examen y la decisión sobre E.G. 30."
       }
     ]
+  },
+  "superseded_20260824": {
+    "control_date": "2026-08-24",
+    "proceeding": {
+      "origin": "Concurso Ordinario 36/2012 · Sección de Calificación",
+      "first_instance_decision": "Sentencia 163/2023",
+      "appeal_court": "Audiencia Provincial de Las Palmas · Sección 4ª",
+      "appeal_roll": "RPL 2523/2025",
+      "located_scheduling_decision": "Resolución firmada el 11 de mayo de 2026",
+      "scheduled_deliberation_vote_decision": "2026-06-04",
+      "later_merits_decision_located": false,
+      "service_record_located": false,
+      "finality_or_pending_remedy_certificate_located": false,
+      "status_rule": "NOT_LOCATED_DOES_NOT_MEAN_NONEXISTENT"
+    },
+    "appeals": [
+      {
+        "stage": "APPEAL",
+        "party_interests": [
+          "Gil Marer"
+        ],
+        "instrument_count": 1,
+        "instrument": "Separate appeal filed 30 October 2023",
+        "evidence_state": "SIGNED_COPY_LOCATED",
+        "located_support": "Filed PDF and later deposit/filing-summary chain located; the 31 October receipt concerns the deposit, not by itself the principal appeal transmission.",
+        "open_gap": "Principal LexNET filing receipt and certified appellate mapping."
+      },
+      {
+        "stage": "APPEAL",
+        "party_interests": [
+          "Pink Canary Services",
+          "Patricia Domínguez"
+        ],
+        "instrument_count": 1,
+        "instrument": "Joint 17-page appeal filed 30 October 2023",
+        "evidence_state": "FILED_COPY_AND_RECEIPT_LOCATED",
+        "located_support": "Modified 17-page version and same-size returned PDF with filing receipt located on 31 October 2023; the separate 19-page version is a superseded draft.",
+        "open_gap": "Certified service and appellate docket mapping."
+      },
+      {
+        "stage": "APPEAL",
+        "party_interests": [
+          "Luchy Playa Blanca, S.L.U."
+        ],
+        "instrument_count": 1,
+        "instrument": "Separate appeal reported filed 2 November 2023",
+        "evidence_state": "REPORTED_FILED_SUPPORT_LOCATED",
+        "located_support": "Contemporaneous filing report and later deposit/cure material located; the 11 May 2026 decision identifies LPB as an appellant.",
+        "open_gap": "Actual filed appeal, principal receipt, entry number, page count and grounds."
+      },
+      {
+        "stage": "APPEAL",
+        "party_interests": [
+          "Aweswell Limited"
+        ],
+        "instrument_count": 0,
+        "instrument": "No appeal identified from Sentencia 163/2023",
+        "evidence_state": "NO_CALIFICACION_INSTRUMENT_IDENTIFIED",
+        "located_support": "RPL 3319/2025 and RPL 421/2026 concern separate Administrator-removal and fees/civil-liability lanes.",
+        "open_gap": "None unless a certified Calificación docket contradicts this separation."
+      }
+    ],
+    "instrument_count_rule": "Three located/reported appeal instruments for four appellant interests.",
+    "selected_judicial_adoption": {
+      "pillar": "SELECTED_JUDICIAL_ADOPTION",
+      "located_record": "Sentencia 163/2023 accepted selected adverse propositions, rejected or narrowed others and is under appeal.",
+      "status": "DECISION_UNDER_APPEAL",
+      "record_bridge_gap": "Certified evidence-before-court matrix, official hearing record, transmitted-record index and current appellate merits/status certification."
+    },
+    "finite_open_gaps": [
+      "Signed later merits judgment or order",
+      "Service record",
+      "Finality or pending-remedy certification",
+      "Certified appellate docket and transmitted-record index",
+      "Exact LPB appeal and principal receipt",
+      "Gil principal filing receipt",
+      "Oppositions, cross-appeals or Fiscalía appellate submissions",
+      "Admission, evidence, transmission and cure orders",
+      "Official hearing acta, certified recording and integrity/provenance record"
+    ],
+    "controlling_internal_source": "archive/CALIFICACION_OPPOSITIONS_APPEALS_FIVE_PARTY_SOURCE_CONTROL_23AUG2026.md"
+  },
+  "version_history": {
+    "prior_git_blob": "e9cb4444c50ab2b9bb0d4e0e4f9e95b70de2fa98",
+    "prior_sha256": "7fc724fb7c4069cb1064a5d31f623bac53fc2937024f030d7eaa8138aa665458",
+    "record_date": "2026-12-22",
+    "prior_version_note": "The 24 August root fields are a historical snapshot. This dated update supersedes that snapshot where the record changed.",
+    "en": "The August assessment is historical. Use the current fields and the 22 December record. Preserve earlier assessments separately.",
+    "es": "La valoración de agosto es histórica. Consúltense los campos actuales y la actualización del 22 de diciembre. Las valoraciones anteriores se conservan por separado."
   }
 }

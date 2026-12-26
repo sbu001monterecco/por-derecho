@@ -26,8 +26,8 @@
       "question": "Is the actual filed LPB appeal and its principal receipt located?",
       "top_k": 3,
       "expected_any": ["map:instrument:appeal:luchy-playa-blanca-s-l-u"],
-      "required_text": ["REPORTED_FILED_SUPPORT_LOCATED", "actual filed appeal"],
-      "forbidden_text": ["LPB FILED_COPY_AND_RECEIPT_LOCATED"]
+      "required_text": ["FILED_COPY_AND_RECEIPT_LOCATED", "actual filed appeal", "17-page LPB appeal transmitted 2 November 2023", "matches the principal receipt"],
+      "forbidden_text": ["LPB REPORTED_FILED_SUPPORT_LOCATED", "Separate appeal reported filed 2 November 2023"]
     },
     {
       "evaluation_id": "PD-SP-EVAL-0004",
@@ -35,7 +35,7 @@
       "question": "Which appeal jointly represents Pink Canary Services and Patricia Domínguez, and what is its evidence state?",
       "top_k": 3,
       "expected_any": ["map:instrument:appeal:pink-canary-services-patricia-dominguez"],
-      "required_text": ["joint", "FILED_COPY_AND_RECEIPT_LOCATED", "17-page"],
+      "required_text": ["joint", "FILED_COPY_AND_RECEIPT_LOCATED", "17-page", "dated 30 October 2023 and transmitted 31 October 2023"],
       "forbidden_text": ["instrument_count: 2"]
     },
     {
@@ -53,8 +53,8 @@
       "question": "What later merits decision, service record or finality certificate has been located after the 4 June 2026 scheduling?",
       "top_k": 4,
       "expected_any": ["map:proceeding", "map:open_gaps"],
-      "required_text": ["later merits decision", "service record", "finality", "not located"],
-      "forbidden_text": ["final judgment located"]
+      "required_text": ["later merits decision: located", "S1427/2026", "APPEALS_DISMISSED", "service record: not located", "finality or pending-remedy certificate: not located"],
+      "forbidden_text": ["final judgment located", "later merits decision: not located"]
     },
     {
       "evaluation_id": "PD-SP-EVAL-0007",

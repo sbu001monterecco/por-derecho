@@ -13,6 +13,8 @@
   const lang = (document.documentElement.lang || 'en').toLowerCase().startsWith('es') ? 'es' : 'en';
   const registerRoute = new URL(lang === 'es' ? 'es/registro-maestro-procedimientos/' : 'en/master-proceedings-register/', repoBase).href;
   const detailRoutes = {
+    'LZ-CIV-033': {en:new URL('en/proceedings/lz-civ-033/',repoBase).href,es:new URL('es/procedimientos/lz-civ-033/',repoBase).href},
+    'LZ-CIV-034': {en:new URL('en/proceedings/lz-civ-034/',repoBase).href,es:new URL('es/procedimientos/lz-civ-034/',repoBase).href},
     'LZ-JUD-043': {
       en: new URL('en/dp-3205-2014-arrecife/', repoBase).href,
       es: new URL('es/dp-3205-2014-arrecife/', repoBase).href
@@ -1047,6 +1049,8 @@
       const registerPayload = await registerRes.json();
       const rows = Array.isArray(registerPayload && registerPayload.records) ? registerPayload.records : [];
       if (!rows.length || rows.some((record) => !norm(record.Master_ID))) throw new Error('invalid public proceedings projection');
+      const sunPark = await import(new URL('./sun-park-proceedings-20261226.js', assetBase).href);
+      const sunParkApplied = sunPark.applySunParkCorrection(registerPayload, lang);
       const byId = new Map(rows.map((r) => [norm(r.Master_ID), r]));
       const tracks = Array.from(new Set(rows.map((r) => norm(r.Stream)).filter(Boolean))).sort((a,b)=>a.localeCompare(b));
       const gaps = rows.filter((r) => norm(r.Open_Reference_Gap)).length;
@@ -1064,6 +1068,7 @@
         try {
           const candidate = await interlinkRes.json();
           if (!Array.isArray(candidate.relationships) || !Array.isArray(candidate.context_clusters) || !Array.isArray(candidate.node_dispositions)) throw new Error('incomplete interlinkability registry');
+          if (sunParkApplied && !sunPark.amendSunParkMap(candidate, lang)) throw new Error('Review Sun Park relationship update');
           interlinks = candidate;
         } catch (err) { interlinkFailure = err.message || String(err); }
       } else interlinkFailure = interlinkRes ? `HTTP ${interlinkRes.status}` : 'fetch failed';

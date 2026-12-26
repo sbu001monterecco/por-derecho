@@ -1,4 +1,80 @@
 import { chromium } from 'playwright';
+import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { deepStrictEqual } from 'node:assert';
+// Use the committed correction module regardless of the package type under Node.
+const correctionSource = await readFile(new URL('../assets/sun-park-proceedings-20261226.js', import.meta.url));
+const { applySunParkCorrection, amendSunParkMap } = await import('data:text/javascript;base64,' + correctionSource.toString('base64'));
+
+function expectedSunParkView(source, model, lang) {
+  const projection = structuredClone(source);
+  const graph = structuredClone(model);
+  const pair = ['LZ-CIV-033', 'LZ-CIV-034'];
+  const edge = 'REL-PARENT_CHILD-LZ-CIV-033-LZ-CIV-034';
+  const cluster = 'CTX-CONNECTION-75648881EC16';
+  if (!applySunParkCorrection(projection, lang) || !amendSunParkMap(graph, lang)) {
+    throw new Error('Review dated Sun Park correction against the historical source');
+  }
+  deepStrictEqual(graph.node_dispositions.map(d => d.master_id), model.node_dispositions.map(d => d.master_id));
+  deepStrictEqual(projection.records.map(r => r.Master_ID), source.records.map(r => r.Master_ID));
+  const byId = new Map(graph.node_dispositions.map(d => [d.master_id, d]));
+  for (const [index, record] of source.records.entries()) {
+    const updated = projection.records[index];
+    if (!pair.includes(record.Master_ID)) {
+      deepStrictEqual(updated, record);
+      continue;
+    }
+    deepStrictEqual(record.Parent_Master_ID, record.Master_ID === pair[1] ? pair[0] : '');
+    deepStrictEqual(updated.Parent_Master_ID, '');
+    deepStrictEqual(updated.Linked_Proceedings, '');
+    deepStrictEqual(updated.Status, lang === 'es'
+      ? 'Acumulación denegada el 1 de marzo de 2017' : 'Joinder refused on 1 March 2017');
+  }
+  for (const before of model.node_dispositions) {
+    const after = byId.get(before.master_id);
+    if (!pair.includes(before.master_id)) {
+      deepStrictEqual(after, before);
+      continue;
+    }
+    deepStrictEqual(before.primary_classification, 'DIRECT_PROCEDURAL_EDGE');
+    deepStrictEqual(before.relationship_ids, [edge]);
+    deepStrictEqual(before.context_cluster_ids, [cluster]);
+    deepStrictEqual(after.relationship_ids, []);
+    deepStrictEqual(after.context_cluster_ids, [cluster]);
+    deepStrictEqual(after.primary_classification, 'CONTROLLED_CONTEXTUAL_BRIDGE');
+    const other = pair.find(id => id !== before.master_id);
+    deepStrictEqual(before.finite_test.related_proceedings.direct_master_ids, [other]);
+    deepStrictEqual(after.finite_test.related_proceedings.direct_master_ids, []);
+    deepStrictEqual(after.finite_test.related_proceedings.context_master_ids, [other]);
+    deepStrictEqual(after.finite_test.related_proceedings.connection_statuses, ['MATERIALLY_RELEVANT_CONTEXT']);
+    deepStrictEqual(after.finite_test.receipt_knowledge, before.finite_test.receipt_knowledge);
+    deepStrictEqual(after.finite_test.source_refs, before.finite_test.source_refs);
+    deepStrictEqual(after.finite_test.attribution, before.finite_test.attribution);
+    assertFiniteTestData(before.master_id, after, graph);
+  }
+  deepStrictEqual(graph.relationships, model.relationships.filter(r => r.id !== edge));
+  deepStrictEqual(graph.context_clusters.filter(c => c.id !== cluster), model.context_clusters.filter(c => c.id !== cluster));
+  deepStrictEqual(graph.context_clusters.find(c => c.id === cluster)?.member_master_ids, pair);
+  const expectedCoverage = structuredClone(model.coverage);
+  for (const count of ['direct_relationship_count', 'direct_relationship_source_verified_pair_count',
+    'direct_source_assertion_count', 'direct_source_verified_assertion_count']) expectedCoverage[count] -= 1;
+  expectedCoverage.classification_counts.DIRECT_PROCEDURAL_EDGE -= 2;
+  expectedCoverage.classification_counts.CONTROLLED_CONTEXTUAL_BRIDGE += 2;
+  deepStrictEqual(graph.coverage, expectedCoverage);
+  // Pin independently reviewed, bilingual decision text. A renderer change
+  // cannot make the test pass simply by changing the expected text too.
+  const snapshot = pair.map(id => {
+    const ft = byId.get(id).finite_test;
+    return [id, ft.recorded_object, ft.competent_organ, ft.question, ft.source_needed,
+      ft.decision_dependency, ft.strongest_contrary_or_innocent_explanation,
+      ft.if_confirmed, ft.if_refuted, ft.related_proceedings.direct_master_ids];
+  });
+  const expected = { en: 'edc992ab33d811a0ba8e6b8bef6d7ff6dd374aade4bff39f745747031d1e1327', es: '2803ec1c8259bb1b98421ecebbe76b2b06ae04c582218b98f667d9690120077c' };
+  const actual = createHash('sha256').update(JSON.stringify(snapshot)).digest('hex');
+  if (actual !== expected[lang]) throw new Error(lang + ': review the Sun Park decision snapshot');
+  return graph;
+}
+
 
 const base = process.env.PSR_BASE_URL || 'http://127.0.0.1:8000/por-derecho';
 const routes = [
@@ -567,7 +643,8 @@ try {
 
   const interlinkResponse = await dataContext.request.get(`${base}/assets/data/proceedings-interlinkability-v1.json`);
   if (!interlinkResponse.ok()) throw new Error(`interlinkability registry failed with ${interlinkResponse.status()}`);
-  const interlinks = await interlinkResponse.json();
+  const historicalInterlinks = await interlinkResponse.json();
+  const interlinks = historicalInterlinks;
   const dispositions = Array.isArray(interlinks.node_dispositions) ? interlinks.node_dispositions : [];
   assertSameValues(dispositions.map((item) => item.master_id), exactIds, 'controlled interlink disposition denominator');
   const dispositionById = new Map(dispositions.map((item) => [item.master_id, item]));
@@ -934,6 +1011,17 @@ try {
   await dataContext.close();
 
   for (const route of routes) {
+    // All historical checks above and mutation tests below use the original.
+    // The following DOM checks compare to the validated bilingual successor.
+    const interlinks = expectedSunParkView(projection, historicalInterlinks, route.lang);
+    // Removing the direct edge must retain the same one-hop isolation results
+    // because the two records remain connected by the existing context cluster.
+    for (const id of exactIds) {
+      deepStrictEqual(expectedIsolationSets(id, prismData, interlinks), expectedIsolationById.get(id));
+    }
+    const dispositionById = new Map(interlinks.node_dispositions.map(d => [d.master_id, d]));
+    const relationshipById = new Map(interlinks.relationships.map(r => [r.id, r]));
+    const clusterById = new Map(interlinks.context_clusters.map(c => [c.id, c]));
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
     const consoleErrors = [];
     page.on('console', (message) => { if (message.type() === 'error') consoleErrors.push(message.text()); });
