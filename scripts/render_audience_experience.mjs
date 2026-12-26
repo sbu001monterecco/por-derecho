@@ -276,6 +276,24 @@ try {
       const res = await page.goto(url, {waitUntil:'domcontentloaded',timeout:30000});
       if (res?.status() !== 200) throw Error(route+' HTTP '+res?.status());
       if (/calificacion-rpl-2523-(evidence-map|mapa-prueba)\//.test(route)) {
+        // Whole-page width matters even when the evidence story fits on its own.
+        const widths = viewport.name === 'mobile' ? [320, 360, 375, viewport.width] : [viewport.width];
+        for (const width of widths) {
+          await page.setViewportSize({width, height:viewport.height});
+          const layout = await page.evaluate(() => {
+            const root = document.documentElement;
+            const cards = [...document.querySelectorAll('.five-map > article')];
+            return {
+              overflow: root.scrollWidth - root.clientWidth,
+              cards: cards.length,
+              fits: cards.every(c => c.scrollWidth <= c.clientWidth + 1 &&
+                c.getBoundingClientRect().right <= root.clientWidth + 1)
+            };
+          });
+          console.log('Appeal map layout', route, width, JSON.stringify(layout));
+          if (layout.overflow > 1 || layout.cards !== 5 || !layout.fits)
+            failures.push(route + ' ' + width + 'px appeal map overflow or missing cards ' + JSON.stringify(layout));
+        }
         const story=page.locator('#pd-s1427-story');
         const summary=await story.evaluate(n=>({
           counts:['evstage','evfile','evground','evwitness','evfiling'].map(k=>n.querySelectorAll('.'+k).length),
