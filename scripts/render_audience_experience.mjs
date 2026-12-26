@@ -269,6 +269,32 @@ try {
         (rights && (summary.links!==8 || summary.columns!==(viewport.width<=675?1:2))))
         failures.push(route+' '+viewport.name+' P0 layout failed '+JSON.stringify(summary));
     }
+    // Sun Park • check the reading layer independently of the 22 historical figures.
+    for (const [route, , rights] of p0Routes) {
+      if (!rights) continue;
+      await page.goto(site + route, {waitUntil:'load',timeout:30000});
+      for (const width of (viewport.name === 'mobile' ? [320,360,375,viewport.width] : [viewport.width])) {
+        await page.setViewportSize({width,height:viewport.height});
+        const reading = await page.evaluate(() => {
+          const elements = sel => [...document.querySelectorAll(sel)];
+          const rolls = elements('#r8-rolls .rollrows .line8 b').map(b=>b.textContent.split(' ')[0]);
+          const records = elements('#r8-register .rid').map(el=>el.textContent);
+          const figures = elements('.r8 img');
+          return {
+            rolls: new Set(rolls).size, entries: new Set(records).size,
+            pictures: figures.filter(el=>el.complete && el.naturalWidth>0).length,
+            map: figures[0]?.naturalWidth===1122 && figures[0]?.naturalHeight===1402,
+            fits: elements('.r8 .rp').length===9 && elements('.r8 .rp').every(el=>el.scrollWidth <= el.clientWidth+1),
+            overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+          };
+        });
+        console.log('Hotel reader',route,width,JSON.stringify(reading));
+        if(reading.rolls!==13 || reading.entries!==130 || reading.pictures!==5 ||
+           !reading.map || !reading.fits || reading.overflow>1)
+          failures.push(route + ' ' + width + 'px hotel reader ' + JSON.stringify(reading));
+      }
+      await page.setViewportSize({width:viewport.width,height:viewport.height});
+    }
     for (const route of Object.values(publication.expected_routes).flat()) {
       if (!/^(en|es)\/(?:[a-z0-9-]+\/)?index\.html$/.test(route)) throw Error('Unexpected public path');
       const url = site + route.replace(/index\.html$/, '');
