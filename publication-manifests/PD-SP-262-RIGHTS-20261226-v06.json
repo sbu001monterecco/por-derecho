@@ -4,7 +4,7 @@
   "publication_id": "PD-SP-262-ORIGIN-TRANSACTION-001-RIGHTS-20261226-v06",
   "control_date": "2026-12-26",
   "owner": "Por Derecho / AWESWELL LIMITED",
-  "current_state": "PR_OPEN",
+  "current_state": "DEPLOYED",
   "scope": "P0 public reading edition 06. Owner allegations, the intervention sequence and joinder correction, 22 paired figures and expanded public Band 2 with D04. No new filing or change in draft status. Adds a bilingual reading note on the eight links in the 29 October submission. Appeal maps distinguish signature and transmission dates.",
   "expected_routes": {
     "en": [
@@ -29,7 +29,108 @@
   ],
   "marker": "p0-opening",
   "production": {
-    "merged_to_main": false,
-    "live_browser_verified": false
+    "merged_to_main": true,
+    "merge_sha": "1d1af083053398a40af329aef7fde7010bfd85a4",
+    "pages_run_id": 51967663727,
+    "live_browser_verified": true,
+    "browser_scope": "Ten HTML routes and three PDF views on GitHub Pages. Public file integrity is assessed separately."
+  },
+  "merge_sha": "1d1af083053398a40af329aef7fde7010bfd85a4",
+  "validation": {
+    "evidence": {
+      "pull_request": 2243,
+      "tested_head": "0c1bd388a9ae2177d2adc509cd51a8bdd6b04fef",
+      "workflows_passed": 27,
+      "workflows_observed": 27,
+      "integrity_run": 51966839939,
+      "proceedings_map_run": 51966839760,
+      "audience_run": 51966839713
+    }
+  },
+  "deployment_evidence": {
+    "host": "GitHub Pages",
+    "merge_sha": "1d1af083053398a40af329aef7fde7010bfd85a4",
+    "url": "https://github.com/sbu001monterecco/por-derecho/actions/runs/51967663727",
+    "deployment_job": 160675353192,
+    "conclusion": "success"
+  },
+  "live_urls": [
+    "https://sbu001monterecco.github.io/por-derecho/en/sun-park-rights/",
+    "https://sbu001monterecco.github.io/por-derecho/en/sun-park-band-2/",
+    "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-033/",
+    "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-034/",
+    "https://sbu001monterecco.github.io/por-derecho/en/calificacion-rpl-2523-evidence-map/",
+    "https://sbu001monterecco.github.io/por-derecho/es/derechos-sun-park/",
+    "https://sbu001monterecco.github.io/por-derecho/es/sun-park-banda-2/",
+    "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-033/",
+    "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-034/",
+    "https://sbu001monterecco.github.io/por-derecho/es/calificacion-rpl-2523-mapa-prueba/"
+  ],
+  "live_markers": {
+    "https://sbu001monterecco.github.io/por-derecho/en/sun-park-rights/": [
+      "id=\"sp-eight\"",
+      "id=\"p0-opening\"",
+      "id=\"v17\""
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/en/sun-park-band-2/": [
+      "id=\"s24\"",
+      "id=\"s27\"",
+      "D04"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-033/": [
+      "id='correction-20261226'",
+      "LZ-CIV-033"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/en/proceedings/lz-civ-034/": [
+      "id='correction-20261226'",
+      "LZ-CIV-034"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/en/calificacion-rpl-2523-evidence-map/": [
+      "id=\"sp-evidence-8\"",
+      "31.10.2023",
+      "02.11.2023"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/es/derechos-sun-park/": [
+      "id=\"sp-eight\"",
+      "id=\"p0-opening\"",
+      "id=\"v17\""
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/es/sun-park-banda-2/": [
+      "id=\"s24\"",
+      "id=\"s27\"",
+      "D04"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-033/": [
+      "id='correction-20261226'",
+      "LZ-CIV-033"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/es/procedimientos/lz-civ-034/": [
+      "id='correction-20261226'",
+      "LZ-CIV-034"
+    ],
+    "https://sbu001monterecco.github.io/por-derecho/es/calificacion-rpl-2523-mapa-prueba/": [
+      "id=\"sp-evidence-8\"",
+      "31.10.2023",
+      "02.11.2023"
+    ]
+  },
+  "live_verification_evidence": {
+    "observation_date": "2026-12-26",
+    "host": "GitHub Pages",
+    "html_routes_observed": 10,
+    "inline_figures": 44,
+    "band_2_sections": 54,
+    "pdf_views": 3,
+    "scope": "Ten public HTML routes were opened in a signed-out browser. Three downloaded PDFs matched the deployed commit byte for byte. This record does not certify a separate marker workflow.",
+    "pdf_sha256": {
+      "assets/sun-park-p0-22/P0_Sun_Park_06_EN_ES.pdf": "caa4841af7d3de8af34edec6592757d2ca5d67de83823978c3e44a19c8c4472a",
+      "assets/sun-park-p0-22/band-2-public.pdf": "27e39d48ce4fc06d4a3c9fd233e121f11255c2a6a973dd3192558ad423644969",
+      "assets/sun-park-p0-22/Sun_Park_Eight_Links_EN_ES.pdf": "c19172fefcbb4ca34a2e26bc8fed05b6268a0cbe63eb6c55df7a63110248c7cf"
+    }
+  },
+  "source_pdf_sha256": {
+    "assets/sun-park-p0-22/P0_Sun_Park_06_EN_ES.pdf": "caa4841af7d3de8af34edec6592757d2ca5d67de83823978c3e44a19c8c4472a",
+    "assets/sun-park-p0-22/band-2-public.pdf": "27e39d48ce4fc06d4a3c9fd233e121f11255c2a6a973dd3192558ad423644969",
+    "assets/sun-park-p0-22/Sun_Park_Eight_Links_EN_ES.pdf": "c19172fefcbb4ca34a2e26bc8fed05b6268a0cbe63eb6c55df7a63110248c7cf"
   }
 }
