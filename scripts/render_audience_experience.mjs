@@ -279,6 +279,8 @@ try {
           const elements = sel => [...document.querySelectorAll(sel)];
           const rolls = elements('#r8-rolls .rollrows .line8 b').map(b=>b.textContent.split(' ')[0]);
           const records = elements('#r8-register .rid').map(el=>el.textContent);
+          const locationMatches = (id, court) => elements("#r8-register .rid").some(n => n.textContent===id && n.parentElement.parentElement.previousElementSibling?.textContent.includes(court));
+          if (!locationMatches("GC-CRI-008", "Las Palmas") || !locationMatches("GC-CRI-009", "Las Palmas") || !locationMatches("TF-CRI-003", "La Laguna")) throw new Error("Sun Park court assignment");
           const figures = elements('.r8 img');
           return {
             rolls: new Set(rolls).size, entries: new Set(records).size,
