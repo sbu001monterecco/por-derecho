@@ -237,6 +237,38 @@ try {
     const targets = new Map();
     const seen = new Set();
     const page = await context.newPage();
+    // P0: inspect both routes at each existing browser size, including reciprocal links.
+    const p0Routes = [
+      ['en/sun-park-rights/', 'es/derechos-sun-park/', true],
+      ['es/derechos-sun-park/', 'en/sun-park-rights/', true],
+      ['en/sun-park-band-2/', 'es/sun-park-banda-2/', false],
+      ['es/sun-park-banda-2/', 'en/sun-park-band-2/', false]
+    ];
+    for (const [route, alternate, rights] of p0Routes) {
+      const res = await page.goto(site + route, {waitUntil:'load',timeout:30000});
+      if (res?.status() !== 200) throw Error(route+' HTTP '+res?.status());
+      const summary = await page.evaluate(({rights, alternate})=>{
+        const anchors = Array.from(document.links);
+        const panels = Array.from(document.querySelectorAll('#sp-eight .eightgrid li'));
+        const valid = a => !!a && !!a.hash && !!document.getElementById(a.hash.substring(1));
+        const visible = el => !!el && el.getBoundingClientRect().width > 0 && el.getBoundingClientRect().height > 0;
+        const root = document.documentElement;
+        return {
+          overflow: root.scrollWidth - root.clientWidth,
+          switch: anchors.some(a=>new URL(a.href).pathname.endsWith('/'+alternate)),
+          count: rights ? document.querySelectorAll('svg').length :
+            Array.from({length:27},(_,i)=>document.getElementById('s'+(i+1))).filter(Boolean).length,
+          section: rights ? visible(document.querySelector('#sp-eight')) && !!document.querySelector('#v17')
+            : document.getElementById('s24')?.textContent.includes('D04'),
+          links: rights ? panels.filter(li=>visible(li) && valid(li.querySelector('a'))).length : null,
+          columns: rights ? getComputedStyle(document.querySelector('#sp-eight .eightgrid')).gridTemplateColumns.trim().split(/\s+/).length : null
+        };
+      },{rights,alternate});
+      console.log('P0 layout',route,viewport.name,JSON.stringify(summary));
+      if (summary.overflow>1 || !summary.switch || !summary.section || summary.count!==(rights?22:27) ||
+        (rights && (summary.links!==8 || summary.columns!==(viewport.width<=675?1:2))))
+        failures.push(route+' '+viewport.name+' P0 layout failed '+JSON.stringify(summary));
+    }
     for (const route of Object.values(publication.expected_routes).flat()) {
       if (!/^(en|es)\/(?:[a-z0-9-]+\/)?index\.html$/.test(route)) throw Error('Unexpected public path');
       const url = site + route.replace(/index\.html$/, '');
