@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gUbeWKtua5GZo9ceVfevyN1WPmDNNlemLR+h6y841Pw='; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>INTEGRITY GOES BOTH WAYS · Gil Marer</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#132a31;--mint:#14635f;--gold:#e4ba79;--paper:#f8f6f0;--line:#c9d1c9;--muted:#41555a;color:var(--ink);background:var(--paper);font:100%/1.53 system-ui,-apple-system,"Segoe UI",sans-serif}
+body,figure,h1,h2,h3,p,fieldset{margin:0}a{color:inherit;text-underline-offset:.25em}button,input{font:inherit;color:inherit}
+.wrap{width:min(72rem,90%);margin:auto}header{color:#fffdf6;background:var(--ink)}
+.bar,.brand,nav,.by,.sign,.end{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.bar,.end{justify-content:space-between}.bar{padding-block:1.15rem;border-bottom:1px solid #ffffff3b}.brand{font-weight:620;font-size:1.07rem;letter-spacing:.015em;text-decoration:none}
+.brand svg{color:var(--gold);width:2.1rem;height:2.1rem}nav{gap:.15rem}nav a{font-size:.92rem;padding:.38em .8em;border:1px solid transparent;text-decoration:none;border-radius:4px}nav a[aria-current]{background:#fffffe18;border-color:#ffffff60}nav a:hover,.brand:hover{text-decoration:underline}
+.mini{font-size:.9rem}.hero{display:grid;grid-template-columns:1.26fr 1fr;gap:clamp(1rem,4vw,4rem);align-items:center;padding:clamp(2rem,4.7vw,4.2rem) 0}
+.eyebrow{font-size:.88rem;font-weight:650;letter-spacing:.095em;text-transform:uppercase;color:var(--mint)}header .eyebrow{color:var(--gold)}
+h1,h2,.lead,.sig{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.6vw,4.08rem);letter-spacing:-.032em;line-height:1.035;margin:.28em 0 .36em}
+[lang=es] h1{font-size:clamp(1.86rem,4.1vw,3.55rem)}.lead{font-size:clamp(1.18rem,1.9vw,1.52rem);line-height:1.36;max-width:29em;color:#e5efeb}
+.by{font-size:.94rem;color:#d4e4df;margin-top:1.15rem}
+.lights{display:grid;grid-template-columns:repeat(4,1fr);margin:auto;gap:.45rem;max-width:31rem;width:100%}
+.lights div{display:grid;justify-items:center;gap:.75rem;font-weight:520;font-size:clamp(.9rem,1.45vw,1.12rem)}
+.g{--c:#38c68c;--edge:#13704d}.y{--c:#f6d857;--edge:#8a6c04}.o{--c:#ff9847;--edge:#ad5112}.r{--c:#f86662;--edge:#aa342f}
+.dot{display:inline-block;align-self:center;width:1em;aspect-ratio:1;border-radius:50%;border:1.5px solid var(--edge);background:var(--c);flex:none;vertical-align:middle;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.lights .dot{width:68%;border:2px solid #132a31;outline:1px solid #ffffff8a;outline-offset:3px}
+.recip{width:96%;height:1.35rem;margin:1.25rem 2% 0;color:#d5e0dc;display:block}
+figcaption{font-size:.93rem;color:#d5e0dc;text-align:center;margin-top:.4rem}
+h2{font-size:clamp(1.75rem,3vw,2.38rem);line-height:1.12;letter-spacing:-.022em;margin:0 0 .55em}
+.grid{display:grid;grid-template-columns:1.07fr 1fr;gap:clamp(1.5rem,5vw,5.25rem);align-items:start;padding-block:clamp(2rem,4vw,3.5rem)}
+p+p{margin-top:.95em}.steps{padding:0;margin:1.35rem 0 0;list-style:none}
+.steps li{display:flex;align-items:flex-start;gap:1.05rem;padding:1rem 0;border-top:1px solid var(--line);break-inside:avoid}
+.steps .dot{align-self:flex-start;font-size:1.52rem;margin:.16rem .22rem 0 .08rem}.steps h3{font-size:1.1rem;margin-bottom:.24rem}.steps p,.sub{color:var(--muted)}
+.vmark{display:flex;gap:1rem;align-items:center;color:var(--muted);padding-bottom:1.15rem;border-bottom:1px solid var(--line);font-size:.9375rem}
+.vmark span{font-size:1.6rem;width:1.86rem;line-height:1;text-align:center;flex:none}
+.try{background:white;border:1px solid #becac3;border-top:4px solid var(--mint);border-radius:.32rem;padding:clamp(1.05rem,2.45vw,2rem);box-shadow:0 .4rem 1.5rem #132a3108;min-width:0}
+.try h2{margin-bottom:.33em}.try .sub,.hint{font-size:.9375rem}.hint{margin:.65rem 0 1.45rem;color:var(--muted)}
+fieldset{padding:0;border:0;min-width:0;margin:1.25rem 0}
+legend{font-weight:650;padding:0 0 .55rem}.choices{display:grid;grid-template-columns:1fr 1fr;gap:.48rem}
+label{cursor:pointer;min-width:0}input{position:absolute;opacity:0;width:1px;height:1px}label span{min-height:2.95rem;display:flex;align-items:center;padding:.5rem .76rem;gap:.56rem;border:1px solid #aebdb6;border-radius:.32rem}
+label:hover span{background:#f2f7f6}input:checked+span{background:#eef6f3;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:680}
+input:checked+span:after{content:"✓";margin-left:auto}
+input:focus-visible+span,:focus-visible{outline:3px solid #0871b4;outline-offset:3px}header :focus-visible{outline-color:#ffda8b}
+.answer{background:#eef4f1;border-left:4px solid var(--edge,#879d96);padding:.9rem 1rem;margin:1rem 0 .7rem;overflow-wrap:anywhere}
+.answer b,.answer span,.answer small{display:block}.answer b{font-size:1.13rem;margin:.24rem 0}.answer small{font-size:.92rem}.answer span{font-size:.96rem}
+button{border:0;background:transparent;color:var(--mint);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:.22em;padding:.6rem 0;min-height:44px}
+details{border-top:1px solid var(--line);margin-top:1.2rem}summary{cursor:pointer;padding:1rem 0 .25rem;font-weight:600}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:1rem auto 0;font-size:.885rem}caption{text-align:left;margin-bottom:.7rem}td,th{border:1px solid var(--line);text-align:center;overflow-wrap:anywhere;padding:.56em .12em}th{background:#eef2ee}
+.statement{background:#e8efeb;border-block:1px solid var(--line);padding-block:clamp(2rem,4.5vw,4rem)}
+.words{max-width:48rem;margin:auto}.words p:not(.eyebrow){font-size:1.06rem}.words h2{margin:.35em 0 .75em}
+.sign{justify-content:space-between;margin-top:1.65rem;padding-top:1rem;border-top:1px solid #abc2b9}.sig{font-size:1.55rem;font-style:italic}.signature{display:flex;align-items:center;gap:.52rem}.signature span{font-size:1.5rem}
+.rule{margin-top:1.25rem}.end{padding-block:1.55rem;font-size:.92rem;overflow-wrap:anywhere}
+#es{display:none}#es:target{display:block}#es:target~#en{display:none}article:focus{outline:none}
+@media(max-width:54rem){.grid,.hero{grid-template-columns:1fr}.hero{gap:2rem}.lights{max-width:26rem}.hero figure{max-width:27rem;width:100%;justify-self:center}h1{max-width:15ch;font-size:clamp(2rem,8vw,3.75rem)}[lang=es] h1{max-width:18ch;font-size:clamp(1.85rem,7.3vw,3.2rem)}.try{width:100%}.wrap{max-width:40rem}}
+@media(max-width:29rem){.wrap{width:91%}.lights{gap:.16rem}.lights .dot{width:62%}.lights div{font-size:.875rem}.bar{gap:.62rem}.try{padding:.86rem}label span{padding:.43rem;gap:.35rem;font-size:.91rem}table{font-size:.88rem}th,td{hyphens:auto}.brand{font-size:1rem}.steps li{gap:.65rem}.choices{gap:.4rem}}
+@media(max-width:22rem){.choices{grid-template-columns:1fr}.lights{grid-template-columns:repeat(4,minmax(0,1fr))}.lights div{overflow-wrap:anywhere;text-align:center}}
+@media(forced-colors:active){.dot{border:2px solid CanvasText}input:checked+span{outline:2px solid Highlight}input:focus-visible+span{outline:3px dashed Highlight}}
+@media print{body,header,.statement,.try{color:black;background:white;box-shadow:none}.wrap,.words{width:100%;max-width:none}nav,.interactive,.end a{display:none!important}.grid,.hero{display:block;padding:1rem 0}header *,.eyebrow,header .eyebrow,.lead,.by,figcaption,.recip{color:black}.lights{width:19rem;margin-top:1.5rem}.recip{width:19rem;margin:.6rem auto 0}.try{break-inside:avoid;margin:1rem 0}details>table{display:table!important}details::details-content{content-visibility:visible}h1,[lang=es] h1{font-size:2rem}h2{font-size:1.6rem}.statement{padding:1rem 0}}
+</style></head>
+<body><main><article lang="es" id="es" aria-labelledby="heading-es" tabindex="-1">
+<header><div class="wrap"><div class="bar"><a class="brand" href="../es/"><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 23A14 14 0 1 1 32 23M1 23H35M5 28H31M11 33H25"/><path d="M9 23 19 11 27 23"/></svg>Project Sun Rock</a><nav aria-label="Idioma"><a lang="en" href="#en" hreflang="en">English</a><a lang="es" href="#es" hreflang="es" aria-current="true">Español</a></nav></div>
+<div class="hero"><div><p class="eyebrow">Protocolo de Integridad Empresarial Mutua</p><h1 id="heading-es">LA INTEGRIDAD ES UN COMPROMISO MUTUO</h1><div lang="en" class="mini">INTEGRITY GOES BOTH WAYS</div><p class="lead">Cualquiera de los dos puede pedir una pausa. Solo avanzamos si ambos estamos de acuerdo.</p><div class="by">Gil Marer · Compromiso personal</div></div>
+<figure><div class="lights"><div><i class="dot g" aria-hidden="true"></i><span>Avanzar</span></div><div><i class="dot y" aria-hidden="true"></i><span>Verificar</span></div><div><i class="dot o" aria-hidden="true"></i><span>Pausar</span></div><div><i class="dot r" aria-hidden="true"></i><span>Detener</span></div></div><svg class="recip" aria-hidden="true" viewBox="0 0 340 22" fill="none" stroke="currentColor" stroke-width="1.5" preserveAspectRatio="none"><path d="M12 2 2 11 12 20 M2 11 H338 M328 2 338 11 328 20"/></svg>
+<figcaption>El mismo criterio se aplica a ambos.</figcaption></figure></div></div></header>
+<div class="wrap grid"><section><h2>Cuatro colores, una decisión</h2>
+<p>Utilizo cuatro colores para acordar el siguiente paso. Verde significa avanzar, amarillo verificar, naranja pausar y rojo detener. El color se aplica a la decisión que tenemos por delante. No implica un juicio sobre la persona.</p><ul class="steps"><li><i class="dot g" aria-hidden="true"></i><div><h3>Verde · Avanzar</h3><p>Hemos comprobado los aspectos importantes, no quedan dudas relevantes sin resolver y ambos aceptamos dar el siguiente paso, sujeto a las demás autorizaciones.</p></div></li><li><i class="dot y" aria-hidden="true"></i><div><h3>Amarillo · Verificar</h3><p>Falta información o ha surgido una duda. Comprobemos quién interviene y aclaremos los hechos antes de dar el siguiente paso.</p></div></li><li><i class="dot o" aria-hidden="true"></i><div><h3>Naranja · Pausar</h3><p>Una incertidumbre importante, un posible conflicto o una exposición al riesgo aconsejan pausar la actividad afectada. Hablemos en privado y estudiemos medidas de protección u otra fórmula.</p></div></li><li><i class="dot r" aria-hidden="true"></i><div><h3>Rojo · Detener</h3><p>Un riesgo importante resulta inaceptable o sigue sin resolverse. Descartemos el paso propuesto. Si ya hay compromisos, estudiemos cómo suspender la actividad o retirarnos conforme a la ley y protejamos los derechos de terceros.</p></div></li></ul><div class="vmark"><span aria-hidden="true">↔</span>Cualquiera puede plantear una duda antes de la primera conversación o en cualquier momento posterior.</div>
+<p class="rule">Cualquiera de las partes puede elevar el nivel de inmediato, también por mis propias actuaciones. Para el paso afectado prevalece la opción más prudente. Para bajar el nivel debemos dejar constancia de los motivos y renovar nuestro acuerdo con conocimiento de los hechos. Todo cambio importante obliga a revisar la decisión. El verde no garantiza financiación, conformidad jurídica, aprobación de una inversión, facultades para contratar ni ausencia de riesgo.</p></section>
+<section class="try"><h2>Prueba los cuatro colores</h2>
+<p class="sub">Elige un color para cada parte. La opción más prudente determina el siguiente paso.</p>
+<div class="interactive" hidden><fieldset><legend>Tú</legend><div class="choices"><label><input type="radio" autocomplete="off" name="es-0" value="0"><span><i class="dot g" aria-hidden="true"></i>Verde</span></label><label><input type="radio" autocomplete="off" name="es-0" value="1"><span><i class="dot y" aria-hidden="true"></i>Amarillo</span></label><label><input type="radio" autocomplete="off" name="es-0" value="2"><span><i class="dot o" aria-hidden="true"></i>Naranja</span></label><label><input type="radio" autocomplete="off" name="es-0" value="3"><span><i class="dot r" aria-hidden="true"></i>Rojo</span></label></div></fieldset><fieldset><legend>La otra parte</legend><div class="choices"><label><input type="radio" autocomplete="off" name="es-1" value="0"><span><i class="dot g" aria-hidden="true"></i>Verde</span></label><label><input type="radio" autocomplete="off" name="es-1" value="1"><span><i class="dot y" aria-hidden="true"></i>Amarillo</span></label><label><input type="radio" autocomplete="off" name="es-1" value="2"><span><i class="dot o" aria-hidden="true"></i>Naranja</span></label><label><input type="radio" autocomplete="off" name="es-1" value="3"><span><i class="dot r" aria-hidden="true"></i>Rojo</span></label></div></fieldset>
+<div class="answer" aria-live="polite" aria-atomic="true" role="status"><small></small><b></b><span></span></div>
+<button type="button">Borrar elecciones</button>
+<p class="hint">Solo es un ejemplo. Tus elecciones permanecen en esta página y no suponen consentimiento.</p></div>
+<details><summary>Las 16 combinaciones</summary><table><caption>Tu elección está en la columna izquierda y la de la otra parte en la fila superior.</caption><thead><tr><th scope="col">Tú</th><th scope="col">Verde</th><th scope="col">Amarillo</th><th scope="col">Naranja</th><th scope="col">Rojo</th></tr></thead><tbody><tr><th scope="row">Verde</th><td>Avanzar</td><td>Verificar</td><td>Pausar</td><td>Detener</td></tr><tr><th scope="row">Amarillo</th><td>Verificar</td><td>Verificar</td><td>Pausar</td><td>Detener</td></tr><tr><th scope="row">Naranja</th><td>Pausar</td><td>Pausar</td><td>Pausar</td><td>Detener</td></tr><tr><th scope="row">Rojo</th><td>Detener</td><td>Detener</td><td>Detener</td><td>Detener</td></tr></tbody></table></details>
+</section></div>
+<section class="statement"><div class="wrap words"><p class="eyebrow">Gil Marer · Declaración personal</p><h2>Mi compromiso personal con la integridad empresarial</h2>
+<p>Antes de iniciar una conversación de negocios, quiero que sepamos quién interviene y podamos hacernos preguntas difíciles. Eso incluye preguntas sobre mí, las personas que presento, mis intereses, mis facultades y los compromisos que asumo. Esta invitación sigue en pie durante toda nuestra relación comercial.</p><p>Cualquiera de los dos puede plantear una duda en cualquier momento, sin presiones para callar ni para seguir adelante. Si discrepamos, optamos por la medida más prudente. Comprobamos los hechos, nos escuchamos y protegemos los derechos de todas las personas afectadas. Si podemos resolver un conflicto cambiando el acuerdo, debemos estudiar esa posibilidad. Si no podemos resolverlo, dejamos de asumir nuevos compromisos y estudiamos cómo suspender la actividad o retirarnos de ella conforme a la ley.</p><p>Ni la amistad, ni la lealtad, ni el dinero, ni los compromisos previos deben impedirnos hacer preguntas.</p><p><strong>Me exijo lo mismo que exijo a los demás.<br>Ninguna oportunidad de negocio es más importante que nuestra integridad.</strong></p><p><em>Antes de empezar. Durante toda la relación comercial. Sin excepción.</em></p><div class="sign"><span class="sig">Gil Marer</span><div class="signature" aria-hidden="true"><i class="dot g" aria-hidden="true"></i><i class="dot y" aria-hidden="true"></i><i class="dot o" aria-hidden="true"></i><i class="dot r" aria-hidden="true"></i><span>↔</span></div></div></div></section>
+<footer class="wrap end"><span>Protocolo de Integridad Empresarial Mutua</span><a href="../es/">Visitar Project Sun Rock</a></footer></article><article lang="en" id="en" aria-labelledby="heading-en" tabindex="-1">
+<header><div class="wrap"><div class="bar"><a class="brand" href="../en/"><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 23A14 14 0 1 1 32 23M1 23H35M5 28H31M11 33H25"/><path d="M9 23 19 11 27 23"/></svg>Project Sun Rock</a><nav aria-label="Language"><a lang="en" href="#en" hreflang="en" aria-current="true">English</a><a lang="es" href="#es" hreflang="es">Español</a></nav></div>
+<div class="hero"><div><p class="eyebrow">Mutual Business Integrity Protocol</p><h1 id="heading-en">INTEGRITY GOES BOTH WAYS</h1><p class="lead">Either of us can pause. It takes both of us to proceed.</p><div class="by">Gil Marer · Personal commitment</div></div>
+<figure><div class="lights"><div><i class="dot g" aria-hidden="true"></i><span>Proceed</span></div><div><i class="dot y" aria-hidden="true"></i><span>Verify</span></div><div><i class="dot o" aria-hidden="true"></i><span>Pause</span></div><div><i class="dot r" aria-hidden="true"></i><span>Stop</span></div></div><svg class="recip" aria-hidden="true" viewBox="0 0 340 22" fill="none" stroke="currentColor" stroke-width="1.5" preserveAspectRatio="none"><path d="M12 2 2 11 12 20 M2 11 H338 M328 2 338 11 328 20"/></svg>
+<figcaption>The same standard applies to both of us.</figcaption></figure></div></div></header>
+<div class="wrap grid"><section><h2>Four colours, one decision</h2>
+<p>I use four colours to agree what we do next. Green means proceed, yellow means verify, orange means pause and red means stop. The colour applies to the decision in front of us. It says nothing about a person's character.</p><ul class="steps"><li><i class="dot g" aria-hidden="true"></i><div><h3>Green · Proceed</h3><p>We have checked the material issues, no material concern remains unresolved and we both agree to the next step, subject to all other approvals.</p></div></li><li><i class="dot y" aria-hidden="true"></i><div><h3>Yellow · Verify</h3><p>Information is missing or a new question has arisen. Check who is involved and clarify the facts before taking the next step.</p></div></li><li><i class="dot o" aria-hidden="true"></i><div><h3>Orange · Pause</h3><p>A significant uncertainty, possible conflict or exposure calls for a pause in the affected activity. Discuss it privately and consider safeguards or a different arrangement.</p></div></li><li><i class="dot r" aria-hidden="true"></i><div><h3>Red · Stop</h3><p>A material risk is unacceptable or remains unresolved. Decline the proposed step. For existing commitments, assess lawful suspension or withdrawal and protect the rights of others.</p></div></li></ul><div class="vmark"><span aria-hidden="true">↔</span>Either of us can raise a concern before the first conversation or at any later stage.</div>
+<p class="rule">Either party may raise the level immediately, including over my own actions. The more cautious choice governs the affected step. Lowering the level requires recorded reasons and renewed, informed agreement from both of us. A material change reopens the decision. Green gives no assurance of funding, legal clearance, investment approval, contractual authority or freedom from risk.</p></section>
+<section class="try"><h2>Try the four colours</h2>
+<p class="sub">Choose once for each side. The more cautious choice governs the next step.</p>
+<div class="interactive" hidden><fieldset><legend>You</legend><div class="choices"><label><input type="radio" autocomplete="off" name="en-0" value="0"><span><i class="dot g" aria-hidden="true"></i>Green</span></label><label><input type="radio" autocomplete="off" name="en-0" value="1"><span><i class="dot y" aria-hidden="true"></i>Yellow</span></label><label><input type="radio" autocomplete="off" name="en-0" value="2"><span><i class="dot o" aria-hidden="true"></i>Orange</span></label><label><input type="radio" autocomplete="off" name="en-0" value="3"><span><i class="dot r" aria-hidden="true"></i>Red</span></label></div></fieldset><fieldset><legend>The other party</legend><div class="choices"><label><input type="radio" autocomplete="off" name="en-1" value="0"><span><i class="dot g" aria-hidden="true"></i>Green</span></label><label><input type="radio" autocomplete="off" name="en-1" value="1"><span><i class="dot y" aria-hidden="true"></i>Yellow</span></label><label><input type="radio" autocomplete="off" name="en-1" value="2"><span><i class="dot o" aria-hidden="true"></i>Orange</span></label><label><input type="radio" autocomplete="off" name="en-1" value="3"><span><i class="dot r" aria-hidden="true"></i>Red</span></label></div></fieldset>
+<div class="answer" aria-live="polite" aria-atomic="true" role="status"><small></small><b></b><span></span></div>
+<button type="button">Reset choices</button>
+<p class="hint">Illustration only. Your choices stay on this page and do not constitute consent.</p></div>
+<details><summary>All 16 combinations</summary><table><caption>Your choice is in the left column. The other party’s choice is in the top row.</caption><thead><tr><th scope="col">You</th><th scope="col">Green</th><th scope="col">Yellow</th><th scope="col">Orange</th><th scope="col">Red</th></tr></thead><tbody><tr><th scope="row">Green</th><td>Proceed</td><td>Verify</td><td>Pause</td><td>Stop</td></tr><tr><th scope="row">Yellow</th><td>Verify</td><td>Verify</td><td>Pause</td><td>Stop</td></tr><tr><th scope="row">Orange</th><td>Pause</td><td>Pause</td><td>Pause</td><td>Stop</td></tr><tr><th scope="row">Red</th><td>Stop</td><td>Stop</td><td>Stop</td><td>Stop</td></tr></tbody></table></details>
+</section></div>
+<section class="statement"><div class="wrap words"><p class="eyebrow">Gil Marer · Personal declaration</p><h2>My personal commitment to business integrity</h2>
+<p>Before we start a business conversation, I want us to know who is involved and to feel free to ask each other difficult questions. That includes questions about me, the people I introduce, my interests, my authority and any commitments I make. That invitation stays open for as long as we work together.</p><p>Either of us can raise a concern at any time, without pressure to stay silent or carry on. If we see things differently, we take the more cautious course. We check the facts, hear each other out and protect the rights of everyone affected. If we can resolve a conflict by changing the arrangement, we should consider it. If we cannot, we stop making new commitments and consider how to suspend or withdraw lawfully.</p><p>Friendship, loyalty, money and past commitments must never put a question out of bounds.</p><p><strong>I hold myself to the same standards I expect of others.<br>No business opportunity is more important than our integrity.</strong></p><p><em>Before business. Throughout business. Without exception.</em></p><div class="sign"><span class="sig">Gil Marer</span><div class="signature" aria-hidden="true"><i class="dot g" aria-hidden="true"></i><i class="dot y" aria-hidden="true"></i><i class="dot o" aria-hidden="true"></i><i class="dot r" aria-hidden="true"></i><span>↔</span></div></div></div></section>
+<footer class="wrap end"><span>Mutual Business Integrity Protocol</span><a href="../en/">Visit Project Sun Rock</a></footer></article></main><script>(function(){
+  function language(){
+    const es=location.hash==='#es';
+    document.documentElement.lang=es?'es':'en';
+    document.title=document.getElementById(es?'es':'en').querySelector('h1').textContent+' · Gil Marer';
+  }
+  language();
+  addEventListener('hashchange',language);
+  document.querySelectorAll('article').forEach(section=>{
+    const es=section.lang==='es', pick=(en,sp)=>es?sp:en;
+    const groups=[...section.querySelectorAll('fieldset')], box=section.querySelector('.answer');
+    const names=[...section.querySelectorAll('li h3')].map(h=>h.textContent.split(' · '));
+    const who=groups.map(g=>g.querySelector('legend').textContent);
+    function show(){
+      const values=groups.map(g=>Number(g.querySelector('input:checked')?.value??-1));
+      const waiting=values.includes(-1), max=Math.max(...values);
+      const pending=pick('Awaiting both choices','Faltan respuestas');
+      const action=waiting&&max<1?-1:max;
+      const reasons=es?['Ambos aceptan este paso, sujeto a las demás comprobaciones.','Hay una pregunta que aclarar antes de avanzar.','La actividad afectada queda en pausa mientras se estudia la duda en privado.','Se descarta el paso propuesto aunque la otra parte quiera continuar.']:['Both agree to this step, subject to all other checks.','A question needs answering before the next step.','Pause the affected activity while the concern is reviewed privately.','Decline the proposed step even if the other party wants to continue.'];
+      box.className='answer'+(action<0?'':' '+['g','y','o','r'][action]);
+      box.querySelector('small').textContent=values.map((v,i)=>who[i]+' · '+(v<0?'—':names[v][0])).join('  /  ');
+      box.querySelector('b').textContent=action<0?pending:names[action][1]+(waiting?' · '+pending:'');
+      box.querySelector('span').textContent=action<0?pick('Neither party can authorise the next step alone.','Ninguna de las partes puede autorizar por sí sola el siguiente paso.'):reasons[action];
+    }
+    function clear(){
+      section.querySelectorAll('input').forEach(x=>x.checked=false);
+      show();
+    }
+    section.querySelector('button').addEventListener('click',clear);
+    groups.forEach(g=>g.addEventListener('change',show));
+    clear();
+    section.querySelector('.interactive').hidden=false;
+  });
+})();
+</script></body></html>
