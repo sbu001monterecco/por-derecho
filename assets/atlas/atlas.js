@@ -32,6 +32,15 @@ function render(){
 }
 function reset(focus=''){mode=0;keys.forEach(k=>$(k).value='');if(!focus&&section>=0)$('t').value=section;$('q').value=focus;render()}
 function go(){let id=location.hash.slice(1);reset(by.has(id)?id:'');if(id)$('count').scrollIntoView()}
+// Public methodology only: no private classifications or actor scores.
+const compass=document.createElement('details');
+compass.id='accountability-compass';
+compass.className='record';
+compass.innerHTML='<summary><span>'+L('Universal accountability compass','Brújula universal de responsabilidad')+'</span></summary><article>'+
+'<p>'+L('Use the same act-specific method for private, delegated and public capacities, including favourable and corrective acts.','Aplicar el mismo método por acto a funciones privadas, delegadas y públicas, incluidos actos favorables y rectificaciones.')+'</p>'+
+'<ol><li>'+L('Identify the actor, dated capacity, mandate and relevant notice.','Identificar actor, función fechada, mandato y comunicación pertinente.')+'</li><li>'+L('Separate actual knowledge, competence and duty from action, omission, referral and decision.','Separar conocimiento efectivo, competencia y deber de actuación, omisión, traslado y resolución.')+'</li><li>'+L('Trace the affected right, actual consequences, benefit, reliance and feasible rights-preserving alternatives.','Rastrear derecho afectado, consecuencias reales, beneficio, confianza y alternativas que preserven derechos.')+'</li><li>'+L('Test contrary evidence, independent lawful grounds and the decisive unresolved fact.','Contrastar prueba contraria, fundamentos lícitos autónomos y hecho decisivo pendiente.')+'</li></ol>'+
+'<p>'+L('The public Atlas reference and source-coverage codes are not a personal rating, a finding of intent, or a determination of criminal liability. Capacity, evidence, alleged involvement and adjudicated responsibility are distinct. No collective attribution by affiliation.','Los códigos públicos de referencia y cobertura de fuentes no constituyen una valoración personal, una constatación de dolo ni una declaración de responsabilidad penal. Capacidad, prueba, participación alegada y responsabilidad declarada son distintas. Sin imputación colectiva por pertenencia.')+'</p></article>';
+$('story').insertAdjacentElement('afterend',compass);
 window.addEventListener('hashchange',go);$('reset').onclick=()=>{history.replaceState(null,'',location.pathname);reset()};
 $('fold').onclick=()=>{let a=Array.from(document.querySelectorAll('.group')),open=a.some(g=>!g.open);a.forEach(g=>g.open=open);$('fold').textContent=open?L('Collapse groups','Plegar grupos'):L('Expand groups','Desplegar grupos')};
 $('q').oninput=render;document.querySelectorAll('[data-mode]').forEach((b,j)=>b.onclick=()=>{mode=j;render()});go()
