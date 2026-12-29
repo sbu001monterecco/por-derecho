@@ -1,0 +1,329 @@
+{
+  "schema": "por-derecho.band2.original-release.v1",
+  "release": "BAND2-VISUAL-FIDELITY-20261229-01/PUBLIC-RELEASE-01",
+  "predecessor": "PD-SP-WORKFORCE-BAND2-20261222-001",
+  "source_date": "2026-12-22",
+  "release_authority_date": "2026-12-29",
+  "classification": "PUBLIC / MEDIA — owner-authorised historical source and original visual material",
+  "pdf": {
+    "filename": "Band2-original-20261222-27-pages-ES-EN.pdf",
+    "bytes": 6338370,
+    "sha256": "39511f99e7dc30a588c62af2e4125aeb4c2a82ccfada1c3dd7613ad613cf197b",
+    "git_blob_of_reassembled_source": "3617d55f3ef7fd20dc2193d19c4ad5b4fda9db0a",
+    "pages": 27,
+    "parts": [
+      {
+        "path": "pdf-01.bin",
+        "bytes": 786432,
+        "sha256": "d37208608b8488848290f446e5e0a9216f7d3c59e57b4c9f35eb6751d7d6977d",
+        "git_blob": "fdb6d0c72f5f7fe79b47b9e86c0e559c42e08b7d"
+      },
+      {
+        "path": "pdf-02.bin",
+        "bytes": 786432,
+        "sha256": "17ce99c6f43ee581e4c5d2e2de13327bc28c8404dac5741da043c485be351fa6",
+        "git_blob": "e8f3fd6eeaee759fae1f05c8a0c539417066ba03"
+      },
+      {
+        "path": "pdf-03.bin",
+        "bytes": 786432,
+        "sha256": "69fbe628b084c4b999b935ae232249ff3df5b13c225bfe3ff451e8d10f863963",
+        "git_blob": "56e94eda5cf5c666b836206ec6b481952194ecc7"
+      },
+      {
+        "path": "pdf-04.bin",
+        "bytes": 786432,
+        "sha256": "cb68e32bbc1ec58a44a17bd7db37bc37fb9b58b3c9a9ea0f6e1dd9d483d1c312",
+        "git_blob": "318fd386249e2fc3af09fb77fd0551c3297ee0e9"
+      },
+      {
+        "path": "pdf-05.bin",
+        "bytes": 786432,
+        "sha256": "859e8e7615e08871d1e70437e457cb0a346bcf9bf2cbd88c8ac3bd83cd83f377",
+        "git_blob": "f07927cb462b8e69640a6780977d308c9810013b"
+      },
+      {
+        "path": "pdf-06.bin",
+        "bytes": 786432,
+        "sha256": "53c1e0e2f352892e4c69e53b07510145f3cf1f158f940ff48559403bc7373650",
+        "git_blob": "797f26d31fe0db1b2adee9ca4a7f8a3c1adf6c49"
+      },
+      {
+        "path": "pdf-07.bin",
+        "bytes": 786432,
+        "sha256": "489fdc3f87dc6a00c9b4282609a5fbe4cd244a575cde135215322e8625135ba3",
+        "git_blob": "3775adf26a855c42b3ae4409ce1f36f2d77cb308"
+      },
+      {
+        "path": "pdf-08.bin",
+        "bytes": 786432,
+        "sha256": "ffe4b40f6c4fddd1870d88e84bba948fd76825f23a6f3b3a679edcc66bc8cfd9",
+        "git_blob": "bfe43004bdab37935474883bba9f3fc6310481f6"
+      },
+      {
+        "path": "pdf-09.bin",
+        "bytes": 46914,
+        "sha256": "a4cb7fa4f80f81bd95a1dd7398fd65039236e62b68fbb3b1085b8ef427973da3",
+        "git_blob": "de3de0135116d20ce42bc15995c8b30e6b500c98"
+      }
+    ]
+  },
+  "panels": [
+    {
+      "page": 2,
+      "width": 2048,
+      "height": 1527,
+      "bytes": 3373360,
+      "sha256": "59d72571608801639b6055b055d3d4380c61000c2555a0a3fbbf9c332f3aa8e3",
+      "parts": [
+        {
+          "path": "panel-02-01.bin",
+          "bytes": 786432,
+          "sha256": "da62a3163d7d69df9655075848a689749dd55702e5c2b98709e32c858d5fa2c9",
+          "git_blob": "30521fc38da018efa15c77a77cddb8815740cf25"
+        },
+        {
+          "path": "panel-02-02.bin",
+          "bytes": 786432,
+          "sha256": "1e2f0d07ebb3400173f52654a13ae9f20e586b780ecc7eaacb6daa4b745a15af",
+          "git_blob": "7abc9181f2940f630bf3d865b260ff218fe3aaa0"
+        },
+        {
+          "path": "panel-02-03.bin",
+          "bytes": 786432,
+          "sha256": "f505e5cd3559a56e917e6f402d23b2f1f4d0ab180fe39719abfb585355d4404a",
+          "git_blob": "4957ff21edc7bf794b1cf0a42423c53633b410bc"
+        },
+        {
+          "path": "panel-02-04.bin",
+          "bytes": 786432,
+          "sha256": "6e3a2de43807e590bb7099ffea89a07b8ba319e712d01552eb40b25adb3cf845",
+          "git_blob": "447a1b8b7ee47c4843c4830bca9a0388ad69b8f9"
+        },
+        {
+          "path": "panel-02-05.bin",
+          "bytes": 227632,
+          "sha256": "b01d086af8713001022e14f5bba7bb24177321501184aeb8f64e782ee49c15be",
+          "git_blob": "1adbb1b201f482219223947ed5d03814ab59820a"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "width": 1080,
+      "height": 1350,
+      "path": "panel-03.png",
+      "bytes": 522917,
+      "sha256": "c603b9641508e53a2e1b1f46369940e455951e233b15d12f552ab4f6cdf4bc90",
+      "git_blob": "866deb18ecc01c0e72f61631238b6bfddabc66b4"
+    },
+    {
+      "page": 4,
+      "width": 1080,
+      "height": 1350,
+      "path": "panel-04.png",
+      "bytes": 198842,
+      "sha256": "7fd67a1a7cab1056e25c8ca670a89046e980e682bd7bc1bce3d8eb6ebab47d4b",
+      "git_blob": "47a0813798f3eb2458ab1f4c394583f108bbc726"
+    },
+    {
+      "page": 5,
+      "width": 1080,
+      "height": 1350,
+      "path": "panel-05.png",
+      "bytes": 193509,
+      "sha256": "24fbaa999d274d67b36dc7a8f37cccab8ccfdeba7d56c00cd5290be87eab7425",
+      "git_blob": "91ae21685d17fe6ea856a4cecb053981f47f5be4"
+    },
+    {
+      "page": 6,
+      "width": 1080,
+      "height": 1350,
+      "path": "panel-06.png",
+      "bytes": 214409,
+      "sha256": "e3251a366f0ebc82571abad2288c1d489f0645d928e1316039ab50d938e749ea",
+      "git_blob": "13697592a99627a9f71fad6e947328a9db29d3a8"
+    },
+    {
+      "page": 7,
+      "width": 1080,
+      "height": 1350,
+      "path": "panel-07.png",
+      "bytes": 216500,
+      "sha256": "73c533ea7550fee6eb717f5157162999060183522c1e3b4ca63d54c2b5f6e22a",
+      "git_blob": "ed0ed45971d425f7b45b7d1a1666ddb606f1dcf7"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "anchor": "b27-p01",
+      "en": "Original visual annex: provenance and cautions",
+      "es": "Anexo visual: procedencia y cautelas"
+    },
+    {
+      "page": 2,
+      "anchor": "b27-p02",
+      "en": "Complete original visual composition",
+      "es": "Composición visual original completa"
+    },
+    {
+      "page": 3,
+      "anchor": "b27-p03",
+      "en": "People and roles cited",
+      "es": "Personas y funciones citadas"
+    },
+    {
+      "page": 4,
+      "anchor": "b27-p04",
+      "en": "Original nine-stage chart",
+      "es": "Gráfico original de nueve hitos"
+    },
+    {
+      "page": 5,
+      "anchor": "b27-p05",
+      "en": "Milestones 1–3: control, proposal and disputed perimeter",
+      "es": "Hitos 1–3: control, propuesta y perímetro discutido"
+    },
+    {
+      "page": 6,
+      "anchor": "b27-p06",
+      "en": "Milestones 4–6: opening, RICPE finance and incentive",
+      "es": "Hitos 4–6: apertura, financiación RICPE e incentivo"
+    },
+    {
+      "page": 7,
+      "anchor": "b27-p07",
+      "en": "Milestones 7–9: commercial and financial scale",
+      "es": "Hitos 7–9: escala operativa y financiera"
+    },
+    {
+      "page": 8,
+      "anchor": "b27-p08",
+      "en": "Judicial and fiscal extension",
+      "es": "Extensión judicial y fiscal"
+    },
+    {
+      "page": 9,
+      "anchor": "b27-p09",
+      "en": "De facto deprivation hypothesis and recovery routes",
+      "es": "Hipótesis de privación patrimonial y vías de recuperación"
+    },
+    {
+      "page": 10,
+      "anchor": "b27-p10",
+      "en": "What the appeal court affirmed",
+      "es": "Qué confirmó la Audiencia"
+    },
+    {
+      "page": 11,
+      "anchor": "b27-p11",
+      "en": "Rent, enforcement and damages",
+      "es": "Rentas, ejecución e indemnización"
+    },
+    {
+      "page": 12,
+      "anchor": "b27-p12",
+      "en": "Properties in each source",
+      "es": "Fincas en cada fuente"
+    },
+    {
+      "page": 13,
+      "anchor": "b27-p13",
+      "en": "Who decided and what remains to be tested",
+      "es": "Quién decidió y qué falta probar"
+    },
+    {
+      "page": 14,
+      "anchor": "b27-p14",
+      "en": "Allegation to outcome: RT-00–07",
+      "es": "De la alegación al resultado: RT-00–07"
+    },
+    {
+      "page": 15,
+      "anchor": "b27-p15",
+      "en": "Scope of consequences: RT-08–14",
+      "es": "Alcance de las consecuencias: RT-08–14"
+    },
+    {
+      "page": 16,
+      "anchor": "b27-p16",
+      "en": "R33 administrator conduct: AC-CLM-001–007",
+      "es": "R33 actuación de la AC: AC-CLM-001–007"
+    },
+    {
+      "page": 17,
+      "anchor": "b27-p17",
+      "en": "R33 evidence limits: AC-CLM-008–014",
+      "es": "R33 límites de la prueba: AC-CLM-008–014"
+    },
+    {
+      "page": 18,
+      "anchor": "b27-p18",
+      "en": "What each professional knew",
+      "es": "Qué sabía cada profesional"
+    },
+    {
+      "page": 19,
+      "anchor": "b27-p19",
+      "en": "Control, benefit and recovery",
+      "es": "Control, beneficio y recuperación"
+    },
+    {
+      "page": 20,
+      "anchor": "b27-p20",
+      "en": "Reading the nine original milestones",
+      "es": "Lectura de los nueve hitos originales"
+    },
+    {
+      "page": 21,
+      "anchor": "b27-p21",
+      "en": "Comparison by Land Registry number",
+      "es": "Contraste por finca registral"
+    },
+    {
+      "page": 22,
+      "anchor": "b27-p22",
+      "en": "Two appeals and one recurring figure",
+      "es": "Dos recursos y una misma cifra"
+    },
+    {
+      "page": 23,
+      "anchor": "b27-p23",
+      "en": "Sources and limits of use",
+      "es": "Fuentes y límites de uso"
+    },
+    {
+      "page": 24,
+      "anchor": "b27-p24",
+      "en": "Original employment 2011–2013: D04 correction controls",
+      "es": "Empleo anterior 2011–2013: prevalece D04"
+    },
+    {
+      "page": 25,
+      "anchor": "b27-p25",
+      "en": "Attribution and responsibility",
+      "es": "Atribución y responsabilidad"
+    },
+    {
+      "page": 26,
+      "anchor": "b27-p26",
+      "en": "From workforce loss to incentivised recruitment",
+      "es": "De empleo perdido a empleo incentivado"
+    },
+    {
+      "page": 27,
+      "anchor": "b27-p27",
+      "en": "Sources, links and limits",
+      "es": "Fuentes, vínculos y límites"
+    }
+  ],
+  "svg": {
+    "es": "../../graphics/pwc-band2-connected-economic-perimeter-20261018-es.svg",
+    "es_sha256": "0261759568030b519926b30e9ce8f8d569fd152ace87ba72091a01cec2841994",
+    "en": "../../graphics/pwc-band2-connected-economic-perimeter-20261018-en.svg",
+    "en_sha256": "9525a21a6e26578368d03bebe10e2d2e246a14a5823bbf16d73909dfad417355"
+  },
+  "correction": "D04: 21 calculation rows in 2012; 22 workers in 2011; later 60-post condition. Distinct cohorts, no proof of receipt or retention from those counts.",
+  "provenance": "Historical source preserved byte-for-byte, including original review labels and embedded Content Credentials; these credentials and source captions do not independently authenticate portraits or establish the acts alleged. No finding of guilt, intent or causation. The reader and the V04 Spanish adaptation are separate from the source."
+}
