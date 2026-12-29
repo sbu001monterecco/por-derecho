@@ -335,6 +335,7 @@ try {
           const a=story.locator('.evintro a[href="#pd-s1427-story-'+target+'"]');
           await a.focus();
           await page.keyboard.press('Enter');
+          await page.waitForURL(u => u.hash === '#pd-s1427-story-' + target, {timeout: 5000, waitUntil: 'commit'});
           if (!page.url().endsWith('#pd-s1427-story-'+target)) failures.push(route+' cannot jump to '+target);
         }
         await story.locator('.evintro').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-story.png')});
