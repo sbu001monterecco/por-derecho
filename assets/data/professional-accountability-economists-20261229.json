@@ -1,6 +1,6 @@
 {
   "schema": "por-derecho.professional-accountability.v1",
-  "version": "02",
+  "version": "03",
   "date": "2026-12-29",
   "classification": "PUBLIC_SAFE_SENT_READBACK",
   "dispatch": "SENT",
@@ -56,7 +56,7 @@
   },
   "public_derivative_limits": [
     "No private counsel correspondence, private Drive locators, personal identifiers, confidential insurance identifiers or unverified judicial annexes.",
-    "Four Spanish sent texts reproduced; draft public versions retained separately. Sent does not prove receipt, registration, admission or response.",
+    "Four original Spanish sent texts and one corrective Spanish sent text reproduced. Draft public versions retained. Send status does not establish human receipt, registration, admission or decision.",
     "Public note is HTML; full private source/attachment package remains in custody.",
     "No automatic prescription, reopening, institutional jurisdiction or culpability determination."
   ],
@@ -83,7 +83,13 @@
           "bytes": 58729
         }
       ],
-      "receipt": "Gmail Sent verified; delivery, registration and response not established"
+      "receipt": "Gmail Sent verified; delivery, registration and response not established",
+      "delivery_route_status": "FORMER_MAILBOX_NONOPERATIVE_AUTO_REDIRECTED",
+      "redirection": {
+        "at_utc": "2026-12-29T19:29:40Z",
+        "replacement": "info@consejo.economistas.org",
+        "classification": "AUTHENTICATED_AUTOMATIC_NOTICE; NOT HUMAN ACKNOWLEDGEMENT OR DECISION"
+      }
     },
     {
       "reference": "PD-COELPA-01",
@@ -145,11 +151,42 @@
         }
       ],
       "receipt": "Gmail Sent verified; delivery, registration and response not established"
+    },
+    {
+      "reference": "PD-CGE-01/REMEDY-01",
+      "anchor": "cge",
+      "recipient": "info@consejo.economistas.org",
+      "sent_at_utc": "2026-12-29T19:47:48+00:00",
+      "subject": "PD-CGE-01/REMEDY-01 | Reenvío al buzón indicado — Concurso 36/2012 y prescripción",
+      "state": "SENT",
+      "supersedes_delivery_route": "PD-CGE-01",
+      "same_institutional_request": true,
+      "attachments": [
+        {
+          "filename": "03_DP1956_auto_copia_fotografica_expurgada.pdf",
+          "bytes": 2670821
+        },
+        {
+          "filename": "02_Band2_original_27p.pdf",
+          "bytes": 6338370
+        },
+        {
+          "filename": "01_Nota_prescripcion_competencia_reapertura_ES.pdf",
+          "bytes": 58729
+        }
+      ],
+      "receipt": "Gmail Sent verified; human receipt, registration, admission and decision not established"
     }
   ],
   "predecessor": {
-    "version": "01",
-    "github_commit": "6f8ac4f4da6cbc20de1027b4cd5783203d50f69a",
-    "status": "DRAFT_NOT_SENT"
+    "version": "02",
+    "github_commit": "1325868883daec55d6e53e2ab9e9d8c145b80ccd",
+    "status": "FOUR_INITIAL_SENDS_VERIFIED"
+  },
+  "dispatch_summary": {
+    "institutions": 4,
+    "initial_sends": 4,
+    "corrective_sends": 1,
+    "total_sends": 5
   }
 }
