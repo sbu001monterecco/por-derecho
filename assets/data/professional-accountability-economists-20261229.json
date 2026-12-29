@@ -1,0 +1,63 @@
+{
+  "schema": "por-derecho.professional-accountability.v1",
+  "version": "01",
+  "date": "2026-12-29",
+  "classification": "PUBLIC_SAFE_DRAFT",
+  "dispatch": "NOT_SENT",
+  "routes": {
+    "es": "es/responsabilidad-profesional-economistas/",
+    "en": "en/professional-accountability-economists/"
+  },
+  "anchors": [
+    "cge",
+    "coelpa",
+    "refor",
+    "coet"
+  ],
+  "visuals": [
+    "v01",
+    "v02",
+    "v03",
+    "v04",
+    "v05",
+    "v06",
+    "v07",
+    "v08",
+    "v09",
+    "v10",
+    "v11",
+    "v12",
+    "v13"
+  ],
+  "public_p0_pointer": "assets/data/p0-public-edition-index-20261229.json",
+  "band2_original": {
+    "manifest": "assets/sun-park-p0-22/band2-original-20261222/manifest.json",
+    "sha256": "39511f99e7dc30a588c62af2e4125aeb4c2a82ccfada1c3dd7613ad613cf197b",
+    "pages": 27,
+    "panels": 6,
+    "correction": "D04: 21 rows in 2012; 22 workers in 2011; 19 suspensions; subsequent 60-post condition. Distinct."
+  },
+  "source_links": {
+    "lp": "https://www.gobiernodecanarias.org/boc/2021/268/033.html",
+    "hist": "https://www.gobiernodecanarias.org/boc/1994/068/042.html",
+    "mad": "https://www.cemad.es/wp-content/uploads/2026/05/Estatutos-CEMAD-Mayo19.pdf#page=32",
+    "cge": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12982",
+    "law": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-5584",
+    "law40": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+    "cp": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+    "appointment": "https://www.boe.es/buscar/doc.php?id=BOE-B-2012-22189",
+    "company": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2015-167-35",
+    "economist": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2014-23187",
+    "insurance": "https://www.boe.es/eli/es/rd/2012/09/21/1333/con",
+    "event1": "https://asesoresfiscalesdecanarias.org/ric-private-equity-inversiones-ric-con-la-supervision-del-gobierno-de-canarias/",
+    "event2": "https://asesoresfiscalesdecanarias.org/la-materializacion-de-la-ric-finanzas-para-asesores-fiscales/",
+    "rsm": "https://www.rsm.global/spain/es/news/rsm-crece-en-las-palmas-con-la-incorporacion-del-despacho-san-telmo",
+    "grant": "https://www.boe.es/boe/dias/2023/05/26/pdfs/BOE-A-2023-12305.pdf#page=5"
+  },
+  "public_derivative_limits": [
+    "No private counsel correspondence, private Drive locators, personal identifiers, confidential insurance identifiers or unverified judicial annexes.",
+    "Public letters are drafts, not actual dispatches.",
+    "Public note is HTML; full private source/attachment package remains in custody.",
+    "No automatic prescription, reopening, institutional jurisdiction or culpability determination."
+  ]
+}
