@@ -1,0 +1,34 @@
+{
+  "schema": "por-derecho.p0-public-edition.v1",
+  "control_id": "PD-P0-PUBLIC-POINTER-20261229-01",
+  "public_current": {
+    "version": "R16",
+    "date": "2026-12-27",
+    "pages": 77,
+    "pdf": "assets/sun-park-p0-r16/Sun_Park_P0_R16_EN-ES.pdf",
+    "language_start": {
+      "en": 1,
+      "es": 11
+    },
+    "release_state": "PUBLIC_READER_LINKED"
+  },
+  "public_readers": {
+    "en": "en/sun-park-rights/#p0-current-public",
+    "es": "es/derechos-sun-park/#p0-current-public"
+  },
+  "history": [
+    {
+      "version": "R14",
+      "pdf": "assets/sun-park-p0-r14/Sun_Park_P0_R14_EN-ES.pdf"
+    },
+    {
+      "version": "R10",
+      "pdf": "assets/sun-park-p0-r10/Sun_Park_P0_R10_EN-ES.pdf"
+    },
+    {
+      "version": "22",
+      "pdf": "assets/sun-park-p0-22/Sun_Park_P0_Public_22_ES_EN.pdf"
+    }
+  ],
+  "promotion_rule": "Advance only on a verified audience-approved public release. Preserve earlier versions, exact artifact, page starts and both-host status; update static fallback, verify download and render. The private master is not a public feed. R16 is the latest public edition identified in the reader, not the latest internal P0."
+}
