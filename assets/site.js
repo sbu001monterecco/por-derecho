@@ -112,3 +112,5 @@
   s.defer = true;
   document.head.appendChild(s);
 })();
+
+(()=>{const current=document.currentScript;if(!current||document.querySelector('script[data-pd-core-navigation-loader]'))return;const s=document.createElement('script');s.src=new URL('pd-core-navigation-20261229.js?v=20261229a',current.src).href;s.defer=true;s.dataset.pdCoreNavigationLoader='20261229';document.head.appendChild(s);})();
