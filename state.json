@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 102,
   "owner": "2260:953ec4f9d7fa1ed59bd84d4f81f1fd26e42e7e11",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2260,
   "base_sha": "9e34a23113fd5dd65845d47f8672bf5b64c57d5a",
   "candidate_sha": "953ec4f9d7fa1ed59bd84d4f81f1fd26e42e7e11",
@@ -5697,6 +5697,57 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2260,
+      "candidate_sha": "953ec4f9d7fa1ed59bd84d4f81f1fd26e42e7e11",
+      "at": "2026-12-29T11:14:24.514339Z",
+      "merge_sha": "5d846db6b6ce2b856d69cf4aa9568f98f8cd3740",
+      "pages_run_id": 52508094937,
+      "exact_matches": [
+        {
+          "path": "en/cgpj-permanent-commission-reader-room/index.html",
+          "sha256": "b034a8ec2e0c69b711820f7dc1907dd84e37ac0d6c9326e0253ebeece63e0e6c",
+          "bytes": 28790
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+          "bytes": 275573
+        },
+        {
+          "path": "en/recovery-command-center/index.html",
+          "sha256": "3d8cb61400ea88d2026a1d632d24c64cce861e8e7619a337d5b81514c5dc9028",
+          "bytes": 47397
+        },
+        {
+          "path": "en/regional-incentives-gc836-p06/index.html",
+          "sha256": "b0d25c13c3bfe2fa1e79e352406ad50ccd59a0868af2fb2ada2c20b0d3b38247",
+          "bytes": 88901
+        },
+        {
+          "path": "es/centro-mando-recuperacion/index.html",
+          "sha256": "f4273ef963100d04973f595725cda4d3b7a5ab32684b48049f46b301c1da6dc2",
+          "bytes": 50292
+        },
+        {
+          "path": "es/cgpj-comision-permanente-sala-lectura/index.html",
+          "sha256": "b4228dd1d0cf9da7fc6e0ed5fdb50f91e1585f057fe7254a92fa9dc3ff1f46fe",
+          "bytes": 29558
+        },
+        {
+          "path": "es/incentivos-regionales-gc836-p06/index.html",
+          "sha256": "5ff7a40d0310514f5c74fc2a1be37430530760fbd3dd155298ef46029e829deb",
+          "bytes": 92260
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+          "bytes": 286712
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -5739,7 +5790,59 @@
         "pages_run_id": 52508094937,
         "merge_sha": "5d846db6b6ce2b856d69cf4aa9568f98f8cd3740"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-29T11:14:24.514290Z",
+      "evidence": {
+        "merge_sha": "5d846db6b6ce2b856d69cf4aa9568f98f8cd3740",
+        "pages_run_id": 52508094937,
+        "exact_matches": [
+          {
+            "path": "en/cgpj-permanent-commission-reader-room/index.html",
+            "sha256": "b034a8ec2e0c69b711820f7dc1907dd84e37ac0d6c9326e0253ebeece63e0e6c",
+            "bytes": 28790
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
+            "bytes": 275573
+          },
+          {
+            "path": "en/recovery-command-center/index.html",
+            "sha256": "3d8cb61400ea88d2026a1d632d24c64cce861e8e7619a337d5b81514c5dc9028",
+            "bytes": 47397
+          },
+          {
+            "path": "en/regional-incentives-gc836-p06/index.html",
+            "sha256": "b0d25c13c3bfe2fa1e79e352406ad50ccd59a0868af2fb2ada2c20b0d3b38247",
+            "bytes": 88901
+          },
+          {
+            "path": "es/centro-mando-recuperacion/index.html",
+            "sha256": "f4273ef963100d04973f595725cda4d3b7a5ab32684b48049f46b301c1da6dc2",
+            "bytes": 50292
+          },
+          {
+            "path": "es/cgpj-comision-permanente-sala-lectura/index.html",
+            "sha256": "b4228dd1d0cf9da7fc6e0ed5fdb50f91e1585f057fe7254a92fa9dc3ff1f46fe",
+            "bytes": 29558
+          },
+          {
+            "path": "es/incentivos-regionales-gc836-p06/index.html",
+            "sha256": "5ff7a40d0310514f5c74fc2a1be37430530760fbd3dd155298ef46029e829deb",
+            "bytes": 92260
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
+            "bytes": 286712
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-29T11:14:19.907435Z"
+  "updated_at": "2026-12-29T11:14:24.514290Z"
 }
