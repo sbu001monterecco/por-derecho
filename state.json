@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 101,
-  "owner": "2237:8ee9c4ea1e489661d1c8dcd612b96e5ecb27994b",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2237,
-  "base_sha": "bea25946edfa21f86c1a11a226b623f90f33bd65",
-  "candidate_sha": "8ee9c4ea1e489661d1c8dcd612b96e5ecb27994b",
-  "run_id": 51468862093,
-  "claimed_at": "2026-12-24T00:00:30.130418Z",
+  "fence": 102,
+  "owner": "2260:953ec4f9d7fa1ed59bd84d4f81f1fd26e42e7e11",
+  "phase": "CLAIMED",
+  "pr": 2260,
+  "base_sha": "9e34a23113fd5dd65845d47f8672bf5b64c57d5a",
+  "candidate_sha": "953ec4f9d7fa1ed59bd84d4f81f1fd26e42e7e11",
+  "run_id": 52507312874,
+  "claimed_at": "2026-12-29T11:07:11.257014Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5699,89 +5699,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-24T00:00:32.074054Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "publication-integrity",
-            "id": 159050549169,
-            "conclusion": "success"
-          },
-          {
-            "name": "PD release acceptance",
-            "id": 159050549026,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-24T00:01:22.551853Z",
-      "evidence": {
-        "pr": 2237
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-24T00:01:24.150712Z",
-      "evidence": {
-        "merge_sha": "3c73455edf192f643ac6c5c4258f959aacb9fbb0"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-24T00:02:51.039812Z",
-      "evidence": {
-        "pages_run_id": 51468851110,
-        "merge_sha": "3c73455edf192f643ac6c5c4258f959aacb9fbb0"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-24T00:02:55.412931Z",
-      "evidence": {
-        "merge_sha": "3c73455edf192f643ac6c5c4258f959aacb9fbb0",
-        "pages_run_id": 51468851110,
-        "exact_matches": [
-          {
-            "path": "en/index.html",
-            "sha256": "06b1cd06bda035e70d6c7b0a394920b5b9e1f3796f800d2340ad0732a27faae2",
-            "bytes": 275573
-          },
-          {
-            "path": "es/aafc-ricpe-professional-distribution/index.html",
-            "sha256": "6d6695ecd555a5cebf799b84f1551238ffe4dc1c23bc2d2461a4e48093ffee6a",
-            "bytes": 1184
-          },
-          {
-            "path": "es/about/index.html",
-            "sha256": "59c2a8287977ca4cba6e4d3cebd0f3c95698cbf2922c0ac068280ea6edd70a34",
-            "bytes": 947
-          },
-          {
-            "path": "es/cnmv-ricpe-verification/index.html",
-            "sha256": "1b2727f4c1c6e95942f24b67ba121f6d6da41f5926384249d920793dbe071ca5",
-            "bytes": 1060
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "d95a1bd8b319429335c80d26bcd43213850de2892072e2493e594e06b89e663a",
-            "bytes": 286712
-          },
-          {
-            "path": "es/legal-privacy/index.html",
-            "sha256": "d1b60f16a36235051bd4ada40408f969054ca53f18c091d9fc62ef32042e41b1",
-            "bytes": 1002
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-24T00:02:55.412931Z"
+  "checkpoints": []
 }
