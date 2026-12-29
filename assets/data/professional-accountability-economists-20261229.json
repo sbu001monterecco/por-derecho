@@ -1,9 +1,9 @@
 {
   "schema": "por-derecho.professional-accountability.v1",
-  "version": "01",
+  "version": "02",
   "date": "2026-12-29",
-  "classification": "PUBLIC_SAFE_DRAFT",
-  "dispatch": "NOT_SENT",
+  "classification": "PUBLIC_SAFE_SENT_READBACK",
+  "dispatch": "SENT",
   "routes": {
     "es": "es/responsabilidad-profesional-economistas/",
     "en": "en/professional-accountability-economists/"
@@ -56,8 +56,100 @@
   },
   "public_derivative_limits": [
     "No private counsel correspondence, private Drive locators, personal identifiers, confidential insurance identifiers or unverified judicial annexes.",
-    "Public letters are drafts, not actual dispatches.",
+    "Four Spanish sent texts reproduced; draft public versions retained separately. Sent does not prove receipt, registration, admission or response.",
     "Public note is HTML; full private source/attachment package remains in custody.",
     "No automatic prescription, reopening, institutional jurisdiction or culpability determination."
-  ]
+  ],
+  "dispatch_date": "2026-12-29",
+  "dispatch_receipts": [
+    {
+      "reference": "PD-CGE-01",
+      "anchor": "cge",
+      "recipient": "consejogeneral@economistas.org",
+      "sent_at_utc": "2026-12-29T19:29:29+00:00",
+      "subject": "PD-CGE-01 | Concurso 36/2012 — supervisión independiente, registros y prescripción",
+      "state": "SENT",
+      "attachments": [
+        {
+          "filename": "03_DP1956_auto_copia_fotografica_expurgada.pdf",
+          "bytes": 2670821
+        },
+        {
+          "filename": "02_Band2_original_27p.pdf",
+          "bytes": 6338370
+        },
+        {
+          "filename": "01_Nota_prescripcion_competencia_reapertura_ES.pdf",
+          "bytes": 58729
+        }
+      ],
+      "receipt": "Gmail Sent verified; delivery, registration and response not established"
+    },
+    {
+      "reference": "PD-COELPA-01",
+      "anchor": "coelpa",
+      "recipient": "colegiolaspalmas@economistas.org",
+      "sent_at_utc": "2026-12-29T19:29:47+00:00",
+      "subject": "PD-COELPA-01 | Concurso 36/2012 — examen deontológico urgente, art. 75",
+      "state": "SENT",
+      "attachments": [
+        {
+          "filename": "03_DP1956_auto_copia_fotografica_expurgada.pdf",
+          "bytes": 2670821
+        },
+        {
+          "filename": "02_Band2_original_27p.pdf",
+          "bytes": 6338370
+        },
+        {
+          "filename": "01_Nota_prescripcion_competencia_reapertura_ES.pdf",
+          "bytes": 58729
+        }
+      ],
+      "receipt": "Gmail Sent verified; delivery, registration and response not established"
+    },
+    {
+      "reference": "PD-REFOR-01",
+      "anchor": "refor",
+      "recipient": "refor@economistas.org",
+      "sent_at_utc": "2026-12-29T19:29:59+00:00",
+      "subject": "PD-REFOR-01 | Concurso 36/2012 — criterios técnicos e independencia profesional",
+      "state": "SENT",
+      "attachments": [
+        {
+          "filename": "02_Band2_original_27p.pdf",
+          "bytes": 6338370
+        },
+        {
+          "filename": "01_Nota_prescripcion_competencia_reapertura_ES.pdf",
+          "bytes": 58729
+        }
+      ],
+      "receipt": "Gmail Sent verified; delivery, registration and response not established"
+    },
+    {
+      "reference": "PD-COET-01",
+      "anchor": "coet",
+      "recipient": "secretaria@economistas-sctenerife.es",
+      "sent_at_utc": "2026-12-29T19:30:10+00:00",
+      "subject": "PD-COET-01 | RICPE — preservación y aclaración de jornadas profesionales 2021–2022",
+      "state": "SENT",
+      "attachments": [
+        {
+          "filename": "02_Band2_original_27p.pdf",
+          "bytes": 6338370
+        },
+        {
+          "filename": "01_Nota_prescripcion_competencia_reapertura_ES.pdf",
+          "bytes": 58729
+        }
+      ],
+      "receipt": "Gmail Sent verified; delivery, registration and response not established"
+    }
+  ],
+  "predecessor": {
+    "version": "01",
+    "github_commit": "6f8ac4f4da6cbc20de1027b4cd5783203d50f69a",
+    "status": "DRAFT_NOT_SENT"
+  }
 }
