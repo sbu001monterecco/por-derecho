@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 104,
-  "owner": "2280:7c4ffd06586c4c4530bb1f6dc9e976810c1b8e72",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2280,
-  "base_sha": "cc27fe4fe207664b5a6573aeb17533e47409a5ce",
-  "candidate_sha": "7c4ffd06586c4c4530bb1f6dc9e976810c1b8e72",
-  "run_id": 52740584886,
-  "claimed_at": "2026-12-30T11:27:54.602349Z",
+  "fence": 105,
+  "owner": "2282:bf2ef832cbee8ae2267a0296109a5e6dd63da1d2",
+  "phase": "CLAIMED",
+  "pr": 2282,
+  "base_sha": "b3557228ed1a450317d6257695b41c7ad311eb52",
+  "candidate_sha": "bf2ef832cbee8ae2267a0296109a5e6dd63da1d2",
+  "run_id": 52762064891,
+  "claimed_at": "2026-12-30T13:42:03.445173Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5801,99 +5801,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-30T11:27:56.117422Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "PD release acceptance",
-            "id": 163230319834,
-            "conclusion": "success"
-          },
-          {
-            "name": "publication-integrity",
-            "id": 163230319721,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-30T11:29:19.355874Z",
-      "evidence": {
-        "pr": 2280
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-30T11:29:20.677169Z",
-      "evidence": {
-        "merge_sha": "0666a0155d15a8b6f70e3f1cf0c8fb9efb2205ba"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-30T11:30:36.888046Z",
-      "evidence": {
-        "pages_run_id": 52740577478,
-        "merge_sha": "0666a0155d15a8b6f70e3f1cf0c8fb9efb2205ba"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-30T11:30:41.415893Z",
-      "evidence": {
-        "merge_sha": "0666a0155d15a8b6f70e3f1cf0c8fb9efb2205ba",
-        "pages_run_id": 52740577478,
-        "exact_matches": [
-          {
-            "path": "assets/ccacm-490-context-20261230.css",
-            "sha256": "0fc70d42f856b0e9f10e007c78f07e6a6e861564c1d2358ca61a0abfea3cea70",
-            "bytes": 2755
-          },
-          {
-            "path": "en/index.html",
-            "sha256": "d7b0c9ee53d2b04014c76f63cf5e3c2a6a885cc1d20fe511c6b6206fe2a5a67f",
-            "bytes": 280135
-          },
-          {
-            "path": "en/institutional-records-bar-bodies-2026/index.html",
-            "sha256": "6c2f7a84232b95979cd8e75813958e96cb73bb3f8391b409eb7dc3aa673859d1",
-            "bytes": 21223
-          },
-          {
-            "path": "en/pwc-canarias-carlos-saavedra-sun-park/index.html",
-            "sha256": "804390d1d19f42d9f037b6495ede48b27b4af81f4a81581ff5b69cb07aca8426",
-            "bytes": 97454
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "e675f6282dffa41ebc957128970250c3339326263b47ab945c50f56b4f2f4250",
-            "bytes": 291316
-          },
-          {
-            "path": "es/pwc-canarias-carlos-saavedra-sun-park/index.html",
-            "sha256": "cf67853abd39a94a057d03f4eceb2b06756d6cea6195f842e80bab8ebaa66e85",
-            "bytes": 99302
-          },
-          {
-            "path": "es/registros-institucionales-colegios-abogacia-2026/index.html",
-            "sha256": "067b85ac53e5d00832652d575506d7e4ea951254349a588da28a3feb7c417164",
-            "bytes": 21903
-          },
-          {
-            "path": "publication-manifests/ccacm-490-context-20261230.json",
-            "sha256": "c1c415f6ea4e0389199c92451a19549189a1a54f5848642657caea4b09cd7896",
-            "bytes": 3095
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-30T11:30:41.415893Z"
+  "checkpoints": []
 }
