@@ -1,0 +1,71 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-TSJC-EG54-REVIEW-PUBLIC-20261230-V2",
+  "owner": "Por Derecho",
+  "control_date": "2026-12-30",
+  "current_state": "PR_OPEN",
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  },
+  "title": "EG54 full public review drafts; organisational records, protective appeal clock and separate proceedings",
+  "authorization": {
+    "scope": "Owner expressly authorised publication on GitHub and GitLab on30December2026, preparation for review only; no sending or filing.",
+    "public_derivatives_only": true,
+    "signature_publication": false,
+    "private_originals_unchanged": true
+  },
+  "expected_routes": {
+    "es": [
+      "es/tsj-canarias-organigrama/index.html"
+    ],
+    "en": [
+      "en/canary-islands-high-court-organisation/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/documents/tsjc-eg54/20261230-v2/A01_ES_PUBLICO.pdf",
+    "assets/documents/tsjc-eg54/20261230-v2/A02_ES_PUBLICO.pdf",
+    "assets/documents/tsjc-eg54/20261230-v2/A03_ES_PUBLICO.pdf",
+    "assets/documents/tsjc-eg54/20261230-v2/A04_ES_PUBLICO.pdf",
+    "assets/documents/tsjc-eg54/20261230-v2/A05_ES_PUBLICO.pdf",
+    "assets/diagrams/tsjc-eg54/20261230-v2/01_informes_9_10.svg",
+    "assets/diagrams/tsjc-eg54/20261230-v2/02_coordinacion_8.svg",
+    "assets/diagrams/tsjc-eg54/20261230-v2/03_comunicacion_11.svg",
+    "assets/diagrams/tsjc-eg54/20261230-v2/04_funciones_hierarquia.svg"
+  ],
+  "filing_status": "FIVE DRAFTS NOT FILED; NO SEND",
+  "privacy": [
+    "Personal names, graphical signatures and private presentation identifiers omitted; substantive requests retained.",
+    "English is a web translation, not a recipient attachment.",
+    "Native evidence and exact private editions remain in owner-private custody."
+  ],
+  "source_base_sha": "484ea61d17c9ce521682e376d8f47ccedac923de",
+  "release_critical_sha256": {
+    "es/tsj-canarias-organigrama/index.html": "c930348a9e51624c00183a9e844fcebd9679605a93d0505c36945d2b553d8063",
+    "en/canary-islands-high-court-organisation/index.html": "b69b81c0c8055ab8c1bf75ade8bda9bc749edd8e3e4b07b64fac3a1dc9290683",
+    "assets/documents/tsjc-eg54/20261230-v2/A01_ES_PUBLICO.pdf": "2f159c0fbea89458eac4651ebe3d0d2f780725f4879a4f633a5dac4589925592",
+    "assets/documents/tsjc-eg54/20261230-v2/A02_ES_PUBLICO.pdf": "9086005771bbd6b2bd26b65d2a48adccb25da0f8bc87f072b71a89e807f4cf50",
+    "assets/documents/tsjc-eg54/20261230-v2/A03_ES_PUBLICO.pdf": "53e5f21261d1f26f38cb5270fe18e9e84c06921b0f72c835494ae3565dae6bea",
+    "assets/documents/tsjc-eg54/20261230-v2/A04_ES_PUBLICO.pdf": "8b3c8ca78970f784578f41d33d24bb437d71d4ea827f30e7073b6956d7b30cb7",
+    "assets/documents/tsjc-eg54/20261230-v2/A05_ES_PUBLICO.pdf": "717c56dd7159de409cf4044e79248f8fe08285624101551ff7c17bdeb979c9a6",
+    "assets/diagrams/tsjc-eg54/20261230-v2/01_informes_9_10.svg": "6aeee5dec357b7562b03f2097ccf8f95756547d4a75c5e7ccf72e8446e7b2e27",
+    "assets/diagrams/tsjc-eg54/20261230-v2/02_coordinacion_8.svg": "352d9f3d3f9f9b97b558e33b5b181116836c2a5f29bdab83bbba2ba6c44bdece",
+    "assets/diagrams/tsjc-eg54/20261230-v2/03_comunicacion_11.svg": "aff0e6012c8385cab15af1bf42b2719fa74b8c31e80ae3f4cad7f50544ddd384",
+    "assets/diagrams/tsjc-eg54/20261230-v2/04_funciones_hierarquia.svg": "7e00308d8e7c659af18105379f54e1ed4f985ef38d2796d64cd76c1e8cad6437"
+  },
+  "preservation_checks": {
+    "es/tsj-canarias-organigrama/index.html": {
+      "reversible_exact_prior_bytes": true,
+      "prior_links": 13,
+      "lost_links": 0
+    },
+    "en/canary-islands-high-court-organisation/index.html": {
+      "reversible_exact_prior_bytes": true,
+      "prior_links": 13,
+      "lost_links": 0
+    }
+  },
+  "gitlab_delivery": "Complete full texts on established institutional reader routes; dedicated TSJC new-route release remains a separate pending candidate."
+}
