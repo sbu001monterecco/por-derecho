@@ -1,0 +1,82 @@
+{
+  "schema": "por-derecho.ccacm-context-publication-child.v1",
+  "reference": "PD-ESP-ICAM-PWC-20261009-001/ALZADA-20261024-02/ACUSE-CONTEXTO-20261230-01",
+  "workspace_id": "PD-WS-20260901-0004",
+  "date": "2026-12-30",
+  "purpose": "Public reader context; not a new evidence master or global event allocator.",
+  "proceeding": {
+    "council": "CCACM",
+    "reference": "490/2026",
+    "origin": "ICAM 2297/26",
+    "professional": "Pablo Fernández Guerra",
+    "state": "OPENED_REPORT_AND_ORDERED_FILE_REQUESTED_NO_MERITS_DECISION"
+  },
+  "official_sources": [
+    {
+      "reference": "CCACM 490/2026 / salida 1740/2026",
+      "date": "2026-12-29",
+      "kind": "PROCEDURAL_ORDER",
+      "scope": "Opening; ICAM report and ordered file requested; fifteen-day addressee ICAM"
+    },
+    {
+      "reference": "ICAM 2297/26 / RS-014310/26",
+      "date": "2026-10-21",
+      "kind": "CLOSURE_DECISION",
+      "scope": "Preserve individual-professional-indications and prospective-corporate-audit grounds"
+    },
+    {
+      "reference": "ICAM 2297/26 / alzada",
+      "date": "2026-10-24",
+      "pages": 33,
+      "acts": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "kind": "PARTY_APPEAL",
+      "scope": "Specific acts and applicable duties; outcome open"
+    }
+  ],
+  "source_boundary": "Minimised summaries only. Native emails, provider identifiers, private locators, signatures, restricted source PDFs and unsent correspondence withheld.",
+  "band2": {
+    "historical_original_svg_preserved": true,
+    "public_svg_es": "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-es.svg",
+    "public_svg_en": "assets/graphics/pwc-band2-connected-economic-perimeter-20261018-en.svg",
+    "private_full_versions_published": false,
+    "D04_calculation_rows": 21,
+    "superseded_row_count": 22,
+    "payment_not_proved": true,
+    "economic_markers_not_additive": true
+  },
+  "allegation_status": "ATTRIBUTED_HYPOTHESES_NOT_ADJUDICATED_GUILT",
+  "causal_branches": [
+    "INDUCED_OR_MAINTAINED_ERROR",
+    "ALLEGED_ACTIVE_KNOWING_PARTICIPATION_REQUIRING_INDIVIDUAL_PROOF"
+  ],
+  "contrary_evidence": [
+    "Legitimate professional service and duties to own client",
+    "No engagement or decision-making power",
+    "Information barriers and confidentiality",
+    "Independent judicial grounds and adverse judgments",
+    "Applicable temporal limits; no automatic revival"
+  ],
+  "separate_files": [
+    "CCACM 193/2026 / ICAM 434/26",
+    "CCACM 436/2026 / ICAM 1487/26",
+    "ICAM 2336/26"
+  ],
+  "routes": {
+    "es": "es/pwc-canarias-carlos-saavedra-sun-park/#ccacm-490-2026",
+    "en": "en/pwc-canarias-carlos-saavedra-sun-park/#ccacm-490-2026"
+  },
+  "email_dispatch": "NOT_AUTHORISED_BY_WEBSITE_PUBLICATION",
+  "filing": "NO_NEW_FILING_ESTABLISHED",
+  "change_register": {
+    "new": "Dated bilingual contextual reader and institutional-map cross-links. Scoped CSS and this publication child.",
+    "preserved": "Complete prior HTML bodies, route/fragment links, public original SVGs, portraits, prior source qualifications and historical registers.",
+    "withheld": "Complete private Band 2 volumes, native professional communications, personal employee records, private strategy and outgoing email draft."
+  }
+}

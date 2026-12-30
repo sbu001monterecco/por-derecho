@@ -168,7 +168,18 @@
       "publication_merge_sha": "d1817de1b8613a8e0d340f1453acda99e440e5af",
       "pages_run_id": 33542787869,
       "closeout_record_state": "LIVE_VERIFIED_CLOSEOUT_RECORDED",
-      "next_target_mode": "OPEN_EVIDENCE_GAPS_CORRECTIONS_AND_RESPONSE_INTEGRATION"
+      "next_target_mode": "OPEN_EVIDENCE_GAPS_CORRECTIONS_AND_RESPONSE_INTEGRATION",
+      "reader_context_20261230": {
+        "reference": "PD-ESP-ICAM-PWC-20261009-001/ALZADA-20261024-02/ACUSE-CONTEXTO-20261230-01",
+        "publication_child": "data/ccacm-490-context-20261230.json",
+        "scope": "CCACM 490/2026 and national professional-practice context; no change to earlier finite identity census or evidential status.",
+        "state": "PREPARED_PENDING_MERGE",
+        "routes": {
+          "es": "es/pwc-canarias-carlos-saavedra-sun-park/#ccacm-490-2026",
+          "en": "en/pwc-canarias-carlos-saavedra-sun-park/#ccacm-490-2026"
+        },
+        "email_state": "UNSENT_REQUIRES_OWNER_APPROVAL"
+      }
     },
     {
       "workspace_id": "PD-WS-20260901-0005",

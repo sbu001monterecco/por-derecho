@@ -1,0 +1,64 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "publication_id": "PD-CCACM-490-CONTEXT-20261230-01",
+  "owner": "Gil Marer / Por Derecho",
+  "control_date": "2026-12-30",
+  "title": "CCACM 490/2026: national professional concern and Band 2 context",
+  "current_state": "PREPARED_PENDING_MERGE",
+  "source_base_sha": "cc27fe4fe207664b5a6573aeb17533e47409a5ce",
+  "head_branch": "release/ccacm-490-context-20261230",
+  "authorization": {
+    "repository_and_website_publication": true,
+    "authority": "Current owner instruction to update the relevant GitHub landing page fully before adding its live link to the unsent email.",
+    "raw_private_source_publication": false,
+    "email_send": false,
+    "new_filing": false
+  },
+  "expected_routes": {
+    "es": [
+      "es/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "es/registros-institucionales-colegios-abogacia-2026/index.html"
+    ],
+    "en": [
+      "en/pwc-canarias-carlos-saavedra-sun-park/index.html",
+      "en/institutional-records-bar-bodies-2026/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "es/pwc-canarias-carlos-saavedra-sun-park/index.html",
+    "es/registros-institucionales-colegios-abogacia-2026/index.html",
+    "en/pwc-canarias-carlos-saavedra-sun-park/index.html",
+    "en/institutional-records-bar-bodies-2026/index.html",
+    "assets/ccacm-490-context-20261230.css",
+    "data/ccacm-490-context-20261230.json",
+    "data/workspace-register-v1.json"
+  ],
+  "live_markers": [
+    "ccacm-490-2026",
+    "ccacm-490-update-20261230"
+  ],
+  "preservation": "Additive sections only; complete prior rendered source bodies and original visual assets retained.",
+  "evidential_boundaries": "ATTRIBUTED_HYPOTHESES_NOT_ADJUDICATED_GUILT",
+  "release_critical_sha256": {
+    "es/pwc-canarias-carlos-saavedra-sun-park/index.html": "cf67853abd39a94a057d03f4eceb2b06756d6cea6195f842e80bab8ebaa66e85",
+    "es/registros-institucionales-colegios-abogacia-2026/index.html": "067b85ac53e5d00832652d575506d7e4ea951254349a588da28a3feb7c417164",
+    "en/pwc-canarias-carlos-saavedra-sun-park/index.html": "804390d1d19f42d9f037b6495ede48b27b4af81f4a81581ff5b69cb07aca8426",
+    "en/institutional-records-bar-bodies-2026/index.html": "6c2f7a84232b95979cd8e75813958e96cb73bb3f8391b409eb7dc3aa673859d1",
+    "assets/ccacm-490-context-20261230.css": "0fc70d42f856b0e9f10e007c78f07e6a6e861564c1d2358ca61a0abfea3cea70",
+    "data/ccacm-490-context-20261230.json": "7e27f2b2684de81cbbbb7d6306765f6e6f68f953cb95341a633bcc304043fb77",
+    "data/workspace-register-v1.json": "1afc6cc3029b9e7d7ccbb06b66a0423dca336024248f38236e3b5807d5fa7846"
+  },
+  "live_verification_evidence": {
+    "status": "NOT_YET_DEPLOYED"
+  },
+  "schema_version": "1.0.0",
+  "validation": {
+    "evidence": {
+      "repository_preservation": "PASS",
+      "audience_experience": "PASS: 1257 pages; 30167 internal links",
+      "changed_source_privacy": "PASS",
+      "AWESWELL_identity": "PASS",
+      "pwc_first_hop_census": "INHERITED_FAILURE_UNCHANGED: label mismatch for PD-SP-O-0001; reproduced on baseline pages, no census changed"
+    }
+  }
+}
