@@ -672,6 +672,112 @@
           "review": "No private prosecution draft, new personal identifiers or underlying private records. Legal routes and evidence gaps distinguished."
         }
       ]
+    },
+    {
+      "publication_id": "PD-SAT-DP1901-TRACEABILITY-20261230",
+      "family_id": "PD-DMA-FAM-DP1901-TRACEABILITY-20261230",
+      "control_date": "2026-12-30",
+      "title": "DP1901 Ref. 21 / Ref. 24 explanatory metaphor and contextual institutional map",
+      "logical_assets": [
+        "PD-DMA-0016"
+      ],
+      "companion_conceptual_assets": [
+        "PD-DMA-0017"
+      ],
+      "public_surfaces": [
+        {
+          "path": "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+          "language": "es",
+          "required_disclosure": "CARICATURA / REPRESENTACIÓN SATÍRICA — NO ES UN ANUNCIO REAL"
+        },
+        {
+          "path": "en/dp-1901-eg745-cross-institutional-coordination/index.html",
+          "language": "en",
+          "required_disclosure": "SATIRICAL / CARICATURE REPRESENTATION — NOT A REAL ADVERTISEMENT"
+        }
+      ],
+      "named_people": [
+        {
+          "display_name": "Gil Marer",
+          "naming_form": "FULL_CANONICAL_CARET_CONFIRMED",
+          "identity_state": "CARET_CONFIRMED",
+          "caepr_id": "PD-SP-P-0001",
+          "source_refs": [
+            "assets/data/matter-identity-registry-v1.people.json",
+            "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+            "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json",
+            "publication-manifests/PD-DP1901-P0-20261230-V1.json"
+          ],
+          "factual_role": {
+            "label": "Author and reporting person whose own statements and hypotheses are expressly attributed in the accompanying reader; not depicted in either image.",
+            "date_or_period": "30 December 2026 reader update; historical events retain their own source dates.",
+            "source_refs": [
+              "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+              "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+              "en/dp-1901-eg745-cross-institutional-coordination/index.html"
+            ]
+          },
+          "affiliation": {
+            "state": "NOT_APPLICABLE"
+          },
+          "satirical_function": {
+            "state": "NONE",
+            "label": "Named author/reporting person only; no portrait, generic icon or building is identified as this individual."
+          }
+        }
+      ],
+      "named_people_boundary": "No named or face-identified person appears in either original illustration. Ref. 21 and Ref. 24 identify documentary references, not person identities. Generic icons do not assign conduct, knowledge, intent or liability to any individual.",
+      "factual_role_and_satirical_function_separated": true,
+      "evidence_states_present": [
+        "DOCUMENTED_FACT",
+        "SOURCE_LITERAL",
+        "OFFICIAL_OUTCOME",
+        "ATTRIBUTED_ALLEGATION",
+        "PROJECT_SIDE_INTERPRETATION",
+        "INVESTIGATIVE_HYPOTHESIS",
+        "RHETORICAL_METAPHOR_OR_DOUBLE_MEANING",
+        "CONTRARY_RECORD_OR_LAWFUL_ALTERNATIVE",
+        "OPEN_OR_UNVERIFIED"
+      ],
+      "source_refs": [
+        "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+        "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json",
+        "publication-manifests/PD-DP1901-P0-20261230-V1.json"
+      ],
+      "image_classification": [
+        {
+          "asset": "PD-DMA-0016",
+          "classification": "EXPLANATORY_GRAVE_METAPHOR_GOVERNED_AS_MATERIALLY_EQUIVALENT_SATIRE",
+          "boundary": "A question about the documentary association of two autonomous complaints. No actual burial, destruction, concealment, formal joinder, authorship, intent or criminal liability is established by the illustration."
+        },
+        {
+          "asset": "PD-DMA-0017",
+          "classification": "CONCEPTUAL_INSTITUTIONAL_DIAGRAM_WITH_AI_GENERATED_BUILDING",
+          "boundary": "Companion conceptual illustration, not an authenticated photograph, plan or official map. Original phrases about verified structure and documented flow are source literals, not certification of every depicted fact or arrow."
+        }
+      ],
+      "material_boundaries": [
+        "ORIGINAL_IMAGE_BYTES_PRESERVED",
+        "NO_PERSON_IDENTIFIED_FROM_FACE_OR_GENERIC_ICON",
+        "DOCUMENTARY_REFERENCES_ARE_NOT_PERSON_IDS",
+        "NO_OFFICIAL_AUTHORSHIP_OR_ENDORSEMENT",
+        "METAPHOR_IS_NOT_EVIDENCE_OF_DESTRUCTION_CONCEALMENT_JOINDER_OR_INTENT",
+        "INSTITUTIONAL_PROXIMITY_IS_NOT_SHARED_KNOWLEDGE_OR_LIABILITY",
+        "MANUAL_DELIVERY_AND_ANCILLARY_REFUSAL_REMAIN_DISTINCT",
+        "FIVE_EG54_REVIEW_DRAFTS_REMAIN_NOT_FILED",
+        "DP1901_ETP29_EG38_AND_ALZADA4_REMAIN_DISTINCT",
+        "CONTRARY_OUTCOMES_LAWFUL_ALTERNATIVES_AND_DECISIVE_PROOF_GAPS_RETAINED"
+      ],
+      "opposing_counsel_risk_review": {
+        "HONOUR_REPUTATION_PROFESSIONAL_PRESTIGE": "Reviewed as institutional criticism and an attributed hypothesis. No named individual is depicted. The reader retains adverse outcomes, open proof, lawful alternatives and actor-specific limits; this is not legal clearance.",
+        "FALSE_ENDORSEMENT_AUTHORSHIP_QUOTATION_MANDATE_OR_ROLE": "Canonical disclosure is adjacent to the grave image. The caption expressly states that it is not a communication from the institutions depicted. The conceptual map is not authenticated institutional material.",
+        "IMAGE_LIKENESS_PERSONALITY_RIGHTS": "Visual inspection found generic person icons and conceptual architecture, without a named or face-identified individual. No face recognition or identity inference was used.",
+        "IMPLIED_DISHONESTY_CONFLICT_CORRUPTION_ILLEGALITY_OR_CRIMINALITY": "The grave is an explanatory metaphor. The map contains attributed hypotheses and generated labels. Neither image establishes destruction, concealment, receipt, formal joinder, deliberate blockage, common intent or guilt.",
+        "LOGO_TRADE_DRESS_OR_REAL_ADVERTISING_CONFUSION": "Canonical short satire disclosure and non-institutional-communication statement are visible beside the metaphor; the map caption identifies AI-generated conceptual architecture, not official photography or a plan.",
+        "PERSONAL_DATA_NECESSITY_AND_PROPORTIONALITY": "The original illustrations contain documentary references, dates, institutional labels and generic icons. No private contact data, signatures, private-source locators or new person identities are added. The public institutional address is not treated as a private address.",
+        "CORRECTION_REPLY_TAKEDOWN_AND_NARROW_REVERT_PATH": "Public source and preservation links accompany both readers. Correct captions or registry records through a dated additive change or narrow revert; retain original bytes and historical source versions."
+      },
+      "approval_status": "OWNER_AUTHORISED_SITE_UPDATE_PREPARED_PENDING_RELEASE"
     }
   ]
 }
