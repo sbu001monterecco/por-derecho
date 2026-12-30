@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 105,
-  "owner": "2282:bf2ef832cbee8ae2267a0296109a5e6dd63da1d2",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2282,
-  "base_sha": "b3557228ed1a450317d6257695b41c7ad311eb52",
-  "candidate_sha": "bf2ef832cbee8ae2267a0296109a5e6dd63da1d2",
-  "run_id": 52762827922,
-  "claimed_at": "2026-12-30T13:42:03.445173Z",
+  "fence": 106,
+  "owner": "2284:3f5e3744c6411321979f67a750cc73e1797cd882",
+  "phase": "CLAIMED",
+  "pr": 2284,
+  "base_sha": "616fe03aeb9be67ccc267e1da81a5dbc7411a0fb",
+  "candidate_sha": "3f5e3744c6411321979f67a750cc73e1797cd882",
+  "run_id": 52785564769,
+  "claimed_at": "2026-12-30T15:54:57.481104Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -5847,94 +5847,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-30T13:42:06.218080Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "publication-integrity",
-            "id": 163303657985,
-            "conclusion": "success"
-          },
-          {
-            "name": "PD release acceptance",
-            "id": 163303657943,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-30T13:46:37.018803Z",
-      "evidence": {
-        "pr": 2282
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-30T13:46:38.303460Z",
-      "evidence": {
-        "merge_sha": "484ea61d17c9ce521682e376d8f47ccedac923de"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-30T13:48:15.079538Z",
-      "evidence": {
-        "pages_run_id": 52762787511,
-        "merge_sha": "484ea61d17c9ce521682e376d8f47ccedac923de"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-30T13:48:19.297614Z",
-      "evidence": {
-        "merge_sha": "484ea61d17c9ce521682e376d8f47ccedac923de",
-        "pages_run_id": 52762787511,
-        "exact_matches": [
-          {
-            "path": "en/index.html",
-            "sha256": "54875c076959a4cdee6e6dc3b2f870ac24814d1e8bfb66dbc980dd65e36d7c89",
-            "bytes": 280248
-          },
-          {
-            "path": "en/por-derecho/transparency/index.html",
-            "sha256": "2f087e58d792be40f9bd9162e4ca7767672c05486075f09489816a9ca2debf82",
-            "bytes": 20063
-          },
-          {
-            "path": "en/transparency-commissioner-follow-up-1395-1396-1397-20261230/index.html",
-            "sha256": "6907d1adf5592064c73307bcfd78d75b3fa37f73e0a40ee618e2bf63e51394ea",
-            "bytes": 26129
-          },
-          {
-            "path": "es/comisionado-seguimiento-1395-1396-1397-20261230/index.html",
-            "sha256": "4e216d5abb822a80fa55083303af2e92f03c76d64976666957362758894a3279",
-            "bytes": 27771
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "7a60659632dba79f214256908abf93cc5f469578f546859013176111566956fd",
-            "bytes": 291408
-          },
-          {
-            "path": "es/por-derecho/transparencia/index.html",
-            "sha256": "faa4c8918eab7c9b3a29b68f4d347db32f9810d8c3a5a57f7fa5abc414471852",
-            "bytes": 21093
-          },
-          {
-            "path": "publication-manifests/ctcan-followup-draft-20261230.json",
-            "sha256": "892a47c94aad2dd4187eb8a2d98772f4916ce3506f52078391e9c020474ca93c",
-            "bytes": 3701
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-30T13:48:19.297614Z"
+  "checkpoints": []
 }
