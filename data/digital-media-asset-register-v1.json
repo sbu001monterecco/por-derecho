@@ -80,6 +80,18 @@
       "source_type": "ORIGINAL_EDITORIAL_ILLUSTRATION_AND_SOURCE_QUALIFIED_HYPOTHESIS",
       "claim": "The documented adviser-to-enforcing-creditor chronology raises a question about possible effect; metaphor is not proof of common purpose, obstruction or liability.",
       "control": "data/cuatrecasas-finger-in-dam-20261125.json"
+    },
+    {
+      "id": "SRC-DP1901-METAPHOR-20261230",
+      "source_type": "USER_SUPPLIED_EXPLANATORY_ILLUSTRATION",
+      "claim": "The grave metaphor asks which documentary act explains association of Ref. 21 and Ref. 24. It does not establish literal destruction, concealment, formal joinder or intent.",
+      "control": "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json"
+    },
+    {
+      "id": "SRC-DP1901-INSTITUTIONAL-MAP-20261230",
+      "source_type": "USER_SUPPLIED_CONCEPTUAL_INSTITUTIONAL_ILLUSTRATION",
+      "claim": "Conceptual route map with an AI-generated building, original labels and attributed hypotheses; not authenticated photography or certification of each arrow, location or event.",
+      "control": "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json"
     }
   ],
   "families": [
@@ -139,6 +151,22 @@
       "current_primary_en": "PD-DMA-0015",
       "current_primary_es": "PD-DMA-0015",
       "mandatory_boundary": "No real-person depiction, actual property photograph, ownership, endorsement, coordination, criminal obstruction or liability established."
+    },
+    {
+      "family_id": "PD-DMA-FAM-DP1901-TRACEABILITY-20261230",
+      "title": "Ref. 21 / Ref. 24 association question — explanatory editorial metaphor",
+      "scope": "Preserved user-supplied visual metaphor, treated as materially equivalent satire for publication controls, with bilingual explanatory captions. Not an authenticated case record.",
+      "current_primary_es": "PD-DMA-0016",
+      "current_primary_en": "PD-DMA-0016",
+      "mandatory_boundary": "A question about the documentary association of two autonomous complaints. No actual burial, destruction, concealment, formal joinder, authorship, intent or criminal liability is established by the illustration."
+    },
+    {
+      "family_id": "PD-DMA-FAM-DP1901-INSTITUTIONAL-MAP-20261230",
+      "title": "DP1901 institutional route map — conceptual illustration",
+      "scope": "Preserved user-supplied conceptual institutional illustration with an AI-generated building. It is not authenticated photography or a certified process map.",
+      "current_primary_es": "PD-DMA-0017",
+      "current_primary_en": "PD-DMA-0017",
+      "mandatory_boundary": "Companion conceptual illustration, not an authenticated photograph, plan or official map. Original phrases about verified structure and documented flow are source literals, not certification of every depicted fact or arrow."
     }
   ],
   "logical_assets": [
@@ -390,6 +418,39 @@
           "kind": "CLAIM_CONVERSION_AND_CORPORATE_LAW_SOURCE_TEST"
         }
       ]
+    },
+    {
+      "reference": "PD-DMA-0016",
+      "family_id": "PD-DMA-FAM-DP1901-TRACEABILITY-20261230",
+      "title": "Ref. 21 / Ref. 24 — what act explains the association?",
+      "language": "es-with-en-reader-caption",
+      "edition": "UNCHANGED_USER_SUPPLIED_ORIGINAL",
+      "publication_status": "PREPARED_FOR_PUBLICATION_WITH_CONTEXTUAL_DISCLOSURE",
+      "satire_compliance_id": "PD-SAT-DP1901-TRACEABILITY-20261230",
+      "web_file": "PD-DMA-0016-PAGE-ES^",
+      "web_file_en": "PD-DMA-0016-PAGE-EN^",
+      "image_file": "PD-DMA-0016^",
+      "sources": [
+        "SRC-DP1901-METAPHOR-20261230"
+      ],
+      "correction_control": "Original image unchanged; canonical ES/EN disclosure and evidentiary limits are adjacent on the readers. The image is not a formal evidentiary annex."
+    },
+    {
+      "reference": "PD-DMA-0017",
+      "family_id": "PD-DMA-FAM-DP1901-INSTITUTIONAL-MAP-20261230",
+      "title": "Institutional structure, documentary routes and control points — conceptual map",
+      "language": "es-with-en-reader-caption",
+      "edition": "UNCHANGED_USER_SUPPLIED_ORIGINAL",
+      "publication_status": "PREPARED_FOR_PUBLICATION_WITH_CONTEXTUAL_DISCLOSURE",
+      "web_file": "PD-DMA-0017^",
+      "context_readers": {
+        "es": "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+        "en": "en/dp-1901-eg745-cross-institutional-coordination/index.html"
+      },
+      "sources": [
+        "SRC-DP1901-INSTITUTIONAL-MAP-20261230"
+      ],
+      "correction_control": "Original image unchanged. Adjacent captions identify AI-generated conceptual architecture and qualify the internal verified-structure and documented-flow wording; each connection requires its own documentary record."
     }
   ],
   "files": [
@@ -1110,6 +1171,96 @@
       "publication_status": "PREPARED_FOR_PUBLICATION",
       "current_public_representation": true,
       "predecessor_reference": "PD-DMA-0015-ES-PAGE-V2^"
+    },
+    {
+      "reference": "PD-DMA-0016^",
+      "logical_asset": "PD-DMA-0016",
+      "role": "UNCHANGED_USER_SUPPLIED_ORIGINAL_ILLUSTRATION",
+      "repository_path": "assets/visuals/dp1901-20261230/ref21-ref24-metafora.png",
+      "public_url": "/assets/visuals/dp1901-20261230/ref21-ref24-metafora.png",
+      "mime": "image/png",
+      "width_px": 1491,
+      "height_px": 1055,
+      "bytes": 2798333,
+      "sha256": "7b579083e144d4ae9e029c1d36a0ab0f405a05794f168c8224b4434ecfb3bfad",
+      "repository_mirror": true,
+      "publication_status": "PREPARED_FOR_PUBLICATION_WITH_CONTEXTUAL_DISCLOSURE",
+      "factual_evidential_status": "RHETORICAL_METAPHOR_OR_DOUBLE_MEANING",
+      "provenance": "User-supplied original image; complete bytes preserved without crop, compression, redrawing or relabelling.",
+      "generation_method": "USER_SUPPLIED_ILLUSTRATION_GENERATION_METHOD_NOT_INDEPENDENTLY_AUTHENTICATED",
+      "transformation": "NONE",
+      "context_readers": {
+        "es": "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+        "en": "en/dp-1901-eg745-cross-institutional-coordination/index.html"
+      },
+      "required_context": "Display with the adjacent bilingual explanation and evidence limits. Original image labels do not certify every route, location, receipt, association, decision or mental state.",
+      "source_refs": [
+        "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+        "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json",
+        "publication-manifests/PD-DP1901-P0-20261230-V1.json"
+      ],
+      "control_date": "2026-12-30"
+    },
+    {
+      "reference": "PD-DMA-0017^",
+      "logical_asset": "PD-DMA-0017",
+      "role": "UNCHANGED_USER_SUPPLIED_ORIGINAL_ILLUSTRATION",
+      "repository_path": "assets/visuals/dp1901-20261230/mapa-institucional.png",
+      "public_url": "/assets/visuals/dp1901-20261230/mapa-institucional.png",
+      "mime": "image/png",
+      "width_px": 1491,
+      "height_px": 1055,
+      "bytes": 2444189,
+      "sha256": "a1ebf162d0bf68328c14d789e0b997379ee65b59d064e47a398b41181b0436fa",
+      "repository_mirror": true,
+      "publication_status": "PREPARED_FOR_PUBLICATION_WITH_CONTEXTUAL_DISCLOSURE",
+      "factual_evidential_status": "CONCEPTUAL_INSTITUTIONAL_ILLUSTRATION",
+      "provenance": "User-supplied original image; complete bytes preserved without crop, compression, redrawing or relabelling.",
+      "generation_method": "AI_GENERATED_CONCEPTUAL_BUILDING_AS_IDENTIFIED_IN_PUBLIC_CAPTION",
+      "transformation": "NONE",
+      "context_readers": {
+        "es": "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+        "en": "en/dp-1901-eg745-cross-institutional-coordination/index.html"
+      },
+      "required_context": "Display with the adjacent bilingual explanation and evidence limits. Original image labels do not certify every route, location, receipt, association, decision or mental state.",
+      "source_refs": [
+        "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+        "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json",
+        "publication-manifests/PD-DP1901-P0-20261230-V1.json"
+      ],
+      "control_date": "2026-12-30"
+    },
+    {
+      "reference": "PD-DMA-0016-PAGE-ES^",
+      "logical_asset": "PD-DMA-0016",
+      "role": "CONTEXTUAL_BILINGUAL_READER_ES",
+      "language": "es",
+      "repository_path": "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+      "public_url": "/es/dp-1901-eg745-coordinacion-interinstitucional/",
+      "mime": "text/html",
+      "bytes": 23934,
+      "sha256": "2f7bdf2e2e147c1f89b9849db24fb227c7cf00a1d708fa15b1b4ea63c2c11d8b",
+      "repository_mirror": true,
+      "publication_status": "PREPARED_FOR_PUBLICATION",
+      "current_public_representation": true,
+      "control_date": "2026-12-30",
+      "required_disclosure": "CARICATURA / REPRESENTACIÓN SATÍRICA — NO ES UN ANUNCIO REAL"
+    },
+    {
+      "reference": "PD-DMA-0016-PAGE-EN^",
+      "logical_asset": "PD-DMA-0016",
+      "role": "CONTEXTUAL_BILINGUAL_READER_EN",
+      "language": "en",
+      "repository_path": "en/dp-1901-eg745-cross-institutional-coordination/index.html",
+      "public_url": "/en/dp-1901-eg745-cross-institutional-coordination/",
+      "mime": "text/html",
+      "bytes": 23153,
+      "sha256": "91e44ca754457201fa9b9f700f615438bfc32374a6ce7fdae09ca499edb9d778",
+      "repository_mirror": true,
+      "publication_status": "PREPARED_FOR_PUBLICATION",
+      "current_public_representation": true,
+      "control_date": "2026-12-30",
+      "required_disclosure": "SATIRICAL / CARICATURE REPRESENTATION — NOT A REAL ADVERTISEMENT"
     }
   ],
   "public_routes": {

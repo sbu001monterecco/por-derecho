@@ -1,0 +1,114 @@
+{
+  "id": "PD-DP1901-TRAZABILIDAD-PUBLIC-20261230-V1",
+  "title": "DP 1901/2026 · Trazabilidad e intereses económicos",
+  "edition": "Public explanatory derivative, version 1",
+  "date": "2026-12-30",
+  "language": "es",
+  "status": "DRAFT_NOT_FILED",
+  "signature": "none; explanatory annex",
+  "page_formats": {
+    "1-5,8": "A4 portrait",
+    "6-7": "A3 landscape, full original images without resampling"
+  },
+  "p0_use": {
+    "scope": "Selected and adapted material, not the complete P0",
+    "edition_pages": 550,
+    "source_pages": [
+      543,
+      544,
+      545,
+      546,
+      549,
+      550
+    ],
+    "source_sha256": "26d1eb2c7af218a886ffb9d98ea1ab4e63c10abc6010941eee3c53f9c34202a1",
+    "original_preserved": true
+  },
+  "files": [
+    {
+      "filename": "DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.pdf",
+      "bytes": 7923822,
+      "sha256": "d876d9bf579020df2a9244333c09429afee8815399e6c336ac53c03edaa6da03"
+    },
+    {
+      "filename": "DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+      "bytes": 16237,
+      "sha256": "94729c6f2af44de3c830492c30086e3bddd99d34a05659c9bac713080c7fb210"
+    },
+    {
+      "filename": "mapa-institucional.png",
+      "bytes": 2444189,
+      "sha256": "a1ebf162d0bf68328c14d789e0b997379ee65b59d064e47a398b41181b0436fa"
+    },
+    {
+      "filename": "ref21-ref24-metafora.png",
+      "bytes": 2798333,
+      "sha256": "7b579083e144d4ae9e029c1d36a0ab0f405a05794f168c8224b4434ecfb3bfad"
+    }
+  ],
+  "images": [
+    {
+      "pdf_page": 6,
+      "filename": "mapa-institucional.png",
+      "width": 1491,
+      "height": 1055,
+      "rgb_pixel_match": true,
+      "original_bytes_match": true
+    },
+    {
+      "pdf_page": 7,
+      "filename": "ref21-ref24-metafora.png",
+      "width": 1491,
+      "height": 1055,
+      "rgb_pixel_match": true,
+      "original_bytes_match": true
+    }
+  ],
+  "public_changes": [
+    "New explanatory structure and pagination; public draft labels.",
+    "One reference to private legal advice omitted.",
+    "Private working links and identifiers excluded.",
+    "Both supplied illustrations reproduced completely and unchanged, with external qualification captions.",
+    "Public reading links and preservation manifest added.",
+    "Page 7 adds the exact visible satire disclosure and non-authorship statement outside the unchanged original image; the existing caption is retained."
+  ],
+  "satire_disclosure": {
+    "page": 7,
+    "visible_lines": [
+      "CARICATURA / REPRESENTACIÓN SATÍRICA — NO ES UN ANUNCIO REAL",
+      "No es una comunicación de los órganos representados."
+    ],
+    "source": ".github/governance/SATIRE_CARICATURE_SPOOF_PUBLICATION_STANDARD_ES_EN.md",
+    "original_image_unchanged": true,
+    "existing_caption_retained": true
+  },
+  "limitations": [
+    "Allegations are attributed and require individual proof.",
+    "No filing, dispatch, admission, reopening or deadline calculation is established by this document.",
+    "Image labels and arrows are illustrative, not independent proof of receipt, transfer, powers or intent.",
+    "Historical Band 2 page 24 count remains preserved; aggregate correction D04 controls: 21 calculation rows.",
+    "GitLab update deployment is pending; platform publication status is verified separately."
+  ],
+  "related_readers": [
+    {
+      "label": "DP 1901 / EG745: coordinación y trazabilidad",
+      "url": "https://sbu001monterecco.github.io/por-derecho/es/dp-1901-eg745-coordinacion-interinstitucional/"
+    },
+    {
+      "label": "EG54 / TSJC: organización, documentos y borradores",
+      "url": "https://sbu001monterecco.github.io/por-derecho/es/tsj-canarias-organigrama/"
+    },
+    {
+      "label": "Sun Park: derechos y edición pública P0 R16",
+      "url": "https://sbu001monterecco.github.io/por-derecho/es/derechos-sun-park/#p0-current-public"
+    },
+    {
+      "label": "Band 2: lectura y originales preservados",
+      "url": "https://sbu001monterecco.github.io/por-derecho/es/sun-park-banda-2/"
+    },
+    {
+      "label": "GitLab: lector institucional existente; actualización de 30 XII pendiente",
+      "url": "https://por-derecho-setup-or-gitlab-setup-c2b10f.gitlab.io/por-derecho-setup-or-gitlab-setup/es/registros-institucionales/"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-DP1901-P0-20261230-V1",
+  "owner": "Por Derecho",
+  "control_date": "2026-12-30",
+  "current_state": "PREPARED_PENDING_MERGE",
+  "state_scope": "Immutable preparation snapshot; merge, deployment and live verification are evidenced separately by platform release receipts, not inferred from this file.",
+  "title": "Common DP1901 chronology, economic categories and differentiated actions; selected P0 material",
+  "authorization": {
+    "scope": "Owner instruction of30December2026 to update GitHub, GitLab and relevant landing pages, using P0 in whole or part.",
+    "public_derivatives_only": true,
+    "filing_or_sending": false,
+    "originals_preserved": true
+  },
+  "host": "GitHub",
+  "source_base_sha": "616fe03aeb9be67ccc267e1da81a5dbc7411a0fb",
+  "expected_routes": {
+    "es": [
+      "es/derechos-sun-park/index.html",
+      "es/dp-1901-eg745-coordinacion-interinstitucional/index.html",
+      "es/registros-institucionales/index.html",
+      "es/registros-redsara-age-y-respuestas-autoridades/index.html",
+      "es/tsj-canarias-exp-gub-38-2026/index.html",
+      "es/tsj-canarias-organigrama/index.html"
+    ],
+    "en": [
+      "en/canary-islands-high-court-organisation/index.html",
+      "en/dp-1901-eg745-cross-institutional-coordination/index.html",
+      "en/institutional-records/index.html",
+      "en/red-sara-age-filings-authority-responses/index.html",
+      "en/sun-park-rights/index.html",
+      "en/tsj-canarias-exp-gub-38-2026/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md",
+    "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.pdf",
+    "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json",
+    "assets/visuals/dp1901-20261230/mapa-institucional.png",
+    "assets/visuals/dp1901-20261230/ref21-ref24-metafora.png",
+    "data/digital-media-asset-register-v1.json",
+    "data/satire-publication-compliance-v1.json"
+  ],
+  "p0_selection": {
+    "edition_pages": 550,
+    "selected_pages": [
+      543,
+      544,
+      545,
+      546,
+      549,
+      550
+    ],
+    "source_sha256": "26d1eb2c7af218a886ffb9d98ea1ab4e63c10abc6010941eee3c53f9c34202a1",
+    "public_R16_pointer_unchanged": true
+  },
+  "filing_status": "EXPLANATORY PUBLIC DERIVATIVE; FIVE EG54 DRAFTS NOT FILED; NO NEW DISPATCH OR FILING",
+  "release_critical_sha256": {
+    "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.md": "94729c6f2af44de3c830492c30086e3bddd99d34a05659c9bac713080c7fb210",
+    "assets/documents/dp1901/20261230-v1/DP1901_Anexo_trazabilidad_e_intereses_PUBLICO_V1.pdf": "d876d9bf579020df2a9244333c09429afee8815399e6c336ac53c03edaa6da03",
+    "assets/documents/dp1901/20261230-v1/DP1901_Publication_Manifest_V1_20261230.json": "4ed0227bbb7ce9e800194b1fe174167cd05217257517e7898aa41f3ac8442762",
+    "assets/visuals/dp1901-20261230/mapa-institucional.png": "a1ebf162d0bf68328c14d789e0b997379ee65b59d064e47a398b41181b0436fa",
+    "assets/visuals/dp1901-20261230/ref21-ref24-metafora.png": "7b579083e144d4ae9e029c1d36a0ab0f405a05794f168c8224b4434ecfb3bfad",
+    "data/digital-media-asset-register-v1.json": "f43af6538cf0625366919ffbdef963f335301b148a2e5313161eec066d9c51a0",
+    "data/satire-publication-compliance-v1.json": "eb280e08a8914817395d9daa193500da76ff5fbffd41cee612144e74d2d3ca52",
+    "en/canary-islands-high-court-organisation/index.html": "5feddb4275b5417b78518683bc5f3beb0455d7d82c6c0d54d8699e2d945b32d3",
+    "en/dp-1901-eg745-cross-institutional-coordination/index.html": "91e44ca754457201fa9b9f700f615438bfc32374a6ce7fdae09ca499edb9d778",
+    "en/institutional-records/index.html": "205a555d2671e7dd8d198bac9ceff27cc4b1e9985b23b22460817e3ff5e4d99e",
+    "en/red-sara-age-filings-authority-responses/index.html": "030acb3832f8e9b81d779beb4d47de233404fcbd4dc4706a3405254eb373c039",
+    "en/sun-park-rights/index.html": "f3c1f9c45808d2d1e747b111ac5012a58f50406cbab60ce1d4da3c0f3676dbb9",
+    "en/tsj-canarias-exp-gub-38-2026/index.html": "4245cf6d22045614364b188f1b1705f12980fa1aeaf9c4bf4799075053f6ea8d",
+    "es/derechos-sun-park/index.html": "89f553eebe259a52145c6e6ea2d7cb06a929e94ec75ab4119154fd6bd880bfdc",
+    "es/dp-1901-eg745-coordinacion-interinstitucional/index.html": "2f7bdf2e2e147c1f89b9849db24fb227c7cf00a1d708fa15b1b4ea63c2c11d8b",
+    "es/registros-institucionales/index.html": "3c5a9543ab190908e4ab840c288d2795704b19bf502584aff1422e12d3ffd367",
+    "es/registros-redsara-age-y-respuestas-autoridades/index.html": "e96968539725c246ad42cc9f8f8cab5d78a80ccfcb46880e28f9b806cb4ca1b6",
+    "es/tsj-canarias-exp-gub-38-2026/index.html": "b86e550087d10212929a778d80cdebe42e8897eb21e1a4a0423a252589e70190",
+    "es/tsj-canarias-organigrama/index.html": "6938db69a960b88c0dd91a4ea0e7c410357a5f631f04c5f768b8fb51bc676748"
+  },
+  "preservation": {
+    "existing_html": "Additive sections only; exact originals recoverable by removing the recorded additions. GitLab new routes identified separately.",
+    "original_visual_files": "Both original1491x1055PNG files unchanged, with sourcebytehashes in the derivative manifest.",
+    "prior_publication_manifests": "Unchanged; observations below are later evidence, not overwritten history."
+  },
+  "prior_release_observation": {
+    "publication_id": "PD-TSJC-EG54-REVIEW-PUBLIC-20261230-V2",
+    "github_main": "616fe03aeb9be67ccc267e1da81a5dbc7411a0fb",
+    "github_pages_run": 52779963159,
+    "github_pages_conclusion": "success",
+    "gitlab_mr": 1078,
+    "gitlab_pipeline": 3264898922,
+    "gitlab_status": "failed",
+    "gitlab_failure_reason": "ci_quota_exceeded",
+    "qualification": "Pre-existing observation; does not establish this candidate deployed."
+  },
+  "proof_boundaries": [
+    "Allegations attributed; individual knowledge, powers, acts, causal link and benefit require evidence.",
+    "Manualdelivery is a partially favourable result; it is not substantive investigation of the allegations.",
+    "No established S1427reliance on29Julyreport or workers/creditors/publicfunds rationale for theaccess refusal.",
+    "Four economiccategories are not additive; D04has21calculationrows.",
+    "Illustrations are explanatory and do not authenticate arrows,joinder,receipt,destruction,concealmentorintent."
+  ],
+  "runtime_receipt_location": "https://github.com/sbu001monterecco/por-derecho/issues/1428"
+}
