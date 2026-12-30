@@ -1,0 +1,224 @@
+{
+  "schema": "por-derecho.institutional-role-projection.v1",
+  "as_of": "2026-12-30",
+  "scope": "TSJC and judicial-office organisation; bounded case register; public derivative, not an official directory",
+  "privacy": "Office, initials and verified existing reference only. No private identity map or source locator. Pseudonymisation is not anonymity.",
+  "roles": [
+    {
+      "key": "cgpj",
+      "entity": "E057",
+      "es": "Consejo General del Poder Judicial",
+      "en": "General Council of the Judiciary",
+      "basis": "LOPJ; gobierno judicial"
+    },
+    {
+      "key": "tsjc",
+      "entity": "E052",
+      "es": "Tribunal Superior de Justicia de Canarias",
+      "en": "High Court of Justice of the Canary Islands",
+      "basis": "LOPJ"
+    },
+    {
+      "key": "presidencia",
+      "initials": "JAF",
+      "ref": "PD-SP-P-0124",
+      "es": "Presidencia del Tribunal Superior de Justicia de Canarias",
+      "en": "Presidency of the High Court of Justice of the Canary Islands",
+      "basis": "Appointment decree of 8 July 2026; published 17 July 2026"
+    },
+    {
+      "key": "sala-gobierno",
+      "es": "Sala de Gobierno del TSJC",
+      "en": "Government Chamber of the High Court",
+      "basis": "LOPJ; judicial governance, not review of judgments"
+    },
+    {
+      "key": "sgaj",
+      "entity": "E054",
+      "es": "Secretaría General de la Administración de Justicia",
+      "en": "General Secretariat for the Administration of Justice",
+      "basis": "LOPJ art. 463"
+    },
+    {
+      "key": "secretaria-gobierno",
+      "entity": "E053",
+      "initials": "CVRF",
+      "ref": "PD-SP-P-0123",
+      "legacy": "P093",
+      "es": "Secretaría de Gobierno del Tribunal Superior de Justicia de Canarias",
+      "en": "Government Secretariat of the High Court of Justice of the Canary Islands",
+      "basis": "LOPJ arts. 464–465; appointment in 2024; role confirmed in 2026"
+    },
+    {
+      "key": "las-palmas",
+      "entity": "E055",
+      "initials": "AOC",
+      "ref_status": "pending existing identity reconciliation",
+      "es": "Secretaría de Coordinación Provincial de Las Palmas",
+      "en": "Provincial Coordination Secretariat of Las Palmas",
+      "basis": "LOPJ arts. 466–467; official office directory"
+    },
+    {
+      "key": "tenerife",
+      "initials": "CSA",
+      "ref_status": "pending existing identity reconciliation",
+      "es": "Secretaría de Coordinación Provincial de Santa Cruz de Tenerife",
+      "en": "Provincial Coordination Secretariat of Santa Cruz de Tenerife",
+      "basis": "LOPJ arts. 466–467; official office directory"
+    },
+    {
+      "key": "lanzarote-la-palma",
+      "initials": "MMC",
+      "ref_status": "pending existing identity reconciliation",
+      "es": "Secretaría de Coordinación Provincial de Lanzarote y La Palma",
+      "en": "Provincial Coordination Secretariat of Lanzarote and La Palma",
+      "basis": "LOPJ arts. 466–467; official office directory"
+    },
+    {
+      "key": "dgraj",
+      "entity": "E056",
+      "es": "Dirección General de Relaciones con la Administración de Justicia del Gobierno de Canarias",
+      "en": "Canary Government Directorate-General for Relations with the Administration of Justice",
+      "basis": "Canary administrative remit; Order 12 November 2025"
+    },
+    {
+      "key": "scg",
+      "es": "Servicio Común General de Las Palmas de Gran Canaria",
+      "en": "General Common Service of Las Palmas de Gran Canaria",
+      "basis": "Order 12 November 2025; SCG manual V.1 December 2025"
+    },
+    {
+      "key": "sct-ti",
+      "es": "Servicio Común de Tramitación del Tribunal de Instancia",
+      "en": "Common Processing Service of the Court of First Instance",
+      "basis": "Order 12 November 2025"
+    },
+    {
+      "key": "sct-ap",
+      "es": "Servicio Común de Tramitación de la Audiencia Provincial",
+      "en": "Common Processing Service of the Provincial Court",
+      "basis": "Order 12 November 2025"
+    },
+    {
+      "key": "sct-tsjc",
+      "es": "Servicio Común de Tramitación del TSJC",
+      "en": "Common Processing Service of the High Court",
+      "basis": "Order 12 November 2025"
+    },
+    {
+      "key": "sce",
+      "es": "Servicio Común de Ejecución",
+      "en": "Common Enforcement Service",
+      "basis": "Order 12 November 2025"
+    }
+  ],
+  "edges": [
+    {
+      "from": "sgaj",
+      "to": "secretaria-gobierno",
+      "type": "LAJ hierarchy",
+      "basis": "LOPJ 463–465"
+    },
+    {
+      "from": "secretaria-gobierno",
+      "to": "sala-gobierno",
+      "type": "secretarial function",
+      "basis": "LOPJ 464"
+    },
+    {
+      "from": "secretaria-gobierno",
+      "to": "las-palmas",
+      "type": "LAJ hierarchy",
+      "basis": "LOPJ 467"
+    },
+    {
+      "from": "secretaria-gobierno",
+      "to": "tenerife",
+      "type": "LAJ hierarchy",
+      "basis": "LOPJ 467"
+    },
+    {
+      "from": "secretaria-gobierno",
+      "to": "lanzarote-la-palma",
+      "type": "LAJ hierarchy",
+      "basis": "LOPJ 467"
+    },
+    {
+      "from": "dgraj",
+      "to": "scg",
+      "type": "administrative resources and organisational design",
+      "basis": "Order 12 November 2025"
+    },
+    {
+      "from": "las-palmas",
+      "to": "scg",
+      "type": "coordination of common services",
+      "basis": "LOPJ 467"
+    }
+  ],
+  "records": [
+    {
+      "key": "eg38",
+      "ref": "EXP. GUB. 38/2026",
+      "office": "E053",
+      "es": "Acuerdo de archivo comunicado el 20 de agosto de 2026; recurso de alzada presentado ese día. El resultado actual y su notificación deben verificarse.",
+      "en": "Archive agreement communicated on 20 August 2026; hierarchical appeal filed that day. Current outcome and service require verification.",
+      "status": "Historical documented act and filing"
+    },
+    {
+      "key": "eg54",
+      "ref": "EXP. GUB. 54/2026",
+      "office": "E053",
+      "es": "Acuerdo de 30 de diciembre de 2026: entrega del Manual del SCG V.1 (diciembre de 2025); denegación de las restantes pretensiones. El acuerdo indica recurso de alzada en un mes ante el superior jerárquico. No se presupone la fecha eficaz de notificación.",
+      "en": "Agreement of 30 December 2026: supply of SCG Manual V.1 (December 2025); other requests denied. The agreement states a one-month hierarchical appeal route. Effective notification date is not presumed.",
+      "status": "Document received; scope-limited summary"
+    },
+    {
+      "key": "inc3304",
+      "ref": "INC-3304-20261229",
+      "office": "E053",
+      "es": "Presentación registrada el 30 de diciembre de 2026; cuestión de funcionamiento y trazabilidad procesal. Resultado no verificado.",
+      "en": "Registration recorded on 30 December 2026; service-function and procedural traceability issue. Outcome not verified.",
+      "status": "Registration recorded"
+    },
+    {
+      "key": "inc421",
+      "ref": "INC-421-20261229",
+      "office": "E053",
+      "es": "Presentación registrada el 30 de diciembre de 2026; solicitud de comprobación de remisión y recepción. Resultado no verificado.",
+      "en": "Registration recorded on 30 December 2026; request to check transmission and receipt. Outcome not verified.",
+      "status": "Registration recorded"
+    }
+  ],
+  "coverage": {
+    "historical_secretariat": 8,
+    "historical_provincial_las_palmas": 5,
+    "additional_secretariat_registrations": 2,
+    "scope_note": "Bounded register review, not exhaustive correspondence or outcome census. The 13 historical rows are indexed privately with original filing, source and response links; two later registrations remain distinct. No individual reading or merits inferred."
+  },
+  "sources": [
+    {
+      "id": "LOPJ",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+      "es": "LOPJ — arts. 2, 463–467",
+      "en": "Organic Law of the Judiciary — arts. 2, 463–467"
+    },
+    {
+      "id": "LO1-2025",
+      "url": "https://www.boe.es/eli/es/lo/2025/01/02/1/con",
+      "es": "Ley Orgánica 1/2025",
+      "en": "Organic Law 1/2025"
+    },
+    {
+      "id": "BOC-3972",
+      "url": "https://www.gobiernodecanarias.org/boc/2025/233/3972.html",
+      "es": "Orden de 12 de noviembre de 2025 — BOC 233/3972",
+      "en": "Order of 12 November 2025 — BOC 233/3972"
+    }
+  ],
+  "limits": [
+    "Hierarchy, office, procedural function and jurisdiction are distinct.",
+    "No attribution of knowledge, intent or wrongdoing from position, registration, or adverse decision.",
+    "No assertion of complete historical coverage or current handling. Original source documents and direct identifiers remain in restricted custody."
+  ]
+}
