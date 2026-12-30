@@ -5,13 +5,14 @@
   "owner": "Por Derecho",
   "control_date": "2026-12-30",
   "current_state": "PREPARED_PENDING_MERGE",
-  "title": "CTCan coordinated follow-up: public draft and English web translation",
-  "source_base_sha": "0666a0155d15a8b6f70e3f1cf0c8fb9efb2205ba",
+  "title": "CTCan coordinated follow-up: filing evidenced; public Spanish text, preserved draft and English web translation",
+  "source_base_sha": "b3557228ed1a450317d6257695b41c7ad311eb52",
   "authorization": {
     "scope": "Current express owner instruction to publish the public draft on GitHub and GitLab now, marked BORRADOR / NO PRESENTADO, with English web translation.",
     "publish_public_derivative": true,
     "publish_private_originals": false,
-    "administrative_filing": false
+    "administrative_filing": false,
+    "filing_performed_by": "Applicant independently; original receipt subsequently provided. No filing by this publication process."
   },
   "expected_routes": {
     "es": [
@@ -33,7 +34,9 @@
     "draft-status",
     "draft-letter",
     "public-change-register",
-    "ctcan-draft-20261230"
+    "ctcan-draft-20261230",
+    "filed-status",
+    "filing-receipt"
   ],
   "preservation": {
     "all_prior_route_text_retained": true,
@@ -48,15 +51,25 @@
     "Full personal identity replaced by initials and verified existing PD-SP-P-0001.",
     "NIE, contact email, signature, REGAGE numbers, ENI identifiers, object fingerprints and technical ZIP designation withheld.",
     "Descriptive aliases retain relationships; originals, ten annexes and electronic signature containers remain private.",
-    "English web translation separate from operative Spanish recipient draft."
+    "English web translation separate from operative Spanish recipient draft.",
+    "Receipt address, locality, alert settings, registry number and validation fingerprint withheld; original receipt held privately."
   ],
   "release_critical_sha256": {
-    "es/comisionado-seguimiento-1395-1396-1397-20261230/index.html": "e7db80dcb33d62c402cafe22c5230747d07a701a90e133b255b9a7d4281d269b",
-    "en/transparency-commissioner-follow-up-1395-1396-1397-20261230/index.html": "efd81864096b1e63e1f35c81a6e84a5a7e553cde88e7e8dbe9e50e2909b641f7",
-    "es/por-derecho/transparencia/index.html": "f2ff791727ab5b710f012da9553984003c8ee9d0d5e000a80d2fd51114db3643",
-    "en/por-derecho/transparency/index.html": "22ec12273b419ff7d35aee311f186e83ae1c7c78257a0ea7560a8fa006ebfde7"
+    "es/comisionado-seguimiento-1395-1396-1397-20261230/index.html": "4e216d5abb822a80fa55083303af2e92f03c76d64976666957362758894a3279",
+    "en/transparency-commissioner-follow-up-1395-1396-1397-20261230/index.html": "6907d1adf5592064c73307bcfd78d75b3fa37f73e0a40ee618e2bf63e51394ea",
+    "es/por-derecho/transparencia/index.html": "faa4c8918eab7c9b3a29b68f4d347db32f9810d8c3a5a57f7fa5abc414471852",
+    "en/por-derecho/transparency/index.html": "2f087e58d792be40f9bd9162e4ca7767672c05486075f09489816a9ca2debf82"
   },
   "live_verification_evidence": {
     "status": "NOT_YET_DEPLOYED"
+  },
+  "filing_status": {
+    "status": "REGISTRY_SUBMISSION_EVIDENCED",
+    "presentation_as_on_receipt": "2026-12-30 14:22:41",
+    "registration_as_on_receipt": "2026-12-30 14:22:50",
+    "receipt_original_private": true,
+    "bundle_sha512_exact_match": true,
+    "admission_or_reopening_established": false,
+    "original_draft_preserved_in_history": true
   }
 }
