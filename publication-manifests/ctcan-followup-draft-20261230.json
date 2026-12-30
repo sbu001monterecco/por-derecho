@@ -1,0 +1,62 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-CTCAN-1395-1396-1397-20261230-01/PUBLIC-v1",
+  "owner": "Por Derecho",
+  "control_date": "2026-12-30",
+  "current_state": "PREPARED_PENDING_MERGE",
+  "title": "CTCan coordinated follow-up: public draft and English web translation",
+  "source_base_sha": "0666a0155d15a8b6f70e3f1cf0c8fb9efb2205ba",
+  "authorization": {
+    "scope": "Current express owner instruction to publish the public draft on GitHub and GitLab now, marked BORRADOR / NO PRESENTADO, with English web translation.",
+    "publish_public_derivative": true,
+    "publish_private_originals": false,
+    "administrative_filing": false
+  },
+  "expected_routes": {
+    "es": [
+      "es/comisionado-seguimiento-1395-1396-1397-20261230/index.html",
+      "es/por-derecho/transparencia/index.html"
+    ],
+    "en": [
+      "en/transparency-commissioner-follow-up-1395-1396-1397-20261230/index.html",
+      "en/por-derecho/transparency/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "es/comisionado-seguimiento-1395-1396-1397-20261230/index.html",
+    "en/transparency-commissioner-follow-up-1395-1396-1397-20261230/index.html",
+    "es/por-derecho/transparencia/index.html",
+    "en/por-derecho/transparency/index.html"
+  ],
+  "live_markers": [
+    "draft-status",
+    "draft-letter",
+    "public-change-register",
+    "ctcan-draft-20261230"
+  ],
+  "preservation": {
+    "all_prior_route_text_retained": true,
+    "unchanged_prior_text_sha256": {
+      "es/por-derecho/transparencia/index.html": "81c318bd0dbbc7707367f337d84d53a0d9e508747ebf0023372de2a167026a81",
+      "en/por-derecho/transparency/index.html": "f3aa48e947afcaae6cff3c1186718feb5d7e17b5e084d3f050e834475e02adb2"
+    },
+    "private_originals_unchanged": true,
+    "private_filing_bundle_sha256": "84a1a95aa22bccfd7e5d3b4426431d32c47b396ba1ca0301a12eab36e7403b29"
+  },
+  "public_privacy_changes": [
+    "Full personal identity replaced by initials and verified existing PD-SP-P-0001.",
+    "NIE, contact email, signature, REGAGE numbers, ENI identifiers, object fingerprints and technical ZIP designation withheld.",
+    "Descriptive aliases retain relationships; originals, ten annexes and electronic signature containers remain private.",
+    "English web translation separate from operative Spanish recipient draft."
+  ],
+  "release_critical_sha256": {
+    "es/comisionado-seguimiento-1395-1396-1397-20261230/index.html": "e7db80dcb33d62c402cafe22c5230747d07a701a90e133b255b9a7d4281d269b",
+    "en/transparency-commissioner-follow-up-1395-1396-1397-20261230/index.html": "efd81864096b1e63e1f35c81a6e84a5a7e553cde88e7e8dbe9e50e2909b641f7",
+    "es/por-derecho/transparencia/index.html": "f2ff791727ab5b710f012da9553984003c8ee9d0d5e000a80d2fd51114db3643",
+    "en/por-derecho/transparency/index.html": "22ec12273b419ff7d35aee311f186e83ae1c7c78257a0ea7560a8fa006ebfde7"
+  },
+  "live_verification_evidence": {
+    "status": "NOT_YET_DEPLOYED"
+  }
+}
