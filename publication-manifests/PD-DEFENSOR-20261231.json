@@ -6,8 +6,8 @@
   "control_date": "2026-12-31",
   "current_state": "DRAFT",
   "title": "Defensor del Pueblo · Carta abierta / Spanish Ombudsman · Open letter",
-  "source_base_sha": "82838e16f8040434f53ac4582020e3d5941d9fee",
-  "head_branch": "pd-defensor-canarias-20261231",
+  "source_base_sha": "1f251dfabd07b6d77f690e98b5443bcccb71ea53",
+  "head_branch": "pd-defensor-mobile-20261231",
   "authorization": {
     "repository_and_website_publication": true,
     "scope": "Bilingual public reading edition, reciprocal navigation and response register",
@@ -65,7 +65,7 @@
     "No change to the original submissions or judicial time limits."
   ],
   "sha256": {
-    "assets/defensor-20261231.css": "0053ea83dc9bf332629c6b1dc9184a2caeeab69d0b2c5d0358ef7eea4f10a76f",
+    "assets/defensor-20261231.css": "af9c9170f28e2d027c45e2214044189373a180068baa965f19d04459ed167a92",
     "es/defensor-del-pueblo/index.html": "dfbe69702a4e47bed4606ffcc28af267fbce1e2ee488f0b961f455a45a70c5af",
     "es/registros-institucionales/index.html": "c541d2d80818305240fd9036a9ef02a9778bb446f71283638dd0ba0d29449257",
     "es/autoridades-deberes-recuperacion-activos/index.html": "73c6b1b12c90745ec8ac38dc1aa411a6cb9a58c6eee70c205d35912eef7ccf92",
