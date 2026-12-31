@@ -2,7 +2,7 @@
   "schema": "por-derecho.publication-runtime.v1",
   "fence": 110,
   "owner": "2298:1fd018311045b7d6c0e101f5f09f9e7a72134c58",
-  "phase": "DEPLOYED",
+  "phase": "VERIFIED_FOR_SCOPE",
   "pr": 2298,
   "base_sha": "82838e16f8040434f53ac4582020e3d5941d9fee",
   "candidate_sha": "1fd018311045b7d6c0e101f5f09f9e7a72134c58",
@@ -6283,6 +6283,222 @@
       ],
       "pending": [],
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+    },
+    {
+      "pr": 2298,
+      "candidate_sha": "1fd018311045b7d6c0e101f5f09f9e7a72134c58",
+      "at": "2026-12-31T17:10:47.269041Z",
+      "merge_sha": "1f251dfabd07b6d77f690e98b5443bcccb71ea53",
+      "pages_run_id": 53005568390,
+      "exact_matches": [
+        {
+          "path": "assets/data/unitary-route-registry-sync-20260819.json",
+          "sha256": "0dee7243dd47514a62453a0103a63c23ac8aa3b371aea72ae6e412df60f5bad4",
+          "bytes": 12708
+        },
+        {
+          "path": "assets/defensor-20261231.css",
+          "sha256": "0053ea83dc9bf332629c6b1dc9184a2caeeab69d0b2c5d0358ef7eea4f10a76f",
+          "bytes": 9167
+        },
+        {
+          "path": "en/asset-recovery-situation-room/index.html",
+          "sha256": "52d0b4afdde0cb48c71b60172de8063a606a127acc8b7f6b82c43acc91703649",
+          "bytes": 21636
+        },
+        {
+          "path": "en/authorities-duties-asset-recovery/index.html",
+          "sha256": "7ad9b340df98fc6c7f705325c15bc8b1ae7d0b375d788c7f13a437e4371a0ba5",
+          "bytes": 95291
+        },
+        {
+          "path": "en/aweswell-limited/index.html",
+          "sha256": "652d3d4311f2706cf6d841414f5f40b260582cbaa7691b100f20d1afc61351ac",
+          "bytes": 24001
+        },
+        {
+          "path": "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+          "sha256": "56adaaa889c348ce0bdb5d24a1cc1298f8b2fb7e28b15571f92aadae16e31f55",
+          "bytes": 41488
+        },
+        {
+          "path": "en/cgpj-open-letter-20261223/index.html",
+          "sha256": "fc40f9cc42c91ce894a605720997404efab58c22d0949888856ca7f186cf9073",
+          "bytes": 8848
+        },
+        {
+          "path": "en/index.html",
+          "sha256": "6fc7dcf9719c287b1fe584816381d1f1224af4d760388b774bbfee874380ecfd",
+          "bytes": 287939
+        },
+        {
+          "path": "en/institutional-atlas/index.html",
+          "sha256": "6aab167165bc656f226f8166b1f58aea884f74c68336871015fdade273293e1c",
+          "bytes": 8808
+        },
+        {
+          "path": "en/institutional-records/index.html",
+          "sha256": "4190b3b74b9638e2321bb8490d69a8acdd9feaacbfbde52b5d1bbbc611789628",
+          "bytes": 152837
+        },
+        {
+          "path": "en/institutionalisation-chain-ric-eu-incentives/index.html",
+          "sha256": "6e4d29eb8b1848acc3d9a7a5287da523d480f537294ffc02546b98ed2acfe1b4",
+          "bytes": 19872
+        },
+        {
+          "path": "en/matkator-extraconcursal-core/index.html",
+          "sha256": "06231597d5f9b7ec8e047e19df464d20efc5ee8c2bae7b81c659d822b6310660",
+          "bytes": 27592
+        },
+        {
+          "path": "en/public-prosecution-communications-proceedings/index.html",
+          "sha256": "d4d96020e2a866df84023f08e1a167242f7f8f1addcfffcda328b8bfac2db2fc",
+          "bytes": 33860
+        },
+        {
+          "path": "en/puzzle/index.html",
+          "sha256": "590709b157ee4e4812e5a1f8ef8c2948fc4cc1b568c11faf91c5adb4939a8308",
+          "bytes": 11225
+        },
+        {
+          "path": "en/regional-incentives-gc836-p06/index.html",
+          "sha256": "588240d5c19dac1131cab4ae4990d76afda18bc8528bb517535a334ef3b9abb8",
+          "bytes": 93927
+        },
+        {
+          "path": "en/search/index.html",
+          "sha256": "a153b10762972252ad2fdb3b3ffcbebebae35bbfed16fe101def02000ec09af8",
+          "bytes": 4016
+        },
+        {
+          "path": "en/spanish-ombudsman/index.html",
+          "sha256": "19fb5b7b659202fd976ae5c32751816ecdbff905360c6c72f06ef30e4fe3d913",
+          "bytes": 29567
+        },
+        {
+          "path": "en/sun-park-band-2/index.html",
+          "sha256": "e25892b803b91d36aec1fa238178cf7b22814bbb447515c8fe52dee7c0f4a91c",
+          "bytes": 50936
+        },
+        {
+          "path": "en/sun-park-rights/index.html",
+          "sha256": "dc1b1c45eae2c7e8f970246765ecfc9f27afaa5dc30a16b4de2757a0743f35a2",
+          "bytes": 304004
+        },
+        {
+          "path": "en/wall-of-harm/index.html",
+          "sha256": "902ef8dc9f40894e91c5e8f270b21ff7d5a85b17cca9e08b4c487d476c1e9c0f",
+          "bytes": 17518
+        },
+        {
+          "path": "en/yaiza-institutional-traceability/index.html",
+          "sha256": "e6c12cd41cb538ee82aa5c8dda471932e26e4ae465ba07bef180caa6a196006f",
+          "bytes": 2718
+        },
+        {
+          "path": "es/atlas-institucional/index.html",
+          "sha256": "0d4c49de8c3333b39eb745c3dbe86955d19296991b6439da415cc548483cf074",
+          "bytes": 9039
+        },
+        {
+          "path": "es/autoridades-deberes-recuperacion-activos/index.html",
+          "sha256": "73c6b1b12c90745ec8ac38dc1aa411a6cb9a58c6eee70c205d35912eef7ccf92",
+          "bytes": 95626
+        },
+        {
+          "path": "es/aweswell-limited/index.html",
+          "sha256": "766c33785015d53365a31d5ac5a7892aa51d65de1542f0dd8150f6a239258c33",
+          "bytes": 25351
+        },
+        {
+          "path": "es/buscar/index.html",
+          "sha256": "92d5016c5147be7399c2a67e8d3c0f480eb0b58620bd6354523384ce2fea51db",
+          "bytes": 4154
+        },
+        {
+          "path": "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html",
+          "sha256": "bc87efc7e5bd2094ab0bbdb91c828aba616056ceffb0da5578d213093efd5978",
+          "bytes": 29440
+        },
+        {
+          "path": "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+          "sha256": "5c458c2c4251a31027a3319e08830b8c4f78bfa331bdd617ef1cb782fb9760b0",
+          "bytes": 42363
+        },
+        {
+          "path": "es/cgpj-carta-abierta-20261223/index.html",
+          "sha256": "a08f02b9e892e69d112fbe842135019d078efaa9bbe8114e31b7a423346ec008",
+          "bytes": 9260
+        },
+        {
+          "path": "es/defensor-del-pueblo/index.html",
+          "sha256": "dfbe69702a4e47bed4606ffcc28af267fbce1e2ee488f0b961f455a45a70c5af",
+          "bytes": 30945
+        },
+        {
+          "path": "es/derechos-sun-park/index.html",
+          "sha256": "f20512e0758d475c3ed2f74fcbd5db0737656cf464eaf42cb3b2cc48497f7836",
+          "bytes": 311450
+        },
+        {
+          "path": "es/fiscalia-comunicaciones-procedimientos/index.html",
+          "sha256": "67b8033a1cdbb1fea8cf3f89370c309df17855a4bb85f96dde88b1b9ec95d2ad",
+          "bytes": 34760
+        },
+        {
+          "path": "es/incentivos-regionales-gc836-p06/index.html",
+          "sha256": "c4009182b221ec23ddbe85ffeb10b11a2759097e01e65d66c150e308108ca9af",
+          "bytes": 97365
+        },
+        {
+          "path": "es/index.html",
+          "sha256": "53bec0751518460c2c598bb66c3235bc69991c46f2f70ee7d07206169b0e428f",
+          "bytes": 299209
+        },
+        {
+          "path": "es/matkator-nucleo-extraconcursal/index.html",
+          "sha256": "d1b88a2b346e2f3d03477a76798d0e1f4d1ba4ff245f39b75759091795484d02",
+          "bytes": 42311
+        },
+        {
+          "path": "es/muro-del-dano/index.html",
+          "sha256": "9e40454152649bede0075f78e09453a6f4684aeb04b062923508fd6162f4f0fe",
+          "bytes": 18063
+        },
+        {
+          "path": "es/puzzle/index.html",
+          "sha256": "59de0fb06fe38bee8cc85153876c5c55d7948e194430af041f23bfbf7510f8ff",
+          "bytes": 11267
+        },
+        {
+          "path": "es/registros-institucionales/index.html",
+          "sha256": "c541d2d80818305240fd9036a9ef02a9778bb446f71283638dd0ba0d29449257",
+          "bytes": 155760
+        },
+        {
+          "path": "es/sala-situacion-recuperacion-activos/index.html",
+          "sha256": "6e040e77f4faddd90293efad880a698204fface758b086a7a7d449a9aeec2c63",
+          "bytes": 22534
+        },
+        {
+          "path": "es/sun-park-banda-2/index.html",
+          "sha256": "f4f650f4218d245a20090e93e9aa3153d5cc693e21f9c7bb0f8eaff8ecdd8c24",
+          "bytes": 51824
+        },
+        {
+          "path": "es/yaiza-trazabilidad-institucional/index.html",
+          "sha256": "b3eec7a091bc5ee36fbaddab96cf19427c31480bbf3148cc626028cfca066dda",
+          "bytes": 4064
+        },
+        {
+          "path": "publication-manifests/PD-DEFENSOR-20261231.json",
+          "sha256": "f007cf4ea1a409393992d06bd4c469f3bb1dbdecc3d537b8371c590071060b60",
+          "bytes": 7567
+        }
+      ],
+      "pending": [],
+      "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
   "checkpoints": [
@@ -6325,7 +6541,224 @@
         "pages_run_id": 53005568390,
         "merge_sha": "1f251dfabd07b6d77f690e98b5443bcccb71ea53"
       }
+    },
+    {
+      "phase": "VERIFIED_FOR_SCOPE",
+      "at": "2026-12-31T17:10:47.268971Z",
+      "evidence": {
+        "merge_sha": "1f251dfabd07b6d77f690e98b5443bcccb71ea53",
+        "pages_run_id": 53005568390,
+        "exact_matches": [
+          {
+            "path": "assets/data/unitary-route-registry-sync-20260819.json",
+            "sha256": "0dee7243dd47514a62453a0103a63c23ac8aa3b371aea72ae6e412df60f5bad4",
+            "bytes": 12708
+          },
+          {
+            "path": "assets/defensor-20261231.css",
+            "sha256": "0053ea83dc9bf332629c6b1dc9184a2caeeab69d0b2c5d0358ef7eea4f10a76f",
+            "bytes": 9167
+          },
+          {
+            "path": "en/asset-recovery-situation-room/index.html",
+            "sha256": "52d0b4afdde0cb48c71b60172de8063a606a127acc8b7f6b82c43acc91703649",
+            "bytes": 21636
+          },
+          {
+            "path": "en/authorities-duties-asset-recovery/index.html",
+            "sha256": "7ad9b340df98fc6c7f705325c15bc8b1ae7d0b375d788c7f13a437e4371a0ba5",
+            "bytes": 95291
+          },
+          {
+            "path": "en/aweswell-limited/index.html",
+            "sha256": "652d3d4311f2706cf6d841414f5f40b260582cbaa7691b100f20d1afc61351ac",
+            "bytes": 24001
+          },
+          {
+            "path": "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+            "sha256": "56adaaa889c348ce0bdb5d24a1cc1298f8b2fb7e28b15571f92aadae16e31f55",
+            "bytes": 41488
+          },
+          {
+            "path": "en/cgpj-open-letter-20261223/index.html",
+            "sha256": "fc40f9cc42c91ce894a605720997404efab58c22d0949888856ca7f186cf9073",
+            "bytes": 8848
+          },
+          {
+            "path": "en/index.html",
+            "sha256": "6fc7dcf9719c287b1fe584816381d1f1224af4d760388b774bbfee874380ecfd",
+            "bytes": 287939
+          },
+          {
+            "path": "en/institutional-atlas/index.html",
+            "sha256": "6aab167165bc656f226f8166b1f58aea884f74c68336871015fdade273293e1c",
+            "bytes": 8808
+          },
+          {
+            "path": "en/institutional-records/index.html",
+            "sha256": "4190b3b74b9638e2321bb8490d69a8acdd9feaacbfbde52b5d1bbbc611789628",
+            "bytes": 152837
+          },
+          {
+            "path": "en/institutionalisation-chain-ric-eu-incentives/index.html",
+            "sha256": "6e4d29eb8b1848acc3d9a7a5287da523d480f537294ffc02546b98ed2acfe1b4",
+            "bytes": 19872
+          },
+          {
+            "path": "en/matkator-extraconcursal-core/index.html",
+            "sha256": "06231597d5f9b7ec8e047e19df464d20efc5ee8c2bae7b81c659d822b6310660",
+            "bytes": 27592
+          },
+          {
+            "path": "en/public-prosecution-communications-proceedings/index.html",
+            "sha256": "d4d96020e2a866df84023f08e1a167242f7f8f1addcfffcda328b8bfac2db2fc",
+            "bytes": 33860
+          },
+          {
+            "path": "en/puzzle/index.html",
+            "sha256": "590709b157ee4e4812e5a1f8ef8c2948fc4cc1b568c11faf91c5adb4939a8308",
+            "bytes": 11225
+          },
+          {
+            "path": "en/regional-incentives-gc836-p06/index.html",
+            "sha256": "588240d5c19dac1131cab4ae4990d76afda18bc8528bb517535a334ef3b9abb8",
+            "bytes": 93927
+          },
+          {
+            "path": "en/search/index.html",
+            "sha256": "a153b10762972252ad2fdb3b3ffcbebebae35bbfed16fe101def02000ec09af8",
+            "bytes": 4016
+          },
+          {
+            "path": "en/spanish-ombudsman/index.html",
+            "sha256": "19fb5b7b659202fd976ae5c32751816ecdbff905360c6c72f06ef30e4fe3d913",
+            "bytes": 29567
+          },
+          {
+            "path": "en/sun-park-band-2/index.html",
+            "sha256": "e25892b803b91d36aec1fa238178cf7b22814bbb447515c8fe52dee7c0f4a91c",
+            "bytes": 50936
+          },
+          {
+            "path": "en/sun-park-rights/index.html",
+            "sha256": "dc1b1c45eae2c7e8f970246765ecfc9f27afaa5dc30a16b4de2757a0743f35a2",
+            "bytes": 304004
+          },
+          {
+            "path": "en/wall-of-harm/index.html",
+            "sha256": "902ef8dc9f40894e91c5e8f270b21ff7d5a85b17cca9e08b4c487d476c1e9c0f",
+            "bytes": 17518
+          },
+          {
+            "path": "en/yaiza-institutional-traceability/index.html",
+            "sha256": "e6c12cd41cb538ee82aa5c8dda471932e26e4ae465ba07bef180caa6a196006f",
+            "bytes": 2718
+          },
+          {
+            "path": "es/atlas-institucional/index.html",
+            "sha256": "0d4c49de8c3333b39eb745c3dbe86955d19296991b6439da415cc548483cf074",
+            "bytes": 9039
+          },
+          {
+            "path": "es/autoridades-deberes-recuperacion-activos/index.html",
+            "sha256": "73c6b1b12c90745ec8ac38dc1aa411a6cb9a58c6eee70c205d35912eef7ccf92",
+            "bytes": 95626
+          },
+          {
+            "path": "es/aweswell-limited/index.html",
+            "sha256": "766c33785015d53365a31d5ac5a7892aa51d65de1542f0dd8150f6a239258c33",
+            "bytes": 25351
+          },
+          {
+            "path": "es/buscar/index.html",
+            "sha256": "92d5016c5147be7399c2a67e8d3c0f480eb0b58620bd6354523384ce2fea51db",
+            "bytes": 4154
+          },
+          {
+            "path": "es/cadena-instrumentalizacion-ric-fondos-incentivos/index.html",
+            "sha256": "bc87efc7e5bd2094ab0bbdb91c828aba616056ceffb0da5578d213093efd5978",
+            "bytes": 29440
+          },
+          {
+            "path": "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+            "sha256": "5c458c2c4251a31027a3319e08830b8c4f78bfa331bdd617ef1cb782fb9760b0",
+            "bytes": 42363
+          },
+          {
+            "path": "es/cgpj-carta-abierta-20261223/index.html",
+            "sha256": "a08f02b9e892e69d112fbe842135019d078efaa9bbe8114e31b7a423346ec008",
+            "bytes": 9260
+          },
+          {
+            "path": "es/defensor-del-pueblo/index.html",
+            "sha256": "dfbe69702a4e47bed4606ffcc28af267fbce1e2ee488f0b961f455a45a70c5af",
+            "bytes": 30945
+          },
+          {
+            "path": "es/derechos-sun-park/index.html",
+            "sha256": "f20512e0758d475c3ed2f74fcbd5db0737656cf464eaf42cb3b2cc48497f7836",
+            "bytes": 311450
+          },
+          {
+            "path": "es/fiscalia-comunicaciones-procedimientos/index.html",
+            "sha256": "67b8033a1cdbb1fea8cf3f89370c309df17855a4bb85f96dde88b1b9ec95d2ad",
+            "bytes": 34760
+          },
+          {
+            "path": "es/incentivos-regionales-gc836-p06/index.html",
+            "sha256": "c4009182b221ec23ddbe85ffeb10b11a2759097e01e65d66c150e308108ca9af",
+            "bytes": 97365
+          },
+          {
+            "path": "es/index.html",
+            "sha256": "53bec0751518460c2c598bb66c3235bc69991c46f2f70ee7d07206169b0e428f",
+            "bytes": 299209
+          },
+          {
+            "path": "es/matkator-nucleo-extraconcursal/index.html",
+            "sha256": "d1b88a2b346e2f3d03477a76798d0e1f4d1ba4ff245f39b75759091795484d02",
+            "bytes": 42311
+          },
+          {
+            "path": "es/muro-del-dano/index.html",
+            "sha256": "9e40454152649bede0075f78e09453a6f4684aeb04b062923508fd6162f4f0fe",
+            "bytes": 18063
+          },
+          {
+            "path": "es/puzzle/index.html",
+            "sha256": "59de0fb06fe38bee8cc85153876c5c55d7948e194430af041f23bfbf7510f8ff",
+            "bytes": 11267
+          },
+          {
+            "path": "es/registros-institucionales/index.html",
+            "sha256": "c541d2d80818305240fd9036a9ef02a9778bb446f71283638dd0ba0d29449257",
+            "bytes": 155760
+          },
+          {
+            "path": "es/sala-situacion-recuperacion-activos/index.html",
+            "sha256": "6e040e77f4faddd90293efad880a698204fface758b086a7a7d449a9aeec2c63",
+            "bytes": 22534
+          },
+          {
+            "path": "es/sun-park-banda-2/index.html",
+            "sha256": "f4f650f4218d245a20090e93e9aa3153d5cc693e21f9c7bb0f8eaff8ecdd8c24",
+            "bytes": 51824
+          },
+          {
+            "path": "es/yaiza-trazabilidad-institucional/index.html",
+            "sha256": "b3eec7a091bc5ee36fbaddab96cf19427c31480bbf3148cc626028cfca066dda",
+            "bytes": 4064
+          },
+          {
+            "path": "publication-manifests/PD-DEFENSOR-20261231.json",
+            "sha256": "f007cf4ea1a409393992d06bd4c469f3bb1dbdecc3d537b8371c590071060b60",
+            "bytes": 7567
+          }
+        ],
+        "pending": [],
+        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
+      }
     }
   ],
-  "updated_at": "2026-12-31T17:10:29.464008Z"
+  "updated_at": "2026-12-31T17:10:47.268971Z"
 }
