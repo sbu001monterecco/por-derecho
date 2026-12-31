@@ -1,13 +1,13 @@
 {
   "schema": "por-derecho.publication-runtime.v1",
-  "fence": 108,
-  "owner": "2292:1db1e78c7b18a652d515bb0b96ac62a36460a799",
-  "phase": "VERIFIED_FOR_SCOPE",
-  "pr": 2292,
-  "base_sha": "6a476ee5ec84708b0e42ff5d7da0cdeb3a0ebd45",
-  "candidate_sha": "1db1e78c7b18a652d515bb0b96ac62a36460a799",
-  "run_id": 52956372057,
-  "claimed_at": "2026-12-31T11:26:56.946305Z",
+  "fence": 109,
+  "owner": "2298:263f92a0b33c050d2ee98e07b8e15d53cd6661bb",
+  "phase": "CLAIMED",
+  "pr": 2298,
+  "base_sha": "82838e16f8040434f53ac4582020e3d5941d9fee",
+  "candidate_sha": "263f92a0b33c050d2ee98e07b8e15d53cd6661bb",
+  "run_id": 53004465504,
+  "claimed_at": "2026-12-31T17:01:52.015056Z",
   "expiry_policy": "Never silently expire into free; recover after inspecting actual merge/deployment.",
   "receipts": [
     {
@@ -6285,154 +6285,5 @@
       "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
     }
   ],
-  "checkpoints": [
-    {
-      "phase": "ACCEPTED",
-      "at": "2026-12-31T11:26:58.167039Z",
-      "evidence": {
-        "checks": [
-          {
-            "name": "PD release acceptance",
-            "id": 163956076516,
-            "conclusion": "success"
-          },
-          {
-            "name": "publication-integrity",
-            "id": 163956076442,
-            "conclusion": "success"
-          }
-        ]
-      }
-    },
-    {
-      "phase": "MERGE_PENDING",
-      "at": "2026-12-31T11:28:28.414987Z",
-      "evidence": {
-        "pr": 2292
-      }
-    },
-    {
-      "phase": "MERGED",
-      "at": "2026-12-31T11:28:29.974113Z",
-      "evidence": {
-        "merge_sha": "52aab64969608020a77d81c8455a940686c818cb"
-      }
-    },
-    {
-      "phase": "DEPLOYED",
-      "at": "2026-12-31T11:29:47.728389Z",
-      "evidence": {
-        "pages_run_id": 52956333578,
-        "merge_sha": "52aab64969608020a77d81c8455a940686c818cb"
-      }
-    },
-    {
-      "phase": "VERIFIED_FOR_SCOPE",
-      "at": "2026-12-31T11:29:59.319845Z",
-      "evidence": {
-        "merge_sha": "52aab64969608020a77d81c8455a940686c818cb",
-        "pages_run_id": 52956333578,
-        "exact_matches": [
-          {
-            "path": "assets/s1427-position-20261231/position-en.png",
-            "sha256": "6ccef2374a1c50575d12459a9797e3e988284903cd101b43cfb2b6af70c2cba2",
-            "bytes": 214436
-          },
-          {
-            "path": "assets/s1427-position-20261231/position-en.svg",
-            "sha256": "b9377e61ef7867c98fbf64115f5b45cc8e8b88710607013bf8baec3560365f4a",
-            "bytes": 14781
-          },
-          {
-            "path": "assets/s1427-position-20261231/position-es.png",
-            "sha256": "45c240a3fcc18d479e2ce69c4e0720f39e200cb96dd0cbd10273121afdf900d5",
-            "bytes": 216324
-          },
-          {
-            "path": "assets/s1427-position-20261231/position-es.svg",
-            "sha256": "64707df45fe953032178d8dbea654a682cec39824eb57f66c3db6044119b3f9f",
-            "bytes": 14949
-          },
-          {
-            "path": "en/acosta-matos-media-property-remedies/index.html",
-            "sha256": "0cd0366da70b6d7a8e9e07ac71bed9c84f285413f1431c10e14f01f32b5aac53",
-            "bytes": 17904
-          },
-          {
-            "path": "en/calificacion-rpl-2523-evidence-map/index.html",
-            "sha256": "1128b1b661d2526bb66b8d060db63ad0155a248311d4814ba764113ae1ce3f80",
-            "bytes": 74827
-          },
-          {
-            "path": "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
-            "sha256": "be70b64cd16d40dc848d43b02eac8233491372d6d8d66d9e07a7fce2d6e616b3",
-            "bytes": 41041
-          },
-          {
-            "path": "en/index.html",
-            "sha256": "8088160377ab868a78aeb7152dc44927bb29c96ce8bfb6078b00da49ac4fc159",
-            "bytes": 285765
-          },
-          {
-            "path": "en/sun-park-band-2/index.html",
-            "sha256": "2ea6ad129d8bf241eb1b584e80f04d645f62d5fd18c4287b8ecc97517fa013fa",
-            "bytes": 50504
-          },
-          {
-            "path": "en/sun-park-rights/index.html",
-            "sha256": "7d34647e86bf23ad7a859b00d226e51c2e40d0557625849fb637f7356a11a137",
-            "bytes": 303575
-          },
-          {
-            "path": "en/wall-of-harm/index.html",
-            "sha256": "30f87678422ada3b762e2a70dd84aff5abbf8b0b6f238e054812dc4f5448ff6c",
-            "bytes": 17093
-          },
-          {
-            "path": "es/acosta-matos-medios-propiedad-remedios/index.html",
-            "sha256": "4d472077a17578186f6d4aba3e563b2133692faf368a71e14cde731c0ec40a4a",
-            "bytes": 18105
-          },
-          {
-            "path": "es/calificacion-rpl-2523-mapa-prueba/index.html",
-            "sha256": "f4ae14ad77ad2fcb267b1b730f065b59e41980669851a507a64db350e8a2c172",
-            "bytes": 79052
-          },
-          {
-            "path": "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
-            "sha256": "184a8a21f2b1db9365cc44410f15a59f5ed287b0f07a35bbc4b7ed82fd16c4bb",
-            "bytes": 41919
-          },
-          {
-            "path": "es/derechos-sun-park/index.html",
-            "sha256": "bc49034797b310a129f67a53e51b2c80c358a1c043e22499b237a6078943d178",
-            "bytes": 309920
-          },
-          {
-            "path": "es/index.html",
-            "sha256": "f0ee874cedf98553436947bdba93ce1d9e1edb2246859f3423c0dc9bf3ae4690",
-            "bytes": 297021
-          },
-          {
-            "path": "es/muro-del-dano/index.html",
-            "sha256": "f220128b5a29665590d19920c62e969f56dcf63b898cb252318f37b3d89e2d41",
-            "bytes": 17619
-          },
-          {
-            "path": "es/sun-park-banda-2/index.html",
-            "sha256": "8a5deeaf0c7153b46158a9b36a32ab8b1fa9ab34421a89bd2ba767e2f81d5b01",
-            "bytes": 51384
-          },
-          {
-            "path": "publication-manifests/PD-SP-S1427-POSITION-20261231-01.json",
-            "sha256": "a4d52b7207288e251fb01c44fc2b0ee07684578c9a48aa746b9fa6a017dfa894",
-            "bytes": 4206
-          }
-        ],
-        "pending": [],
-        "scope": "Changed readable public resources plus ES/EN entrypoints. Browser checks are separate premerge evidence; not a whole-site or legal-proof certificate."
-      }
-    }
-  ],
-  "updated_at": "2026-12-31T11:29:59.319845Z"
+  "checkpoints": []
 }
