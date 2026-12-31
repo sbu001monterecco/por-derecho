@@ -1,0 +1,103 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-POSITION-20261231-01",
+  "owner": "Gil Marer / Por Derecho",
+  "control_date": "2026-12-31",
+  "current_state": "DRAFT",
+  "title": "S1427/2026: express owner allegation and robust two-track response, ES/EN",
+  "source_base_sha": "8461adfe9ed355aa7204f8dc5715f15a4284e928",
+  "head_branch": "worker/s1427-position-bilingual-20261231",
+  "authorization": {
+    "repository_and_website_publication": true,
+    "scope": "Owner requested addition of Spanish and English versions to relevant pages; public graphics and associated accessible text only.",
+    "private_original_publication": false,
+    "email_send": false,
+    "new_filing": false
+  },
+  "expected_routes": {
+    "es": [
+      "es/index.html",
+      "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+      "es/calificacion-rpl-2523-mapa-prueba/index.html",
+      "es/sun-park-banda-2/index.html",
+      "es/muro-del-dano/index.html",
+      "es/acosta-matos-medios-propiedad-remedios/index.html",
+      "es/derechos-sun-park/index.html"
+    ],
+    "en": [
+      "en/index.html",
+      "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+      "en/calificacion-rpl-2523-evidence-map/index.html",
+      "en/sun-park-band-2/index.html",
+      "en/wall-of-harm/index.html",
+      "en/acosta-matos-media-property-remedies/index.html",
+      "en/sun-park-rights/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "es/index.html",
+    "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+    "es/calificacion-rpl-2523-mapa-prueba/index.html",
+    "es/sun-park-banda-2/index.html",
+    "es/muro-del-dano/index.html",
+    "es/acosta-matos-medios-propiedad-remedios/index.html",
+    "es/derechos-sun-park/index.html",
+    "en/index.html",
+    "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+    "en/calificacion-rpl-2523-evidence-map/index.html",
+    "en/sun-park-band-2/index.html",
+    "en/wall-of-harm/index.html",
+    "en/acosta-matos-media-property-remedies/index.html",
+    "en/sun-park-rights/index.html",
+    "scripts/render_audience_experience.mjs",
+    "assets/s1427-position-20261231/position-es.svg",
+    "assets/s1427-position-20261231/position-en.svg",
+    "assets/s1427-position-20261231/position-es.png",
+    "assets/s1427-position-20261231/position-en.png"
+  ],
+  "asset_sha256": {
+    "position-es.svg": "64707df45fe953032178d8dbea654a682cec39824eb57f66c3db6044119b3f9f",
+    "position-en.svg": "b9377e61ef7867c98fbf64115f5b45cc8e8b88710607013bf8baec3560365f4a",
+    "position-es.png": "45c240a3fcc18d479e2ce69c4e0720f39e200cb96dd0cbd10273121afdf900d5",
+    "position-en.png": "6ccef2374a1c50575d12459a9797e3e988284903cd101b43cfb2b6af70c2cba2"
+  },
+  "additional_verified_link_targets": [
+    "assets/s1427-position-20261231/position-es.svg",
+    "assets/s1427-position-20261231/position-en.svg"
+  ],
+  "existing_references": [
+    "GC-APP-004",
+    "RPL 2523/2025",
+    "PD-SP-S1427-CONTEXT-20261231-01"
+  ],
+  "preservation": {
+    "all_existing_page_content_retained": true,
+    "judgment_pdf_unchanged": true,
+    "original_shared_anchors_retained": true,
+    "prior_annexes_unchanged": true,
+    "all_previous_46_renderer_checks_retained": true
+  },
+  "evidential_boundaries": [
+    "Owner alleges knowing judicial injustice and private-actor instrumentalisation; not a judicial finding or endorsement by counsel.",
+    "Counsel assigned to assess and prepare judicial response; no claim of filing cassation or that public complaints suspend deadlines.",
+    "Actual award to LPB estate, not proof of collection or onward benefit.",
+    "Band 2+D04, Trolley and Wall of Harm are source-linked context and hypotheses, not independent proof of intent."
+  ],
+  "live_markers": [
+    "pd-s1427-position-20261231"
+  ],
+  "validation": {
+    "evidence": {
+      "additive_page_check": "14/14 original page text retained",
+      "visual": "Both 1200×1540 PNGs rendered and inspected; source SVGs preserved",
+      "ci": "PENDING",
+      "deployment": "NOT_YET_VERIFIED"
+    }
+  },
+  "production": {
+    "merged_to_main": false,
+    "deployed": false,
+    "live_browser_verified": false
+  }
+}
