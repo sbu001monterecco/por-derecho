@@ -236,6 +236,15 @@ try {
     const site = baseURL.replace(/\/$/, '') + '/';
     const targets = new Map();
     const seen = new Set();
+    // Keep the original 46-route graph closed except for these declared context links.
+    // Every additional target is checked against its exact candidate bytes below.
+    const contextManifest = JSON.parse(await fs.readFile('publication-manifests/PD-SP-S1427-CONTEXT-20261231-01.json', 'utf8'));
+    const contextTargets = contextManifest.additional_verified_link_targets;
+    if (!Array.isArray(contextTargets) || !contextTargets.length ||
+        new Set(contextTargets).size !== contextTargets.length ||
+        contextTargets.some(value => typeof value !== 'string' || value.startsWith('/') || value.includes('..') || /^[a-z]+:/i.test(value)))
+      throw Error('S1427 context targets must be explicit, unique repository-relative links');
+    const scopedContextTargets = new Set(contextTargets.map(value => new URL(value, site).href));
     const page = await context.newPage();
     // P0: inspect both routes at each existing browser size, including reciprocal links.
     const p0Routes = [
@@ -390,7 +399,48 @@ try {
       checks.push({route,...data});
     }
     await page.close();
-    for (const [url,route] of targets) if (!seen.has(url)) failures.push(route+' unresolved '+url);
+    for (const [url,route] of targets) {
+      if (seen.has(url)) continue;
+      if (!scopedContextTargets.has(url)) {
+        failures.push(route+' unresolved '+url);
+        continue;
+      }
+      try {
+        const target = new URL(url);
+        const origin = new URL(site);
+        if (target.origin !== origin.origin || !target.pathname.startsWith(origin.pathname) || target.search)
+          throw Error('target outside candidate site');
+        let relative = decodeURIComponent(target.pathname.slice(origin.pathname.length));
+        if (relative.endsWith('/')) relative += 'index.html';
+        const localPath = path.resolve(relative);
+        if (path.relative(process.cwd(), localPath).startsWith('..')) throw Error('target outside repository');
+        const expected = await fs.readFile(localPath);
+        const response = await context.request.get(target.href);
+        if (response.status() !== 200 || !expected.equals(await response.body()))
+          throw Error('HTTP response differs from exact candidate file');
+        const extension = path.extname(relative);
+        const fragment = decodeURIComponent(target.hash.slice(1));
+        if (extension === '.html') {
+          if (fragment) {
+            const safeFragment = fragment.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            if (!new RegExp("\\bid=[\"']" + safeFragment + "[\"']").test(expected.toString('utf8')))
+              throw Error('HTML fragment missing');
+          }
+        } else if (extension === '.pdf') {
+          if (expected.subarray(0,5).toString() !== '%PDF-') throw Error('invalid PDF signature');
+          if (fragment && (!/^page=([1-9]|1\d|2[0-4])$/.test(fragment) ||
+              relative !== 'assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf'))
+            throw Error('unverified PDF page marker');
+        } else if (extension === '.svg') {
+          if (fragment || !expected.toString('utf8').includes('<svg')) throw Error('invalid SVG target');
+        } else if (extension !== '.md' || fragment) {
+          throw Error('unsupported context target');
+        }
+        seen.add(url);
+      } catch (error) {
+        failures.push(route+' unresolved context '+url+': '+error.message);
+      }
+    }
     if (checks.length!==46 || checks.filter(c=>c.ids.includes('document')).length<2 ||
         checks.filter(c=>c.flowOverflow!==null).length!==4) failures.push('Incomplete S1427 inventory');
     await fs.writeFile(path.join(outputDir,'s1427-'+viewport.name+'.json'),JSON.stringify(checks,null,2));

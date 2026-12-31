@@ -135,14 +135,117 @@ def section(key, lang):
     def paragraph(s):return '<p style="font:400 1rem/1.6 system-ui,sans-serif;color:#163239;max-width:83ch;margin:9px 0">'+escape(s)+'</p>'
     def sub(s):return '<h3 style="color:#153b40;font:700 1.15rem/1.35 system-ui,sans-serif;margin:19px 0 6px">'+escape(s)+'</h3>'
     def nav(a):return '<div style="display:flex;flex-wrap:wrap;gap:3px 17px;border-top:1px solid #98bdb5;padding:6px 0 0;margin-top:12px">'+''.join(a)+'</div>'
+    def resource(target, text):
+        target_path, marker, fragment = target.partition('#')
+        rel=posixpath.relpath(target_path,posixpath.dirname(path))
+        if target_path.endswith('/'):rel+='/'
+        if marker:rel+='#'+fragment
+        return ('<a style="color:#07574f;text-decoration:underline;text-underline-offset:3px;'
+                'font:650 0.96rem/1.48 system-ui,sans-serif;display:inline-block;padding:7px 3px" href="'
+                +escape(rel,quote=True)+'">'+escape(text)+'</a>')
+    def context_links():
+        return [
+            resource(tr('en/sun-park-band-2/#band2-original-20261229','es/sun-park-banda-2/#band2-original-20261229'),tr('Band 2: assets and corrections','Banda 2: activos y correcciones')),
+            resource(tr('en/wall-of-harm/','es/muro-del-dano/'),tr('Wall of Harm','Muro del Daño')),
+            resource(tr('en/acosta-matos-media-property-remedies/','es/acosta-matos-medios-propiedad-remedios/'),tr('Public Trolley background','Antecedentes públicos del tranvía')),
+            resource(tr('en/sun-park-rights/#p0-current-public','es/derechos-sun-park/#p0-current-public'),tr('P0: public record','P0: expediente público'))]
+    def position(expanded=False):
+        text=paragraph(tr(
+            'Gil Marer alleges a pattern of knowing judicial injustice (prevaricación) and institutional protection of the Acosta Matos–RIC economic perimeter. He maintains that the specific acts identified in the record have helped consolidate the displacement of rights, income and capacity to defend those rights described in the Wall of Harm.',
+            'Gil Marer denuncia un patrón de presunta prevaricación judicial y protección institucional del perímetro económico Acosta Matos–RIC. Sostiene que las actuaciones concretas identificadas en el expediente han contribuido a consolidar el desplazamiento de derechos, ingresos y capacidad de defensa descrito en el Muro del Daño.'))
+        if expanded:
+            text+=paragraph(tr(
+                'The allegation is that certain unjust decisions were knowingly issued and helped protect that economic perimeter.',
+                'La alegación es que determinadas resoluciones injustas se habrían dictado a sabiendas y habrían contribuido a proteger ese perímetro económico.'))
+        text+=paragraph(tr(
+            'This is an express allegation, not a crime established by a court. Its scope is institutional; attribution is examined by person, function and decision.',
+            'Es una alegación expresa, no un delito declarado probado. Su alcance es institucional; la atribución se examina por persona, función y resolución.'))
+        text+=paragraph(tr(
+            'On 17 December 2026 Section Four dismissed the appeals and confirmed the insolvency classification. This is an insolvency judgment, not a criminal conviction. Its adverse findings remain part of the record.',
+            'El 17 de diciembre de 2026 la Sección Cuarta desestimó los recursos y confirmó la calificación concursal. Es una sentencia concursal, no una condena penal. Sus pronunciamientos adversos siguen formando parte del expediente.'))
+        if expanded:
+            text+=paragraph(tr(
+                'The confirmed orders require Gil Marer to compensate LPB’s insolvency estate in the amount of €3,032,010.34 plus interest and impose a ten-year disqualification running from finality. Finality is not established here. The full person-specific findings and consequences remain below.',
+                'Los pronunciamientos confirmados obligan a Gil Marer a indemnizar a la masa activa de LPB con 3.032.010,34 € más intereses e imponen una inhabilitación de diez años desde la firmeza. No se acredita aquí la firmeza. Los pronunciamientos y consecuencias completos, diferenciados por persona, se conservan más abajo.'))
+            text+=nav([link(key,tr('Read the complete judgment','Leer la sentencia completa'),fragment='document'),resource('assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf',tr('Download the public judgment PDF','Descargar el PDF público de la sentencia')),link('map',tr('Disputed grounds and contrary evidence','Motivos discutidos y pruebas en contrario'))])
+        text+=paragraph(tr(
+            'Band 2 identifies the assets, financing and third-party interests that this hypothesis requires examining. The Trolley analysis asks whether rights were sacrificed to sustain those interests and which lawful alternatives could preserve both.',
+            'Banda 2 identifica los activos, la financiación y los intereses de terceros que esta hipótesis exige examinar. El análisis del tranvía pregunta si se sacrificaron derechos para sostener esos intereses y qué alternativas legales podían preservar ambos.'))
+        return text
     switch=link(key,tr("Español","English"),True)
     if key=='home':
-        title=tr('Judgment 1427/2026 · Appeals dismissed','Sentencia 1427/2026 · Recursos desestimados')
-        body=paragraph(tr('On 17 December 2026 Section Four confirmed the insolvency classification in full. Read the ruling, the contrary evidence and the open question of who would ultimately receive any payment.','El 17 de diciembre de 2026 la Sección Cuarta confirmó íntegramente la calificación concursal. Consulte el fallo, las pruebas en contrario y la pregunta abierta sobre el destino final de cualquier pago.'))
-        body+=nav([link('judgment',tr('Read the judgment','Leer la sentencia')),link('judgment',tr('Open redacted PDF reader','Abrir visor con ocultaciones'),fragment='document')]+[link(k) for k in ('court','map','truth','command')]+[switch])
+        title=tr('S1427/2026: the ruling and our allegation of knowing judicial injustice','S1427/2026: el fallo y nuestra denuncia de prevaricación')
+        body=position()
+        body+=paragraph(tr('The question remains open: who would ultimately receive any payment, and under what entitlement?','Sigue abierta la pregunta: ¿a quién llegaría cualquier pago y por qué título?'))
+        body+=nav([link('judgment',tr('Read the judgment and the allegation','Leer la sentencia y la denuncia')),link('judgment',tr('Open redacted PDF reader','Abrir visor con ocultaciones'),fragment='document'),resource('assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf',tr('Spanish explanatory annex V2 · for review, not filed','Anexo explicativo V2 en español · para revisión, no presentado'))]+context_links()+[link(k) for k in ('court','map','truth','command')]+[switch])
     elif key=='judgment':
-        title=tr('Two decisions, one confirmed order','Dos sentencias y un fallo confirmado')
-        body=nav([link(key,tr('Go to the PDF','Ir al PDF'),fragment='document'),link('room'),link('map'),link('r33'),switch])
+        title=tr('S1427/2026: the ruling and our allegation of knowing judicial injustice','S1427/2026: el fallo y nuestra denuncia de prevaricación')
+        body=position(expanded=True)
+        body+=nav([link('room'),link('r33'),switch])
+        body+=nav(context_links())
+        diagram='assets/s1427-context-20261231/institutional-context-'+tr('en','es')+'.svg'
+        diagram_href=posixpath.relpath(diagram,posixpath.dirname(path))
+        body+='<figure id="pd-s1427-context-visual" style="margin:20px 0;padding:16px;background:#fff;border:1px solid #b8cfca;border-radius:8px">'
+        body+='<a href="'+diagram_href+'"><img src="'+diagram_href+'" alt="'+escape(tr(
+            'Diagram of the alleged Sun Park patrimonial displacement: affected rights, three institutional tracks, possible continuity of control and economic benefit, the Wall of Harm and alleged feedback from third-party exposure.',
+            'Esquema de la hipótesis de desplazamiento patrimonial en Sun Park: derechos afectados, tres vías institucionales, posible continuidad del control y beneficio económico, Muro del Daño y retroalimentación alegada por la exposición de terceros.'),quote=True)+'" style="display:block;width:100%;height:auto;max-width:760px;margin:0 auto;background:#fff" /><span style="display:block;margin-top:10px;font-weight:650">'+escape(tr('Open the full context diagram','Abrir el esquema de contexto completo'))+'</span></a>'
+        body+='<figcaption style="margin-top:12px;color:#163239;font:400 .95rem/1.55 system-ui,sans-serif">'+escape(tr(
+            'The allegation: patrimonial displacement followed by successive institutional protection. The diagram connects disputed Sun Park rights with judicial, prosecutorial and administrative acts, the Band 2 economic perimeter and the effects recorded in the Wall of Harm. Dashed connections represent alleged causal links requiring evidence for each act, person, knowledge, power and benefit. Open the image to enlarge it.',
+            'La hipótesis que se denuncia: desplazamiento patrimonial y protección institucional sucesiva. El esquema conecta los derechos discutidos en Sun Park con actuaciones judiciales, fiscales y administrativas, el perímetro económico de Banda 2 y los efectos descritos en el Muro del Daño. Las líneas discontinuas representan nexos causales alegados que deben contrastarse por acto, persona, conocimiento, competencia y beneficio. Abra la imagen para ampliarla.'))+'</figcaption></figure>'
+        body+=sub(tr('What must be tested, act by act','Qué debe contrastarse, acto por acto'))
+        body+=paragraph(tr(
+            'For every decision, identify the alleged incentive, the decision-maker’s actual knowledge and powers, the stated public rationale, the right-holder and the effect on that right. Distinguish incidental harm from the alleged use of a person’s rights as a means to protect another interest. Establish who relied on an earlier decision, what protection it actually provided and who benefited.',
+            'En cada resolución deben identificarse el incentivo alegado, el conocimiento y las facultades de quien decidió, la razón pública invocada, el titular del derecho y el efecto sobre ese derecho. Debe distinguirse el daño incidental del uso alegado de los derechos de una persona como medio para proteger otro interés. Hay que acreditar quién se apoyó en una resolución anterior, qué protección produjo y quién se benefició.'))
+        body+=paragraph(tr(
+            'Compare lawful alternatives capable of preserving activity, employment and rights, together with cumulative effects and contrary evidence. The open gap is the decision-specific evidential link between knowledge, power, alleged injustice and benefit. Neither an adverse ruling, personal continuity nor the scale of the economic interests establishes intent or collective criminal responsibility by itself.',
+            'Deben contrastarse las alternativas legales capaces de preservar actividad, empleo y derechos, junto con los efectos acumulados y las pruebas en contrario. Sigue abierto el nexo probatorio, para cada decisión, entre conocimiento, competencia, injusticia alegada y beneficio. Ni un fallo adverso, ni la continuidad personal, ni la magnitud de los intereses económicos prueban por sí solos intención o responsabilidad penal colectiva.'))
+        body+=sub(tr('Three distinctions that the allegation must confront','Tres precisiones que la denuncia debe afrontar'))
+        rows=[
+            (resource('evidence/jv-1260-2011/full-text/AP89-2014-JV1260-sentencia-redacted.md',tr('S89/2014, p. 1: public transcription','S89/2014, p. 1: transcripción pública'))+'<br>'+resource('assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf#page=1','S1427/2026, p. 1'),
+             tr('Jesús Ángel Suárez Ramos was the reporting magistrate in S89/2014 and presided over the panel in S1427/2026. Tomás González Marcos was the reporting magistrate in the latter.','Jesús Ángel Suárez Ramos fue ponente en S89/2014 y presidió el tribunal de S1427/2026. Tomás González Marcos fue el ponente de esta última.'),
+             tr('Personal continuity is documented; it does not establish what was deliberated, knowledge of every later fact or intent. The two decisions have distinct objects.','La continuidad personal está documentada; no acredita el contenido de las deliberaciones, el conocimiento de todo hecho posterior ni la intención. Las dos resoluciones tienen objetos distintos.')),
+            (resource('assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf#page=22','S1427/2026, FJ XVII, p. 22'),
+             tr('The court left criticism of the insolvency administrator’s conduct outside the object of the classification incident.','La Sala dejó fuera del objeto del incidente de calificación las críticas a la actuación de la administración concursal.'),
+             tr('That delimitation is neither an exoneration of the administrator nor proof of shielding. The actual reasoning, competence, alternatives and separate remedy must be examined.','Esa delimitación no exonera a la administración concursal ni prueba un blindaje. Deben examinarse su motivación, competencia, alternativas y vía separada.')),
+            (resource(tr('en/matkator-extraconcursal-core/#matkator-s233','es/matkator-nucleo-extraconcursal/#matkator-s233'),tr('S233/2020: Matkator procedural record','S233/2020: itinerario procesal de Matkator')),
+             tr('Section Five annulled proceedings from 6 November 2018 so that Matkator’s unresolved application to intervene could be decided. This was real procedural relief.','La Sección Quinta anuló lo actuado desde el 6 de noviembre de 2018 para que se resolviera la petición de intervención de Matkator pendiente. Fue un remedio procesal real.'),
+             tr('It did not restore property, use or income on the merits. This procedural relief does not decide the separate allegation of instrumentalisation or establish the correctness or impartiality of other acts.','No restituyó materialmente la propiedad, el uso ni las rentas. Este remedio procesal no resuelve la alegación distinta de instrumentalización ni acredita la corrección o imparcialidad de otras actuaciones.'))]
+        body+='<div id="pd-s1427-counterproof" role="region" aria-label="'+escape(tr('Source-linked contrary evidence and limits','Pruebas en contrario y límites con fuentes'),quote=True)+'" tabindex="0" style="overflow-x:auto;margin:12px 0"><table style="width:100%;min-width:560px;border-collapse:collapse;font:400 .94rem/1.5 system-ui,sans-serif;color:#163239"><thead><tr>'
+        body+=''.join('<th scope="col" style="padding:12px;border:1px solid #a9c5be;background:#dcece7;text-align:left">'+escape(t)+'</th>' for t in (tr('Source','Fuente'),tr('What is established','Qué consta'),tr('Limit and contrary evidence','Límite y prueba en contrario')))
+        body+='</tr></thead><tbody>'+''.join('<tr><th scope="row" style="padding:12px;border:1px solid #a9c5be;background:#fff;text-align:left;vertical-align:top">'+source+'</th><td style="padding:12px;border:1px solid #a9c5be;vertical-align:top">'+escape(fact)+'</td><td style="padding:12px;border:1px solid #a9c5be;vertical-align:top">'+escape(limit)+'</td></tr>' for source,fact,limit in rows)+'</tbody></table></div>'
+        body+=paragraph(tr(
+            'Current documented follow-up: the public Matkator record reports that Court of First Instance No. 5 in Arrecife refused intervention on 2 October 2020 and on 20 October required proof of the deposit for the reconsideration application (reposición). The subsequent outcome remains unverified.',
+            'Continuación documentada actual: el expediente público de Matkator recoge que el Juzgado de Primera Instancia n.º 5 de Arrecife denegó la intervención el 2 de octubre de 2020 y el 20 de octubre requirió acreditar el depósito de la reposición. El resultado posterior continúa sin verificar.'))
+        body+=resource(tr('en/matkator-extraconcursal-core/#matkator-s233','es/matkator-nucleo-extraconcursal/#matkator-s233'),tr('Source: current public Matkator record','Fuente: expediente público actual de Matkator'))
+        body+=sub(tr('Explore the three supporting diagrams','Examinar los tres esquemas de apoyo'))
+        body+='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:12px 0">'
+        for stem,heading,caption in [
+            ('trolley-rights',tr('Rights and economic continuity','Derechos y continuidad económica'),tr(
+                'The Trolley hypothesis asks whether rights were used to sustain other interests and which lawful alternatives could preserve both. It is not a quotation from a decision-maker.',
+                'La hipótesis del tranvía pregunta si se utilizaron derechos para sostener otros intereses y qué alternativas legales podían preservar ambos. No es una cita de un decisor.')),
+            ('judicial-continuity',tr('Personal continuity, distinct roles','Continuidad personal, funciones distintas'),tr(
+                'Suárez Ramos appears as reporting magistrate in S89/2014 and presiding magistrate in S1427/2026. This overlap does not determine knowledge, deliberations or intent.',
+                'Suárez Ramos figura como ponente en S89/2014 y presidente en S1427/2026. Esta coincidencia no determina conocimiento, deliberaciones ni intención.')),
+            ('institutional-reinforcement',tr('Alleged successive reinforcement','Refuerzo sucesivo alegado'),tr(
+                'Each alleged connection requires the earlier decision, its actual scope, later reliance and resulting effect. Acosta Matos, RICPE, Hotel New Trend and MYND retain distinct roles and responsibilities.',
+                'Cada nexo alegado exige identificar la resolución anterior, su alcance real, el uso posterior y su efecto. Acosta Matos, RICPE, Hotel New Trend y MYND conservan funciones y responsabilidades diferenciadas.'))]:
+            graphic=posixpath.relpath('assets/s1427-context-20261231/'+stem+'-'+tr('en','es')+'.svg',posixpath.dirname(path))
+            body+='<figure style="margin:0;padding:14px;background:#fff;border:1px solid #b8cfca;border-radius:8px;min-width:0"><h4 style="margin:0 0 10px;color:#153b40;font:700 1rem/1.4 system-ui,sans-serif">'+escape(heading)+'</h4><a href="'+graphic+'"><img src="'+graphic+'" alt="'+escape(heading+'. '+caption,quote=True)+'" loading="lazy" style="width:100%;height:280px;object-fit:contain;display:block;background:#fff" /><span style="display:block;margin-top:10px;font-weight:650">'+escape(tr('Open the full diagram','Abrir el diagrama completo'))+'</span></a><figcaption style="margin-top:10px;color:#163239;font:400 .94rem/1.5 system-ui,sans-serif">'+escape(caption)+'</figcaption></figure>'
+        body+='</div>'
+        body+='<details open style="margin:14px 0;padding:12px;background:#fff;border:1px solid #b8cfca"><summary style="cursor:pointer;font:650 .96rem/1.5 system-ui,sans-serif">'+escape(tr('Original supplied diagrams (English)','Esquemas originales aportados (inglés)'))+'</summary>'
+        body+=paragraph(tr('These four original explanatory diagrams are preserved unchanged. Their arrows express the allegation; they are not judicial findings or independent proof of a causal link.','Estos cuatro esquemas explicativos originales se conservan sin cambios. Sus flechas expresan la alegación; no son pronunciamientos judiciales ni prueba independiente de un nexo causal.'))
+        body+=nav([resource('assets/s1427-context-20261231/'+name,label) for name,label in [
+            ('original-context-en.svg',tr('Full context','Contexto completo')),
+            ('original-trolley-en.svg',tr('Trolley','Tranvía')),
+            ('original-judicial-overlap-en.svg',tr('Judicial overlap','Coincidencia judicial')),
+            ('original-institutional-loop-en.svg',tr('Institutional loop','Circuito institucional'))]])+'</details>'
+        body+=sub(tr('Who would ultimately receive any payment?','¿A quién llegaría cualquier pago?'))
+        body+=paragraph(tr(
+            'The judgment awards compensation to LPB’s insolvency estate. It does not establish receipt, onward distribution or a payment link to the Acosta Matos–RIC perimeter. The bank entries, payment orders, creditor entitlements and actual recipients are needed to answer the question. Economic scale and association cannot replace that trace.',
+            'El fallo reconoce una indemnización a la masa activa de LPB. No acredita su cobro, un reparto posterior ni un vínculo de pago con el perímetro Acosta Matos–RIC. Para responder hacen falta asientos bancarios, órdenes de pago, derechos de los acreedores y perceptores efectivos. La magnitud económica y la asociación no sustituyen esa trazabilidad.'))
+        body+=nav([link('room',tr('Estate and distribution evidence','Prueba de masa y reparto')),resource('assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf',tr('Spanish explanatory annex V2 · for review, not filed','Anexo explicativo V2 en español · para revisión, no presentado'))])
+        body+=paragraph(tr('The annex is supporting material for review. It does not replace a principal filing or establish that a submission has been made.','El anexo es documentación de apoyo para revisión. No sustituye a un escrito principal ni acredita su presentación.'))
+        body+=sub(tr('Two decisions, one confirmed order','Dos sentencias y un fallo confirmado'))
         body+=bars([
             (tr('28 Sep 2023 · S163','28 sep 2023 · S163'),tr('First instance partly allowed the request for culpable classification.','La primera instancia estimó en parte la solicitud de calificación culpable.')),
             ('RPL 2523/2025',tr('Section Four reviewed the classification in Insolvency 36/2012.','La Sección Cuarta revisó la calificación del Concurso 36/2012.')),
@@ -183,8 +286,6 @@ def section(key, lang):
 def insertion(key,text):
     if key=='oversight':
         return text.index('</main>')
-    if key=='judgment':
-        return text.index('<section id="document">')
     return re.search(r'<main(?: [^>]*)?>',text).end()
 
 def run(apply=False):

@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-31",
+  "version": "V2",
+  "status": "Public explanatory annex for review; not filed",
+  "change": "One new initial sheet with approved source photograph and plan; eight V1 pages preserved intact.",
+  "question_exact": "El hotel sigue abierto. ¿Quién responde por las dos fincas de Matkator?",
+  "v2_pdf_page_count": 9,
+  "v1_pdf_page_count": 8,
+  "v1_preserved_files": [
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.pdf",
+      "sha256": "ed77518067f2579dfc39f75b0ecef61f35a7766f703cb86113da22aed80b6c78",
+      "size_bytes": 844188
+    },
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.html",
+      "sha256": "df026228fc733b604c455e088b30bd338cb7e089f14770c6dcf16b5816ba5d09",
+      "size_bytes": 905260
+    },
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.md",
+      "sha256": "7fb5dc1ac7ca8e2ee2ad0235abf658ca414c0fad10bad6f6e62b0877bac5462f",
+      "size_bytes": 18855
+    }
+  ],
+  "approved_public_source_route": "https://sbu001monterecco.github.io/por-derecho/es/matkator-nucleo-extraconcursal/#hotel-matkator",
+  "approved_source_page_sha256": "018a7dc84e6bfe0f0f44a2788c6d9f0ffa30589064bb60187a1d677762c00900",
+  "dated_reading_update": {
+    "date": "2026-12-31",
+    "source_url": "https://sbu001monterecco.github.io/por-derecho/es/matkator-nucleo-extraconcursal/#matkator-s233",
+    "text": "La lectura pública actual de Matkator recoge que, tras la nulidad de S233/2020, el Juzgado de Primera Instancia n.º 5 de Arrecife denegó su intervención el 2 de octubre de 2020; el 20 de octubre requirió acreditar el depósito de la reposición. El resultado posterior continúa sin verificar. S233/2020 no concedió admisión definitiva ni restitución patrimonial.",
+    "provenance": "Current public Matkator reading; does not claim independent inspection of the original 2020 order."
+  },
+  "visual_sources": [
+    {
+      "repository_path": "assets/sun-park-mynd-yaiza.jpg",
+      "public_url": "https://sbu001monterecco.github.io/por-derecho/assets/sun-park-mynd-yaiza.jpg",
+      "last_source_commit": "08627b35d2fa03d7473c879ecc34e99ee4b499bf",
+      "sha256": "6b6d72f4830b3dfaae336b967c1867fac6b14f0b4699c3667a5f3ca31c0a1cb3",
+      "size_bytes": 306811,
+      "caption_exact": "Fotografía del hotel · Playa Blanca, Lanzarote. Fecha de toma sin verificar. MYND Yaiza",
+      "alt_exact": "Vista aérea de Sun Park, hoy MYND Yaiza, con los edificios alrededor de las piscinas",
+      "reused_unchanged": true
+    },
+    {
+      "repository_path": "assets/images/sun-park-nine-block-approved-1408749b09a9.png",
+      "public_url": "https://sbu001monterecco.github.io/por-derecho/assets/images/sun-park-nine-block-approved-1408749b09a9.png",
+      "last_source_commit": "08627b35d2fa03d7473c879ecc34e99ee4b499bf",
+      "sha256": "1408749b09a970e31b638a4de514c521f5889cfeb9558c816e378c16fdf10e93",
+      "size_bytes": 2814842,
+      "caption_exact": "Plano de los nueve bloques · Ilustración histórica. La numeración actual requiere cotejo.",
+      "alt_exact": "Plano histórico de 220 alojamientos repartidos en nueve bloques con el noveno en el centro",
+      "reused_unchanged": true
+    }
+  ],
+  "v1_page_preservation": [
+    {
+      "v1_page": 1,
+      "v2_page": 2,
+      "content_stream_sha256": "e2a692060b2beab840dda8fbe001da29e458a80b24d18fcded53fa375fa51dfc",
+      "render_72dpi_sha256": "b163ddbed329fce829fe7e11e99ddc01dc67a1b69b91d541aa3c88e4a213ebd5",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 2,
+      "v2_page": 3,
+      "content_stream_sha256": "64138ca6fc2a67a9e9532becb49e3df3567e9c8dc1e66f86298a458684ff54bd",
+      "render_72dpi_sha256": "fb9973efd5c38aae12db20dd3b910ebf07bc4ae4cd209e88f7b4a49c28c0e6cd",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 3,
+      "v2_page": 4,
+      "content_stream_sha256": "e054e1042a1e8aec05983296515750c15ac504c1939c3843058762b1c300c053",
+      "render_72dpi_sha256": "aa83a2a85c52c5e56ae88b799b6897e79e5fd22d52ba7cd93d84f9f72918514c",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 4,
+      "v2_page": 5,
+      "content_stream_sha256": "fe7c0e510f04a74354479742c69922b2c231ce8760157aa1597ad9b1dcc5a2b7",
+      "render_72dpi_sha256": "478e69c708350b9e5444925695b99950d74c8d20386874b762e76a948457ee70",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 5,
+      "v2_page": 6,
+      "content_stream_sha256": "e689fb16bea4bfea6788df2be115883a2a8c0474f090ca13f07ae5ce29057fcf",
+      "render_72dpi_sha256": "6b5ecad5f7afe91c89581299b8540e2d034b9a9d2dd9808db4c14dc43c651c27",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 6,
+      "v2_page": 7,
+      "content_stream_sha256": "a7a1218e3259e57bafbf910865fefbf2b0b67f6ee8f719d6e05413affba23c25",
+      "render_72dpi_sha256": "a6d2baf7c6225e90c2d89a85bcd0b06b1ddfed6aefb31136da2238b9c1a186b7",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 7,
+      "v2_page": 8,
+      "content_stream_sha256": "209739717e5ddf4ba545cec017ea50564ec969d7c679f0e4393b98187d28b2bb",
+      "render_72dpi_sha256": "0921f3fefc709baabe04d5ccb6502de55226d0206e27357fdc6a313649a998c3",
+      "content_text_and_render_identical": true
+    },
+    {
+      "v1_page": 8,
+      "v2_page": 9,
+      "content_stream_sha256": "a47d16dbec230f7aa436d46b51f07b91203992f3eb87cdf5e0ce36c47be92e55",
+      "render_72dpi_sha256": "476bfd3bdec6601f3bc9996fda93a3ff69388761e42a2dd30178af1601aa1dca",
+      "content_text_and_render_identical": true
+    }
+  ],
+  "outputs": [
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf",
+      "size_bytes": 6262684,
+      "sha256": "f180495f1185a6ef052aa36503771e5e4a3975aa2d75df4b2785b77d02890ad3"
+    },
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.html",
+      "size_bytes": 5072142,
+      "sha256": "9aec5c7de7036d44112296dcf93f4c748c3f9bde75d20029daeec093af30210c"
+    },
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.md",
+      "size_bytes": 21390,
+      "sha256": "df44a8217117fd0c783215f75460d6a0ffe18006cf8a01c310f28ba95c8dd960"
+    },
+    {
+      "file": "S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2_frontsheet.png",
+      "size_bytes": 993934,
+      "sha256": "ccc13e687561ca639c5217233c0d829b939d0a30ffb1fb4deb73d5d824f33c15"
+    }
+  ],
+  "verification": {
+    "v1_file_bytes_unchanged": true,
+    "v1_pdf_content_streams_unchanged": true,
+    "v1_page_text_and_72dpi_renders_identical": true,
+    "v1_html_sections_unchanged": true,
+    "v1_markdown_complete_suffix_unchanged": true,
+    "photo_capture_date_claimed_current": false,
+    "plan_treated_as_historical_with_current_numbering_unverified": true
+  },
+  "generator": {
+    "file": "build_annex_v2.py",
+    "sha256": "ad90de0b92efdfa29a2de3642e1e6cfe1a0cdbd4d9c90e3d4170c13593de6140"
+  }
+}
