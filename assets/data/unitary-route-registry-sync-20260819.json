@@ -196,5 +196,7 @@
     "summary": "Superficie adversarial para hipótesis competidoras, prueba contraria, pruebas decisivas y consecuencias de recuperación.",
     "tags": ["recuperación de activos", "hipótesis", "prueba contraria", "pruebas decisivas"],
     "aliases": ["sala situación", "análisis recuperación", "case prism"]
-  }
+  },
+  {"lang": "es", "path": "es/defensor-del-pueblo/", "title": "Defensor del Pueblo · Necesitamos su intervención en Canarias", "type": "institution", "summary": "El daño denunciado continúa. Pedimos supervisión nacional de las actuaciones administrativas en Sun Park. Consulte la prueba, la respuesta y las medidas solicitadas.", "tags": ["Canarias", "Sun Park", "Matkator", "AWESWELL LIMITED", "Gil Marer", "Banda 2", "S1427"], "aliases": ["Defensor del Pueblo", "Spanish Ombudsman", "Canary Islands", "derechos humanos", "open letter", "carta abierta"], "exactTerms": ["Defensor del Pueblo", "Spanish Ombudsman", "Defensor", "Ombudsman"]},
+  {"lang": "en", "path": "en/spanish-ombudsman/", "title": "Spanish Ombudsman · We need your intervention in the Canary Islands", "type": "institution", "summary": "The harm we report continues. We ask the Spanish Ombudsman to examine administrative action at Sun Park. Read the evidence, responses and measures requested.", "tags": ["Canarias", "Sun Park", "Matkator", "AWESWELL LIMITED", "Gil Marer", "Banda 2", "S1427"], "aliases": ["Defensor del Pueblo", "Spanish Ombudsman", "Canary Islands", "derechos humanos", "open letter", "carta abierta"], "exactTerms": ["Defensor del Pueblo", "Spanish Ombudsman", "Defensor", "Ombudsman"]}
 ]
