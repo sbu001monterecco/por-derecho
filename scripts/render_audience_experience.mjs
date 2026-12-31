@@ -239,7 +239,26 @@ try {
     // Keep the original 46-route graph closed except for these declared context links.
     // Every additional target is checked against its exact candidate bytes below.
     const contextManifest = JSON.parse(await fs.readFile('publication-manifests/PD-SP-S1427-CONTEXT-20261231-01.json', 'utf8'));
-    const contextTargets = contextManifest.additional_verified_link_targets;
+    const positionManifest = JSON.parse(await fs.readFile('publication-manifests/PD-SP-S1427-POSITION-20261231-01.json', 'utf8'));
+    const contextTargets = [...contextManifest.additional_verified_link_targets, ...positionManifest.additional_verified_link_targets];
+    const positionRoutes = new Set(Object.values(positionManifest.expected_routes).flat());
+    const checkedPositionRoutes = new Set();
+    async function checkPosition(page, route) {
+      if (!positionRoutes.has(route)) return;
+      const marker = page.locator('#pd-s1427-position-20261231');
+      if (await marker.count() !== 1 || !await marker.isVisible()) { failures.push(route + ' missing visible S1427 position'); return; }
+      const img = marker.locator('img');
+      await img.scrollIntoViewIfNeeded();
+      await img.evaluate(async el => { await el.decode(); });
+      const metric = await marker.evaluate(el => ({ overflow: el.scrollWidth-el.clientWidth, image: el.querySelector('img')?.naturalWidth, rootOverflow: document.documentElement.scrollWidth-document.documentElement.clientWidth, links: [...el.querySelectorAll('a')].every(a => a.textContent.trim() && a.getClientRects().length) }));
+      if (metric.overflow>2 || metric.rootOverflow>1 || metric.image!==1200 || !metric.links) failures.push(route+' S1427 position layout '+JSON.stringify(metric));
+      const actual = await img.getAttribute('src');
+      const response = await page.request.get(new URL(actual, page.url()).href);
+      const {createHash}=await import('node:crypto');
+      const expected=positionManifest.asset_sha256['position-'+route.slice(0,2)+'.png'];
+      if (response.status()!==200 || createHash('sha256').update(await response.body()).digest('hex')!==expected) failures.push(route+' S1427 position image hash mismatch');
+      checkedPositionRoutes.add(route);
+    }
     if (!Array.isArray(contextTargets) || !contextTargets.length ||
         new Set(contextTargets).size !== contextTargets.length ||
         contextTargets.some(value => typeof value !== 'string' || value.startsWith('/') || value.includes('..') || /^[a-z]+:/i.test(value)))
@@ -396,8 +415,16 @@ try {
       }
       if (data.flowOverflow!==null && /situaci|situation/.test(route) && await page.locator("#pd-s1427-flow").isVisible())
         await page.locator('#pd-s1427-flow').screenshot({path:path.join(outputDir,route.slice(0,2)+'-'+viewport.name+'-destinations.png')});
+      await checkPosition(page, route);
       checks.push({route,...data});
     }
+    for (const route of positionRoutes) {
+      if (checkedPositionRoutes.has(route)) continue;
+      const res = await page.goto(site + route.replace(/index\.html$/, ''), {waitUntil:'domcontentloaded',timeout:30000});
+      if (res?.status() !== 200) { failures.push(route+' position HTTP '+res?.status()); continue; }
+      await checkPosition(page, route);
+    }
+    if (checkedPositionRoutes.size !== positionRoutes.size) failures.push('Incomplete bilingual S1427 position inventory');
     await page.close();
     for (const [url,route] of targets) {
       if (seen.has(url)) continue;
