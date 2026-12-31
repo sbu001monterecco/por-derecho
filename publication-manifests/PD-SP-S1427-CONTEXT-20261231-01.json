@@ -1,0 +1,283 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-S1427-CONTEXT-20261231-01",
+  "owner": "Gil Marer / Por Derecho",
+  "control_date": "2026-12-31",
+  "current_state": "DRAFT",
+  "title": "S1427/2026: judgment disclosure, attributed allegation and unitary economic context",
+  "source_base_sha": "3f1ed0fda7485c2a6c792a1d8a7a69950b3cf77c",
+  "head_branch": "worker/s1427-context-20261231",
+  "authorization": {
+    "repository_and_website_publication": true,
+    "scope": "Owner instruction to retain the judgment, prominently explain the attributed allegation and broader Band 2 / Trolley / Wall of Harm context, use the supplied diagrams and prepare explanatory material for future filings.",
+    "private_original_publication": false,
+    "email_send": false,
+    "new_filing": false
+  },
+  "expected_routes": {
+    "es": [
+      "es/index.html",
+      "es/calificacion-rpl-2523-sentencia-1427-2026/index.html"
+    ],
+    "en": [
+      "en/index.html",
+      "en/calificacion-rpl-2523-judgment-1427-2026/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "scripts/s1427_existing_routes.py",
+    "scripts/render_audience_experience.mjs",
+    "en/index.html",
+    "es/index.html",
+    "en/calificacion-rpl-2523-judgment-1427-2026/index.html",
+    "es/calificacion-rpl-2523-sentencia-1427-2026/index.html",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.html",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.md",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.pdf",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.html",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.md",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2_frontsheet.png",
+    "assets/s1427-context-20261231/annex-v2-manifest.json",
+    "assets/s1427-context-20261231/build_visuals.py",
+    "assets/s1427-context-20261231/institutional-context-en.png",
+    "assets/s1427-context-20261231/institutional-context-en.svg",
+    "assets/s1427-context-20261231/institutional-context-es.png",
+    "assets/s1427-context-20261231/institutional-context-es.svg",
+    "assets/s1427-context-20261231/institutional-reinforcement-en.png",
+    "assets/s1427-context-20261231/institutional-reinforcement-en.svg",
+    "assets/s1427-context-20261231/institutional-reinforcement-es.png",
+    "assets/s1427-context-20261231/institutional-reinforcement-es.svg",
+    "assets/s1427-context-20261231/judicial-continuity-en.png",
+    "assets/s1427-context-20261231/judicial-continuity-en.svg",
+    "assets/s1427-context-20261231/judicial-continuity-es.png",
+    "assets/s1427-context-20261231/judicial-continuity-es.svg",
+    "assets/s1427-context-20261231/original-context-en.svg",
+    "assets/s1427-context-20261231/original-institutional-loop-en.svg",
+    "assets/s1427-context-20261231/original-judicial-overlap-en.svg",
+    "assets/s1427-context-20261231/original-trolley-en.svg",
+    "assets/s1427-context-20261231/s1427-share-en.png",
+    "assets/s1427-context-20261231/s1427-share-en.svg",
+    "assets/s1427-context-20261231/s1427-share-es.png",
+    "assets/s1427-context-20261231/s1427-share-es.svg",
+    "assets/s1427-context-20261231/trolley-rights-annex-es.png",
+    "assets/s1427-context-20261231/trolley-rights-annex-es.svg",
+    "assets/s1427-context-20261231/trolley-rights-en.png",
+    "assets/s1427-context-20261231/trolley-rights-en.svg",
+    "assets/s1427-context-20261231/trolley-rights-es.png",
+    "assets/s1427-context-20261231/trolley-rights-es.svg",
+    "assets/s1427-context-20261231/visual-captions.json",
+    "assets/s1427-context-20261231/visual-manifest.json"
+  ],
+  "existing_references": [
+    "GC-APP-004",
+    "RPL 2523/2025",
+    "PD-SP-S1427-JUDGMENT-V5-20261222-001"
+  ],
+  "public_sources": [
+    {
+      "reference": "S1427/2026; GC-APP-004",
+      "path": "assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf",
+      "version": "Public redacted V5",
+      "sha256": "2ee8bb311b16748cd6f8bf5a64f7abe9ed703410188bdc8b98bb9c17fdfbce5d",
+      "pages": 24,
+      "locators": [
+        "p. 1: panel roles",
+        "p. 18: person-specific filing finding",
+        "FJ XVII, p. 22: object of classification",
+        "pp. 22–23: operative outcome and remedies"
+      ]
+    },
+    {
+      "reference": "S89/2014; AP89-2014-JV1260",
+      "path": "evidence/jv-1260-2011/full-text/AP89-2014-JV1260-sentencia-redacted.md",
+      "status": "Existing public redacted substantive transcription",
+      "locator": "PDF page 1: Suárez Ramos as reporting magistrate; not president"
+    },
+    {
+      "reference": "S233/2020; PO 213/2015; appeal 190/2019",
+      "path": "es/matkator-nucleo-extraconcursal/index.html#matkator-s233",
+      "status": "Existing public procedural reader: S233/2020 annulment, documented October 2020 follow-up and unverified subsequent outcome kept distinct"
+    },
+    {
+      "reference": "Band 2",
+      "path": "es/sun-park-banda-2/index.html#band2-original-20261229",
+      "scope": "Public original and corrections; diagram footer identifies original p. 24 and D04"
+    },
+    {
+      "reference": "Wall of Harm",
+      "path": "es/muro-del-dano/index.html",
+      "scope": "Attributed cumulative harm, not proof of intent or collective guilt"
+    },
+    {
+      "reference": "Public Trolley background",
+      "path": "es/acosta-matos-medios-propiedad-remedios/index.html",
+      "scope": "Public background package dated 20 September 2026; not described as the current private canonical method"
+    },
+    {
+      "reference": "P0 public record",
+      "path": "es/derechos-sun-park/index.html#p0-current-public",
+      "scope": "Existing public version; private source package not republished"
+    }
+  ],
+  "preservation": {
+    "stable_s1427_anchor_retained": true,
+    "all_prior_html_ids_and_anchor_hrefs_retained": true,
+    "judgment_pdf_unchanged": true,
+    "full_person_specific_consequences_retained": true,
+    "original_home_card_reframed_with_result_retained": true,
+    "judgment_context_moved_to_first_main_child": true,
+    "other_42_generated_route_blocks_unchanged": true,
+    "supplied_diagram_originals_unchanged": true
+  },
+  "evidential_boundaries": [
+    "Express attributed allegation of knowing judicial injustice; no finding of criminal guilt.",
+    "Institutional scope is examined by person, function, decision, knowledge, powers, rationale, right-holder, effect and beneficiary.",
+    "Economic interests and personal continuity do not establish intent or a payment link.",
+    "S233/2020 procedural relief is preserved; it does not resolve the distinct instrumentalisation allegation or establish the correctness or impartiality of other acts.",
+    "The estate award, finality, enforcement, receipt and onward distribution remain distinct."
+  ],
+  "annex": {
+    "path": "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf",
+    "language": "es",
+    "pages": 9,
+    "status": "DOCUMENTATION_FOR_REVIEW_NOT_FILED",
+    "replaces_principal_filing": false,
+    "sha256": "f180495f1185a6ef052aa36503771e5e4a3975aa2d75df4b2785b77d02890ad3",
+    "prior_version_preserved": {
+      "path": "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.pdf",
+      "pages": 8,
+      "sha256": "ed77518067f2579dfc39f75b0ecef61f35a7766f703cb86113da22aed80b6c78"
+    },
+    "version": "V2",
+    "change": "One new initial sheet with approved source photograph, historical plan, the exact hotel question and dated public Matkator follow-up. All eight V1 PDF page streams, text and renders are preserved.",
+    "version_manifest": "assets/s1427-context-20261231/annex-v2-manifest.json"
+  },
+  "release_critical_sha256": {
+    "scripts/s1427_existing_routes.py": "196f0967117fd1555bed6cda4ae19962aea3748371f3cc1911aec42a40aeb344",
+    "scripts/render_audience_experience.mjs": "1459b4b9f5cf119ab40a580c89e9d4cb7d62ceb6b44f3872d891f58b1b31a086",
+    "en/index.html": "86a1abeed850fae2f9d5c62ebb69f7ee46c492985e26c024d43f3c20a0aff64a",
+    "es/index.html": "052bb37d9c86d390affc6394d5d045bf6d2447bb3c1660e234fcb5c9d1e84920",
+    "en/calificacion-rpl-2523-judgment-1427-2026/index.html": "dff1b9fa9df74ace2274f38e33e2b825a6e381d2ef744698f8f635b69da524d1",
+    "es/calificacion-rpl-2523-sentencia-1427-2026/index.html": "de56659e734e2ed7fd5fd55a5b14e4bbb91e412de1362fcd01101391b4069ce4",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.html": "df026228fc733b604c455e088b30bd338cb7e089f14770c6dcf16b5816ba5d09",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.md": "7fb5dc1ac7ca8e2ee2ad0235abf658ca414c0fad10bad6f6e62b0877bac5462f",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231.pdf": "ed77518067f2579dfc39f75b0ecef61f35a7766f703cb86113da22aed80b6c78",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.html": "9aec5c7de7036d44112296dcf93f4c748c3f9bde75d20029daeec093af30210c",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.md": "df44a8217117fd0c783215f75460d6a0ffe18006cf8a01c310f28ba95c8dd960",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf": "f180495f1185a6ef052aa36503771e5e4a3975aa2d75df4b2785b77d02890ad3",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2_frontsheet.png": "ccc13e687561ca639c5217233c0d829b939d0a30ffb1fb4deb73d5d824f33c15",
+    "assets/s1427-context-20261231/annex-v2-manifest.json": "f82fd8669c7a3c286b8d0d43948e6663dfe87d6e68ee89c2b6a597c9cf596b71",
+    "assets/s1427-context-20261231/build_visuals.py": "be03c97abbb63f08453d34517cc2a8a233f7b7d7001b315e96069f7526cb0028",
+    "assets/s1427-context-20261231/institutional-context-en.png": "7ec7e46a1e01256a2b136458108cebd915d87614d4e5beca762cd8f928f8c9ce",
+    "assets/s1427-context-20261231/institutional-context-en.svg": "24e7fccee4faf60b2cdf64b791cf30f3c95736635bde439c01ecc02e7ec7c328",
+    "assets/s1427-context-20261231/institutional-context-es.png": "d84990703425005d25b928a5bfa333f2fbee1a6a900ad94d47fc33e5fd32e281",
+    "assets/s1427-context-20261231/institutional-context-es.svg": "4f374fe7b520d09980215ec5316803349d64a4994e6ad15cc00b1f223e5940e2",
+    "assets/s1427-context-20261231/institutional-reinforcement-en.png": "e13f0d75d8d1e2ffdef486b138224fe1f14b532fd2d8f5bd8d0246cb1e3d86e9",
+    "assets/s1427-context-20261231/institutional-reinforcement-en.svg": "9cf7c5a04064c635230a9113fb1419883b81e889e31f9f44d16846a7c7ae67b3",
+    "assets/s1427-context-20261231/institutional-reinforcement-es.png": "edddf9592ca6e9672466ffcd1c3ff8f2c9a6c24a1d47b447b11ada28ce6a2f63",
+    "assets/s1427-context-20261231/institutional-reinforcement-es.svg": "3594c43d31c2c1c8153397dcf073973a2abdb35143978f02a4b659f3907e0dca",
+    "assets/s1427-context-20261231/judicial-continuity-en.png": "1e3e8278b6e023d5c7279146fda15ad463efca5718411fbabeafa03549b7cf7b",
+    "assets/s1427-context-20261231/judicial-continuity-en.svg": "435c7151725da88dd850bce2b1007f3cef7d52f550c37f37e16af3ff4010e6b7",
+    "assets/s1427-context-20261231/judicial-continuity-es.png": "880d455be96d4c067aef6db237b97a6d79f45581dbcf1cc3357430a2df4a0bda",
+    "assets/s1427-context-20261231/judicial-continuity-es.svg": "cd1367d0e33de3f3e597d35546167c6dd2e98a1e980935f219eef8057a8c6991",
+    "assets/s1427-context-20261231/original-context-en.svg": "4b2a48a98ad933edfb52cb6d56da5fe86767e6da86d01a1e023d5e642072d781",
+    "assets/s1427-context-20261231/original-institutional-loop-en.svg": "3448c2280bbb02558ad3dc67a9b81d32919d66e8fd57c25eb92ca8770119aa8a",
+    "assets/s1427-context-20261231/original-judicial-overlap-en.svg": "f89719a2a562c5f67ec1ba176feb45eae7efb00a8c2c270fb5e3c1e535350179",
+    "assets/s1427-context-20261231/original-trolley-en.svg": "49014d9c865c20ebff2a5fdd06e0d095b1427fcaccad23df892918b5e21197d0",
+    "assets/s1427-context-20261231/s1427-share-en.png": "a2aa76287ff58641f3511fc3a14ffca8d8e4768ad33955b83c907570d7e424a9",
+    "assets/s1427-context-20261231/s1427-share-en.svg": "47ba9924885c58c3a609200c3b853fe6f3efc39f5d712db081448f38fa412f49",
+    "assets/s1427-context-20261231/s1427-share-es.png": "b42190a1df775e4187b07ebb98aa67411e5273413dd1f6fee1be96bdf7eddef8",
+    "assets/s1427-context-20261231/s1427-share-es.svg": "be8d8ba8e5f6b2b6702cb1d4b1df13d9b338f8ff293841e6039da0b029a356f2",
+    "assets/s1427-context-20261231/trolley-rights-annex-es.png": "3a8ac98ea660b63db85386d5220417396023899eab4778dd36615ff6da7a9764",
+    "assets/s1427-context-20261231/trolley-rights-annex-es.svg": "c87ba45f33518d6119f0364f5e6a268afb98ab00a65affd5f0a4d0503e7d246a",
+    "assets/s1427-context-20261231/trolley-rights-en.png": "62038f510e102c8ba690b7ddc2a0175d391a2d166caa27edaa88f9756d90471f",
+    "assets/s1427-context-20261231/trolley-rights-en.svg": "29257b2b6b2cd80c4a5ec837580a7738e7c94641785df7806236581ad3ea9b9b",
+    "assets/s1427-context-20261231/trolley-rights-es.png": "f304a04c1952c08fd95621c1c13980a940a2260af8d41440757e95df0fdda0e5",
+    "assets/s1427-context-20261231/trolley-rights-es.svg": "9403dda402f8ffac624f0003342a943f694b3a32291e6b714e845617040a5205",
+    "assets/s1427-context-20261231/visual-captions.json": "9ec0c940a6e12e68737579ba4e7d80c6a6142af69f6abd1705266f057c1eebc7",
+    "assets/s1427-context-20261231/visual-manifest.json": "34acda88f46e9c7169649272d9926eeabfc0cd0685b8f004058f547d6dcea2e8"
+  },
+  "live_markers": [
+    "pd-s1427-record",
+    "pd-s1427-context-visual",
+    "pd-s1427-counterproof"
+  ],
+  "validation": {
+    "evidence": {
+      "exact_s1427_generator": "PASS: 46 existing routes after V2 links and additive follow-up",
+      "repository_preservation": "PASS: 7323 tracked files; 1261 bilingual HTML pages",
+      "audience_experience": "PASS: 1261 HTML pages, 30329 internal links and 3462 public files",
+      "original_ids_and_hrefs": "PASS: all prior IDs and anchor hrefs retained on four changed HTML routes",
+      "v5_pdf_preservation": "PASS: exact existing SHA-256",
+      "visual_and_annex_freeze": "PASS: all V1 files and frozen V2 output hashes; V2 manifest records exact preservation of all eight V1 PDF page streams, text and renders",
+      "rendered_browser": "PENDING: local Chromium binaries unavailable; official browser download denied by environment; cloud browser cannot reach the local preview. Exact candidate rendering remains a premerge task.",
+      "remote_ci": "NOT_RUN",
+      "publication_integrity": "PASS: schema-aware V2 gate, 44 changed files inspected",
+      "AWESWELL_identity": "PASS: outbound identity validator",
+      "bounded_private_locator_scan": "PASS: no Library, scratch, Gmail or private Drive locators in changed text files",
+      "release_critical_hashes": "PASS: 43 declared release files match SHA-256",
+      "context_target_validation": "PASS: exact renderer check exercised over local HTTP with project prefix for all 27 declared targets; undeclared target remained a failure. Full browser rendering remains pending.",
+      "renderer_syntax": "PASS: node --check"
+    }
+  },
+  "production": {
+    "remote_branch_created": false,
+    "merged_to_main": false,
+    "deployed": false,
+    "live_browser_verified": false
+  },
+  "live_verification_evidence": {
+    "status": "NOT_YET_DEPLOYED",
+    "scope": "No GitHub or GitLab publication or parity claim from local preparation."
+  },
+  "remaining_gates": [
+    "Current-main refresh before external publication",
+    "Exact-candidate remote release checks and rendered mobile/desktop review",
+    "Normal publication-controller claim and merge by the active integrator",
+    "Exact merged-SHA deployment and affected-route readback",
+    "Separate current-main reconciliation for GitLab; no blind host copy"
+  ],
+  "preparation_base_sha": "08627b35d2fa03d7473c879ecc34e99ee4b499bf",
+  "current_main_reconciliation": {
+    "preserved_commit": "3f1ed0fda7485c2a6c792a1d8a7a69950b3cf77c",
+    "scope": "Concurrent Spanish Matkator three-track and rights-preserving-alternatives addition retained without overlap. Linked matkator-s233 anchor remains unchanged.",
+    "conflicts": []
+  },
+  "additional_verified_link_targets": [
+    "assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf",
+    "assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf#page=1",
+    "assets/evidence/s1427-2026/S1427-2026_RPL2523-2025_redacted_v5.pdf#page=22",
+    "assets/s1427-context-20261231/S1427_Contexto_Denuncia_Unitaria_Anexo_ES_20261231_V2.pdf",
+    "assets/s1427-context-20261231/institutional-context-en.svg",
+    "assets/s1427-context-20261231/institutional-context-es.svg",
+    "assets/s1427-context-20261231/institutional-reinforcement-en.svg",
+    "assets/s1427-context-20261231/institutional-reinforcement-es.svg",
+    "assets/s1427-context-20261231/judicial-continuity-en.svg",
+    "assets/s1427-context-20261231/judicial-continuity-es.svg",
+    "assets/s1427-context-20261231/original-context-en.svg",
+    "assets/s1427-context-20261231/original-institutional-loop-en.svg",
+    "assets/s1427-context-20261231/original-judicial-overlap-en.svg",
+    "assets/s1427-context-20261231/original-trolley-en.svg",
+    "assets/s1427-context-20261231/trolley-rights-en.svg",
+    "assets/s1427-context-20261231/trolley-rights-es.svg",
+    "en/acosta-matos-media-property-remedies/",
+    "en/matkator-extraconcursal-core/#matkator-s233",
+    "en/sun-park-band-2/#band2-original-20261229",
+    "en/sun-park-rights/#p0-current-public",
+    "en/wall-of-harm/",
+    "es/acosta-matos-medios-propiedad-remedios/",
+    "es/derechos-sun-park/#p0-current-public",
+    "es/matkator-nucleo-extraconcursal/#matkator-s233",
+    "es/muro-del-dano/",
+    "es/sun-park-banda-2/#band2-original-20261229",
+    "evidence/jv-1260-2011/full-text/AP89-2014-JV1260-sentencia-redacted.md"
+  ],
+  "validation_scope_change": {
+    "path": "scripts/render_audience_experience.mjs",
+    "reason": "The new context, source, diagram and annex links extend the existing closed S1427 route graph.",
+    "preserved": "All 46 original route, visibility, inventory, flow and V5 checks remain.",
+    "additional_checks": "Only explicitly declared repository-relative targets are eligible. Require same candidate origin/project path, HTTP 200, exact candidate-file bytes, valid HTML fragment or the existing 24-page V5 PDF page marker, and supported file signature/type."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-31",
+  "use": "New explanatory diagrams for website and review annex. Supplied originals remain unchanged. Captions describe attributed hypotheses and distinguish them from identified judicial findings.",
+  "lead": "institutional-context",
+  "figures": [
+    {
+      "basename": "institutional-context",
+      "dimensions": [1200, 1740],
+      "es": {
+        "alt": "Hipótesis atribuida a Gil Marer: derechos y titulares distintos, actuaciones judiciales, fiscales y administrativas, posible continuidad del control económico, Banda 2, Muro del Daño y pregunta del tranvía. Incluye la tutela procesal otorgada a Matkator en S233/2020 como contraste.",
+        "caption": "La alegación de prevaricación judicial y protección institucional del desplazamiento patrimonial denunciado sitúa S1427/2026 dentro de una secuencia más amplia. Los enlaces discontinuos representan nexos causales alegados que requieren prueba por acto, persona, conocimiento, competencia, beneficio y efecto. Las entidades de Banda 2 conservan funciones diferenciadas. La S233/2020 otorgó tutela procesal real a Matkator y debe incorporarse al contraste."
+      },
+      "en": {
+        "alt": "Gil Marer’s hypothesis: distinct rights and right-holders, judicial, prosecutorial and administrative acts, possible continuity of economic control, Band 2, the Wall of Harm and the Trolley question. It includes the procedural relief granted to Matkator in S233/2020 as counterevidence.",
+        "caption": "The allegation of judicial prevaricación and institutional protection of the alleged patrimonial displacement places S1427/2026 within a broader sequence. Dashed links represent alleged causal connections requiring evidence for each act, person, knowledge, power, benefit and effect. Band 2 entities retain distinct roles. S233/2020 granted Matkator real procedural relief and must be considered as counterevidence."
+      },
+      "sources": ["S1427/2026, pp. 1–2 and 24", "S233/2020, pp. 3–4", "Band 2 original, p. 24 + D04: economic and employment background", "User-supplied contextual diagram and attributed allegation"]
+    },
+    {
+      "basename": "trolley-rights",
+      "dimensions": [1200, 1100],
+      "es": {
+        "alt": "Una decisión concreta se contrasta con continuidad económica, derechos afectados y una alternativa legal que preserve ambos. Distingue daño incidental de uso instrumental de los derechos.",
+        "caption": "La pregunta del tranvía examina si se utilizaron los derechos de unos para sostener los intereses de otros. Deben identificarse la decisión, el conocimiento y las facultades de su autor, la razón pública efectivamente invocada y las alternativas legales entonces viables. Empleo, inversión y escala económica no prueban por sí solos un móvil."
+      },
+      "en": {
+        "alt": "A specific decision is tested against economic continuity, affected rights and a lawful alternative preserving both. It distinguishes incidental harm from instrumental use of rights.",
+        "caption": "The Trolley question examines whether some people’s rights were used to sustain others’ interests. Identify the decision, the actor’s knowledge and powers, the public rationale actually invoked and the lawful alternatives then available. Employment, investment and economic scale alone do not prove motive."
+      },
+      "sources": ["User-supplied Trolley diagram", "Trolley method: act-specific examination, rights-preserving alternatives and counterevidence"]
+    },
+    {
+      "basename": "judicial-continuity",
+      "dimensions": [1200, 1120],
+      "es": {
+        "alt": "Comparación entre S89/2014 y S1427/2026: Suárez Ramos fue ponente en la primera y presidente en la segunda, cuyo ponente fue Tomás González Marcos. Se distingue la tutela procesal de S233/2020, Sección Quinta.",
+        "caption": "Continuidad personal documentada entre dos procedimientos distintos: Jesús Ángel Suárez Ramos figura como ponente en S89/2014 y como presidente en S1427/2026. La coincidencia permite contrastar su intervención y conocimiento acreditable en cada acto; no demuestra intención ni identidad de objeto o composición. S233/2020, Sección Quinta, anuló actuaciones desde el 6 de noviembre de 2018 para resolver la intervención de Matkator; no decidió la restitución patrimonial."
+      },
+      "en": {
+        "alt": "Comparison of S89/2014 and S1427/2026: Suárez Ramos was the reporting magistrate in the former and president in the latter, whose reporting magistrate was Tomás González Marcos. Procedural relief in S233/2020, Section Five, is separately identified.",
+        "caption": "Documented personal continuity between two distinct proceedings: Jesús Ángel Suárez Ramos was the reporting magistrate in S89/2014 and president in S1427/2026. That overlap allows examination of his involvement and demonstrable knowledge in each act; it does not establish intent or identity of subject matter or panel. S233/2020, Section Five, annulled proceedings from 6 November 2018 so Matkator’s intervention request would be decided; it did not determine patrimonial restoration."
+      },
+      "sources": ["S89/2014, pp. 1–3 and operative order", "S1427/2026, pp. 1–2 and 24", "S233/2020, pp. 3–4"]
+    },
+    {
+      "basename": "institutional-reinforcement",
+      "dimensions": [1200, 1140],
+      "es": {
+        "alt": "Hipótesis circular de refuerzo entre decisiones judiciales, Fiscalía, Administración e intereses económicos. El centro distingue Acosta Matos, RICPE, Hotel New Trend y MYND. Cada flecha requiere prueba individual.",
+        "caption": "La alegación de blindaje por remisión y refuerzo sucesivos plantea si una decisión de alcance limitado se utilizó después para responder a una cuestión que no había resuelto. Para cada enlace deben identificarse la resolución anterior, su alcance, quién la invocó, su conocimiento y el efecto. El esquema no acredita concierto ni culpa colectiva y no equipara las funciones de las entidades del centro."
+      },
+      "en": {
+        "alt": "Circular hypothesis of reinforcement between judicial decisions, prosecution, administration and economic interests. The centre distinguishes Acosta Matos, RICPE, Hotel New Trend and MYND. Every arrow requires individual evidence.",
+        "caption": "The allegation of shielding through successive referral and reinforcement asks whether a limited decision was later used to answer a question it had not resolved. Each link requires identification of the earlier decision, its scope, who relied on it, their knowledge and the resulting effect. The diagram does not establish agreement or collective guilt and does not equate the roles of the entities at its centre."
+      },
+      "sources": ["User-supplied institutional loop diagram", "Attributed hypothesis to be tested against individual acts"]
+    },
+    {
+      "basename": "trolley-rights-annex-es",
+      "dimensions": [1200, 650],
+      "es": {
+        "alt": "Versión compacta del tranvía: una decisión concreta se examina mediante continuidad económica, derechos afectados y alternativa legal que preserve ambos; distingue daño incidental de uso instrumental.",
+        "caption": "La decisión o denegación concreta debe contrastarse con el riesgo económico invocado, los derechos afectados y una alternativa legal que preserve ambos. La hipótesis exige comprobar autor, conocimiento, facultades, momento, razón pública, viabilidad y efecto."
+      },
+      "sources": ["Same methodological basis as trolley-rights-es.svg"]
+    },
+    {
+      "basename": "s1427-share",
+      "dimensions": [1200, 630],
+      "es": {
+        "alt": "S1427/2026: el fallo y la denuncia. Alegación de Gil Marer de prevaricación judicial y protección institucional del desplazamiento patrimonial denunciado. Sentencia concursal, no condena penal.",
+        "caption": "Vista para compartir que mantiene visible el fallo y atribuye expresamente la denuncia a Gil Marer. Remite al texto íntegro, las pruebas en contrario, Banda 2 y el Muro del Daño."
+      },
+      "en": {
+        "alt": "S1427/2026: the judgment and the allegation. Gil Marer alleges judicial misconduct amounting to prevaricación and institutional protection of the alleged patrimonial displacement. Insolvency judgment, not a criminal conviction.",
+        "caption": "Sharing image that keeps the judgment visible and expressly attributes the allegation to Gil Marer. It points readers to the full judgment, counterevidence, Band 2 and the Wall of Harm."
+      },
+      "sources": ["S1427/2026", "Gil Marer’s attributed allegation"]
+    }
+  ],
+  "originals": [
+    {
+      "file": "original-context-en.svg",
+      "uploaded_name": "download(5).svg",
+      "caption_es": "Esquema original aportado por el usuario sobre desplazamiento patrimonial, vías institucionales, perímetro económico, Muro del Daño y retroalimentación alegada. Se conserva sin modificar; sus nexos representan la hipótesis de la parte.",
+      "caption_en": "User-supplied original diagram of patrimonial displacement, institutional channels, economic perimeter, Wall of Harm and alleged feedback. Preserved unchanged; its links represent the party’s hypothesis."
+    },
+    {
+      "file": "original-trolley-en.svg",
+      "uploaded_name": "download(20261231-084600).svg",
+      "caption_es": "Esquema original del tranvía aportado por el usuario y conservado sin modificar. El contraste entre derechos y continuidad económica es una hipótesis analítica, no una cita de la motivación judicial.",
+      "caption_en": "User-supplied original Trolley diagram, preserved unchanged. The contrast between rights and economic continuity is an analytical hypothesis, not a quotation of judicial reasoning."
+    },
+    {
+      "file": "original-judicial-overlap-en.svg",
+      "uploaded_name": "download(20261231-084603).svg",
+      "caption_es": "Diagrama original de coincidencia personal entre S89/2014 y S1427/2026, conservado sin modificar. La presencia de una persona en dos procedimientos distintos no acredita intención ni responsabilidad colectiva.",
+      "caption_en": "Original diagram of personal overlap between S89/2014 and S1427/2026, preserved unchanged. One person’s involvement in two distinct proceedings does not establish intent or collective responsibility."
+    },
+    {
+      "file": "original-institutional-loop-en.svg",
+      "uploaded_name": "download(20261231-084636).svg",
+      "caption_es": "Esquema circular original aportado por el usuario, conservado sin modificar. Las remisiones y refuerzos institucionales dibujados son nexos alegados que requieren comprobación por acto; las entidades centrales mantienen funciones distintas.",
+      "caption_en": "User-supplied original circular diagram, preserved unchanged. The depicted institutional referrals and reinforcement are alleged links requiring verification for each act; the central entities retain distinct roles."
+    }
+  ]
+}
