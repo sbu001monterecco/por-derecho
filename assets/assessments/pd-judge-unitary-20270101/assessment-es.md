@@ -2,7 +2,7 @@
 
 Gil Marer atribuye al magistrado Alberto López Villarrubia haber facilitado conscientemente y protegido después componentes del mecanismo conexo de desposesión hotelera y transferencia de valor. La alegación comprende el hotel completo y su explotación, dentro de los cuales el concurso de LPB y la calificación cuestionada constituyen elementos conectados.
 
-El registro privado vigente mantiene **5-V** por reiteración de actos materiales determinados. El análisis se vincula a resoluciones y límites concretos:
+En la evaluación interna de Gil Marer, **5-V** es su clasificación de reiteración de los actos concretos alegados; no significa que se haya declarado responsabilidad penal. El análisis se vincula a resoluciones y límites concretos:
 
 - **26 junio 2018 y 24 octubre 2019:** la suspensión parcial permitió continuar el resto de la liquidación. El auto posterior reconoció expresamente la contradicción con el plan unitario y que permitió venta separada. También denegó convalidación y reabrió ofertas. Debe seguirse la restitución efectiva de competencia, titularidad, posesión y valor.
 - **S163/2023 y S1427/2026:** la primera sentencia identifica €472.500 atribuibles a CEXP tras excluir otros deudores, pero en colaboración utiliza €518.908,69; la apelación reproduce esa cifra. La diferencia de €46.408,69 exige respuesta sobre advertencia, explicación y relevancia. No altera automáticamente la indemnización separada por rentas de €3.032.010,34.
