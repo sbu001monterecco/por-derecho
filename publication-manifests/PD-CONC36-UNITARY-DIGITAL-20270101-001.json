@@ -1,0 +1,57 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-CONC36-UNITARY-DIGITAL-20270101-001",
+  "control_date": "2027-01-01",
+  "owner": "Por Derecho / AWESWELL LIMITED",
+  "current_state": "PR_OPEN",
+  "scope": "Owner-authorised bilingual judicial assessment within the existing impartiality area, connected evidence navigation, corrected Atlas count and accessible procedural-use diagram.",
+  "authority": {
+    "basis": "Owner's 1 January 2027 instruction to preserve, audit and update the digital perimeter, including relevant GitHub and GitLab pages, in support of filings and P0.",
+    "assessment": "Previously presented bilingual assessment, with reviewed chronology, translation and spacing corrections; source notes retained.",
+    "source_revision_sha256": "5e3a9232f68d6c7e1290eac7e578ade4dea0a6b37e8cf372342a6e84dda701f3"
+  },
+  "base_main": "f43b81b27d3e3b601bbe387cf5304c39f248135d",
+  "expected_routes": {
+    "en": [
+      "en/insolvency-36-2012-mercantile-court-1/index.html",
+      "en/alberto-lopez-villarrubia-meeting-point-357-active-estate/index.html",
+      "en/institutional-atlas/index.html"
+    ],
+    "es": [
+      "es/concurso-36-2012-magistrado-juez/index.html",
+      "es/alberto-lopez-villarrubia-meeting-point-357-masa-activa/index.html",
+      "es/atlas-institucional/index.html"
+    ]
+  },
+  "expected_source_files": [
+    "assets/pd-core-navigation-20261229.js",
+    "assets/assessments/pd-judge-unitary-20270101/assessment-en.md",
+    "assets/assessments/pd-judge-unitary-20270101/procedural-use-en.svg",
+    "assets/assessments/pd-judge-unitary-20270101/assessment-es.md",
+    "assets/assessments/pd-judge-unitary-20270101/procedural-use-es.svg"
+  ],
+  "preservation": {
+    "existing_record": "All existing page content and source/counterproof links retained; Atlas introductory count corrected from 130 to the verified 722 records.",
+    "public_private_boundary": "Only the approved assessment, existing public source equivalents and neutral procedural-use diagram are included.",
+    "p0": "Existing public edition pointer and PDFs unchanged in this component.",
+    "source_access": "The 24 October 2019 public PDF contains two pages. No complete public 26 June 2018 order or S163 primary release is asserted."
+  },
+  "validation": {
+    "evidence": {
+      "in_memory": "All seven modified source files reverse exactly to baseline under the declared additive edits/count correction; new HTML IDs unique; diagram contains five nodes and four documented-use edges.",
+      "atlas_records": 722,
+      "local_runtime": "Not run: execution host offline.",
+      "required_CI": [
+        "PD release acceptance",
+        "publication-integrity",
+        "Outage backend parity / validate"
+      ],
+      "deployment": "Not merged or deployed; live bilingual readback pending."
+    }
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
