@@ -2,7 +2,7 @@
 
 Gil Marer alleges that Judge Alberto López Villarrubia knowingly enabled and later protected components of the connected hotel dispossession and value-transfer mechanism. That allegation concerns the whole hotel and operating business, within which LPB's insolvency and the challenged calificación form linked parts.
 
-The case's current private register retains **5-V** for recurrence of specified material acts. The assessment rests on identified decisions and their limits:
+In Gil Marer’s internal assessment, **5-V** is his classification of recurrence in the specified alleged acts; it does not mean that criminal liability has been established. The assessment rests on identified decisions and their limits:
 
 - **26 June 2018 and 24 October 2019:** the partial stay permitted other liquidation to continue. The later order expressly acknowledged that this conflicted with the approved unitary plan and permitted separate sale. It also refused convalidation and reopened bidding. Effective restoration of competition, title, possession and value remains to be traced.
 - **S163/2023 and S1427/2026:** the first judgment identifies €472,500 attributable to CEXP after excluding other debtors, but its collaboration reasoning uses €518,908.69; the appellate reasoning repeats that figure. The €46,408.69 discrepancy requires a response on notice, explanation and materiality. It does not automatically alter the separate €3,032,010.34 rent-based indemnity.
