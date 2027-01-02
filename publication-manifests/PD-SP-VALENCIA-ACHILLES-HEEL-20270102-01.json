@@ -1,0 +1,41 @@
+{
+  "schema": "por-derecho.publication-state.v1",
+  "schema_version": "1.0.0",
+  "publication_id": "PD-SP-VALENCIA-ACHILLES-HEEL-20270102-01",
+  "control_date": "2027-01-02",
+  "owner": "Por Derecho",
+  "current_state": "PR_OPEN",
+  "scope": "Public-safe bilingual Valencia Achilles Heel / House of Cards and protected reporting module; additive navigation, no private dossier release.",
+  "authority": {
+    "basis": "Owner authorised publication of this module on both sites"
+  },
+  "base_main": "09486b8e66fd2a883fc89a210b55dfcc2421586f",
+  "expected_routes": {
+    "es": [
+      "es/index.html",
+      "es/sun-park-banda-2/index.html",
+      "es/valencia-talon-de-aquiles/index.html"
+    ],
+    "en": [
+      "en/index.html",
+      "en/sun-park-band-2/index.html",
+      "en/valencia-achilles-heel/index.html"
+    ]
+  },
+  "expected_source_files": [],
+  "preservation": {
+    "existing_record": "Four existing HTML files reverse exactly to their baseline after removing one additive banner each.",
+    "public_private_boundary": "No private evidence, private links, named-person allegations, privileged correspondence or R3 original released. Existing public P0/Band2 routes linked; original bytes unchanged."
+  },
+  "validation": {
+    "evidence": {
+      "in_memory": "Exact reversible edits checked; two matching bilingual pages.",
+      "local_runtime": "Not run",
+      "deployment": "Pending required checks and merge."
+    }
+  },
+  "production": {
+    "merged_to_main": false,
+    "live_browser_verified": false
+  }
+}
